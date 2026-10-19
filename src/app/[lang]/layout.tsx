@@ -122,6 +122,13 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
                 <a className="link-ink" href="https://wisdom-frontiers.com/" target="_blank" rel="noreferrer">
                   Wisdom Frontiers
                 </a>
+                <span className="text-ink-2/50 mx-1" aria-hidden>·</span>
+                <span>
+                  {t.foundedBy}{" "}
+                  <a href={L("/about")} className="link-ink">
+                    Qasim Anwar
+                  </a>
+                </span>
               </p>
               <p className="label text-ink-2/70 sm:text-right sm:max-w-[60ch]">{t.disclaimer}</p>
             </div>

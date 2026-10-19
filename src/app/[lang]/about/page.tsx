@@ -4,6 +4,7 @@ import { CODEX } from "@/lib/codex";
 import { PLATES } from "@/lib/plates";
 import { asLang, lp, LOCALE, type Lang } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
+import Mark from "@/components/Mark";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   return { title: dict(asLang((await params).lang)).rooms.about.title };
@@ -124,7 +125,7 @@ export default async function About({ params }: { params: Promise<{ lang: string
         </Link>
         {t.correctionsTail}
       </p>
-      <h2 className="font-display text-3xl mt-14 border-b-[3px] border-double border-ink pb-2">{t.sources}</h2>
+      <h2 id="sources" className="font-display text-3xl mt-14 border-b-[3px] border-double border-ink pb-2 scroll-mt-24">{t.sources}</h2>
       <dl className="mt-2">
         {SOURCES[lang].map(([name, url, text]) => (
           <div key={name} className="grid grid-cols-1 sm:grid-cols-[240px_1fr] gap-2 sm:gap-6 py-4 border-b rule">
@@ -137,6 +138,22 @@ export default async function About({ params }: { params: Promise<{ lang: string
           </div>
         ))}
       </dl>
+
+      {/* the founder, at the foot of the page */}
+      <section className="mt-16 border-t-[3px] border-double border-ink pt-8 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
+        <Mark size={72} className="text-moss" />
+        <div>
+          <h2 className="label text-ink-2">{t.founderTitle}</h2>
+          <p className="font-display text-[1.7rem] leading-snug mt-2">
+            {t.founder[0]} <span className="text-moss">{t.founder[1]}</span>
+            {t.founder[2]}{" "}
+            <a href="https://wisdom-frontiers.com/" target="_blank" rel="noreferrer" className="link-ink">
+              {t.founder[3]}
+            </a>
+            {t.founder[4]}
+          </p>
+        </div>
+      </section>
     </div>
   );
 }
