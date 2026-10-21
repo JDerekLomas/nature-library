@@ -4,7 +4,6 @@ import { CODEX } from "@/lib/codex";
 import { PLATES } from "@/lib/plates";
 import { asLang, lp, LOCALE, type Lang } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
-import Mark from "@/components/Mark";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   return { title: dict(asLang((await params).lang)).rooms.about.title };
@@ -140,8 +139,16 @@ export default async function About({ params }: { params: Promise<{ lang: string
       </dl>
 
       {/* the founder, at the foot of the page */}
-      <section className="mt-16 border-t-[3px] border-double border-ink pt-8 grid sm:grid-cols-[auto_1fr] gap-6 items-center">
-        <Mark size={72} className="text-moss" />
+      <section className="mt-16 border-t-[3px] border-double border-ink pt-8 grid sm:grid-cols-[auto_1fr] gap-6 sm:gap-8 items-center">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/about/qasim-anwar.jpg"
+          alt="Qasim Anwar"
+          width={800}
+          height={1000}
+          loading="lazy"
+          className="w-40 sm:w-48 h-auto border border-ink p-1 bg-paper"
+        />
         <div>
           <h2 className="label text-ink-2">{t.founderTitle}</h2>
           <p className="font-display text-[1.7rem] leading-snug mt-2">
@@ -150,7 +157,11 @@ export default async function About({ params }: { params: Promise<{ lang: string
             <a href="https://wisdom-frontiers.com/" target="_blank" rel="noreferrer" className="link-ink">
               {t.founder[3]}
             </a>
-            {t.founder[4]}
+            {t.founder[4]}{" "}
+            <a href="https://sourcelibrary.org" target="_blank" rel="noreferrer" className="link-ink">
+              {t.founder[5]}
+            </a>
+            {t.founder[6]}
           </p>
         </div>
       </section>

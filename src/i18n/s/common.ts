@@ -29,7 +29,7 @@ export const en = {
     ["/about#sources", "Sources & licences"],
   ],
   poweredBy: ["Powered by", "and"],
-  foundedBy: "Founded by",
+  foundedBy: "Created by",
   disclaimer: "Nothing here is medical advice. Never eat a wild plant or fungus on the strength of a website or a photo match.",
   language: "Language",
   search: {
@@ -84,7 +84,7 @@ export const es: typeof en = {
     ["/about#sources", "Fuentes y licencias"],
   ],
   poweredBy: ["Con la tecnología de", "y"],
-  foundedBy: "Fundada por",
+  foundedBy: "Creada por",
   disclaimer: "Nada de lo que aquí aparece es consejo médico. Nunca comas una planta u hongo silvestre fiándote de una web o de una identificación por foto.",
   language: "Idioma",
   search: {

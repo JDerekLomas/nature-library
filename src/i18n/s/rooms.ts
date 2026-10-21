@@ -371,7 +371,7 @@ export const en = {
     correctionsTail: " — every statement changed when the codex was fact-checked, with its source.",
     sources: "Sources & licences",
     founderTitle: "Founder",
-    founder: ["The Nature Library was founded by", "Qasim Anwar", ", who is part of", "Wisdom Frontiers", "."],
+    founder: ["The Nature Library was created by", "Qasim Anwar", " in association with", "Wisdom Frontiers", " and the", "Source Library", "."],
   },
   corrections: {
     title: "Corrections",
@@ -770,7 +770,7 @@ export const es: typeof en = {
     correctionsTail: " — cada afirmación cambiada al verificar el códice, con su fuente.",
     sources: "Fuentes y licencias",
     founderTitle: "Fundador",
-    founder: ["La Biblioteca de la Naturaleza fue fundada por", "Qasim Anwar", ", que forma parte de", "Wisdom Frontiers", "."],
+    founder: ["La Biblioteca de la Naturaleza fue creada por", "Qasim Anwar", " en asociación con", "Wisdom Frontiers", " y la", "Source Library", "."],
   },
   corrections: {
     title: "Correcciones",
