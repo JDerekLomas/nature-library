@@ -29,7 +29,7 @@
   ],
   "uses": [
    {
-    "condition": "pain",
+    "condition": "fracture",
     "evidence": "limited",
     "summary": "Its main use, in Ayurveda and Eastern medicine, is helping fractures heal. Small randomised trials, mostly in jaw fractures in India (500 mg to 10 g a day for 4–12 weeks), reported less bone pain and some faster X-ray healing. Most were open-label or had some risk of bias, and a 2025 meta-analysis rated the evidence on bone markers as very low certainty.",
     "sources": [
@@ -108,7 +108,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "Mostly sold as a dietary supplement or herbal/nutraceutical product, not as a licensed medicine. GBIF lists Cissus quadrangularis L. as the accepted name. Fracture healing, its main traditional use, has no condition id ('fracture' is missing); the trials are filed under pain, the outcome they most often measured."
+   "notes": "Mostly sold as a dietary supplement or herbal/nutraceutical product, not as a licensed medicine. GBIF lists Cissus quadrangularis L. as the accepted name."
   },
   "safety": {
    "rating": "caution",

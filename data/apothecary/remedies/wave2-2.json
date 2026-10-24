@@ -1714,7 +1714,7 @@
     ]
    },
    {
-    "condition": "anxiety",
+    "condition": "dementia",
     "evidence": "limited",
     "summary": "Agitation and other behavioural symptoms of dementia: a 2016 meta-analysis of five trials (381 patients) found that yokukansan (Yi-Gan San, containing Uncaria hook) modestly reduced total symptom scores (SMD −0.32), including delusions, hallucinations and agitation, but not in the Alzheimer's-only subgroup; a 2026 placebo-controlled trial in 100 people with Alzheimer's disease reported a larger fall in NPI scores at 4 weeks. Tolerability was similar to placebo.",
     "sources": [
@@ -1918,7 +1918,7 @@
     ]
    },
    {
-    "condition": "bronchitis",
+    "condition": "copd",
     "evidence": "limited",
     "summary": "Chronic obstructive pulmonary disease (COPD): systematic reviews of roughly 80–100 Chinese trials, mainly of the mycelium product Bailing capsule added to usual care, report better lung function (FEV1), exercise tolerance and quality of life, but trials were unblinded, adjunctive and at unclear risk of bias.",
     "sources": [
@@ -2073,7 +2073,7 @@
   ],
   "uses": [
    {
-    "condition": "memory",
+    "condition": "dementia",
     "evidence": "strong",
     "summary": "As the purified drug galantamine (not the plant): a 2024 Cochrane review of 21 trials (10,990 people) found high-certainty evidence that 16–24 mg a day slows decline in cognition (ADAS-cog −2.86 points), daily function and behaviour at six months in Alzheimer's dementia, with more nausea (20.9% vs 8.4%) and dropouts than placebo.",
     "sources": [
@@ -3280,7 +3280,8 @@
    "reproductive",
    "musculoskeletal",
    "nervous",
-   "liver"
+   "liver",
+   "mind"
   ],
   "uses": [
    {
@@ -3329,7 +3330,7 @@
     ]
    },
    {
-    "condition": "memory",
+    "condition": "dementia",
     "evidence": "traditional",
     "summary": "Used for dementia according to WHO; paeoniflorin improved maze performance in rats with drug-induced memory impairment, but there are no clinical trials.",
     "sources": [

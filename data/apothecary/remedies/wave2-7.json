@@ -232,7 +232,7 @@
     ]
    },
    {
-    "condition": "blood-loss",
+    "condition": "heavy-periods",
     "evidence": "traditional",
     "summary": "Li Shizhen's Compendium of Materia Medica says it stops menorrhagia (heavy menstrual bleeding).",
     "sources": [
@@ -1083,7 +1083,7 @@
     ]
    },
    {
-    "condition": "arthritis",
+    "condition": "osteoporosis",
     "evidence": "limited",
     "summary": "In Chinese medicine it is prescribed in formulas to 'tonify the kidney and strengthen bones', including for fractures and bone pain. A 2026 meta-analysis of 23 animal studies found improved bone mineral density in models of postmenopausal osteoporosis; there are no adequate human trials of the herb alone.",
     "sources": [
@@ -2226,7 +2226,8 @@
   "systems": [
    "reproductive",
    "skin",
-   "urinary"
+   "urinary",
+   "whole-body"
   ],
   "uses": [
    {
@@ -2249,7 +2250,7 @@
     ]
    },
    {
-    "condition": "poisoning",
+    "condition": "snakebite",
     "evidence": "traditional",
     "summary": "Ancient texts used birthworts against snakebite, among many other ailments. No modern evidence; the plant itself is the poison of concern.",
     "sources": [
@@ -2577,7 +2578,7 @@
     ]
    },
    {
-    "condition": "labour",
+    "condition": "pregnancy",
     "evidence": "traditional",
     "summary": "Historically used above all to prevent miscarriage, and by the Mi'kmaq as an infusion before and during childbirth; Delaware use was 'to bring the fetus to full term'. There is no clinical evidence, and its safety in pregnancy is unknown.",
     "sources": [

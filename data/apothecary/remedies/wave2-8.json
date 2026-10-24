@@ -226,7 +226,7 @@
   ],
   "uses": [
    {
-    "condition": "viral",
+    "condition": "hiv",
     "evidence": "against",
     "summary": "In a 24-week double-blind randomised trial in 107 HIV-positive South African adults (CD4 >350), 1,200 mg dried leaf twice daily did not change HIV viral load or CD4 count compared with placebo; the active group had more days of infection-related events, attributed to two tuberculosis cases in people on isoniazid preventive therapy.",
     "sources": [
@@ -335,7 +335,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "Formerly Sutherlandia frutescens; the accepted name is Lessertia frutescens (GBIF). IUCN: not evaluated (GBIF). In 2002 the South African Ministry of Health recommended the extract as a drug support in HIV/AIDS. There is no condition id for HIV itself; the HIV trial is filed under 'viral'."
+   "notes": "Formerly Sutherlandia frutescens; the accepted name is Lessertia frutescens (GBIF). IUCN: not evaluated (GBIF). In 2002 the South African Ministry of Health recommended the extract as a drug support in HIV/AIDS."
   },
   "safety": {
    "rating": "caution",
@@ -1179,7 +1179,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "No EMA, Commission E or WHO monograph. Weleda Bryophyllum 50% chewable tablets are registered in Switzerland (Swissmedic). GBIF treats the accepted name as Kalanchoe pinnata (Lam.) Pers.; the given name Bryophyllum pinnatum is kept here. Not evaluated by the IUCN. Overactive bladder and nocturia (a pilot RCT of 20 women: voids fell 9.5 to 7.8 per day vs 9.3 to 9.1 on placebo, p = 0.064; an uncontrolled nocturia study of 49 women) have no matching condition id."
+   "notes": "No EMA, Commission E or WHO monograph. Weleda Bryophyllum 50% chewable tablets are registered in Switzerland (Swissmedic). GBIF treats the accepted name as Kalanchoe pinnata (Lam.) Pers.; the given name Bryophyllum pinnatum is kept here. Not evaluated by the IUCN. Overactive bladder and nocturia (a pilot RCT of 20 women: voids fell 9.5 to 7.8 per day vs 9.3 to 9.1 on placebo, p = 0.064; an uncontrolled nocturia study of 49 women) have also been studied."
   },
   "safety": {
    "rating": "caution",
@@ -1695,7 +1695,7 @@
   ],
   "uses": [
    {
-    "condition": "infection",
+    "condition": "leprosy",
     "evidence": "limited",
     "summary": "Leprosy (Hansen's disease). Chaulmoogra oil and, from 1915, its ethyl esters were the standard treatment for about two decades; Ball's esters led to patients testing negative for the bacillus and the first releases from isolation in Hawaii. It was never tested in controlled trials and was replaced by dapsone from 1946 and multidrug therapy from 1982. Its cyclopentenyl fatty acids are thought to act on the mycobacterial cell wall.",
     "sources": [
@@ -1746,7 +1746,7 @@
   "evidence": "limited",
   "regulatory": {
    "drug": "Ethyl esters of chaulmoogra oil (Alice Ball, 1915), the first widely used leprosy treatment; superseded by dapsone (1946) and multidrug therapy (1982)",
-   "notes": "Chaulmoogra oil has been described from several species (H. wightiana, now H. pentandrus, and Chaulmoogra odorata), and Brazilian 'chaulmoogra' oils were produced in the 1920s. Leprosy is mapped to the general 'infection' condition; a specific leprosy id does not exist. IUCN Red List: Vulnerable (via GBIF), so wild seed collection affects a threatened tree."
+   "notes": "Chaulmoogra oil has been described from several species (H. wightiana, now H. pentandrus, and Chaulmoogra odorata), and Brazilian 'chaulmoogra' oils were produced in the 1920s. IUCN Red List: Vulnerable (via GBIF), so wild seed collection affects a threatened tree."
   },
   "safety": {
    "rating": "caution",
@@ -2089,7 +2089,7 @@
    "pharmacopoeia": [
     "Chinese Pharmacopoeia"
    ],
-   "notes": "Cuscutae Semen in commerce comes from more than one species, including C. australis, which the Chinese Pharmacopoeia separates by marker compounds. TCM uses with no matching condition id: frequent urination ('reducing urine') and threatened miscarriage ('calming the fetus')."
+   "notes": "Cuscutae Semen in commerce comes from more than one species, including C. australis, which the Chinese Pharmacopoeia separates by marker compounds. Other TCM uses: frequent urination ('reducing urine') and threatened miscarriage ('calming the fetus')."
   },
   "safety": {
    "rating": "caution",
@@ -2402,7 +2402,7 @@
     "Chinese Pharmacopoeia"
    ],
    "drug": "Motherwort injection (Leonurus japonicus), approved in China in 1971 for postpartum and post-abortion uterine bleeding",
-   "notes": "A different species from the European motherwort, Leonurus cardiaca. Uses for irregular menstruation and postpartum lochia have no matching condition id."
+   "notes": "A different species from the European motherwort, Leonurus cardiaca. Uses also include irregular menstruation and postpartum lochia."
   },
   "safety": {
    "rating": "caution",
@@ -2480,7 +2480,7 @@
   ],
   "uses": [
    {
-    "condition": "labour",
+    "condition": "pregnancy",
     "evidence": "moderate",
     "summary": "Moxibustion at acupoint BL67 (Zhiyin, the little toe) for breech presentation: in a 2023 Cochrane review (13 trials, 2,181 women) adding moxibustion to usual care probably reduced non-cephalic presentation at birth (RR 0.87) and oxytocin use, but probably made little or no difference to caesarean rates. Adverse events were poorly reported.",
     "sources": [
@@ -2584,7 +2584,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "The evidence for moxibustion concerns the technique, often with moxa from Artemisia leaves; most trials do not test A. argyi as a medicine taken by mouth. The leaf is treated in China as a medicinal and edible material. IUCN Red List: not evaluated; widespread in China. Breech-presentation evidence is filed under 'labour', the closest available condition id."
+   "notes": "The evidence for moxibustion concerns the technique, often with moxa from Artemisia leaves; most trials do not test A. argyi as a medicine taken by mouth. The leaf is treated in China as a medicinal and edible material. IUCN Red List: not evaluated; widespread in China."
   },
   "safety": {
    "rating": "caution",
@@ -2670,7 +2670,7 @@
     ]
    },
    {
-    "condition": "viral",
+    "condition": "hiv",
     "evidence": "limited",
     "summary": "Purified trichosanthin (GLQ223, 'Compound Q') kills HIV-infected macrophages in the laboratory. In a US trial in 22 people with AIDS, repeated infusions raised CD4 and CD8 counts but caused a flu-like syndrome in all; in another report two HIV patients developed coma with multifocal brain necrosis after treatment.",
     "sources": [
@@ -2701,6 +2701,15 @@
     "summary": "Pharmacopoeias describe the root as clearing heat, reducing swelling and expelling pus, i.e. for boils and abscesses.",
     "sources": [
      1
+    ]
+   },
+   {
+    "condition": "pregnancy",
+    "evidence": "limited",
+    "summary": "Its main modern medical use is ending ectopic or abnormally sited pregnancies.",
+    "sources": [
+     6,
+     7
     ]
    }
   ],
@@ -2740,7 +2749,7 @@
   "evidence": "limited",
   "regulatory": {
    "drug": "Trichosanthin, used in Chinese hospitals for unruptured ectopic pregnancy and caesarean-scar pregnancy (success rates of 85% and 96% in retrospective series, similar to methotrexate); investigated in the US as GLQ223 ('Compound Q') for AIDS",
-   "notes": "The root drug (Trichosanthis Radix) comes from T. kirilowii and T. rosthornii and is recognised in several Asian pharmacopoeias. Its main modern medical use, ending ectopic or abnormally sited pregnancies, has no matching condition id. IUCN Red List: not evaluated."
+   "notes": "The root drug (Trichosanthis Radix) comes from T. kirilowii and T. rosthornii and is recognised in several Asian pharmacopoeias. IUCN Red List: not evaluated."
   },
   "safety": {
    "rating": "significant risk",

@@ -1080,7 +1080,7 @@
         ]
       },
       {
-        "condition": "tonic",
+        "condition": "pregnancy",
         "evidence": "traditional",
         "summary": "In Indonesia it goes into jamu, a tonic for women after childbirth, and is called 'ginseng in ginger' for postpartum recovery. Not clinically tested.",
         "sources": [
@@ -1269,7 +1269,7 @@
       {
         "condition": "menstrual-pain",
         "evidence": "traditional",
-        "summary": "Sri Lankan medicine lists the flowers for dysmenorrhoea, and Ayurveda for menstrual disorders; flower powder with honey is given for leucorrhoea. Not clinically tested.",
+        "summary": "Sri Lankan medicine lists the flowers for dysmenorrhoea, and Ayurveda for menstrual disorders. Not clinically tested.",
         "sources": [
           0,
           1
@@ -1298,6 +1298,15 @@
         "summary": "Flower-extract ointments (0.05% and 0.1%) reduced redness, scaling and skin thickening in a mouse model of psoriasis. Animal data only.",
         "sources": [
           3
+        ]
+      },
+      {
+        "condition": "vaginal-health",
+        "evidence": "traditional",
+        "summary": "Flower powder with honey is given for leucorrhoea. Not clinically tested.",
+        "sources": [
+          0,
+          1
         ]
       }
     ],
@@ -1360,7 +1369,7 @@
     ],
     "evidence": "limited",
     "regulatory": {
-      "notes": "Accepted name in GBIF; Sri Lankan sources use the synonym Woodfordia floribunda. IUCN Red List: Least Concern (via GBIF). Uses with no matching condition id: leucorrhoea, and its role as the ferment in arishtas."
+      "notes": "Accepted name in GBIF; Sri Lankan sources use the synonym Woodfordia floribunda. IUCN Red List: Least Concern (via GBIF). Use with no matching condition id: its role as the ferment in arishtas."
     },
     "safety": {
       "rating": "caution",
@@ -1536,7 +1545,7 @@
     ],
     "evidence": "traditional",
     "regulatory": {
-      "notes": "Accepted name in GBIF. IUCN Red List: Least Concern (via GBIF). Uses with no matching condition id: fractures and shingles (crushed seed, French Polynesia), and psychiatric illness (bark decoction taken orally in East Sepik, Papua New Guinea)."
+      "notes": "Accepted name in GBIF. IUCN Red List: Least Concern (via GBIF). Other recorded uses: fractures and shingles (crushed seed, French Polynesia), and psychiatric illness (bark decoction taken orally in East Sepik, Papua New Guinea)."
     },
     "safety": {
       "rating": "significant risk",
@@ -1676,6 +1685,14 @@
         "sources": [
           5
         ]
+      },
+      {
+        "condition": "vaginal-health",
+        "evidence": "traditional",
+        "summary": "Listed in Sri Lankan medicine for leucorrhoea. No testing.",
+        "sources": [
+          5
+        ]
       }
     ],
     "traditions": [
@@ -1720,7 +1737,7 @@
     ],
     "evidence": "limited",
     "regulatory": {
-      "notes": "Accepted name in GBIF; older literature uses Butea frondosa. IUCN Red List: not evaluated (GBIF). The flowers' traditional use for inflammatory skin conditions has no matching condition id; a flower extract reduced inflammatory signals in UV-B-treated human keratinocytes in the lab only. Leucorrhoea (Sri Lankan use) also has no condition id."
+      "notes": "Accepted name in GBIF; older literature uses Butea frondosa. IUCN Red List: not evaluated (GBIF). The flowers' traditional use for inflammatory skin conditions has no matching condition id; a flower extract reduced inflammatory signals in UV-B-treated human keratinocytes in the lab only."
     },
     "safety": {
       "rating": "significant risk",
@@ -1939,7 +1956,7 @@
     ],
     "evidence": "limited",
     "regulatory": {
-      "notes": "Accepted name in GBIF. IUCN Red List: not evaluated (GBIF); it is a widespread weed. In Chinese practice the seeds of D. sophia and Lepidium apetalum are both used as Tinglizi, so the source species of a product may vary. Uses with no matching condition id: neonatal jaundice (Iranian folk), urticaria and measles eruptions (Persian texts)."
+      "notes": "Accepted name in GBIF. IUCN Red List: not evaluated (GBIF); it is a widespread weed. In Chinese practice the seeds of D. sophia and Lepidium apetalum are both used as Tinglizi, so the source species of a product may vary. Other recorded uses: neonatal jaundice (Iranian folk), urticaria and measles eruptions (Persian texts)."
     },
     "safety": {
       "rating": "caution",
@@ -2548,7 +2565,7 @@
       "pharmacopoeia": [
         "Chinese Pharmacopoeia"
       ],
-      "notes": "The dried ripe seed is official in the Chinese Pharmacopoeia (2020). Jiang et al. (2023) cite a usual medicinal dose there of 9–15 g a day. Since 2002 China has listed it as both a medicine and a food, within limits on range and dose. Its traditional uses for seminal emission (spermatorrhoea) and leucorrhoea have no matching condition id. IUCN: Not Evaluated (via GBIF). It is widely cultivated (about 15,000 ha in India; large plantations in Jiangxi, China), but wild populations are reported as endangered in Japan, South Korea, Kashmir and Taiwan, and modelling projects an 8–17% loss of range by the 2050s. Euryale ferox is the only living species of its genus. No WHO, EMA or Commission E monograph."
+      "notes": "The dried ripe seed is official in the Chinese Pharmacopoeia (2020). Jiang et al. (2023) cite a usual medicinal dose there of 9–15 g a day. Since 2002 China has listed it as both a medicine and a food, within limits on range and dose. Its traditional uses also include seminal emission (spermatorrhoea), which has no matching condition id, and leucorrhoea. IUCN: Not Evaluated (via GBIF). It is widely cultivated (about 15,000 ha in India; large plantations in Jiangxi, China), but wild populations are reported as endangered in Japan, South Korea, Kashmir and Taiwan, and modelling projects an 8–17% loss of range by the 2050s. Euryale ferox is the only living species of its genus. No WHO, EMA or Commission E monograph."
     },
     "safety": {
       "rating": "generally safe",
@@ -4544,7 +4561,7 @@
     ],
     "evidence": "limited",
     "regulatory": {
-      "notes": "Widely eaten as a salad green and sprout. IUCN: Not Evaluated (GBIF). Bone healing after fracture is a main traditional use alongside lactation (seeds widely used for this in Saudi Arabia and other Arab countries; rabbits and rats fed the seeds after fractures showed faster callus formation and more collagen at the fracture site; untested in people), but there is no matching condition id (fracture), so it is not listed as a use."
+      "notes": "Widely eaten as a salad green and sprout. IUCN: Not Evaluated (GBIF). Bone healing after fracture is a main traditional use alongside lactation (seeds widely used for this in Saudi Arabia and other Arab countries; rabbits and rats fed the seeds after fractures showed faster callus formation and more collagen at the fracture site; untested in people)."
     },
     "safety": {
       "rating": "caution",

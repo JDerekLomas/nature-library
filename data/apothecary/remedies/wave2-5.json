@@ -461,7 +461,7 @@
     ]
    },
    {
-    "condition": "uti",
+    "condition": "overactive-bladder",
     "evidence": "traditional",
     "summary": "The EU monograph also covers lower urinary tract symptoms of overactive bladder, on the basis of long-standing use; WHO cites only an open, uncontrolled study in 58 people with irritable bladder.",
     "sources": [
@@ -3094,7 +3094,8 @@
    "diuretic"
   ],
   "systems": [
-   "respiratory"
+   "respiratory",
+   "whole-body"
   ],
   "uses": [
    {
@@ -3122,7 +3123,7 @@
     ]
    },
    {
-    "condition": "poisoning",
+    "condition": "snakebite",
     "evidence": "traditional",
     "summary": "Used for snakebite by the Cherokee (root chewed, some swallowed and the rest poulticed on the wound); WHO lists snakebite as a folk use not supported by experimental or clinical data.",
     "sources": [
@@ -3234,7 +3235,8 @@
   ],
   "systems": [
    "reproductive",
-   "whole-body"
+   "whole-body",
+   "endocrine"
   ],
   "uses": [
    {
@@ -3256,7 +3258,7 @@
     ]
    },
    {
-    "condition": "fertility",
+    "condition": "pcos",
     "evidence": "limited",
     "summary": "A 12-week randomised placebo-controlled trial in 70 women with polycystic ovary syndrome found fewer ovarian follicles, thicker endometrium and lower stress scores with extract, but no change in ovarian volume, hormones or BMI; pregnancy outcomes were not measured.",
     "sources": [
@@ -4325,7 +4327,8 @@
   "systems": [
    "musculoskeletal",
    "immune",
-   "skin"
+   "skin",
+   "urinary"
   ],
   "uses": [
    {
@@ -4347,6 +4350,14 @@
     "sources": [
      5,
      6
+    ]
+   },
+   {
+    "condition": "kidney",
+    "evidence": "limited",
+    "summary": "Meta-analyses of Chinese trials report benefit in membranous nephropathy and other kidney diseases (raised remission rates, lower proteinuria), but most included trials were at high risk of bias.",
+    "sources": [
+     8
     ]
    }
   ],
@@ -4394,7 +4405,7 @@
   "evidence": "moderate",
   "regulatory": {
    "drug": "Tripterygium glycosides tablets are a widely used prescription preparation in China for rheumatoid arthritis, nephrotic syndrome and diabetic nephropathy; LLDT-8, a triptolide derivative, is in clinical trials there.",
-   "notes": "No EMA, Commission E or WHO monograph found. Meta-analyses of Chinese trials also report benefit in membranous nephropathy and other kidney diseases (raised remission rates, lower proteinuria), but most included trials were at high risk of bias."
+   "notes": "No EMA, Commission E or WHO monograph found."
   },
   "safety": {
    "rating": "significant risk",

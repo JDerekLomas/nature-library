@@ -1065,7 +1065,8 @@
    "urinary",
    "digestive",
    "endocrine",
-   "mouth-throat"
+   "mouth-throat",
+   "whole-body"
   ],
   "uses": [
    {
@@ -1096,7 +1097,7 @@
     ]
    },
    {
-    "condition": "anaemia",
+    "condition": "sickle-cell",
     "evidence": "limited",
     "summary": "In sickle cell anaemia, small trials of 30 g daily for 12 weeks reported raised fetal haemoglobin, lower HbS and improved antioxidant markers; these are early, single-group findings.",
     "sources": [
@@ -1159,7 +1160,7 @@
    "pharmacopoeia": [
     "Ph. Eur."
    ],
-   "notes": "Food additive E 414. JECFA allocated an ADI 'not specified' (1982, 1990); EFSA's 2017 re-evaluation found no need for a numerical ADI and no safety concern at reported uses. Accepted name Senegalia senegal; most literature uses Acacia senegal, and commercial gum arabic may also come from Acacia seyal. IUCN Red List: Least Concern (GBIF). Sickle cell findings are mapped to 'anaemia'; a more specific id (e.g. sickle-cell) does not exist."
+   "notes": "Food additive E 414. JECFA allocated an ADI 'not specified' (1982, 1990); EFSA's 2017 re-evaluation found no need for a numerical ADI and no safety concern at reported uses. Accepted name Senegalia senegal; most literature uses Acacia senegal, and commercial gum arabic may also come from Acacia seyal. IUCN Red List: Least Concern (GBIF)."
   },
   "safety": {
    "rating": "generally safe",
@@ -1265,7 +1266,7 @@
     ]
    },
    {
-    "condition": "infection",
+    "condition": "vaginal-health",
     "evidence": "limited",
     "summary": "A single-blind randomised trial in 45 women with bacterial vaginosis reported that a bark decoction taken for a month worked similarly to metronidazole. Extracts are antibacterial in the laboratory.",
     "sources": [
@@ -1369,7 +1370,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "Accepted name Vachellia nilotica; most medical literature still uses Acacia nilotica or Acacia arabica. IUCN Red List: Least Concern (GBIF). Its gum is used in foods, pharmaceutical capsules and fibre supplements, but commercial 'gum arabic' (E 414) is from Senegalia senegal and Acacia seyal. Bacterial vaginosis was mapped to the general 'infection' id."
+   "notes": "Accepted name Vachellia nilotica; most medical literature still uses Acacia nilotica or Acacia arabica. IUCN Red List: Least Concern (GBIF). Its gum is used in foods, pharmaceutical capsules and fibre supplements, but commercial 'gum arabic' (E 414) is from Senegalia senegal and Acacia seyal."
   },
   "safety": {
    "rating": "caution",
@@ -2322,6 +2323,14 @@
      2,
      1
     ]
+   },
+   {
+    "condition": "pregnancy",
+    "evidence": "limited",
+    "summary": "Recurrent miscarriage: a 2025 meta-analysis of 11 Chinese RCTs (888 women) of Shoutai pills, a formula containing xu duan, reported higher live-birth (RR 1.88) and pregnancy-retention rates with no excess adverse events; the effect cannot be attributed to xu duan alone.",
+    "sources": [
+     3
+    ]
    }
   ],
   "traditions": [
@@ -2372,7 +2381,7 @@
     "Korean Herbal Pharmacopoeia"
    ],
    "drug": "Ingredient (10%) of Xianling Gubao capsules, approved by the China Food and Drug Administration in 2002 as an OTC treatment for osteoporosis",
-   "notes": "Accepted name Dipsacus asper Wall. ex DC.; D. asperoides is a synonym used in the Chinese and Korean pharmacopoeias. Recurrent miscarriage: a 2025 meta-analysis of 11 Chinese RCTs (888 women) of Shoutai pills, a formula containing xu duan, reported higher live-birth (RR 1.88) and pregnancy-retention rates with no excess adverse events; the effect cannot be attributed to xu duan alone, and there is no condition id for miscarriage. Osteoporosis and fractures (the plant's main traditional and laboratory uses) also lack a condition id. Wild populations have been weakened by mass harvesting; most supply is cultivated, chiefly in Hubei. Adulteration with Phlomoides umbrosa and D. japonicus is common in Korean markets."
+   "notes": "Accepted name Dipsacus asper Wall. ex DC.; D. asperoides is a synonym used in the Chinese and Korean pharmacopoeias. Osteoporosis and fractures are the plant's main traditional and laboratory uses. Wild populations have been weakened by mass harvesting; most supply is cultivated, chiefly in Hubei. Adulteration with Phlomoides umbrosa and D. japonicus is common in Korean markets."
   },
   "safety": {
    "rating": "caution",
@@ -3413,7 +3422,7 @@
   ],
   "uses": [
    {
-    "condition": "viral",
+    "condition": "warts",
     "evidence": "limited",
     "summary": "For warts and molluscum (skin viruses): in an open-label pilot of 10 people with common warts, 8 cleared all treated warts after 12 weeks of twice-daily oil, and a 10-person open pilot in molluscum contagiosum reported clearance in 9. An unpublished placebo-controlled dose-finding wart trial by the oil's developer reported more clearance than placebo. Very small, uncontrolled or unpublished.",
     "sources": [

@@ -30,7 +30,7 @@
   ],
   "uses": [
    {
-    "condition": "cough",
+    "condition": "tuberculosis",
     "evidence": "traditional",
     "summary": "Used across East Africa for coughs and colds, and in Uganda for cough and tuberculosis. Methanol/dichloromethane bark extracts showed moderate, bactericidal activity against drug-sensitive and multidrug-resistant Mycobacterium tuberculosis in the laboratory; water extracts were weak. No clinical studies.",
     "sources": [
@@ -144,7 +144,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "No EMA, WHO or Commission E monograph. Conservation: the tree has a restricted range in evergreen forests and woodland ravines from Kenya and Uganda south to KwaZulu-Natal, and deforestation and unsustainable harvest of roots and bark are causing drastic losses; its survival in the wild is described as under severe threat. GBIF lists no IUCN assessment. Tuberculosis uses are filed under cough because the condition list has no tuberculosis entry. A CITES Species+ search returns no listing for the genus Warburgia."
+   "notes": "No EMA, WHO or Commission E monograph. Conservation: the tree has a restricted range in evergreen forests and woodland ravines from Kenya and Uganda south to KwaZulu-Natal, and deforestation and unsustainable harvest of roots and bark are causing drastic losses; its survival in the wild is described as under severe threat. GBIF lists no IUCN assessment. A CITES Species+ search returns no listing for the genus Warburgia."
   },
   "safety": {
    "rating": "caution",
@@ -1156,7 +1156,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "Name accepted in GBIF; family now Primulaceae (formerly Myrsinaceae). IUCN Red List: not evaluated. A 2022 genetic study describes it as sparsely distributed and threatened in fragmented populations of the Western Ghats. A 2024 market survey in Maharashtra found vidanga fruit substituted with related Embelia tsjeriam-cottam and E. vestita and with unrelated Basella alba and Cinnamomum aromaticum fruits. Traditional contraceptive use has no matching condition id."
+   "notes": "Name accepted in GBIF; family now Primulaceae (formerly Myrsinaceae). IUCN Red List: not evaluated. A 2022 genetic study describes it as sparsely distributed and threatened in fragmented populations of the Western Ghats. A 2024 market survey in Maharashtra found vidanga fruit substituted with related Embelia tsjeriam-cottam and E. vestita and with unrelated Basella alba and Cinnamomum aromaticum fruits. Traditional contraceptive use is also recorded."
   },
   "safety": {
    "rating": "caution",
@@ -1971,7 +1971,8 @@
   "systems": [
    "musculoskeletal",
    "skin",
-   "digestive"
+   "digestive",
+   "whole-body"
   ],
   "uses": [
    {
@@ -2011,7 +2012,7 @@
     ]
    },
    {
-    "condition": "poisoning",
+    "condition": "snakebite",
     "evidence": "traditional",
     "summary": "In southern Tamil Nadu and elsewhere, the roots and leaves are used as an antidote to snake bite. This is untested, and the plant is itself highly poisonous.",
     "sources": [
@@ -2445,7 +2446,7 @@
     ]
    },
    {
-    "condition": "memory",
+    "condition": "dementia",
     "evidence": "traditional",
     "summary": "Unani medicine gives Ustukhuddūs by mouth, or as a paste on the head, for dementia (nisyan) and 'mental weakness'. Its nootropic effects have been shown only in animal and lab studies.",
     "sources": [
@@ -2544,7 +2545,7 @@
   "evidence": "limited",
   "regulatory": {
    "who": false,
-   "notes": "The WHO monograph Flos Lavandulae covers L. angustifolia, not this species, and no other official monograph for L. stoechas was found. The 'Lavender' clinical literature mostly concerns L. angustifolia, so results should not be transferred automatically. Unani uses for epilepsy have no matching condition id. IUCN Red List: not evaluated (via GBIF)."
+   "notes": "The WHO monograph Flos Lavandulae covers L. angustifolia, not this species, and no other official monograph for L. stoechas was found. The 'Lavender' clinical literature mostly concerns L. angustifolia, so results should not be transferred automatically. Unani medicine also uses it for epilepsy. IUCN Red List: not evaluated (via GBIF)."
   },
   "safety": {
    "rating": "caution",
@@ -2837,6 +2838,15 @@
     "sources": [
      7
     ]
+   },
+   {
+    "condition": "overactive-bladder",
+    "evidence": "limited",
+    "summary": "Trials of the Icelandic leaf extract SagaPro: in 69 men with nocturia (Sigurdsson 2013) it did not reduce night-time voids overall versus placebo over 8 weeks, with benefit only in a subgroup; in a 6-week triple-blind pilot in 143 adults with overactive bladder (López-Seoane 2025, industry co-funded) it reduced daytime voids and the IPSS storage score versus placebo, with a non-significant trend for nocturia and no change in urgency.",
+    "sources": [
+     0,
+     1
+    ]
    }
   ],
   "traditions": [
@@ -2886,7 +2896,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "No EMA monograph found for A. archangelica (EMA covers Angelica sinensis only). Trials of the Icelandic leaf extract SagaPro: in 69 men with nocturia (Sigurdsson 2013) it did not reduce night-time voids overall versus placebo over 8 weeks, with benefit only in a subgroup; in a 6-week triple-blind pilot in 143 adults with overactive bladder (López-Seoane 2025, industry co-funded) it reduced daytime voids and the IPSS storage score versus placebo, with a non-significant trend for nocturia and no change in urgency. These uses are not recorded as condition entries because the conditions list has no overactive-bladder / nocturia id."
+   "notes": "No EMA monograph found for A. archangelica (EMA covers Angelica sinensis only)."
   },
   "safety": {
    "rating": "caution",
@@ -3255,6 +3265,14 @@
      0,
      1
     ]
+   },
+   {
+    "condition": "osteoporosis",
+    "evidence": "limited",
+    "summary": "Rodent studies suggest bone-protective effects relevant to osteoporosis.",
+    "sources": [
+     1
+    ]
    }
   ],
   "traditions": [
@@ -3314,7 +3332,7 @@
    "pharmacopoeia": [
     "Chinese Pharmacopoeia"
    ],
-   "notes": "Official in the Chinese Pharmacopoeia (Ligustri Lucidi Fructus). No EMA, Commission E or WHO monograph found. Rodent studies suggest bone-protective effects relevant to osteoporosis; there is no osteoporosis condition id, so this is noted here rather than recorded as a use. The tree has been introduced on every continent except Antarctica."
+   "notes": "Official in the Chinese Pharmacopoeia (Ligustri Lucidi Fructus). No EMA, Commission E or WHO monograph found. The tree has been introduced on every continent except Antarctica."
   },
   "safety": {
    "rating": "generally safe",
@@ -3810,7 +3828,7 @@
     ]
    },
    {
-    "condition": "labour",
+    "condition": "pregnancy",
     "evidence": "traditional",
     "summary": "In Cameroon the dried fruits go into 'Nkui', a traditional dish eaten by women in the last trimester to aid childbirth and for 3–5 months afterwards to reduce the risk of postpartum haemorrhage. No studies of safety or effect in pregnancy.",
     "sources": [
@@ -3867,7 +3885,7 @@
   ],
   "evidence": "traditional",
   "regulatory": {
-   "notes": "No EMA, Commission E or WHO monograph found. IUCN Red List: Least Concern (via GBIF); no CITES listing found in Species+. Traditional use for amenorrhoea and uterine fibroids has no matching condition id."
+   "notes": "No EMA, Commission E or WHO monograph found. IUCN Red List: Least Concern (via GBIF); no CITES listing found in Species+. Traditional uses also include amenorrhoea and uterine fibroids."
   },
   "safety": {
    "rating": "caution",
@@ -3941,7 +3959,8 @@
    "urinary",
    "skin",
    "digestive",
-   "respiratory"
+   "respiratory",
+   "endocrine"
   ],
   "uses": [
    {
@@ -3994,6 +4013,14 @@
     "summary": "European folk use of the root for rheumatism and gout, and of fresh leaves soaked in salted vinegar wrapped round painful joints.",
     "sources": [
      1
+    ]
+   },
+   {
+    "condition": "pcos",
+    "evidence": "limited",
+    "summary": "A 2026 randomised trial tested root powder on oxidative-stress markers in polycystic ovary syndrome.",
+    "sources": [
+     4
     ]
    }
   ],
@@ -4080,7 +4107,7 @@
    "pharmacopoeia": [
     "DAC (German Drug Codex)"
    ],
-   "notes": "EMA community herbal monograph on the root (2010), traditional use only; EMA found no clinical studies of burdock as a single herb. There is no Ph. Eur. monograph; the most recent official monograph is DAC 2008. EMA declined monographs on the leaf and fruit for lack of European use data. Burdock is one of four herbs in 'Essiac', marketed for cancer; a retrospective cohort of 510 women with breast cancer found no effect on quality of life or mood. A 2026 randomised trial tested root powder on oxidative-stress markers in polycystic ovary syndrome (no PCOS condition id)."
+   "notes": "EMA community herbal monograph on the root (2010), traditional use only; EMA found no clinical studies of burdock as a single herb. There is no Ph. Eur. monograph; the most recent official monograph is DAC 2008. EMA declined monographs on the leaf and fruit for lack of European use data. Burdock is one of four herbs in 'Essiac', marketed for cancer; a retrospective cohort of 510 women with breast cancer found no effect on quality of life or mood."
   },
   "safety": {
    "rating": "caution",

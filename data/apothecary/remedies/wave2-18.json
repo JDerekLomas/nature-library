@@ -228,7 +228,8 @@
    "skin",
    "digestive",
    "mouth-throat",
-   "respiratory"
+   "respiratory",
+   "whole-body"
   ],
   "uses": [
    {
@@ -240,7 +241,7 @@
     ]
    },
    {
-    "condition": "poisoning",
+    "condition": "snakebite",
     "evidence": "limited",
     "summary": "In Kenya the bark is chewed for snakebite. Stem-bark extracts strongly inhibited (>90%) the phospholipase A2 enzyme of puff adder and two cobra venoms in lab assays. The authors concluded this supports the local use, but no animal or human envenomation study was found. Snakebite needs antivenom and emergency care.",
     "sources": [
@@ -1787,6 +1788,14 @@
      0,
      6
     ]
+   },
+   {
+    "condition": "ibd",
+    "evidence": "limited",
+    "summary": "Inflammatory-bowel-disease trials (AndoSan, 50 ulcerative colitis and 50 Crohn's patients, 21 days): in ulcerative colitis symptoms, fatigue and quality of life improved versus placebo; in Crohn's symptoms improved within the group but not significantly versus placebo.",
+    "sources": [
+     7
+    ]
    }
   ],
   "traditions": [
@@ -1836,7 +1845,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "GBIF accepts Agaricus subrufescens Peck (described 1893) with Agaricus brasiliensis as a synonym; nearly all medical studies use the name 'Agaricus blazei Murrill'. Japan's Ministry of Health, Labour and Welfare ordered a halt to sales and recall of one company's product after a request for a safety assessment of products containing it, because of their agaritine content. Not evaluated by IUCN (GBIF). The inflammatory-bowel-disease trials (AndoSan, 50 ulcerative colitis and 50 Crohn's patients, 21 days) are not mapped to a condition: in ulcerative colitis symptoms, fatigue and quality of life improved versus placebo; in Crohn's symptoms improved within the group but not significantly versus placebo."
+   "notes": "GBIF accepts Agaricus subrufescens Peck (described 1893) with Agaricus brasiliensis as a synonym; nearly all medical studies use the name 'Agaricus blazei Murrill'. Japan's Ministry of Health, Labour and Welfare ordered a halt to sales and recall of one company's product after a request for a safety assessment of products containing it, because of their agaritine content. Not evaluated by IUCN (GBIF)."
   },
   "safety": {
    "rating": "caution",

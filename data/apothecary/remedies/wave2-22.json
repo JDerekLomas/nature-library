@@ -2042,7 +2042,7 @@
   "evidence": "limited",
   "regulatory": {
    "drug": "Cocaine hydrochloride nasal solution 4% (Goprelto, FDA NDA 209963): local anaesthesia of nasal mucosa for procedures in adults; US Schedule II controlled substance.",
-   "notes": "Under the 1961 UN Single Convention on Narcotic Drugs, the coca bush (any Erythroxylum species) and coca leaf are controlled, and coca leaf and cocaine are in Schedule I. Parties must uproot wild coca and destroy illicit plantings; coca leaf chewing was to be abolished within 25 years (article 49). Decocainised coca leaf may be used to make an alkaloid-free flavouring (article 27). Bolivia holds a reservation allowing traditional chewing, infusions and cultivation for these uses. In October 2025 the WHO Expert Committee on Drug Dependence concluded that traditional chewing and tea do not pose major public-health risks but recommended keeping coca leaf in Schedule I because cocaine can be easily and profitably extracted from it. 'Altitude sickness', a traditional use, has no condition id. Not evaluated by IUCN (GBIF)."
+   "notes": "Under the 1961 UN Single Convention on Narcotic Drugs, the coca bush (any Erythroxylum species) and coca leaf are controlled, and coca leaf and cocaine are in Schedule I. Parties must uproot wild coca and destroy illicit plantings; coca leaf chewing was to be abolished within 25 years (article 49). Decocainised coca leaf may be used to make an alkaloid-free flavouring (article 27). Bolivia holds a reservation allowing traditional chewing, infusions and cultivation for these uses. In October 2025 the WHO Expert Committee on Drug Dependence concluded that traditional chewing and tea do not pose major public-health risks but recommended keeping coca leaf in Schedule I because cocaine can be easily and profitably extracted from it. 'Altitude sickness' is a traditional use. Not evaluated by IUCN (GBIF)."
   },
   "safety": {
    "rating": "significant risk",
@@ -4210,11 +4210,12 @@
   "systems": [
    "musculoskeletal",
    "respiratory",
-   "skin"
+   "skin",
+   "whole-body"
   ],
   "uses": [
    {
-    "condition": "pain",
+    "condition": "fracture",
     "evidence": "traditional",
     "summary": "A cross-cultural review of Nepalese ethnomedicine found it used by 8 ethnic groups for fractures and sprains, usually by applying the latex; it had the highest fidelity level of any plant for that use. A flower extract was analgesic in mice; there are no human trials.",
     "sources": [
@@ -4222,7 +4223,7 @@
     ]
    },
    {
-    "condition": "insect-bites",
+    "condition": "snakebite",
     "evidence": "traditional",
     "summary": "In the same Nepal review it was the leading plant for bites and stings. In India healers also use it for snakebite, but a case report notes there are no studies supporting this, and a woman given the latex to drink after a snakebite went into cardiogenic shock.",
     "sources": [

@@ -387,7 +387,7 @@
   ],
   "uses": [
    {
-    "condition": "viral",
+    "condition": "warts",
     "evidence": "strong",
     "summary": "For molluscum contagiosum (a poxvirus skin infection), cantharidin 0.7% topical solution applied by a clinician every 21 days for up to four treatments cleared all lesions in 46% and 54% of patients versus 18% and 13% on vehicle in two phase 3 trials (CAMP-1, CAMP-2); a Japanese phase 3 trial found 50% versus 23%. Approved by the FDA in 2023 (YCANTH) for patients aged 2 and over. The drug is made synthetically, not from beetles.",
     "sources": [
@@ -455,7 +455,7 @@
   "evidence": "strong",
   "regulatory": {
    "drug": "Cantharidin 0.7% topical solution (YCANTH, Verrica Pharmaceuticals), FDA-approved 2023 for molluscum contagiosum in patients aged 2 years and older; commercial cantharidin is synthetic",
-   "notes": "The 'strong' grade applies only to clinician-applied purified cantharidin for molluscum; the beetle itself has no safe medical use. Molluscum and warts have no dedicated condition id, so the approved use is filed under 'viral'. Not evaluated by IUCN (GBIF). Traditional Chinese medicine uses other blister beetles (Mylabris species), not this one."
+   "notes": "The 'strong' grade applies only to clinician-applied purified cantharidin for molluscum; the beetle itself has no safe medical use. Not evaluated by IUCN (GBIF). Traditional Chinese medicine uses other blister beetles (Mylabris species), not this one."
   },
   "safety": {
    "rating": "toxic",
@@ -1428,7 +1428,7 @@
   ],
   "uses": [
    {
-    "condition": "memory",
+    "condition": "dementia",
     "evidence": "strong",
     "summary": "Galantamine (16–24 mg/day), not the plant, is the evidence base: a 2024 Cochrane review of 21 trials (10,990 people) found high-certainty improvements in cognition and daily function in Alzheimer's dementia at six months and fewer deaths, but more nausea (21% v 8%) and drop-outs. In mild cognitive impairment it probably does not help.",
     "sources": [
@@ -1462,7 +1462,7 @@
   "evidence": "strong",
   "regulatory": {
    "drug": "Galantamine hydrobromide (Reminyl/Razadyne), FDA-approved 2001 for mild to moderate Alzheimer's dementia; prescription only",
-   "notes": "IUCN Red List: Least Concern globally (GBIF), but overharvesting threatens wild populations used for galantamine; it is assessed as Critically Endangered in Iran, where wetland drainage for rice fields has fragmented its habitat. Turkey has exported about 6 million bulbs a year. Condition id 'dementia' is missing; mapped to 'memory'."
+   "notes": "IUCN Red List: Least Concern globally (GBIF), but overharvesting threatens wild populations used for galantamine; it is assessed as Critically Endangered in Iran, where wetland drainage for rice fields has fragmented its habitat. Turkey has exported about 6 million bulbs a year."
   },
   "safety": {
    "rating": "toxic",
@@ -3620,6 +3620,14 @@
     "sources": [
      1
     ]
+   },
+   {
+    "condition": "ibd",
+    "evidence": "limited",
+    "summary": "An open study in 15 people with active ulcerative colitis found the colitis activity index fell from 8.3 to 3.9 on 2,400 mg/day of extract.",
+    "sources": [
+     1
+    ]
    }
   ],
   "traditions": [
@@ -3690,7 +3698,7 @@
    "pharmacopoeia": [
     "Ph. Eur."
    ],
-   "notes": "EMA/HMPC community herbal monograph (2010), traditional use only: the HMPC judged the clinical data too preliminary for well-established use. Ph. Eur. requires at least 7% tannins. The assessment report cites a German Commission E daily dose of 4–6 g. An open study in 15 people with active ulcerative colitis found the colitis activity index fell from 8.3 to 3.9 on 2,400 mg/day of extract; there is no condition id for inflammatory bowel disease. Not evaluated by IUCN (GBIF)."
+   "notes": "EMA/HMPC community herbal monograph (2010), traditional use only: the HMPC judged the clinical data too preliminary for well-established use. Ph. Eur. requires at least 7% tannins. The assessment report cites a German Commission E daily dose of 4–6 g. Not evaluated by IUCN (GBIF)."
   },
   "safety": {
    "rating": "generally safe",

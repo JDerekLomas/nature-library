@@ -594,7 +594,7 @@
     ]
    },
    {
-    "condition": "tonic",
+    "condition": "osteoporosis",
     "evidence": "limited",
     "summary": "Osteoporosis: in a meta-analysis of 11 studies in ovariectomised rats, root extract raised bone mineral density (SMD 1.64); there are no human trials of the herb alone, though formulas containing it are used clinically in China.",
     "sources": [
@@ -639,7 +639,7 @@
    "pharmacopoeia": [
     "Chinese Pharmacopoeia"
    ],
-   "notes": "Cyathula officinalis root (chuan niu xi) is often substituted for A. bidentata in prescriptions. Osteoporosis has no condition id in this library and is recorded here under 'tonic'."
+   "notes": "Cyathula officinalis root (chuan niu xi) is often substituted for A. bidentata in prescriptions."
   },
   "safety": {
    "rating": "caution",
@@ -2678,7 +2678,8 @@
   "systems": [
    "urinary",
    "liver",
-   "whole-body"
+   "whole-body",
+   "respiratory"
   ],
   "uses": [
    {
@@ -2709,7 +2710,7 @@
     ]
    },
    {
-    "condition": "cough",
+    "condition": "tuberculosis",
     "evidence": "limited",
     "summary": "In a trial of 50 people with newly diagnosed pulmonary tuberculosis, adding B. diffusa extract to chemotherapy relieved cough in 80% at 4 weeks versus 52% of controls and fever sooner; a single small study.",
     "sources": [
@@ -3804,7 +3805,7 @@
   ],
   "uses": [
    {
-    "condition": "menstrual-pain",
+    "condition": "irregular-periods",
     "evidence": "traditional",
     "summary": "Persian medicine (Makhzan al-Adwiyyah) classes sudab as hot and dry and uses it for amenorrhoea, 'barren uterus' and to bring on menstruation; Chinese texts record it for amenorrhoea and colic pain. Its emmenagogue and abortifacient actions make it dangerous in pregnancy.",
     "sources": [
@@ -3898,7 +3899,7 @@
   ],
   "evidence": "traditional",
   "regulatory": {
-   "notes": "This library has no condition id for amenorrhoea; the Persian and Chinese uses are recorded under menstrual-pain. Rue is included here mainly because of its toxicity and its long history as an abortifacient."
+   "notes": "Rue is included here mainly because of its toxicity and its long history as an abortifacient."
   },
   "safety": {
    "rating": "significant risk",

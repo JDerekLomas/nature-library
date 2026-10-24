@@ -1246,7 +1246,7 @@
     ]
    },
    {
-    "condition": "menopause",
+    "condition": "vaginal-health",
     "evidence": "limited",
     "summary": "In a double-blind trial in 116 postmenopausal women with vaginal dryness, 3 g of oral sea buckthorn oil daily for three months improved the integrity of the vaginal lining more than placebo (odds ratio 3.1), with only a trend for the overall vaginal health index.",
     "sources": [
@@ -1457,7 +1457,7 @@
     ]
    },
    {
-    "condition": "bronchitis",
+    "condition": "copd",
     "evidence": "limited",
     "summary": "Persian medicine uses squill oxymel for thick-phlegm dyspnoea, chronic bronchitis and chronic cough. In an 8-week pilot trial in 42 COPD patients it increased six-minute walk distance, but groups differed at baseline and other outcomes did not differ from placebo.",
     "sources": [
@@ -2167,11 +2167,12 @@
   ],
   "systems": [
    "immune",
-   "mouth-throat"
+   "mouth-throat",
+   "whole-body"
   ],
   "uses": [
    {
-    "condition": "anaemia",
+    "condition": "sickle-cell",
     "evidence": "limited",
     "summary": "Sickle-cell disease (sickle-cell anaemia): the most cited Fagara species for treating and preventing sickle-cell crises in West Africa. Three divanilloylquinic acids (burkinabins A–C) from the root bark showed antisickling activity in vitro, but a 1975 study adding root extract (25 mg/ml) to blood from people with sickle-cell anaemia found no change in oxygen dissociation or sickling, failing to confirm earlier reports. No clinical trials found.",
     "sources": [
@@ -2243,7 +2244,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "GBIF treats Fagara zanthoxyloides Lam. as a synonym; much of the literature uses the Fagara name. Assessed as Least Concern by IUCN (via GBIF); not found in CITES Species+. Niprisan (NIX-0699), the Nigerian herbal medicine for sickle-cell disease, is patented as extracts of Piper guineense, Pterocarpus osun, Eugenia caryophyllata and Sorghum bicolor, so it does not contain this plant. The sickle-cell use is filed under 'anaemia' for lack of a sickle-cell condition id. No EMA, Commission E or WHO monograph found."
+   "notes": "GBIF treats Fagara zanthoxyloides Lam. as a synonym; much of the literature uses the Fagara name. Assessed as Least Concern by IUCN (via GBIF); not found in CITES Species+. Niprisan (NIX-0699), the Nigerian herbal medicine for sickle-cell disease, is patented as extracts of Piper guineense, Pterocarpus osun, Eugenia caryophyllata and Sorghum bicolor, so it does not contain this plant. No EMA, Commission E or WHO monograph found."
   },
   "safety": {
    "rating": "caution",
@@ -3670,7 +3671,7 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "No EMA or WHO monograph was found. Its traditional use for 'rubella with pruritus' (itchy rashes) has no matching condition id, so it is recorded here. The IUCN Red List has not evaluated it (GBIF). A climate-niche study modelled its range in China under future scenarios."
+   "notes": "No EMA or WHO monograph was found. Its traditional use for 'rubella with pruritus' (itchy rashes) is recorded here. The IUCN Red List has not evaluated it (GBIF). A climate-niche study modelled its range in China under future scenarios."
   },
   "safety": {
    "rating": "caution",
@@ -4280,7 +4281,8 @@
   "systems": [
    "musculoskeletal",
    "reproductive",
-   "cardiovascular"
+   "cardiovascular",
+   "respiratory"
   ],
   "uses": [
    {
@@ -4316,6 +4318,14 @@
     "summary": "The Chinese Pharmacopoeia (2015) lists 'accelerating blood circulation' and relieving 'cold' syndromes among its main actions.",
     "sources": [
      0
+    ]
+   },
+   {
+    "condition": "altitude-sickness",
+    "evidence": "limited",
+    "summary": "Used for altitude sickness; the evidence comes from rat studies of cultured cells.",
+    "sources": [
+     6
     ]
    }
   ],
@@ -4376,7 +4386,7 @@
    "pharmacopoeia": [
     "Chinese Pharmacopoeia"
    ],
-   "notes": "Described as endangered, and endemic to the alpine zone (about 2,400–4,100 m) of the Tianshan Mountains. It takes about six to eight years to reach flowering or harvest, and over-harvesting during flowering stops seed formation. Wild harvesting is banned in China, yet the loss of wild plants in Xinjiang is estimated at about 40 tonnes a year. The rising snowline has made it increasingly rare below 3,400 m. Cultivation (cutting the harvest cycle to about two years) and cell-culture production have been developed to relieve pressure on wild stands. The IUCN Red List has not evaluated it (GBIF), and no CITES listing was found. Its use for altitude sickness (rat studies of cultured cells) has no matching condition id. Chinese Pharmacopoeia status is as cited in a 2019 review."
+   "notes": "Described as endangered, and endemic to the alpine zone (about 2,400–4,100 m) of the Tianshan Mountains. It takes about six to eight years to reach flowering or harvest, and over-harvesting during flowering stops seed formation. Wild harvesting is banned in China, yet the loss of wild plants in Xinjiang is estimated at about 40 tonnes a year. The rising snowline has made it increasingly rare below 3,400 m. Cultivation (cutting the harvest cycle to about two years) and cell-culture production have been developed to relieve pressure on wild stands. The IUCN Red List has not evaluated it (GBIF), and no CITES listing was found. Chinese Pharmacopoeia status is as cited in a 2019 review."
   },
   "safety": {
    "rating": "caution",

@@ -939,7 +939,7 @@
   ],
   "uses": [
    {
-    "condition": "menstrual-pain",
+    "condition": "irregular-periods",
     "evidence": "traditional",
     "summary": "Eclectic physicians gave fresh cotton-root bark as an emmenagogue for 'tardy menstruation' with backache and dragging pelvic pain. Old, dried bark was said to be worthless. There are no modern trials.",
     "sources": [
@@ -964,7 +964,7 @@
     ]
    },
    {
-    "condition": "fertility",
+    "condition": "contraception",
     "evidence": "moderate",
     "summary": "As a male contraceptive, gossypol stopped sperm production in most of the more than 8,800 Chinese men tested, with over 90% efficacy in preventing pregnancy. It was abandoned because spermatogenesis did not fully recover in 10–20% of men (over 20% in one review) and about 1% developed low potassium, some with paralysis. Effective, but not acceptably safe.",
     "sources": [
@@ -1319,7 +1319,7 @@
     ]
    },
    {
-    "condition": "viral",
+    "condition": "hiv",
     "evidence": "limited",
     "summary": "Small studies of a neem leaf extract in people with HIV reported rises in CD4 counts; MSK describes the results as needing more research.",
     "sources": [
@@ -2326,7 +2326,7 @@
     ]
    },
    {
-    "condition": "viral",
+    "condition": "warts",
     "evidence": "limited",
     "summary": "Fig sap is a rural Iranian and Mediterranean remedy for common warts. In an open trial in 25 patients, warts treated with fig latex cleared completely in 44%, compared with 56% for cryotherapy on the other side of the body; the study was small and unblinded.",
     "sources": [

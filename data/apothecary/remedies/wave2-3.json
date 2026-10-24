@@ -1790,7 +1790,8 @@
   "systems": [
    "cardiovascular",
    "musculoskeletal",
-   "endocrine"
+   "endocrine",
+   "reproductive"
   ],
   "uses": [
    {
@@ -1829,7 +1830,7 @@
     ]
    },
    {
-    "condition": "menstrual-pain",
+    "condition": "irregular-periods",
     "evidence": "traditional",
     "summary": "Used traditionally as an emmenagogue (to bring on menstruation); in trials it shortened the menstrual cycle and increased flow (WHO).",
     "sources": [
@@ -2799,7 +2800,7 @@
     ]
    },
    {
-    "condition": "viral",
+    "condition": "warts",
     "evidence": "strong",
     "summary": "Genital warts (caused by human papillomavirus): podophyllotoxin is the active ingredient of marketed creams and solutions such as Wartec and Condylox, sometimes combined with imiquimod to reduce recurrence.",
     "sources": [
@@ -2955,7 +2956,7 @@
     ]
    },
    {
-    "condition": "menopause",
+    "condition": "osteoporosis",
     "evidence": "limited",
     "summary": "Bone health after menopause: in a 24-month double-blind trial in 100 late-postmenopausal women with low bone density, Epimedium-derived flavonoids (60 mg icariin with daidzein and genistein daily) maintained spinal and hip bone density while the placebo group lost about 2%, without thickening the womb lining.",
     "sources": [
@@ -3977,7 +3978,7 @@
     ]
    },
    {
-    "condition": "diarrhoea",
+    "condition": "ibd",
     "evidence": "limited",
     "summary": "For inflammatory bowel disease (ulcerative colitis, Crohn's disease, chronic colitis with diarrhoea), small trials cited by WHO found a resin preparation comparable to sulfasalazine in ulcerative colitis (82% vs 75% remission after 6 weeks) and to mesalazine in Crohn's disease. These trials were small and not placebo-controlled.",
     "sources": [
