@@ -1,0 +1,5 @@
+# Wave 2 · batch 24 report (2026-10-24)
+- 25 entries (helpers; lead removed 2 inferred interactions, moved Lepidium bone healing to notes)
+- Names: Carmona retusa (GBIF Ehretia microphylla); Onosma bracteatum (GBIF Maharanga bracteata; PA alkaloids; a 2019 study retracted)
+- Galphimia graded limited (could argue moderate)
+- Remap in review: Lepidium/Barringtonia → fracture (added); leucorrhoea (Woodfordia, Butea, Euryale) → vaginal-health (added)

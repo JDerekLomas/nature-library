@@ -604,5 +604,29 @@
   "name": "Itching and hives",
   "system": "skin",
   "redFlags": "Hives with swelling of the lips, tongue or throat, or difficulty breathing, is anaphylaxis: call emergency services."
+ },
+ {
+  "id": "fracture",
+  "name": "Fractures and bone healing",
+  "system": "musculoskeletal",
+  "redFlags": "A suspected broken bone needs an X-ray and proper setting; herbs do not replace it."
+ },
+ {
+  "id": "vaginal-health",
+  "name": "Vaginal discharge and infections",
+  "system": "reproductive",
+  "redFlags": "Discharge with fever, pelvic pain, a bad smell, or during pregnancy needs testing; sexually transmitted infections need proper treatment."
+ },
+ {
+  "id": "snakebite",
+  "name": "Snakebite",
+  "system": "whole-body",
+  "redFlags": "A venomous snakebite is a medical emergency: keep still, remove rings, and get to hospital for antivenom. No plant remedy has been shown to neutralise venom."
+ },
+ {
+  "id": "altitude-sickness",
+  "name": "Altitude sickness",
+  "system": "respiratory",
+  "redFlags": "Confusion, unsteadiness, breathlessness at rest or a cough with frothy sputum at altitude are emergencies: descend immediately."
  }
 ]
