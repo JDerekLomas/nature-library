@@ -9,7 +9,9 @@ const cache = fs.existsSync(OUT) ? JSON.parse(fs.readFileSync(OUT, "utf8")) : {}
 const codex = new Set(JSON.parse(fs.readFileSync(path.join(ROOT, "data/codex.built.json"), "utf8")).map((e) => e.slug));
 
 const remedies = fs.readdirSync(DIR).filter((f) => f.endsWith(".json")).flatMap((f) => { try { return JSON.parse(fs.readFileSync(path.join(DIR, f), "utf8")); } catch { return []; } });
-const todo = remedies.filter((r) => !codex.has(r.slug) && !(r.slug in cache));
+// "×" and "x" spell the same hybrid; retry anything that found no photo last time
+const norm = (n) => n.toLowerCase().replace(/\s[×x]\s/g, " ").replace(/\s+/g, " ").trim();
+const todo = remedies.filter((r) => !codex.has(r.slug) && (!(r.slug in cache) || !cache[r.slug]?.img || process.env.RETRY));
 console.log(`${todo.length} to look up`);
 for (const r of todo) {
   const names = [r.scientific, ...(r.synonyms ?? [])];
@@ -18,7 +20,10 @@ for (const r of todo) {
     const res = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(n)}&per_page=5&is_active=true`);
     if (!res.ok) { await new Promise((s) => setTimeout(s, 3000)); continue; }
     const j = await res.json();
-    hit = (j.results ?? []).find((x) => x.name.toLowerCase() === n.toLowerCase() || x.matched_term?.toLowerCase() === n.toLowerCase());
+    const want = new Set(names.map(norm));
+    const ok = (j.results ?? []).filter((x) => want.has(norm(x.name)) || (x.matched_term && want.has(norm(x.matched_term))));
+    // iNaturalist keeps some duplicate taxa without photos; prefer the one that has one, then the most observed
+    hit = ok.sort((a, b) => Number(!!b.default_photo) - Number(!!a.default_photo) || (b.observations_count ?? 0) - (a.observations_count ?? 0))[0];
     if (hit) break;
     await new Promise((s) => setTimeout(s, 700));
   }

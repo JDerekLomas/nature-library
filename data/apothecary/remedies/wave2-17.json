@@ -1,0 +1,4275 @@
+[
+ {
+  "slug": "cissus-quadrangularis",
+  "scientific": "Cissus quadrangularis",
+  "synonyms": [],
+  "common": "Veldt grape",
+  "otherNames": [
+   "Hadjod (Hindi)",
+   "Asthisandhan (Sanskrit)",
+   "Phet Sang Khat (Thai)",
+   "Adamant creeper",
+   "Winged treebine"
+  ],
+  "family": "Vitaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stems"
+  ],
+  "summary": "A succulent, four-angled climbing vine of Africa and tropical Asia whose Sanskrit and Hindi names both mean 'bone setter'. It is used in Ayurveda for fractures and in Thai medicine for haemorrhoids, and is now sold as a supplement for bones and weight loss. Small, mostly low-quality trials in fracture patients suggest less pain; a 2025 meta-analysis found no clear change in bone-mineral markers apart from a rise in parathyroid hormone.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "antioxidant"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "digestive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "Its main use, in Ayurveda and Eastern medicine, is helping fractures heal. Small randomised trials, mostly in jaw fractures in India (500 mg to 10 g a day for 4–12 weeks), reported less bone pain and some faster X-ray healing. Most were open-label or had some risk of bias, and a 2025 meta-analysis rated the evidence on bone markers as very low certainty.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "osteoporosis",
+    "evidence": "limited",
+    "summary": "In two 24-week trials in postmenopausal women with osteopenia (including 1.2 or 1.6 g/day of dried stem powder), bone-turnover markers fell but bone mineral density did not change compared with placebo. Reviewers say the evidence is too thin to recommend it as the only treatment for osteoporosis.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Sold to help with fat loss and appetite. A 2025 randomised placebo-controlled trial in Cameroon (248 overweight adults, 300 mg extract daily for 16 weeks) reported about 5–6% weight loss. This is a single trial, and versions of its abstract report different figures; it has not been independently replicated.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "An ethnobotanical review of Thai sources found it was the most-cited of 181 species used to treat haemorrhoids, across 18 ethnic groups. This use has not been confirmed by controlled trials in that review.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Asthisandhan / Hadjod",
+    "uses": "The 'bone setter', valued for helping fractures heal and as an analgesic. Ayurvedic sources also use it for gastrointestinal complaints."
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Phet Sang Khat",
+    "uses": "In Thai traditional medicine it is the plant most often cited for haemorrhoids."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Veldt grape",
+    "uses": "Used in Cameroon as a weight-reducing plant."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Dried stem powder or stem extract in capsules or tablets, sometimes combined with other herbs (for example the Indian tablet Reunion, with Dalbergia sissoo).",
+    "amount": "Trial doses reviewed in 2025 ranged from 500 mg to 10 g a day for 4–24 weeks; the osteopenia trial used 1.2 or 1.6 g/day of dried stem powder.",
+    "for": [
+     "pain",
+     "osteoporosis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ketosteroids and phytosterols (including β-sitosterol)",
+    "note": "proposed to drive the plant's bone-forming effects in lab and animal studies"
+   },
+   {
+    "name": "resveratrol, piceatannol",
+    "note": "stilbenes found in the stem and leaf"
+   },
+   {
+    "name": "quercetin and other flavonoids",
+    "note": "antioxidant and anti-inflammatory in lab studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Mostly sold as a dietary supplement or herbal/nutraceutical product, not as a licensed medicine. GBIF lists Cissus quadrangularis L. as the accepted name. Fracture healing, its main traditional use, has no condition id ('fracture' is missing); the trials are filed under pain, the outcome they most often measured."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Mild stomach upset (seen in placebo groups too)",
+    "Nausea (2 patients in one fracture trial of a combination tablet)"
+   ],
+   "toxicity": "The trials and animal studies reviewed reported no serious toxicity. A 2025 meta-analysis found it raised serum parathyroid hormone. The authors caution that long-lasting high PTH could favour bone loss, and that long-term safety data are lacking."
+  },
+  "history": "Its Sanskrit name Asthisandhan and Hindi name Hadjod both mean 'bone setter', which reflects its long use in India for broken bones. In the 2010s and 2020s it was studied in small Indian trials of jaw and limb fractures, and it is now sold widely as a supplement for bones and weight loss.",
+  "sources": [
+   {
+    "title": "Na Takuathung M et al. The effects of Cissus quadrangularis on bone-related biomarkers in humans: a systematic review and meta-analysis. BMC Complement Med Ther 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12288206"
+   },
+   {
+    "title": "Manocchio N et al. Exploring the role of Cissus quadrangularis in osteoporosis management. Orthop Res Rev 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13196723"
+   },
+   {
+    "title": "Youovop J et al. Effects of Dichrostachys glomerata and Cissus quadrangularis extracts on GLP-1 secretion and DPP-4 activity in overweight and obese individuals: a randomized controlled trial. Medicina 2025 (abstract)",
+    "url": "https://doi.org/10.3390/medicina62010041"
+   },
+   {
+    "title": "Vinoth K, Kumar SR. Morphological, molecular, and pharmacological review of veldt grape (Cissus quadrangularis L.). Front Plant Sci 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12183274"
+   },
+   {
+    "title": "Inta A et al. An ethnobotanical review of medicinal plants used for treating hemorrhoids in Thailand. Front Pharmacol 2026 (abstract)",
+    "url": "https://doi.org/10.3389/fphar.2026.1705134"
+   },
+   {
+    "title": "GBIF Backbone: Cissus quadrangularis L.",
+    "url": "https://www.gbif.org/species/7130673"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "verbena-officinalis",
+  "scientific": "Verbena officinalis",
+  "synonyms": [],
+  "common": "Vervain",
+  "otherNames": [
+   "Common vervain",
+   "Herb of grace",
+   "Pigeon's grass",
+   "Verbenae herba (pharmacopoeial name)",
+   "Karenta, Pamukh (Pakistan)"
+  ],
+  "family": "Verbenaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (herb)"
+  ],
+  "summary": "A slender, purple-flowered perennial of Europe and Asia. European folk medicine uses it to calm the nerves and Chinese medicine for rheumatism, bronchitis and liver complaints, and it is one ingredient of the German sinus remedy Sinupret. It is listed in both the European and Chinese pharmacopoeias. Apart from one trial of a gingivitis mouthwash, the evidence comes from animal and lab studies.",
+  "actions": [
+   "nervine",
+   "mild sedative",
+   "anxiolytic",
+   "anti-inflammatory",
+   "antioxidant"
+  ],
+  "systems": [
+   "nervous",
+   "mouth-throat",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "In a double-blind randomised multicentre trial, 260 people with chronic generalised gingivitis brushed and flossed, and half also rinsed with a vervain decoction. The authors report that gum and plaque scores fell more in the vervain group over 28 days, with no adverse effects. Rinsing with the infusion is a folk use for stomatitis and tonsillitis.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "A traditional nerve remedy for stress, anxiety and nervous irritability. Extracts reduced anxiety-like behaviour in mice in several studies, but no human trials were found.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "Used in folk medicine for sleeplessness. In mice and rats, extracts lengthened drug-induced sleep and shortened the time to fall asleep. Clinical studies are lacking.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "epilepsy",
+    "evidence": "limited",
+    "summary": "Local Iranian folk medicine uses it for convulsions. In mice the extract delayed and shortened chemically induced seizures, an effect blocked by flumazenil and naloxone. There is no human evidence.",
+    "sources": [
+     3,
+     2
+    ]
+   },
+   {
+    "condition": "sinusitis",
+    "evidence": "limited",
+    "summary": "Vervain is one of several herbs in Sinupret, a combination product described as effective for acute viral rhinosinusitis in children. The evidence is for the mixture, not for vervain alone.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "Used in Chinese and European folk medicine for low mood. An ethanolic extract reduced immobility in the mouse tail-suspension test; there is no human evidence.",
+    "sources": [
+     1,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Vervain / Herb of grace",
+    "uses": "Taken to calm the nervous system and for stress, anxiety, depression, insomnia, headache, premenstrual tension, cramps, jaundice and asthma. The infusion is used externally as a gargle for tonsillitis and stomatitis and as a skin lotion."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Verbenae herba",
+    "uses": "Used for centuries in China for rheumatism, bronchitis, depression, insomnia, anxiety, and liver and gallbladder diseases. One of the 13 herbs in the modern formula Xuanfei Baidu.",
+    "text": "Chinese Pharmacopoeia (since 1995)"
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Vervain (Iranian folk use)",
+    "uses": "Aerial parts used by local Iranians for convulsions."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "gargle / mouthwash",
+    "how": "A decoction or infusion of the herb used as a mouth rinse, in addition to brushing and flossing in the gingivitis trial.",
+    "for": [
+     "mouth",
+     "sore-throat"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Herb tea, the traditional form for nervous complaints.",
+    "for": [
+     "anxiety",
+     "insomnia"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "verbenalin (cornin)",
+    "note": "iridoid glycoside; Ph. Eur. requires at least 1.5% in the dried herb; enhanced NK-cell killing in lab studies"
+   },
+   {
+    "name": "hastatoside, aucubin",
+    "note": "other iridoids of the herb"
+   },
+   {
+    "name": "verbascoside (acteoside)",
+    "note": "phenylpropanoid glycoside"
+   },
+   {
+    "name": "luteolin, apigenin, kaempferol, scutellarein",
+    "note": "flavonoids"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "A Ph. Eur. monograph on Verbenae herba has existed since 2008 and a Chinese Pharmacopoeia monograph since 1995. Do not confuse it with lemon verbena (Aloysia citriodora, Verbenae citriodorae folium), which has its own Ph. Eur. monograph. No EMA/HMPC monograph could be confirmed for this entry. GBIF lists Verbena officinalis L. as the accepted name."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "sedatives and benzodiazepines",
+     "effect": "Theoretical additive effect: in mice the extract lengthened thiopental-induced sleep and acted on benzodiazepine-sensitive pathways.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "No adverse effects were reported in the 260-patient mouthwash trial"
+   ],
+   "toxicity": "Animal studies at the doses tested showed no toxicity, and the plant has a long record of use in food and cosmetics. There are few systematic human safety data."
+  },
+  "history": "Monographs on vervain herb have been in the Chinese Pharmacopoeia since 1995 and the European Pharmacopoeia since 2008, the European one standardised to its iridoid verbenalin. In Pakistan, where it grows in the north and west, it is known locally as Karenta or Pamukh.",
+  "sources": [
+   {
+    "title": "Grawish ME et al. Short-term effects of Verbena officinalis Linn decoction on patients suffering from chronic generalized gingivitis: double-blind randomized controlled multicenter clinical trial. Quintessence Int 2016 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26824082/"
+   },
+   {
+    "title": "Koshovyi O et al. Chemical profile and neurotropic effects of Verbena officinalis dry extracts. Plants 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12429985"
+   },
+   {
+    "title": "Khan AW, Khan AU, Ahmed T. Anticonvulsant, anxiolytic, and sedative activities of Verbena officinalis. Front Pharmacol 2016",
+    "url": "https://europepmc.org/article/PMC/PMC5174135"
+   },
+   {
+    "title": "Rashidian A et al. Anticonvulsant effects of aerial parts of Verbena officinalis extract in mice: involvement of benzodiazepine and opioid receptors. J Evid Based Complementary Altern Med 2017",
+    "url": "https://europepmc.org/article/PMC/PMC5871286"
+   },
+   {
+    "title": "Dai X et al. Bioactive constituents of Verbena officinalis alleviate inflammation and enhance killing efficiency of natural killer cells. Int J Mol Sci 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10138337"
+   },
+   {
+    "title": "Kubica P et al. Verbena officinalis (common vervain) – a review on the investigations of this medicinally important plant species. Planta Med 2020 (abstract)",
+    "url": "https://doi.org/10.1055/a-1232-5758"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "securidaca-longepedunculata",
+  "scientific": "Securidaca longepedunculata",
+  "synonyms": [
+   "Securidaca longipedunculata (variant spelling)"
+  ],
+  "common": "Violet tree",
+  "otherNames": [
+   "Mother of all medicines",
+   "Diro / Djoro (Mali)"
+  ],
+  "family": "Polygalaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "roots",
+   "root bark",
+   "stem bark",
+   "leaves"
+  ],
+  "summary": "A small tree of the seasonally dry tropics of Africa, with grey bark and scented pink to purple flowers. It is called the 'mother of all medicines' and used across the continent for malaria, rheumatism, tuberculosis, constipation, epilepsy and mental illness. The same roots and bark are a known suicide, murder, ordeal, arrow and fish poison. There are no clinical trials; the evidence is ethnobotanical surveys and lab and animal studies.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "nervous",
+   "musculoskeletal",
+   "immune",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "epilepsy",
+    "evidence": "limited",
+    "summary": "Reported as an epilepsy remedy in Nigeria, Ethiopia, Cameroon, Zimbabwe and Burkina Faso. A root extract had anticonvulsant activity in earlier animal work. In zebrafish larvae, a bark dichloromethane extract and two of its xanthones reduced chemically induced seizure-like activity, while the ethanol extract caused paradoxical excitation and was lethal above low concentrations.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "traditional",
+    "summary": "One of the conditions for which it is used extensively in African traditional medicine; no clinical studies were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Used for rheumatism in African traditional medicine; xanthones from the plant have shown anti-arthritic activity in lab studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tuberculosis",
+    "evidence": "traditional",
+    "summary": "Listed among its traditional African uses; not clinically tested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "Listed among its traditional African uses.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A methanol leaf extract (100–400 mg/kg) lowered blood sugar in alloxan-diabetic rats, compared with glibenclamide. There are no human data.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "contraception",
+    "evidence": "traditional",
+    "summary": "A review of African women's health remedies records its use for contraception in South Africa, and in Benin as a drink during pregnancy for 'strengthening'. Given its toxicity, both uses carry serious risk.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Mother of all medicines",
+    "uses": "Roots, bark and leaves used across tropical Africa for malaria, rheumatism, tuberculosis, constipation and epilepsy."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Diro / Djoro (Mali)",
+    "uses": "Traditional health practitioners in Bamako give roots and leaves, alone or in mixtures with honey or other plants, as drinks, baths and fumigations for mental illness."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In Mali, roots are boiled or macerated, often with other plants or honey, and drunk or used as a bath; leaves are dried and powdered for fumigation. The source records no amounts."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "xanthones (more than 40, e.g. 1,7-dihydroxy-4-methoxyxanthone)",
+    "note": "some reduced seizure-like activity in zebrafish; 1,7-dihydroxy-4-methoxyxanthone was among the most toxic (maximum tolerated 6.25 μM)"
+   },
+   {
+    "name": "benzyl benzoate, benzyl 2-hydroxy-6-methoxybenzoate",
+    "note": "benzyl benzoate is used clinically against scabies; both are toxic to brine shrimp"
+   },
+   {
+    "name": "securidacasides A and B",
+    "note": "bisdesmosidic triterpene saponins of the root, deterrent and toxic to stored-grain insects"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "IUCN Least Concern (via GBIF). GBIF accepts Securidaca longepedunculata Fresen. It was the plant most used against mental illnesses by traditional health practitioners in Bamako, Mali, and is used for schizophrenia-spectrum disorders in Bandiagara, Mali. That use is not filed under a condition because no matching id exists ('mental-illness' / 'psychosis' are missing)."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "Not for use.",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy",
+    "Any home use of root or bark"
+   ],
+   "sideEffects": [],
+   "toxicity": "The bark and roots are reputed to be highly toxic. A stem-bark decoction is drunk in ritual suicide in South Africa; in Zambia, Angola and the DR Congo women use peeled root inserted into the vagina as a suicide poison; it is an arrow and fish poison and a murder and ordeal poison in several countries. In zebrafish larvae the ethanol bark extract caused deaths at 47 μg/mL. Its human toxicology has barely been studied. It is not a remedy for home use."
+  },
+  "history": "Its reputation as the 'mother of all medicines' sits alongside an equally old use as a poison for arrows, fish, ordeals and suicide. In storage trials, powdered root bark mixed into maize and cowpeas kept weevil and bruchid numbers down for more than nine months.",
+  "sources": [
+   {
+    "title": "Moussavi N et al. Inhibition of seizure-like paroxysms and toxicity effects of Securidaca longepedunculata extracts and constituents in zebrafish Danio rerio. ACS Chem Neurosci 2024",
+    "url": "https://europepmc.org/article/PMC/PMC10853935"
+   },
+   {
+    "title": "Moussavi N et al. Polyherbal combinations used by traditional health practitioners against mental illnesses in Bamako, Mali, West Africa. Plants 2024",
+    "url": "https://europepmc.org/article/PMC/PMC10857219"
+   },
+   {
+    "title": "Brahmi F et al. Benefits of traditional medicinal plants to African women's health: an overview of the literature. Diseases 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12110240"
+   },
+   {
+    "title": "Abonyi OE et al. Hypoglycaemic principles of Securidaca longepedunculata extracts reverse experimental diabetes in Wistar albino rats. Biochem Res Int 2025 (abstract)",
+    "url": "https://doi.org/10.1155/bri/7173019"
+   },
+   {
+    "title": "Stevenson PC et al. Bisdesmosidic saponins from Securidaca longepedunculata roots: deterrency and toxicity to coleopteran storage pests. J Agric Food Chem 2009 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19769365/"
+   },
+   {
+    "title": "GBIF: Securidaca longepedunculata Fresen. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/5658133"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "voacanga-africana",
+  "scientific": "Voacanga africana",
+  "synonyms": [],
+  "common": "Voacanga",
+  "otherNames": [],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "root bark",
+   "seeds",
+   "leaves",
+   "fruit"
+  ],
+  "summary": "A small tree of the dog-bane family from West and Central Africa whose bark, roots and seeds are rich in iboga-type indole alkaloids. Its bark has been used for leprosy, diarrhoea, children's convulsions and infections, and by West African diviners as a stimulant. Today its root bark is the main commercial source of voacangine, which is converted to ibogaine, and its seeds and bark are sold online as hallucinogens and aphrodisiacs. There are no clinical trials of the plant itself.",
+  "actions": [
+   "psychoactive",
+   "stimulant",
+   "antibacterial",
+   "anthelmintic"
+  ],
+  "systems": [
+   "nervous",
+   "skin",
+   "immune",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "leprosy",
+    "evidence": "traditional",
+    "summary": "In Côte d'Ivoire, Ghana, Cameroon and the Congo the stem bark is used to treat leprosy; no clinical studies were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Stem bark used for diarrhoea in the same West and Central African traditions.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "epilepsy",
+    "evidence": "traditional",
+    "summary": "Stem bark is used for convulsions in children in Côte d'Ivoire, Ghana, Cameroon and the Congo. It has not been clinically tested; at very high doses the related alkaloid ibogaine causes tremors in rats.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "traditional",
+    "summary": "Bark is used for microbial infections. In Cameroon, fruit extracts are used for orchitis and leaf extracts for gonorrhoea.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Seed extracts are used for dental caries in Cameroon.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "limited",
+    "summary": "Alkaloids isolated from the stem bark (voacangine, voacamine and others) stopped the movement of microfilariae and adult male worms of Onchocerca ochengi, a cattle relative of the river-blindness parasite, in the laboratory (IC50 about 2.5–18 µM). There is no animal or human testing.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "Not a use of the plant itself. Voacangine from its root bark is the usual starting material for semi-synthetic ibogaine, which open-label and retrospective studies suggest may reduce craving and withdrawal in substance use disorder. Ibogaine is cardiotoxic, has been linked to deaths, and is a controlled substance in the United States.",
+    "sources": [
+     1,
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Voacanga",
+    "uses": "Used since ancient times in religious practice and in medicine for infectious diseases, mental disorders and pain. Stem bark is used for leprosy, diarrhoea, ulcers, children's convulsions, generalised oedema and infections. In Cameroon, fruit is used for orchitis, leaves for gonorrhoea and seeds for dental caries. West African diviners take the bark and seeds as a psychostimulant."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Voacangine source",
+    "uses": "Root bark (about 1.7% voacangine by dry weight) is extracted commercially and the voacangine converted to ibogaine by hydrolysis and decarboxylation. This is an alternative to the over-harvested iboga (Tabernanthe iboga), which is sacred in the Bwiti tradition of Gabon."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "voacangine",
+    "note": "iboga alkaloid, about 1.7% of dry root bark and 0.8% of stem bark; semi-synthetic precursor of ibogaine"
+   },
+   {
+    "name": "tabersonine",
+    "note": "one of the most abundant alkaloids, isolated from the seeds; anticancer activity in lab studies"
+   },
+   {
+    "name": "Δ14-vincamine",
+    "note": "seed alkaloid related to vincamine, the natural product used to make the drug vinpocetine"
+   },
+   {
+    "name": "voacamine, voacorine, coronaridine, ibogaine",
+    "note": "other indole and bisindole alkaloids"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "drug": "Root bark voacangine is the usual commercial starting material for semi-synthetic ibogaine (an experimental anti-addiction drug; scheduled in the US)",
+   "notes": "IUCN Least Concern (via GBIF). The plant is grown on a larger scale in Africa and is promoted as a more sustainable source than the over-harvested Tabernanthe iboga. Seeds and bark are sold in smartshops and online for recreational use. GBIF accepts Voacanga africana Stapf ex Scott Elliot."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Not for use.",
+   "interactions": [],
+   "contraindications": [
+    "Heart disease or heart-rhythm problems (by analogy with ibogaine, which blocks cardiac hERG channels)",
+    "Pregnancy"
+   ],
+   "sideEffects": [],
+   "toxicity": "The alkaloid content is high: 5–10% in root, 4–5% in stem bark, 0.3–0.45% in leaves and 1.5% in seeds. Seeds have been marketed as a poison as well as a stimulant, aphrodisiac and ceremonial psychedelic. Its main alkaloids are related to ibogaine, which causes long hallucinations, has caused fatal heart-rhythm problems and at high doses kills Purkinje cells in rats. No reports of neurological or psychiatric harm from the plant itself were found in a 2020 review, but there is no evidence of benefit for sexual function, and these products are not for home use."
+  },
+  "history": "Ibogaine was first isolated in 1901 from Tabernanthe iboga. As demand from the global ibogaine-therapy subculture threatened wild iboga in West Africa, Voacanga africana, with much more voacangine in its root bark, became the main raw material for semi-synthetic ibogaine.",
+  "sources": [
+   {
+    "title": "Ingegneri M et al. The dark side of 'smart drugs': cognitive enhancement vs. clinical concerns. Toxics 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12031634"
+   },
+   {
+    "title": "González B et al. Efficient access to the iboga skeleton: optimized procedure to obtain voacangine from Voacanga africana root bark. ACS Omega 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8264847"
+   },
+   {
+    "title": "Babiaka SB et al. Alkaloids with anti-onchocercal activity from Voacanga africana Stapf: identification and molecular modeling. Molecules 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7795662"
+   },
+   {
+    "title": "Iyer RN et al. The iboga enigma: the chemistry and neuropharmacology of iboga alkaloids and related analogs. Nat Prod Rep 2021",
+    "url": "https://europepmc.org/article/PMC/PMC7882011"
+   },
+   {
+    "title": "Coon AM, Musah RA. Small-molecule constituents in Voacanga africana seeds mapped by LADI-MS. ACS Omega 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10399170"
+   },
+   {
+    "title": "Brunetti P et al. Pharmacology of herbal sexual enhancers: a review of psychiatric and neurological adverse effects. Pharmaceuticals 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7602496"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "veratrum-album",
+  "scientific": "Veratrum album",
+  "synonyms": [],
+  "common": "White hellebore",
+  "otherNames": [
+   "False hellebore",
+   "White veratrum",
+   "Leukos elleboros (Ancient Greek)"
+  ],
+  "family": "Melanthiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome and roots"
+  ],
+  "summary": "A tall mountain plant of Europe whose rhizome holds steroidal alkaloids that open sodium channels in heart and nerve cells. The Hippocratic doctors used it as a violent emetic. Its alkaloids were later tried for high blood pressure and dropped because the safe dose was too close to the toxic one. Today it survives mainly in Bulgarian folk use for hair loss, in homeopathic globules and in poisonings, often when the plant is mistaken for gentian or leek. It is a poison, not a home remedy.",
+  "actions": [
+   "hypotensive"
+  ],
+  "systems": [
+   "cardiovascular",
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "Extracts containing Veratrum alkaloids were explored as treatments for high blood pressure. Their narrow therapeutic window meant they were replaced by other drugs.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hair",
+    "evidence": "traditional",
+    "summary": "In Bulgaria a decoction is a popular folk remedy for hair loss. Four patients at one Bulgarian hospital were poisoned after mistakenly drinking a decoction prepared for this purpose.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Leukos elleboros (white hellebore)",
+    "uses": "In the Hippocratic Corpus, a principal drug of 'evacuation therapy', used mainly to cause vomiting; applied to the nose it causes sneezing. Dioscorides says even a suppository of it with vinegar could induce vomiting, and rated white hellebore from Anticyra as the best.",
+    "text": "Hippocratic Corpus; Dioscorides, De materia medica"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "White hellebore",
+    "uses": "A decoction of the root is used in Bulgaria for hair loss."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Veratrum alkaloids",
+    "uses": "Studied as blood-pressure-lowering agents and abandoned for safety reasons. A homeopathic mother tincture is made from the dried rhizome under the German Homeopathic Pharmacopoeia (HAB)."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "protoveratrine A",
+    "note": "ester alkaloid; HAB mother tincture requires at least 0.7% total alkaloids calculated as protoveratrine A"
+   },
+   {
+    "name": "veratridine and cevadine (the main constituents of 'veratrine')",
+    "note": "cevanine-type alkaloids that keep sodium channels open"
+   },
+   {
+    "name": "jervine, veratramine",
+    "note": "jervanine- and veratramine-type alkaloids; jervine is teratogenic in animals"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "pharmacopoeia": [
+    "HAB (German Homeopathic Pharmacopoeia)"
+   ],
+   "notes": "Sold in Germany as homeopathic globules. A 2026 analysis detected jervine and veratramine in low-potency (D2–D4) globules and raised concern about children swallowing whole bottles. GBIF accepts Veratrum album L.; IUCN not evaluated (via GBIF)."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for use; keep homeopathic globules out of reach.",
+   "interactions": [],
+   "contraindications": [
+    "Any internal or home use"
+   ],
+   "sideEffects": [],
+   "toxicity": "The alkaloids act on voltage-gated sodium channels in heart, nerve and muscle, and trigger the Bezold–Jarisch reflex: low blood pressure, slow heart rate and slowed breathing. Four Bulgarian patients who drank the root decoction had fatigue, dizziness, nausea, vomiting, hypotension and bradycardia. Their ECGs showed extrasystoles, first-degree and complete heart block and ischaemic ST changes. All recovered within 2–3 days after gastric lavage, activated charcoal, atropine, dopamine and electrolyte infusions. Deaths are rare with treatment but toxicity can be severe. The lowest documented oral LD50 of jervine in mice is 120 mg/kg.",
+   "lookalikes": "Poisonings are usually accidental. The root resembles leek, and the leafy shoots resemble yellow gentian (Gentiana lutea), which is gathered in Europe for teas and bitter wines."
+  },
+  "history": "The Hippocratic doctors used white hellebore to make patients vomit, as one of their strongest evacuant drugs. In the 18th century Anton von Störck in Vienna tested white veratrum extracts on dogs, himself, healthy volunteers and patients to work out therapeutic doses. One hypothesis, based on the Alexander Romance, holds that Alexander the Great died of Veratrum album poisoning in 323 BC.",
+  "sources": [
+   {
+    "title": "Mögel M, Berger D, Heretsch P. Recent advancements in the synthesis of Veratrum alkaloids. Beilstein J Org Chem 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12706376"
+   },
+   {
+    "title": "Stoeva-Grigorova S et al. A 20-year retrospective analysis of plant poisoning cases at the Naval Hospital, Varna, Bulgaria. Toxins 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12031007"
+   },
+   {
+    "title": "Fan Y, Wu W. From elemental qualities to medication: Hippocratic pharmacological system in classical Greek medicine. Front Pharmacol 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13125110"
+   },
+   {
+    "title": "Siegle J, Pietsch J. Phytochemical analysis of Veratrum alkaloids in medicinal Veratrum globules using HPLC-MS/MS. Biomed Chromatogr 2026",
+    "url": "https://europepmc.org/article/PMC/PMC12880905"
+   },
+   {
+    "title": "Magowska A. The natural history of the concept of antidote. Toxicol Rep 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8237521"
+   },
+   {
+    "title": "GBIF Backbone: Veratrum album L.",
+    "url": "https://www.gbif.org/species/2742119"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "marrubium-vulgare",
+  "scientific": "Marrubium vulgare",
+  "synonyms": [],
+  "common": "White horehound",
+  "otherNames": [
+   "Marrubii herba (pharmacopoeial name)",
+   "Andorn (German)",
+   "Marrube (French)",
+   "Marrubio (Spanish, Italian)",
+   "Marroio branco (Portuguese)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts"
+  ],
+  "summary": "A bitter, woolly-leaved mint-family herb that has been a European cough remedy since Dioscorides and is still sold as horehound tea and sweets. The EU herbal committee (HMPC) accepts it as a traditional medicine for cough with colds, mild indigestion and loss of appetite, on the strength of long use; no controlled trials support these uses, and the one small trial in diabetes found no effect on blood sugar.",
+  "actions": [
+   "expectorant",
+   "bitter",
+   "carminative"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication: expectorant in cough associated with a cold. Recorded for cough by Dioscorides, Hildegard von Bingen and Matthiolus. No controlled clinical trials have been done; the HMPC notes its bitter substances and essential oil may stimulate secretions in the airways.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication for mild dyspeptic complaints, taken half an hour before meals. In German-speaking countries it is used chiefly as a bitter remedy. Gastroprotective effects were seen in rodents.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Part of the same EMA traditional-use indication: symptomatic treatment of bloating and flatulence.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication for temporary loss of appetite. The assessment report notes that bitter preparations raise saliva and gastric secretion, so a benefit can only be assumed in people with reduced gastric secretion.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Aqueous extracts lowered blood glucose in rabbits and diabetic rats, but a randomised double-blind trial in 21 people with type 2 diabetes on glibenclamide found horehound tea (3 g a day for 21 days) lowered fasting glucose by only 0.64%, a negligible effect.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Decoctions are used in northern Sardinia to treat and prevent asthma attacks; an ethnobotanical case series of five people was judged by the HMPC unable to prove any effect.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Horehound (Marrubium)",
+    "uses": "Given for cough and to 'purge away the mucus from the chest'.",
+    "text": "Dioscorides, De materia medica (as quoted in the EMA assessment report)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Andorn / horehound",
+    "uses": "Hildegard von Bingen and the Renaissance herbalists Matthiolus and Tabernaemontanus recommended it against cough and 'coarse mucus' of the chest; Lonicerus called it emmenagogue, expectorant and diuretic. In the German-speaking lands it became chiefly a bitter for digestion.",
+    "text": "Hildegard von Bingen; Matthiolus; Tabernaemontanus"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "White horehound",
+    "uses": "Described in Potter's Cyclopaedia (1941) as a bitter tonic, expectorant and diuretic, 'perhaps the most popular of herbal pectoral remedies', and brewed as Horehound Ale. The British Herbal Pharmacopoeia lists it for acute or chronic bronchitis and as an expectorant.",
+    "text": "Potter's Cyclopaedia of Botanical Drugs (1941); British Herbal Pharmacopoeia (1976–1996)"
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Marrube",
+    "uses": "In Tunisian folk medicine used as hypotensive, hypoglycaemic and cardiotonic; frequently used in Moroccan folk medicine."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Comminuted dried herb steeped in boiling water as a herbal tea; for digestive complaints taken half an hour before meals.",
+    "amount": "EMA monograph (2013): 1–2 g in 250 ml boiling water, 3 times daily (daily dose 3–6 g), adolescents over 12 and adults.",
+    "for": [
+     "cough",
+     "indigestion",
+     "appetite"
+    ]
+   },
+   {
+    "form": "juice",
+    "how": "Expressed juice of the fresh herb.",
+    "amount": "EMA monograph (2013): 10–20 ml, 3 times daily.",
+    "for": [
+     "cough",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "fluid extract",
+    "how": "Liquid extract (1:1) made with 20–30% ethanol.",
+    "amount": "EMA monograph (2013): 1.5–4 ml, 3 times daily (daily 4.5–12 ml).",
+    "for": [
+     "cough",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Powdered dried herb taken by mouth.",
+    "amount": "EMA monograph (2013): 225–450 mg, 3 times daily.",
+    "for": [
+     "indigestion",
+     "appetite"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "marrubiin",
+    "note": "furanic labdane diterpene responsible for the bitter taste; Ph. Eur. requires at least 0.7% in the dried herb; gastroprotective, anti-inflammatory and antinociceptive in rodents"
+   },
+   {
+    "name": "premarrubiin, marrubenol",
+    "note": "related labdane diterpenes"
+   },
+   {
+    "name": "acteoside (verbascoside)",
+    "note": "phenylpropanoid ester used as a quality marker"
+   },
+   {
+    "name": "tannins and flavonoids",
+    "note": "tannins up to 7%; apigenin, luteolin and quercetin glycosides"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "British Herbal Pharmacopoeia"
+   ],
+   "notes": "EMA/HMPC community herbal monograph (2013), traditional use only; a periodic review (revision 1) was opened. The EMA assessment report lists a German Commission E monograph (1990) and entries in the British Pharmaceutical Codex 1934, Austrian and French pharmacopoeias. Not included in the EU list of traditional herbal substances because state-of-the-art toxicity data (including genotoxicity) are lacking. Also used as a food flavouring, e.g. in sweets."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12 years (lack of adequate data).",
+   "interactions": [
+    {
+     "with": "drugs affecting heart rhythm",
+     "effect": "An older text reports that high doses can cause arrhythmia; the assessment report says large amounts should theoretically be avoided by people on such drugs. No case reports.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to plants of the mint family (Lamiaceae)",
+    "Obstruction of the bile duct, cholangitis, liver disease, ileus (EMA)",
+    "Active peptic ulcer, gallstones or other biliary disorders: medical advice first (EMA)"
+   ],
+   "sideEffects": [
+    "None known in the EMA monograph",
+    "Contact dermatitis from the juice listed in a 1962 occupational report",
+    "Large doses of bitters can suppress appetite and cause headache in sensitive people"
+   ],
+   "toxicity": "No overdose cases reported. Older animal studies showed some abortive activity in rats (not convincing in guinea pigs or mice); EMA does not recommend use in pregnancy or breastfeeding. Reproductive toxicity, genotoxicity and carcinogenicity have not been tested."
+  },
+  "history": "Dioscorides recommended horehound for cough and chest mucus, and Paracelsus is said to have called it a 'preparation for the lung'. It appeared in Merck's Index of 1910 and the British Pharmaceutical Codex of 1934, and in Britain and America it was brewed as Horehound Ale and boiled with honey into cough syrups and candies.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Marrubium vulgare L., herba (2013)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-marrubium-vulgare-l-herba-first-version_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Marrubium vulgare L., herba (2013)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-marrubium-vulgare-l-herba-first-version_en.pdf"
+   },
+   {
+    "title": "EMA: Marrubii herba (white horehound) – herbal medicine summary page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/marrubii-herba"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "salvia-apiana",
+  "scientific": "Salvia apiana",
+  "synonyms": [],
+  "common": "White sage",
+  "otherNames": [
+   "California white sage",
+   "Witte salie (Dutch)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "aerial parts",
+   "seeds",
+   "roots"
+  ],
+  "summary": "An aromatic silver-leaved shrub found only in the chaparral and coastal sage scrub of southern California and Baja California, used by Chumash, Cahuilla, Diegueño and other California peoples as a medicine, food and ceremonial smoke. Its leaves are now sold worldwide in 'smudge sticks', and researchers report signs of overharvesting from the wild. There are no clinical trials; laboratory work has looked at its essential oil, which unlike common sage contains no thujone.",
+  "actions": [
+   "mild sedative",
+   "antibacterial"
+  ],
+  "systems": [
+   "respiratory",
+   "nervous",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Cahuilla people ate and smoked the leaves and used them in the sweathouse for colds; Diegueño people drank a leaf decoction for colds. Chumash use as a cold remedy is also reported.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "La Huerta Diegueño people drank an infusion of the leaves as a cough medicine.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "Reviews report Chumash use of white sage as a calmative or sedative. Lab studies have described effects of its constituents on GABA, opioid and cannabinoid receptors, but no human studies exist.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Cahuilla people used the seeds as eye cleansers.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hair",
+    "evidence": "traditional",
+    "summary": "Cahuilla people used crushed leaves in water as a shampoo, hair dye and straightener, and fresh crushed leaves under the arms against body odour.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "White sage (Cahuilla)",
+    "uses": "Leaves eaten, smoked and used in the sweathouse for colds; crushed leaves as shampoo and deodorant; seeds as eye cleansers and, parched and ground, as a staple mush flour; leaves used to remove bad luck from hunting gear.",
+    "text": "Bean & Saubel, Temalpakh: Cahuilla Indian Knowledge and Usage of Plants (1972), via NAEB"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "White sage (Diegueño)",
+    "uses": "Leaf infusion as a cough medicine and blood tonic; decoction for colds and for severe poison oak; leaves burned on hot coals to fumigate a house after sickness such as measles.",
+    "text": "Hinton 1975; Hedges 1986 (via NAEB)"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "White sage (Chumash)",
+    "uses": "Ritual and medicinal plant; water and water-alcohol extracts of the aerial parts used as sedatives, pain relievers, cold medicines and against inflammation and infection."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Salvia apiana essential oil",
+    "uses": "Essential oil rich in 1,8-cineole inhibited acetylcholinesterase, hyaluronidase and tyrosinase in test-tube assays; extracts are antioxidant, antimicrobial and cytotoxic in vitro."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Leaves steeped in hot water and drunk (Diegueño practice, as recorded by NAEB).",
+    "for": [
+     "cough",
+     "cold"
+    ]
+   },
+   {
+    "form": "inhalation",
+    "how": "Leaves smoked, used in the sweathouse, or burned on coals as a fumigant (Cahuilla and Diegueño practice).",
+    "for": [
+     "cold"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "1,8-cineole",
+    "note": "main component of the essential oil (about 40–55% in cultured shoots); oil content of the leaves 0.6–4.3%"
+   },
+   {
+    "name": "camphor, α- and β-pinene, β-myrcene",
+    "note": "other major monoterpenes of the oil"
+   },
+   {
+    "name": "thujone (absent)",
+    "note": "the neurotoxic monoterpene of common sage has never been reported in white sage"
+   },
+   {
+    "name": "diterpenes, triterpenes, C23 terpenoids, flavonoids",
+    "note": "non-volatile constituents studied in the lab"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph. Not evaluated by IUCN (GBIF). Endemic to the California Floristic Province, where its chaparral and coastal sage scrub habitats are threatened by building and farming. Researchers report signs that wild white sage is being overharvested for the international smudge-stick trade, to the detriment of the species and the Native American peoples who rely on it ceremonially, though no ecological study has yet measured the effect. Cultivated or in-vitro sources have been proposed as alternatives to wild collection."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "No human safety studies were found. Its essential oil lacks thujone, the neurotoxic compound that limits the use of common sage, but this does not establish safety.",
+   "lookalikes": "Commercial 'white sage' is confused with common sage (Salvia officinalis) and with Greek sage (Salvia fruticosa), which is now sold as a substitute in smudge sticks."
+  },
+  "history": "Sparkman's 1908 account of Luiseño culture and Bean and Saubel's Temalpakh (1972) record white sage as both a medicine and a food, its seeds ground into mush flour. Practitioners of the New Age, Pagan and Wicca movements took up Native American smudging in the 20th century, and by the 2020s white sage was the plant most often found in smudge sticks sold in Dutch shops.",
+  "sources": [
+   {
+    "title": "BRIT Native American Ethnobotany Database: Salvia apiana (18 uses)",
+    "url": "http://naeb.brit.org/uses/search/?string=Salvia+apiana"
+   },
+   {
+    "title": "Krol A et al. Evaluation of the yield, chemical composition and biological properties of essential oil from bioreactor-grown cultures of Salvia apiana microshoots. Sci Rep 2023;13",
+    "url": "https://doi.org/10.1038/s41598-023-33950-1"
+   },
+   {
+    "title": "Krol A, Kokotkiewicz A, Luczkiewicz M. White sage (Salvia apiana): a ritual and medicinal plant of the chaparral. Planta Med 2022 (abstract)",
+    "url": "https://europepmc.org/article/MED/33890254"
+   },
+   {
+    "title": "Pombo Geertsma I et al. Commercialized 'smudge sticks' used as incense in the Netherlands. Plants (Basel) 2024;13:3003",
+    "url": "https://doi.org/10.3390/plants13213003"
+   },
+   {
+    "title": "GBIF: Salvia apiana Jeps. (IUCN category)",
+    "url": "https://api.gbif.org/v1/species/2927016/iucnRedListCategory"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "mondia-whitei",
+  "scientific": "Mondia whitei",
+  "synonyms": [],
+  "common": "White's ginger",
+  "otherNames": [
+   "Umondi (South Africa)",
+   "Mungurawu (Zimbabwe)",
+   "Mulondo (Uganda)",
+   "Ogomo (Kenya)",
+   "Limte, Nkang bongo (Cameroon)"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "roots",
+   "root bark",
+   "leaves",
+   "fruit"
+  ],
+  "summary": "A woody climber of tropical Africa whose tuberous roots are chewed, used as a spice and sold across the continent as an aphrodisiac and tonic. Rat studies support effects on male sexual behaviour and ejaculation, but no human trials were found. Over-collection of the roots has put it on South Africa's Red List of plants.",
+  "actions": [
+   "tonic",
+   "bitter",
+   "antibacterial"
+  ],
+  "systems": [
+   "reproductive",
+   "digestive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "sexual-function",
+    "evidence": "limited",
+    "summary": "Used as an aphrodisiac across Africa and for erectile dysfunction and premature ejaculation. In rats, root extracts had androgenic effects, relaxed the corpus cavernosum, facilitated sexual behaviour and, given intravenously (20 mg/kg) to spinal rats, prevented the ejaculatory motor pattern, which the authors link to its use for rapid ejaculation. No human trials were found.",
+    "sources": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "The root is used as an appetiser and to improve appetite.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Recorded as a treatment for indigestion; the chewed root tastes bitter-sweet and then makes food taste sweet.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "In Cameroon the roots are used for urinary tract infection, jaundice and headache, and the whole plant for diarrhoea.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "stress",
+    "evidence": "traditional",
+    "summary": "Roots are used for stress and mental disorders, and in southern Africa for nervous conditions; extracts of cultured roots inhibited acetylcholinesterase in the test tube.",
+    "sources": [
+     2,
+     5
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "Roots are used for hypertension and diabetes; no clinical studies were found.",
+    "sources": [
+     2,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Limte / la racine (Cameroon)",
+    "uses": "Roots used as a spice and aphrodisiac and for urinary tract infection, jaundice and headache; whole plant for diarrhoea."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Umondi (South Africa) / Mungurawu (Zimbabwe)",
+    "uses": "Roots for aches and pains, hypertension, stress, appetite, libido, fertility, mental disorders, diabetes and asthma; also used for nervous conditions."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Mondia (Nigeria)",
+    "uses": "In south-western Nigeria used for pain, fever, loss of appetite and as an aphrodisiac; the fruit is eaten habitually in south-eastern Nigeria."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "Fresh or dried root chewed raw, or used to season meats and stews (as reported for African cooking).",
+    "for": [
+     "appetite",
+     "sexual-function"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "2-hydroxy-4-methoxybenzaldehyde",
+    "note": "root aldehyde responsible for its taste-modifying property; antimicrobial and antioxidant in lab studies"
+   },
+   {
+    "name": "isovanillin (3-hydroxy-4-methoxybenzaldehyde)",
+    "note": "root aldehyde"
+   },
+   {
+    "name": "7-hydroxy-6-methoxycoumarin and 7,8-dihydroxy-6-methoxycoumarin",
+    "note": "root constituents with antimicrobial activity"
+   },
+   {
+    "name": "para-pentylphenyl benzoate",
+    "note": "isolated from the fruit and tested for anxiolytic and sedative effects"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph. Included in the Red Data List of South African plants because of over-exploitation of the roots for medicine; tissue-culture propagation has been developed to supplement wild stocks. Not evaluated globally by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "A 2024 review reports an oral LD50 above 5000 mg/kg in rodents and no signs of toxicity after one week of oral dosing; the plant also contains hydrogen cyanide, oxalate and phytate. Human safety has not been studied."
+  },
+  "history": "Mondia whitei grows from Guinea through Cameroon to East Africa and south to South Africa and Zimbabwe, and is known by many local names. Its popularity as an aphrodisiac has made quality-control methods for commercial root products a research goal, and heavy root collection led to its listing on South Africa's Red List.",
+  "sources": [
+   {
+    "title": "Watcho P et al. Mondia whitei (Periplocaceae) prevents and Guibourtia tessmannii facilitates fictive ejaculation in spinal male rats. BMC Complement Altern Med 2013;13:4",
+    "url": "https://doi.org/10.1186/1472-6882-13-4"
+   },
+   {
+    "title": "Deeh PBD, Watcho P, Wang MH. Ethnomedicinal, phytochemical, pharmacological and toxicological profile of Mondia whitei: a review. Fitoterapia 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.fitote.2024.106119"
+   },
+   {
+    "title": "Chokwe RC, Dube S, Nindi MM. Optimization of an ultra-sonication extraction method for major compounds found in Mondia whitei. Molecules 2022;27:2836",
+    "url": "https://doi.org/10.3390/molecules27092836"
+   },
+   {
+    "title": "Oludele O et al. Mondia whitei, an African spice, inhibits mitochondrial permeability transition in rat liver. Prev Nutr Food Sci 2018;23:206–213",
+    "url": "https://doi.org/10.3746/pnf.2018.23.3.206"
+   },
+   {
+    "title": "Bamigboye JT et al. Isolation of novel para-pentyl phenyl benzoate from Mondia whitei: structure, synthesis and neuropharmacological evaluation. Afr J Tradit Complement Altern Med 2017 (abstract)",
+    "url": "https://doi.org/10.21010/ajtcam.v14i1.24"
+   },
+   {
+    "title": "Baskaran P et al. Acetylcholinesterase-inhibition and antibacterial activity of Mondia whitei adventitious roots and ex vitro-grown somatic embryogenic biomass. Front Pharmacol 2016;7:335",
+    "url": "https://doi.org/10.3389/fphar.2016.00335"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "leonotis-leonurus",
+  "scientific": "Leonotis leonurus",
+  "synonyms": [],
+  "common": "Wild dagga",
+  "otherNames": [
+   "Wilde dagga (Afrikaans, 'wild cannabis')",
+   "Lion's ear, lion's tail"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "flowers",
+   "roots",
+   "aerial parts"
+  ],
+  "summary": "An orange-flowered South African shrub of the mint family, widely used in traditional medicine as a decoction for skin complaints, headache, chest infections, constipation and bites, and smoked for epilepsy and its mild calming, cannabis-like effect. Despite its name it is unrelated to cannabis. The evidence is from tradition, cell and animal work only, and high doses of the shoot extract were toxic to rats.",
+  "actions": [
+   "nervine",
+   "mild sedative",
+   "anthelmintic",
+   "laxative"
+  ],
+  "systems": [
+   "nervous",
+   "skin",
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "epilepsy",
+    "evidence": "limited",
+    "summary": "Dried leaves and flowers are smoked, or a decoction taken, for epilepsy. In zebrafish larvae, the smoke extract and its two main labdane diterpenoids (leoleorins A and B) suppressed chemically induced seizure-like behaviour. No human studies.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Non-healers use it for its calming effect, and the smoked leaves are said to relieve anxiety. The smoke extract showed anxiolytic-like activity in zebrafish larvae.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Decoctions are applied to the skin or taken by mouth for eczema, skin rashes, boils and itching.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "Traditionally used as a decoction for haemorrhoids.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "Decoctions are used for headache.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "limited",
+    "summary": "Used for intestinal worms, constipation and digestive problems. A leaf diterpenoid, leoleorin C, had only moderate activity against a free-living lab nematode.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "traditional",
+    "summary": "Decoctions are used for spider and snake bites.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Wilde dagga",
+    "uses": "Decoction used on the skin and by mouth for haemorrhoids, eczema, rashes, boils, itching, muscular cramps, headache, epilepsy, chest infections, constipation, spider and snake bites; also hypertension. Dried leaves and flowers smoked for epilepsy and a mild euphoria; roots used extensively too."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Leonotis labdane diterpenes",
+    "uses": "More than 50 compounds isolated, mainly labdane diterpenes led by marrubiin; leaf leoleorins bound several central nervous system receptors in screening assays, and a cannabinoid-like compound (adrenoyl-ethanolamine) was tentatively identified in the flowers."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Leaves or aerial parts boiled in water, taken by mouth or applied to the skin (traditional South African use).",
+    "for": [
+     "eczema",
+     "headache",
+     "haemorrhoids"
+    ]
+   },
+   {
+    "form": "inhalation",
+    "how": "Dried leaves and flowers smoked (traditional use for epilepsy and calming).",
+    "for": [
+     "epilepsy",
+     "anxiety"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "marrubiin",
+    "note": "the major labdane diterpene reported in the plant"
+   },
+   {
+    "name": "leoleorins A–J",
+    "note": "labdane diterpenoids of the leaves; A and B are the main constituents of the smoke and were anticonvulsant in zebrafish; leoleorin C binds the sigma-1 receptor (Ki 2.9 μM)"
+   },
+   {
+    "name": "adrenoyl-ethanolamine (tentative)",
+    "note": "endocannabinoid-like compound tentatively identified in white-flowered plants"
+   },
+   {
+    "name": "leonurine (not present)",
+    "note": "the alkaloid often claimed in popular literature has never been found by scientific analysis of this plant"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph. Endemic to South Africa; not evaluated by IUCN (GBIF). Its commercial trade is growing. Products sold as L. leonurus have been deliberately adulterated with synthetic cannabinoids, and it is easily confused with the closely related L. nepetifolia."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Mild euphoria and psychoactive effects when smoked"
+   ],
+   "toxicity": "In female rats an aqueous shoot extract killed animals at 3200 mg/kg; repeated dosing changed blood cell counts (from 200 mg/kg in the chronic study) and liver and kidney markers, and caused breathing difficulty and organ damage. The authors advised caution in medicinal use. Commercial products have been found spiked with synthetic cannabinoids.",
+   "lookalikes": "Leonotis nepetifolia, a closely related species very similar in habit."
+  },
+  "history": "The Afrikaans name wilde dagga means 'wild cannabis', for the mild euphoria of the smoked leaves, though the plant is unrelated to cannabis; Leonotis is Greek for 'lion's ear'. A 2015 review of literature from 1900 onward found that leonurine, the psychoactive alkaloid often credited to it, had never been detected by scientific analysis.",
+  "sources": [
+   {
+    "title": "Nsuala BN, Enslin G, Viljoen A. 'Wild cannabis': a review of the traditional use and phytochemistry of Leonotis leonurus. J Ethnopharmacol 2015 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2015.08.013"
+   },
+   {
+    "title": "Nsuala BN et al. Chemical profiling, anticonvulsant and anxiolytic effects of the smoke constituents isolated from Leonotis leonurus. J Ethnopharmacol 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2024.118271"
+   },
+   {
+    "title": "Nyazema NZ, Chanyandura JT, Egan B. The use and potential abuse of psychoactive plants in southern Africa. Front Pharmacol 2024;15:1269247",
+    "url": "https://doi.org/10.3389/fphar.2024.1269247"
+   },
+   {
+    "title": "Hunter E et al. Toward the identification of a phytocannabinoid-like compound in the flowers of Leonotis leonurus. BMC Res Notes 2020",
+    "url": "https://doi.org/10.1186/s13104-020-05372-z"
+   },
+   {
+    "title": "Makhubu FN et al. Isolation and characterisation of nematicidal compound, leolorin C, from Leonotis leonurus acetone leaf extract. J Ethnopharmacol 2022 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2021.114802"
+   },
+   {
+    "title": "Maphosa V, Masika P, Adedapo A. Safety evaluation of the aqueous extract of Leonotis leonurus shoots in rats. Hum Exp Toxicol 2008 (abstract)",
+    "url": "https://doi.org/10.1177/0960327108099533"
+   },
+   {
+    "title": "Wu H et al. Labdane diterpenoids from Leonotis leonurus. Phytochemistry 2013 (abstract)",
+    "url": "https://doi.org/10.1016/j.phytochem.2012.02.021"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "asarum-sieboldii",
+  "scientific": "Asarum sieboldii",
+  "synonyms": [
+   "Asiasarum sieboldii F. Maekawa"
+  ],
+  "common": "Wild ginger",
+  "otherNames": [
+   "Xi xin (Chinese)",
+   "Asari Radix et Rhizoma / Asiasari Radix (pharmacopoeial and Kampo names)",
+   "Seshin (Korean)"
+  ],
+  "family": "Aristolochiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "roots and rhizomes"
+  ],
+  "summary": "A small East Asian woodland plant whose pungent roots and rhizomes are the Chinese medicine xi xin, used for colds, headache, toothache, blocked nose and cough, and in the classical formula Mahuang Fuzi Xixin Tang (Japanese maobushisaishinto). Like its relatives in the birthwort family it contains aristolochic acid analogues, which damage the kidneys and cause cancer, and its volatile oil contains the carcinogens safrole and methyleugenol; cases of kidney failure have been linked to xi xin. Not for home use.",
+  "actions": [
+   "analgesic",
+   "diaphoretic",
+   "decongestant",
+   "anti-inflammatory",
+   "antitussive"
+  ],
+  "systems": [
+   "respiratory",
+   "mouth-throat",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Used in more than 40 Chinese patent medicines for colds, runny nose and cough with phlegm; the Kampo formula maobushisaishinto, containing Asiasari Radix with ephedra and processed aconite, is used in Japan for the common cold.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "limited",
+    "summary": "In a small single-centre randomised trial in 61 older patients with influenza-like illness in China, adding Mahuang Fuzi Xixin decoction (ephedra, processed aconite and xi xin) to oseltamivir and ribavirin shortened fever (27 vs 61 hours). The effect cannot be attributed to xi xin alone.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Used as folk medicine in Korea, China and Japan for toothache and as a local anaesthetic and remedy for gingivitis; combinations with Ligusticum chuanxiong are reported to relieve toothache and headache.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "One of the standard indications of Asari Radix et Rhizoma in Chinese patent medicines.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "sinusitis",
+    "evidence": "traditional",
+    "summary": "Traditionally used for sinusitis and to 'open the nasal passages' and relieve runny nose.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Used for cough, asthma, phlegm and chronic bronchitis in Asian traditional medicine.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Xi xin (Asari Radix et Rhizoma)",
+    "uses": "Listed in the Chinese Pharmacopoeia (roots and rhizomes only, as a decoction). Said to promote the circulation of qi, open the nasal passages, dispel wind and relieve pain; in Mahuang Fuzi Xixin Tang it 'disperses cold and relieves pain'. Used for cold, headache, toothache, runny nose, rheumatism and cough with phlegm.",
+    "text": "Shanghan Lun (origin of Mahuang Fuzi Xixin Tang)"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Asiasari Radix",
+    "uses": "Constituent of maobushisaishinto, long used for common upper respiratory infections such as the common cold."
+   },
+   {
+    "tradition": "Korean medicine",
+    "name": "Seshin",
+    "uses": "Known as Seshin in Korea; the review describes it as used across East Asia for more than 2,000 years, and in Korea and China as a remedy for gingivitis and a local anaesthetic."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Roots and rhizomes boiled in water, usually with other herbs as part of a classical formula. A one-hour decoction removed more than 92% of the safrole in one study, but aristolochic acid analogues are still present in water extracts.",
+    "for": [
+     "cold",
+     "headache"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "aristolochic acid analogues (aristolactams AL I, AL IV, 9-methoxy-AL IV; aristolochic acids I, IVa, VIIa)",
+    "note": "nephrotoxic and carcinogenic; found in all plant parts and in water extracts; aristolochic acid I is a pharmacopoeial marker; leaves and aerial parts contain more AA I than roots"
+   },
+   {
+    "name": "safrole",
+    "note": "volatile-oil component, 0.14–2.78 mg/g in dried herb; IARC group 2B carcinogen"
+   },
+   {
+    "name": "methyleugenol",
+    "note": "volatile-oil component, 1.94–16.04 mg/g; hepatocarcinogenic and genotoxic in toxicology studies"
+   },
+   {
+    "name": "asarinin, sesamin",
+    "note": "lignans; asarinin is the quality marker of the drug"
+   },
+   {
+    "name": "methyl kakuol, α- and β-asarone",
+    "note": "pungent volatile constituents; β-asarone is genotoxic"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "No EMA, WHO or Commission E monograph. The Chinese Pharmacopoeia permits only the roots and rhizomes (of A. sieboldii and A. heterotropoides var. mandshuricum) and uses asarinin and aristolochic acid I as marker compounds; researchers have called for limits on total aristolochic acid analogues. Aristolochia species containing aristolochic acids have been banned or restricted by the UK Committee on Safety of Medicines and the US FDA. Whole plants with higher aristolochic acid content are used in some districts and sold online from uncertified sources. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "nephrotoxic drugs",
+     "effect": "Aristolochic acid analogues damage kidney cells; combined use could add to kidney injury (theoretical).",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Kidney disease",
+    "Use of leaves, whole plant or uncertified material"
+   ],
+   "sideEffects": [
+    "Transient abdominal distension and nausea (in the formula trial)"
+   ],
+   "toxicity": "Contains aristolochic acid analogues, which are nephrotoxic and carcinogenic (aristolochic acid nephropathy). A patient developed subacute renal failure after taking a herbal powder containing xi xin, and eight cases of Asarum-related aristolochic acid nephropathy were reported over 45 years, probably an undercount. Safrole and methyleugenol in the volatile oil are carcinogenic and genotoxic. Not for home use."
+  },
+  "history": "Mahuang Fuzi Xixin Tang, which pairs xi xin with ephedra and processed aconite, comes from the Shanghan Lun and is still prescribed in China and, as maobushisaishinto, in Japan. After the aristolochic acid nephropathy cases of the late 20th century, Aristolochia herbs were banned in Britain and the United States, and attention turned to the lower but real aristolochic acid content of Asarum.",
+  "sources": [
+   {
+    "title": "Happy K et al. Asarum sieboldii, a potential ethnomedicinal herb in dentistry and oral health. Int Dent J 2025",
+    "url": "https://doi.org/10.1016/j.identj.2025.03.025"
+   },
+   {
+    "title": "Liu H et al. Rapid and simultaneous quantification of six aristolochic acids and two lignans in Asari Radix et Rhizoma using UPLC-MS/MS. J Anal Methods Chem 2022:5269545",
+    "url": "https://doi.org/10.1155/2022/5269545"
+   },
+   {
+    "title": "Michl J et al. Medicinally used Asarum species: high-resolution LC-MS analysis of aristolochic acid analogs and in vitro toxicity screening in HK-2 cells. Front Pharmacol 2017;8:215",
+    "url": "https://doi.org/10.3389/fphar.2017.00215"
+   },
+   {
+    "title": "Matsumoto T et al. In vivo pharmacokinetic analysis of maobushisaishinto and its constituent Asiasari Radix. Molecules 2020;25:4283",
+    "url": "https://doi.org/10.3390/molecules25184283"
+   },
+   {
+    "title": "Yu M et al. Efficacy of Mahuang Fuzi Xixin decoction combined with oseltamivir and ribavirin for aged patients with viral flu: a randomized controlled trial. Medicine (Baltimore) 2025",
+    "url": "https://doi.org/10.1097/MD.0000000000045604"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "viola-tricolor",
+  "scientific": "Viola tricolor",
+  "synonyms": [
+   "Viola tricolor L.",
+   "Violae tricoloris herba / Violae herba cum flore (herbal substance)"
+  ],
+  "common": "Wild pansy",
+  "otherNames": [
+   "Heartsease (English)",
+   "Fiołek trójbarwny (Polish)",
+   "Ziele fiołka trójbarwnego (Polish, the herb)"
+  ],
+  "family": "Violaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts"
+  ],
+  "summary": "A small European and Asian violet whose dried flowering tops have been used since the Middle Ages, mainly for skin complaints. The EU herbal committee accepts it as a traditional herbal medicine for mild seborrhoeic skin conditions, as a tea or as a wet dressing, but no clinical trial of wild pansy on its own has been published.",
+  "actions": [
+   "anti-inflammatory",
+   "expectorant",
+   "diuretic",
+   "emollient"
+  ],
+  "systems": [
+   "skin",
+   "respiratory",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication: symptomatic treatment of mild seborrhoeic skin conditions, taken as a tea or applied as a wet dressing or bath. It was historically given for weeping and dry eczema and for cradle cap in infants. The only controlled trial found was of a combination ointment (with Oregon grape and gotu kola) in 88 adults with atopic dermatitis, which did not do significantly better than the base cream.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "traditional",
+    "summary": "Recorded in older handbooks for impetigo, acne and itching; a UK tablet of dry aqueous extract was registered under the old rules for over 40 years as a traditional remedy for spots, skin blemishes and dry eczema. There are no trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "psoriasis",
+    "evidence": "traditional",
+    "summary": "Italian ethnobotanical surveys record the whole-plant infusion, drunk or applied, for psoriasis. Not tested clinically.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Used in European traditional medicine as an expectorant for catarrh, cough and whooping cough, and in Bulgarian folk medicine as an antitussive. Spanish capsules were registered in 1991 for dry cough or common cold. EMA did not accept a respiratory indication.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "Used traditionally as a diuretic for cystitis and painful urination; a Polish herbal tea is registered for mild urinary complaints. Early animal tests in rabbits and mice found no increase in urine volume. EMA did not accept this indication.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Wild pansy / heartsease",
+    "uses": "Given in the Middle Ages mainly for skin ailments; also a 'blood-purifying' remedy, a diaphoretic and a mild laxative, and used for rheumatism, gout, haemorrhoids and varicose ulcers. In Bulgaria it is still used as an antitussive and diuretic and for dermatitis; in Italy for psoriasis.",
+    "text": "Lonicerus (1564), Hieronymus Bock (1565), Matthiolus, Caesalpinus (cited via Madaus 1938)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Violae tricoloris herba",
+    "uses": "Herbal handbooks list it for seborrhoeic skin conditions, milk crust (cradle cap), itching from allergy, eczema or old age, and respiratory catarrh. It has been in the Polish Pharmacopoeia since 1937 and is in the European Pharmacopoeia.",
+    "text": "Madaus, Lehrbuch der Biologischen Heilmittel (1938); Commission E monograph (Bundesanzeiger 1986)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Tea made from the cut dried flowering herb.",
+    "amount": "EMA monograph (2010): 3 g as an infusion, 1–3 times daily (adults; not recommended under 18).",
+    "for": [
+     "eczema"
+    ]
+   },
+   {
+    "form": "compress",
+    "how": "A stronger infusion applied as a wet dressing to the affected skin.",
+    "amount": "EMA monograph (2010): 5–20 g per litre as an infusion, applied 2–3 times daily (not under 12; not on open wounds or large areas of damaged skin).",
+    "for": [
+     "eczema"
+    ]
+   },
+   {
+    "form": "bath",
+    "how": "An infusion added to bath water.",
+    "amount": "EMA monograph (2010): 5–10 g per litre as an infusion; 1 litre added to the bath.",
+    "for": [
+     "eczema"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids (rutin, violanthin, vitexin, orientin)",
+    "note": "Ph. Eur. requires at least 1.5% flavonoids expressed as violanthin; rutin is highest in the flowers"
+   },
+   {
+    "name": "salicylic acid derivatives (methyl salicylate, violutoside)",
+    "note": "about 0.06–0.3%; the reason salicylate allergy is a contraindication"
+   },
+   {
+    "name": "mucilage",
+    "note": "about 10% polysaccharides"
+   },
+   {
+    "name": "cyclotides (vitri A, varv peptides)",
+    "note": "cyclic peptides; cytotoxic to cancer cell lines in the lab"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "Polish Pharmacopoeia"
+   ],
+   "notes": "EMA/HMPC monograph (2010) covers Viola tricolor and/or Viola arvensis (field pansy) herb; a periodic review call for data was held in 2020. EMA declined a list entry because toxicology data are lacking. The Commission E monograph (Bundesanzeiger no. 50, 1986) covers external use, as cited in the EMA assessment report."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: oral use not recommended under 18 and skin use not under 12 (lack of data). A 9-month-old infant with G6PD deficiency had haemolysis after half a cup of boiled extract.",
+   "interactions": [],
+   "contraindications": [
+    "Hypersensitivity to wild pansy or to salicylates",
+    "Skin use on open wounds or large areas of damaged skin",
+    "Hot baths in fever, infection, heart failure or high blood pressure",
+    "G6PD deficiency (one case of haemolysis)"
+   ],
+   "sideEffects": [
+    "Haemolysis reported once in a G6PD-deficient child",
+    "Allergic reactions possible (Violaceae)"
+   ],
+   "toxicity": "EMA found no serious concern about toxicity but notes that acute, chronic, reproductive and genotoxicity data are lacking. No interactions have been reported."
+  },
+  "history": "Wild pansy appears in the 16th-century herbals of Lonicerus, Hieronymus Bock and Matthiolus, mainly as a skin remedy. German handbooks such as Madaus (1938) kept it in use, and it has been in the Polish Pharmacopoeia since 1937.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Viola tricolor L. and/or subspecies Viola arvensis Murray (Gaud) and Viola vulgaris Koch (Oborny), herba cum flore (2010)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-viola-tricolor-l_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Viola tricolor L. and/or subspecies Viola arvensis, herba cum flore (2010)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-viola-tricolor-l-andor-subspecies-viola-arvensis-murray-gaud-and-viola-vulgaris-koch-oborny-herba-cum-flore_en.pdf"
+   },
+   {
+    "title": "EMA: Violae herba cum flore, herbal medicine summary page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/violae-herba-cum-flore"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "dioscorea-villosa",
+  "scientific": "Dioscorea villosa",
+  "synonyms": [
+   "Dioscorea villosa L."
+  ],
+  "common": "Wild yam",
+  "family": "Dioscoreaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome and root"
+  ],
+  "summary": "A twining vine of the woodlands of eastern North America whose rhizome contains steroidal saponins such as dioscin and its aglycone diosgenin, a starting material for making steroid drugs. Wild yam creams are sold for menopause, but the one controlled trial found a cream no better than placebo and saw no change in progesterone levels. The plant is on the United Plant Savers 'At-Risk' list.",
+  "actions": [
+   "anti-inflammatory",
+   "antispasmodic",
+   "analgesic"
+  ],
+  "systems": [
+   "reproductive",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "menopause",
+    "evidence": "limited",
+    "summary": "In a double-blind, placebo-controlled crossover trial in 23 women with troublesome menopausal symptoms, 3 months of topical wild yam cream did no better than placebo on hot flushes, night sweats or other symptoms. It did not change serum or salivary progesterone, oestradiol, FSH or lipids, despite claims that diosgenin influences the body's own steroid production.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "traditional",
+    "summary": "The Meskwaki recorded that women used the root for pain in childbirth.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Used in Brazil for joint pain and rheumatoid arthritis. A dry root extract reduced pain responses and inflammatory cell migration in mice and rats (200–400 mg/kg); there are no human trials.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "pcos",
+    "evidence": "limited",
+    "summary": "In an uncontrolled pilot study, 24 women with a non-hyperandrogenic type of PCOS took 600 mg wild yam (120 mg diosgenin) with vitamin D and α-lactalbumin for 6 months, and half had regular cycles at the end. With no control group and a combination product, the effect cannot be put down to wild yam. (abstract)",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Wild yam (Meskwaki)",
+    "uses": "Root used by women for pain at childbirth.",
+    "text": "Huron H. Smith, Ethnobotany of the Meskwaki Indians (1928)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Wild yam root",
+    "uses": "Rhizome and root used as a non-conventional treatment for menopausal symptoms, rheumatoid arthritis and low progesterone, and for inflammation, muscle spasm and asthma."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Diosgenin source",
+    "uses": "Rhizome extracts are used by the pharmaceutical industry in preparing steroids. Diosgenin has been claimed to influence the body's own steroid production, but a cream did not change progesterone levels in women."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "Commercial creams containing wild yam extract, rubbed into the skin; sold for menopausal symptoms.",
+    "for": [
+     "menopause"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Capsules or tablets of dried root extract, often standardised to diosgenin."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "dioscin and other spirostanol / furostanol saponins (protodioscin, methyl protodioscin)",
+    "note": "detergent-like steroidal saponins; dioscin partly converts to diosgenin in simulated gastric fluid"
+   },
+   {
+    "name": "diosgenin",
+    "note": "steroidal sapogenin; semi-synthetic starting material for steroid drugs; inhibited CYP3A4 in the lab (IC50 about 17 µM) and is a P-glycoprotein substrate"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph found. The US Cosmetic Ingredient Review panel judged wild yam root extract safe in cosmetics when made to a defined profile (diosgenin no more than 3.5%); that extract showed no oestrogenic activity in rats. United Plant Savers lists Dioscorea villosa as 'At-Risk' and recommends cultivated material, with any wild harvest very limited and carefully monitored."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "CYP3A4 substrates",
+     "effect": "Diosgenin and dioscin inhibited CYP3A4 in human liver enzyme tests; clinical relevance unknown.",
+     "severity": "minor"
+    },
+    {
+     "with": "drugs that affect kidney function",
+     "effect": "Rats fed the extract for 28 days developed kidney fibrosis; the authors advise caution with such drugs. Theoretical in humans.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Reduced kidney function (based on animal findings)"
+   ],
+   "sideEffects": [
+    "No side effects reported in the 3-month cream trial",
+    "Undiluted extract irritated rabbit skin"
+   ],
+   "toxicity": "Rats given 0.79 g/kg/day of rhizome extract in food showed no acute kidney or liver damage, but by 28 days they had increased kidney fibrosis and liver inflammation markers; the authors suggest avoiding long-term use, especially with impaired kidney function. Another rodent study found no significant acute (5 g/kg) or 30-day (1 g/kg/day) toxicity. In a cosmetic-grade extract test, 1 of 10 rats died at 2 g/kg orally."
+  },
+  "history": "Diosgenin-containing extracts of wild yam are used by the pharmaceutical industry to prepare steroids, and wild yam creams became popular as an alternative to hormone therapy for menopause. In 2001 researchers at the Baker Medical Research Institute in Melbourne ran what they described as the first study of such a cream's safety and efficacy; it found no effect on symptoms or hormones.",
+  "sources": [
+   {
+    "title": "Komesaroff PA et al. Effects of wild yam extract on menopausal symptoms, lipids and sex hormones in healthy menopausal women. Climacteric 2001;4:144-50 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11428178/"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Dioscorea villosa",
+    "url": "http://naeb.brit.org/uses/search/?string=Dioscorea+villosa"
+   },
+   {
+    "title": "Lima CM et al. Bioassay-guided evaluation of Dioscorea villosa: acute and subchronic toxicity, antinociceptive and anti-inflammatory approach. BMC Complement Altern Med 2013",
+    "url": "https://europepmc.org/article/PMC/PMC3734200"
+   },
+   {
+    "title": "Russo M et al. Diosgenin, vitamin D and α-lactalbumin in women with PCOS phenotype D: a pilot clinical study. Nutrients 2025 (abstract)",
+    "url": "https://doi.org/10.3390/nu17233695"
+   },
+   {
+    "title": "Wojcikowski K et al. Dioscorea villosa (wild yam) induces chronic kidney injury via pro-fibrotic pathways. Food Chem Toxicol 2008 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18662738/"
+   },
+   {
+    "title": "Manda VK et al. Characterization of in vitro ADME properties of diosgenin and dioscin from Dioscorea villosa. Planta Med 2013 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC5592720"
+   },
+   {
+    "title": "Final report of the amended safety assessment of Dioscorea villosa (wild yam) root extract. Int J Toxicol 2004 (abstract)",
+    "url": "https://doi.org/10.1080/10915810490499055"
+   },
+   {
+    "title": "United Plant Savers: Species At-Risk List",
+    "url": "https://unitedplantsavers.org/species-at-risk-list/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "drimys-winteri",
+  "scientific": "Drimys winteri",
+  "synonyms": [
+   "Drimys winteri J.R.Forst. & G.Forst.",
+   "Drimys winteri var. chilensis (DC.) A.Gray"
+  ],
+  "common": "Winter's bark",
+  "otherNames": [
+   "Canelo (Spanish)",
+   "Foye (Mapudungun)",
+   "Pimienta mapuche (dried fruit, 'Mapuche pepper')"
+  ],
+  "family": "Winteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark",
+   "leaves",
+   "fruit (spice)"
+  ],
+  "summary": "An evergreen tree of the forests of Chile and Argentina, the sacred tree (canelo, foye) of the Mapuche, whose healers (machi) use its leaves and bark for coughs, stomach complaints, pain and skin sores. Its pungent drimane sesquiterpenes, chiefly polygodial, act on pain and irritant receptors and kill fungi in laboratory tests, but no clinical trials were found.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "antifungal",
+   "antibacterial",
+   "vulnerary"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive",
+   "skin",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Mapuche infusions of the leaves and shredded bark are used for coughs and colds; leaf infusions are also used for bronchitis, allergies and asthma. No human studies.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Leaf infusions are a Mapuche remedy for stomach disorders and stomach pain.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Infusions of leaves and bark are used by the Mapuche for dysentery and intestinal parasites.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Used by the Mapuche, as infusions and as a plaster, for rheumatic and muscular pain. In the lab, polygodial blocks the pain-related sodium channels Nav1.8 (IC50 about 16 µM) and Nav1.7 and activates the irritant receptor TRPA1, which may explain both its pungency and its analgesic reputation; no human trials.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Applied as a plaster to wounds, ulcers, warts and scabies. Leaf and bark essential oil and drimane compounds are antibacterial and antifungal in the lab, including against Candida strains from Chilean patients.",
+    "sources": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "traditional",
+    "summary": "In Mapuche medicine a leaf infusion was used to relieve the pains of childbirth.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Foye / canelo (Mapuche)",
+    "uses": "The sacred tree of Mapuche culture, used in ritual and by machi healers. Infusions of leaves and bark are used for coughs, colds, parasites, stomach disorders, dysentery and rheumatic pain; a bark infusion was used for cancer and other diseases; a plaster for wounds, ulcers, warts, scabies, allergies and muscle pain. The dried fruits are used as a pepper-like spice."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Polygodial and drimane sesquiterpenes",
+    "uses": "Studied for antifungal activity (Candida, crop fungi), action on pain and irritant ion channels (TRPA1, Nav1.7/1.8, GABA-A and nicotinic receptors) and anti-inflammatory effects in cells and animals."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Mapuche infusion of the leaves or shredded bark.",
+    "for": [
+     "cough",
+     "indigestion",
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Mapuche plaster of the plant applied to wounds, ulcers and painful joints or muscles.",
+    "for": [
+     "wounds",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Dried ripe fruits used as a pepper-like seasoning ('pimienta mapuche')."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "polygodial",
+    "note": "pungent drimane dialdehyde of bark and leaves; TRPA1 agonist, Nav1.8/Nav1.7 blocker and antifungal (Candida albicans IC50 3.13 µg/ml) in the lab"
+   },
+   {
+    "name": "drimenol, isodrimeninol, drimenin, isotadeonal",
+    "note": "related drimane sesquiterpenes; antifungal and anti-inflammatory in cell studies"
+   },
+   {
+    "name": "α-, β-, γ-eudesmol",
+    "note": "sesquiterpene alcohols abundant in the leaf essential oil; act on TRPA1 and calcium channels"
+   },
+   {
+    "name": "safrole, α-pinene, linalool",
+    "note": "essential-oil components; safrole made up 20.8% of one leaf oil from Santiago, while α-pinene dominated oil from Chiloé"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Recognised by the Chilean Ministry of Health (MINSAL) as a medicinal herb in 2010. No EMA, WHO or Commission E monograph found."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Extracts are strongly pungent and irritate the eyes, sensitive skin and wounds (polygodial)"
+   ],
+   "toxicity": "No human safety data were found. Leaf essential oil from some locations is high in safrole (about 21% in one sample) and also contains myristicin."
+  },
+  "history": "Canelo has been used by the Mapuche of southern Chile and Argentina for centuries and is regarded as their sacred tree, central to the rituals and medicine of machi healers. In 2010 the Chilean Ministry of Health listed it as a recognised medicinal herb.",
+  "sources": [
+   {
+    "title": "Meza ME et al. Neuronal ion channel modulation by Drimys winteri compounds: opening a new chemical space to neuropharmacology. Neural Regen Res 2026",
+    "url": "https://europepmc.org/article/PMC/PMC12407532"
+   },
+   {
+    "title": "Navarro M et al. Biological activity of the essential oil of Drimys winteri. Front Chem 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11043559"
+   },
+   {
+    "title": "Barrientos RE et al. Chemical fingerprinting, aorta endothelium relaxation effect, and enzymatic inhibition of canelo (Drimys winteri) fruits. Foods 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10340587"
+   },
+   {
+    "title": "Marín V et al. Drimane sesquiterpene aldehydes control Candida yeast isolated from candidemia in Chilean patients. Int J Mol Sci 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9570005"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "gaultheria-procumbens",
+  "scientific": "Gaultheria procumbens",
+  "synonyms": [
+   "Gaultheria procumbens L."
+  ],
+  "common": "Wintergreen",
+  "otherNames": [
+   "American wintergreen",
+   "Eastern teaberry",
+   "Mountain tea (leaf tea)"
+  ],
+  "family": "Ericaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit",
+   "stems",
+   "essential oil (wintergreen oil)"
+  ],
+  "summary": "A low evergreen shrub of northeastern North America whose leaves were a tea, rheumatism remedy and cold medicine for many Indigenous nations, and whose distilled oil, 96.9–100% methyl salicylate, became the classic rubbing oil for muscle and joint pain. The leaf and fruit are eaten and drunk as tea, but the oil is highly poisonous if swallowed: as little as 4 ml can kill a child.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "rubefacient",
+   "febrifuge"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "respiratory",
+   "digestive",
+   "urinary",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Rheumatism is the use most often recorded: Menominee and Ojibwa took leaf (and berry) infusions, and Delaware and Iroquois used the plant in compound medicines. Leaf, stem and fruit extracts reduce inflammatory cytokines and enzymes in human immune cells in the lab, and the salicylate glycoside gaultherin has been tested in animals, but there are no clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "traditional",
+    "summary": "Wintergreen oil, diluted, is used externally for lumbago, sciatica and muscle aches. Methyl salicylate rubs are absorbed through the skin, and large or prolonged applications have caused salicylate poisoning.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Algonquin, Cherokee, Chippewa and Iroquois took the leaf or plant infusion for colds; the Tête-de-Boule (Atikamekw) also applied the whole plant to the chest as a poultice and drank leaf tea for grippe.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "Algonquin of Quebec used an infusion of the plant for headaches and general discomfort.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Cherokee took a root infusion with trailing arbutus for chronic indigestion and chewed the leaves for dysentery; the Tête-de-Boule used a leaf infusion for stomach-aches.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney",
+    "evidence": "traditional",
+    "summary": "Delaware, Mohegan and Iroquois used infusions or compound decoctions of the plant as kidney medicine.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "Cherokee chewed the leaves for tender gums; the 19th-century Eclectic John King described the infusion for pain after tooth extraction. Diluted wintergreen oil is used in mouth rinses and gum preparations.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Wintergreen / teaberry",
+    "uses": "A widespread tea and food plant (Abenaki, Algonquin, Cherokee, Chippewa, Iroquois, Ojibwa). Medicinally used for rheumatism (Menominee, Ojibwa, Delaware, Iroquois), colds and grippe (Algonquin, Cherokee, Chippewa, Iroquois), headache (Algonquin), indigestion and dysentery (Cherokee), kidney trouble (Delaware, Mohegan, Iroquois), and as a spring and autumn blood tonic (Chippewa). Cherokee also used the dried leaves as a chewing-tobacco substitute.",
+    "text": "Smith (Menomini 1923, Ojibwe 1932); Hamel & Chiltoskey, Cherokee Plants (1975); Tantaquidgeon, Folk Medicine of the Delaware (1972); Herrick, Iroquois Medical Botany (1977)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Gaultheria / oil of wintergreen",
+    "uses": "Taken up by colonists as an anti-inflammatory, analgesic and antipyretic. Rafinesque recommended it for 'weakness', asthma, diarrhoea and to increase milk; John Scudder gave a fresh-plant tincture for bladder, prostate and urethral irritation. The leaf was official in the US Pharmacopeia lists from 1820 to 1890, then replaced by the oil and, from 1910, by methyl salicylate.",
+    "text": "C. S. Rafinesque; John King; John M. Scudder (Eclectic medicine)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Methyl salicylate and gaultherin",
+    "uses": "Methyl salicylate (oil of wintergreen) is found in many over-the-counter topical pain products. Gaultherin, the main methyl salicylate glycoside of the plant, has shown anti-inflammatory activity in animals."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Leaf tea ('mountain tea'); also drunk as a beverage.",
+    "for": [
+     "cold",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "essential oil",
+    "how": "Steam-distilled oil, almost pure methyl salicylate, used only diluted on the skin or in mouth rinses. It must never be swallowed.",
+    "for": [
+     "muscle-pain"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Berries eaten raw or made into jams, jellies and syrups; the oil is a flavouring in sweets and soft drinks such as root beer."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "methyl salicylate",
+    "note": "96.9–100% of wintergreen oil; a salicylate absorbed through skin and gut, toxic in overdose"
+   },
+   {
+    "name": "gaultherin (methyl salicylate glycoside)",
+    "note": "main salicylate of leaves, stems and fruit; anti-inflammatory in animals"
+   },
+   {
+    "name": "procyanidins, flavonoids, chlorogenic acids, ursolic and oleanolic acids",
+    "note": "polyphenols and triterpenes behind the antioxidant and anti-inflammatory activity of extracts in the lab"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "USP (historical: leaf 1820–1890, then the oil; replaced by methyl salicylate in 1910)"
+   ],
+   "drug": "Methyl salicylate (oil of wintergreen), an ingredient of over-the-counter topical salicylate pain products",
+   "notes": "No EMA, WHO or Commission E monograph found for the plant."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Reported wintergreen-oil poisonings were mostly from swallowing the oil, especially by children; as little as 4 ml has been lethal in a child.",
+   "interactions": [],
+   "contraindications": [
+    "Swallowing the essential oil",
+    "Applying salicylate rubs over large areas, broken or diseased skin (e.g. psoriasis, ichthyosis) or for long periods",
+    "Previous skin reaction to wintergreen oil"
+   ],
+   "sideEffects": [
+    "Contact dermatitis, including a bullous reaction to a cosmetic clay containing 10% wintergreen oil"
+   ],
+   "toxicity": "Wintergreen oil is almost pure methyl salicylate. Swallowing it causes salicylate poisoning: burning in the gut, vomiting, ringing in the ears, rapid breathing, acid–base disturbance, seizures, pulmonary oedema, kidney failure, coma and death; 4 ml in children and 6 ml in adults have been fatal. Poisonings date back to 1832, including accidental use as a sweetener and suicide attempts. Topical salicylates have also caused systemic poisoning and five deaths among 43 reviewed cases, mostly with high-concentration products over large areas or damaged skin. Leaf and fruit extracts were not toxic to human cells in the lab."
+  },
+  "history": "The generic name honours Jean-François Gaultier (1708–1756), a French physician in Quebec, and was given in 1748. The leaf entered the US Pharmacopeia supplementary list in 1820, was official until 1890, and was then replaced by the essential oil and, in 1910, by methyl salicylate. Wintergreen oil was also used to flavour medicines such as cod-liver-oil emulsions.",
+  "sources": [
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Gaultheria procumbens",
+    "url": "http://naeb.brit.org/uses/search/?string=Gaultheria+procumbens"
+   },
+   {
+    "title": "Michel P, Olszewska MA. Phytochemistry and biological profile of Gaultheria procumbens L. and wintergreen essential oil: from traditional application to molecular mechanisms and therapeutic targets. Int J Mol Sci 2024",
+    "url": "https://europepmc.org/article/PMC/PMC10778675"
+   },
+   {
+    "title": "Tabatabai N et al. Unmasking the hidden risk of systemic toxicity from topical salicylates. West J Emerg Med 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12591629"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "gelsemium-sempervirens",
+  "scientific": "Gelsemium sempervirens",
+  "synonyms": [
+   "Gelsemium sempervirens (L.) J.St.-Hil.",
+   "Gelsemium sempervirens (L.) Ait. f."
+  ],
+  "common": "Yellow jessamine",
+  "otherNames": [
+   "Carolina jessamine",
+   "Evening trumpetflower"
+  ],
+  "family": "Gelsemiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root and rhizome"
+  ],
+  "summary": "An evergreen vine of the southeastern United States and Central America, grown as an ornamental. Its root was used in traditional medicine for neuralgia and fever. All three Gelsemium species are highly toxic: the plant contains more than 120 alkaloids, including gelsemine and koumine, which block the inhibitory receptors of the brain and spinal cord much as strychnine does. It is not a plant for home use.",
+  "actions": [
+   "analgesic",
+   "antispasmodic",
+   "febrifuge"
+  ],
+  "systems": [
+   "nervous",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "nerve-pain",
+    "evidence": "traditional",
+    "summary": "Traditionally used for neuralgia. Gelsemine and koumine relieve pain in animal models, acting on spinal glycine receptors, but the same receptors underlie the plant's toxicity. No safe human dose is established.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Traditionally used for fever, despite its toxicity.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "back-pain",
+    "evidence": "traditional",
+    "summary": "Recorded for spinal inflammation and back pain and as an antispasmodic.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Gelsemium sempervirens extract and its alkaloids (gelsemine, koumine, gelsevirine) reduced anxiety-like behaviour in mice. There are no clinical trials of the plant, and the same alkaloids are what make it poisonous.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Evening trumpetflower (Delaware)",
+    "uses": "The Delaware, including the Oklahoma Delaware, used the root as a blood purifier and in a compound salve for the skin.",
+    "text": "Gladys Tantaquidgeon, A Study of Delaware Indian Medicine Practice and Folk Beliefs (1942); Folk Medicine of the Delaware and Related Algonkian Indians (1972)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Gelsemium root",
+    "uses": "Used in traditional medicine for neuralgia and fever, and also recorded for cancer, spinal inflammation, back pain and as an antispasmodic."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Gelsemium alkaloids",
+    "uses": "Gelsemine, koumine and gelsevirine are competitive antagonists of glycine and GABA-A receptors in cell studies, which explains both their pain-relieving and anxiety-reducing effects in animals and the convulsions and respiratory arrest they cause in poisoning."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "gelsemine",
+    "note": "indole alkaloid; blocks spinal glycine receptors (IC50 about 42 µM) and, more weakly, GABA-A receptors"
+   },
+   {
+    "name": "koumine, gelsevirine",
+    "note": "indole alkaloids; inhibit glycine receptors (IC50 about 31 and 41 µM); analgesic and anxiolytic in animals, toxic in overdose"
+   },
+   {
+    "name": "phenolic depsides, glycerides and nor-ursane triterpenoids",
+    "note": "non-alkaloid constituents of root and rhizome; antioxidant in the lab"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph found. Not a herbal medicine for home use because of its toxicity."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Of 283 ingestions reported to two US poison centres (2000–2022), most were in young children and were generally mild with raw plant material; severe outcomes were far more likely when the plant had been heated or cooked (27% vs 0.4%).",
+   "interactions": [],
+   "contraindications": [
+    "Any home or internal use"
+   ],
+   "sideEffects": [],
+   "toxicity": "The plant contains highly toxic indole alkaloids that have caused human injury and death. Poisoning typically involves breathing difficulty, convulsions, asphyxia and respiratory arrest, from blockade of the inhibitory glycine and GABA-A receptors (the same mechanism as strychnine and picrotoxin). Heating the plant material, as in teas or cooking, was strongly linked to severe poisoning.",
+   "lookalikes": "The vine resembles honeysuckle, and foraging mistakes are common."
+  },
+  "history": "Yellow jessamine belongs to the small genus Gelsemium, three species in all, with G. elegans in China and Southeast Asia and G. sempervirens and G. rankinii in North and Central America. All are highly toxic, yet they have long been used in folk medicine for pain. The Delaware recorded its root as a blood medicine and salve.",
+  "sources": [
+   {
+    "title": "Mailänder LK et al. It is not all about alkaloids: overlooked secondary constituents in roots and rhizomes of Gelsemium sempervirens. Plants 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11358907"
+   },
+   {
+    "title": "Marileo AM et al. Molecular pharmacology of Gelsemium alkaloids on inhibitory receptors. Int J Mol Sci 2024",
+    "url": "https://europepmc.org/article/PMC/PMC10970644"
+   },
+   {
+    "title": "Beuhler MC et al. A 22-year retrospective review of Carolina jessamine (Gelsemium sempervirens) plant exposures reported to 2 poison control centers. Wilderness Environ Med 2026 (abstract)",
+    "url": "https://doi.org/10.1177/10806032261491280"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Gelsemium sempervirens",
+    "url": "http://naeb.brit.org/uses/search/?string=Gelsemium+sempervirens"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cascabela-thevetia",
+  "scientific": "Cascabela thevetia",
+  "synonyms": [
+   "Thevetia peruviana (Pers.) K. Schum."
+  ],
+  "common": "Yellow oleander",
+  "otherNames": [
+   "Lucky nut (seed)",
+   "Thevetia"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds",
+   "leaves",
+   "all parts toxic"
+  ],
+  "summary": "An ornamental shrub native to Mexico and Central America, now grown throughout the tropics, whose every part contains digoxin-like cardiac glycosides. In South Asia its seeds are a leading means of deliberate self-poisoning, with tens of thousands of cases a year, and since 2022 its seeds have turned up in US weight-loss products sold as tejocote root or Nuez de la India. It has no safe medicinal use at home; its glycosides have been studied as heart drugs.",
+  "actions": [
+   "cardiotonic"
+  ],
+  "systems": [
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "heart",
+    "evidence": "limited",
+    "summary": "Cardiac glycosides from the plant, such as peruvoside and the thevetins, have been explored for congestive heart failure because of a positive inotropic effect similar to digitalis. No product is in current use, and the toxic margin is narrow.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "traditional",
+    "summary": "Reported in traditional medicine, without a named region in the source, for ringworm, infected skin and external wounds. Not tested clinically.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "External wounds are among the reported traditional uses; the case-report literature also mentions use for haemorrhoids and as an antiseptic. No clinical evidence.",
+    "sources": [
+     3,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Thevetia glycosides",
+    "uses": "Peruvoside and thevetins studied as digitalis-like inotropes for heart failure and, in lab work, against leukaemia and lung, breast and liver cancer cells."
+   },
+   {
+    "tradition": "Caribbean folk medicine",
+    "name": "Lucky nut",
+    "uses": "The seed was carried as a talisman or charm, particularly in the West Indies, which gave it the misleading name 'lucky nut'. The same seed is now sold in markets as a supplement, for example for prostate enlargement, with dangerous results."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "thevetins (e.g. thevetin B)",
+    "note": "cardenolide (cardiac glycoside) of the seeds; cross-reacts unreliably with digoxin immunoassays"
+   },
+   {
+    "name": "peruvoside",
+    "note": "cardiac glycoside with digitalis-like positive inotropic effect"
+   },
+   {
+    "name": "flavonols, flavones and flavanones",
+    "note": "in leaves and fruit; antioxidant and antimicrobial in lab studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not an approved herbal medicine in any monograph found. The US FDA has warned consumers that products labelled Nuez de la India (candlenut) or 'slimming seeds' were found to be yellow oleander, and a 2022 New Jersey investigation found 9 of 10 online products labelled tejocote root were yellow oleander with no tejocote. Accepted name Cascabela thevetia (L.) Lippold; most medical literature uses Thevetia peruviana. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Children have been poisoned by mislabelled weight-loss products containing it; a 23-month-old needed two doses of digoxin-specific Fab.",
+   "interactions": [
+    {
+     "with": "digoxin and other cardiac glycosides",
+     "effect": "Additive digitalis-like toxicity; its glycosides also distort digoxin blood tests.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any internal use",
+    "Any use outside medical supervision"
+   ],
+   "sideEffects": [
+    "Nausea, vomiting, abdominal pain and diarrhoea",
+    "Dizziness",
+    "Bradycardia, heart block and other dysrhythmias",
+    "Hyperkalaemia"
+   ],
+   "toxicity": "All parts are toxic. Its cardiac glycosides act like digoxin: vomiting, abdominal pain and dizziness, then bradycardia, atrioventricular block, ventricular arrhythmias and high potassium. Eating 5–10 crushed seeds carries a significant risk of death, and crushed seeds cause worse cardiac effects than whole ones. In South Asia there are tens of thousands of cases a year and probably about a thousand deaths. Treatment is hospital-based. A Cochrane review found two randomised trials, both in yellow oleander poisoning: multiple-dose activated charcoal lowered mortality (RR 0.31) and anti-digoxin Fab reduced dysrhythmias at two hours (RR 0.60), though Fab is often unaffordable where poisonings are commonest. Care includes activated charcoal, digoxin-specific Fab (often needed in higher doses than for digoxin; one US patient needed 15 vials) and cardiac support. Haemodialysis does not help. This is an emergency: call emergency services or a poison centre.",
+   "lookalikes": "The seeds look similar to candlenut (Aleurites moluccana, 'Nuez de la India'), and yellow oleander has been sold in place of candlenut and tejocote (Crataegus mexicana) root in weight-loss products."
+  },
+  "history": "In the North Central Province of Sri Lanka, Michael Eddleston's clinical toxicology group spent years studying anti-digoxin Fab and multiple-dose activated charcoal for cardiac glycoside plant poisoning. In 2022–23 the New Jersey poison centre traced a toddler's poisoning to a 'tejocote root' weight-loss product; testing showed 9 of 10 such products were yellow oleander, and the FDA issued consumer warnings.",
+  "sources": [
+   {
+    "title": "Roberts DM, Buckley NA. Antidotes for acute cardenolide (cardiac glycoside) poisoning. Cochrane Database Syst Rev 2006 (abstract)",
+    "url": "https://doi.org/10.1002/14651858.CD005490.pub2"
+   },
+   {
+    "title": "Sacco MA et al. Human deaths related to oleander poisoning: a review of the literature. Toxins 2025",
+    "url": "https://doi.org/10.3390/toxins17030115"
+   },
+   {
+    "title": "Long SE et al. Yellow oleander (Thevetia peruviana) toxicity from a misrepresented dietary supplement: a case report. Clin Pract Cases Emerg Med 2026",
+    "url": "https://doi.org/10.5811/cpcem.54063"
+   },
+   {
+    "title": "Cuaspud O et al. Transcriptome analysis of Thevetia peruviana cell suspensions treated with methyl jasmonate (introduction). Front Plant Sci 2025",
+    "url": "https://doi.org/10.3389/fpls.2025.1593315"
+   },
+   {
+    "title": "Berland N et al. Notes from the field: online weight loss supplements labeled as tejocote root, substituted with yellow oleander — United States, 2022. MMWR 2023",
+    "url": "https://doi.org/10.15585/mmwr.mm7237a3"
+   },
+   {
+    "title": "US FDA: FDA expands warning to consumers about toxic yellow oleander purported to be Nuez de la India in certain botanical weight loss products",
+    "url": "https://www.fda.gov/food/alerts-advisories-safety-information/fda-expands-warning-consumers-about-toxic-yellow-oleander-purported-be-nuez-de-la-india-certain"
+   },
+   {
+    "title": "Eddleston M. Applied clinical pharmacology and public health in rural Asia: preventing deaths from organophosphorus pesticide and yellow oleander poisoning. Br J Clin Pharmacol 2013 (abstract)",
+    "url": "https://doi.org/10.1111/j.1365-2125.2012.04449.x"
+   },
+   {
+    "title": "GBIF: Cascabela thevetia (L.) Lippold — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/3169652"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "ilex-paraguariensis",
+  "scientific": "Ilex paraguariensis",
+  "synonyms": [
+   "Ilex paraguariensis A.St.-Hil."
+  ],
+  "common": "Yerba mate",
+  "otherNames": [
+   "Maté",
+   "Mate folium (pharmacopoeial name)",
+   "Chimarrão (Brazilian Portuguese, the hot infusion)",
+   "Mateblätter (German)"
+  ],
+  "family": "Aquifoliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves"
+  ],
+  "summary": "A South American holly whose caffeine-containing leaves were drunk by Indigenous peoples of Brazil and Paraguay long before the Jesuits began cultivating it in the 17th century. In parts of Brazil, Uruguay, Paraguay and Argentina it has largely replaced coffee and tea. EMA recognises traditional use for fatigue and to increase urine flow; the main safety concern is the link between drinking very hot mate and oesophageal cancer.",
+  "actions": [
+   "stimulant",
+   "diuretic",
+   "antioxidant"
+  ],
+  "systems": [
+   "whole-body",
+   "urinary",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "fatigue",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for symptoms of fatigue and sensation of weakness, and Commission E (1988) listed it for mental and physical tiredness. EMA found the indications plausible because of the caffeine and theobromine content, but not supported by enough clinical data for well-established use.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "EMA traditional use as a herbal tea to increase urine flow and flush the urinary tract, as an adjuvant in minor urinary complaints. It does not treat infection; fever, painful urination, spasms or blood in the urine need a doctor.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Weight loss in small trials was seen only with mixtures (mate with guarana and damiana, or with green tea and other ingredients), so EMA could not attribute it to mate. A small trial of mate extract alone showed a fall in respiratory quotient (more fat burned) but no change in energy expenditure.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "The 2021 EMA review noted small observational and clinical studies reporting effects on blood lipids and other metabolic markers, while other studies found no effect on lipid profiles; EMA judged them not relevant to the monograph.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Mate, yerba mate",
+    "uses": "Drunk as a beverage by Indigenous peoples in Brazil and Paraguay for centuries before the Jesuit missions cultivated it in the 17th century; used traditionally as a stimulant and diuretic. Brazilian popular books (1930–2003) describe it for weakness, muscular and mental fatigue, and for vitality and resistance."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Mate, Mateblätter",
+    "uses": "Known in Europe as a stimulant since it reached Portugal in the 18th century; German Commission E (1988) and the Deutscher Arzneimittel-Codex list it for mental and physical tiredness.",
+    "text": "Commission E monograph (1988)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Comminuted (cut) dried leaf taken as a herbal tea.",
+    "amount": "EMA monograph (2010): for fatigue, 1 g herbal substance per cup (2–4 g daily), 3 times a day; for urinary flushing, 2.5 g per cup (2.5–5 g daily), 1–2 times a day. Commission E: 3 g daily.",
+    "for": [
+     "fatigue",
+     "uti"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "caffeine",
+    "note": "about 0.5–2.5% of the leaf"
+   },
+   {
+    "name": "theobromine",
+    "note": "about 0.12–0.7%; theophylline absent or in small amounts"
+   },
+   {
+    "name": "caffeoylquinic acids",
+    "note": "chlorogenic acid (about 2.8%) and mono- and dicaffeoylquinic acids; antioxidant polyphenols"
+   },
+   {
+    "name": "polycyclic aromatic hydrocarbons (PAHs)",
+    "note": "contaminants, not natural constituents: formed when leaves are dried over smoky wood fires; some are carcinogenic"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph (2010) on green (unroasted) leaf; roasted leaves were excluded because they probably contain more PAHs. A 2021 periodic review found no reason to revise it. Ph. Eur. monograph Mate folium added in Ph. Eur. 9.4 (2018). IARC (1991) classified hot mate drinking as probably carcinogenic to humans (group 2A) and mate itself as not classifiable (group 3). IUCN Red List: Near Threatened (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 years (lack of adequate data).",
+   "interactions": [
+    {
+     "with": "MAO inhibitors",
+     "effect": "EMA: use with caution (caffeine).",
+     "severity": "moderate"
+    },
+    {
+     "with": "sedatives",
+     "effect": "Caffeine reduces their effect (EMA).",
+     "severity": "moderate"
+    },
+    {
+     "with": "sympathomimetics",
+     "effect": "Caffeine increases their side effects (EMA).",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Gastric and duodenal ulcers",
+    "Cardiovascular disorders such as hypertension and arrhythmia",
+    "Hyperthyroidism",
+    "Conditions needing reduced fluid intake, e.g. urinary tract obstruction"
+   ],
+   "sideEffects": [
+    "Sleep disturbance (EMA advises against use before bedtime)",
+    "Rare liver injury reported with commercial mate products, possibly from adulterants"
+   ],
+   "toxicity": "Pooled case-control studies from Uruguay, Argentina, Brazil and Paraguay (1,400 cases) found the risk of oesophageal squamous cell carcinoma rose with lifetime mate consumption, and more steeply with hotter mate; mate drinkers also take in PAHs. Earlier epidemiology also suggested links with lung and bladder cancer. EMA noted that only a small fraction of the leaf's PAHs pass into the infusion. Commercial mate may carry fungi, a possible risk for immunocompromised people."
+  },
+  "history": "Indigenous peoples of Brazil and Paraguay drank mate for centuries; the Jesuit missionaries first cultivated the tree in the 17th century, and by the 18th century it had reached Portugal, already known as a stimulant. Peckolt described its use in 1883.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Ilex paraguariensis St. Hilaire, folium (2010)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-ilex-paraguariensis-st-hil-folium-first-version_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Ilex paraguariensis St. Hilaire, folium (2010)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-ilex-paraguariensis-st-hilaire-folium-first-version_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Addendum to assessment report on Ilex paraguariensis St. Hilaire, folium, periodic review 2010–2020 (2021)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/addendum-final-assessment-report-ilex-paraguariensis-st-hilaire-folium-first-version-following-consultation_en.pdf"
+   },
+   {
+    "title": "EMA: Mate folium — herbal medicinal product overview",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/mate-folium"
+   },
+   {
+    "title": "GBIF: Ilex paraguariensis A.St.-Hil. — IUCN Red List category Near Threatened",
+    "url": "https://www.gbif.org/species/5414252"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "anadenanthera-peregrina",
+  "scientific": "Anadenanthera peregrina",
+  "synonyms": [
+   "Mimosa acacioides Benth."
+  ],
+  "common": "Yopo",
+  "otherNames": [
+   "Cohoba (Taíno, Caribbean)",
+   "Parica, paricá (Brazil)",
+   "Yopo (Orinoco basin)"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds (beans)"
+  ],
+  "summary": "A South American tree of Colombia, Venezuela, Guyana, Brazil and Paraguay whose roasted, powdered seeds are blown or sniffed as a hallucinogenic snuff by Indigenous peoples of the Orinoco basin and the Brazilian and Colombian Amazon. Spanish explorers recorded the Taíno using it as 'cohoba' in 1496. The seeds contain DMT, 5-MeO-DMT and bufotenine; it is a ritual and visionary plant, not a remedy with tested medical uses.",
+  "actions": [
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "mind"
+  ],
+  "uses": [],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Yopo",
+    "uses": "Snuffed by shamans of several Indigenous peoples of the Orinoco basin (including the Guahibo) and the Brazilian and Colombian Amazon as a sacred seed in magico-religious rituals, to communicate with the spirit world. The snuff is made from roasted, powdered seeds mixed with plant ash and/or lime from shells, sometimes with tobacco."
+   },
+   {
+    "tradition": "Caribbean (Taíno)",
+    "name": "Cohoba",
+    "uses": "Spanish explorers recorded in 1496 that the Taíno of the Greater Antilles used cohoba snuff, mixed with tobacco, to communicate with the spirit world; the tree was introduced to the Antilles in pre-Hispanic times."
+   },
+   {
+    "tradition": "Amazonian (Brazil)",
+    "name": "Paricá",
+    "uses": "Listed by Baron de Santa-Anna Nery (Le Pays des Amazones, 1885) as used like tobacco in a puberty ritual.",
+    "text": "F. J. de Santa-Anna Nery, Le Pays des Amazones (1885)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Ritual snuff: seeds roasted and powdered, mixed with vegetable ash and/or lime, and blown or sniffed into the nose. Recorded as an ethnographic practice, not a medicinal preparation."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "N,N-dimethyltryptamine (DMT)",
+    "note": "tryptamine hallucinogen; acts mainly at serotonin 5-HT2A, 5-HT1A and 5-HT2C receptors"
+   },
+   {
+    "name": "5-MeO-DMT",
+    "note": "short-acting tryptamine psychedelic, highest affinity for 5-HT1A receptors"
+   },
+   {
+    "name": "bufotenine (5-hydroxy-DMT)",
+    "note": "tryptamine of the seeds; also formed from 5-MeO-DMT when MAO-A is inhibited"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "No medicinal monograph. Its tryptamines are controlled drugs in many countries: 5-MeO-DMT, for example, has been in US Schedule I since 2009 and is controlled in the UK, Australia and New Zealand, though not under the UN 1971 Convention and not in Canada (as of the 2022 review cited). Check local law. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "MAO inhibitors (including harmala alkaloids, MAOI antidepressants)",
+     "effect": "In mice harmaline blocked 5-MeO-DMT breakdown, raised bufotenine formation and greatly prolonged exposure; combining these tryptamines with MAO inhibitors increases the risk of serotonin toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "serotonergic drugs (SSRIs and others)",
+     "effect": "High doses of 5-MeO-DMT cause serotonin syndrome in animals; additive serotonergic effects are expected.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Use with MAO inhibitors or serotonergic medicines"
+   ],
+   "sideEffects": [
+    "Fear, anxiety, confusion and paranoia during the experience",
+    "Nausea and vomiting",
+    "Shaking, chest pressure, headache",
+    "Dissociation with memory loss ('blackouts') reported with 5-MeO-DMT",
+    "Delayed effects such as flashbacks, sleep difficulty and, rarely, psychosis (5-MeO-DMT reports)"
+   ],
+   "toxicity": "A potent hallucinogen. Reported acute effects of its tryptamines (from studies of 5-MeO-DMT) include intense fear, confusion, vomiting and dissociation; high doses cause serotonin syndrome in animals. Not for home use."
+  },
+  "history": "Anadenanthera seeds were used in South America some 3,000 years ago: vilca seeds (from the related A. colubrina) appear in tombs from 1000 BC in northern Chile and Argentina, with snuff tubes at San Pedro de Atacama and Tiwanaku. Spanish explorers recorded cohoba among the Taíno in 1496, and Alexander von Humboldt studied the yopo tree in the early 1800s.",
+  "sources": [
+   {
+    "title": "Carod-Artal FJ, Vázquez Cabrera CB. Ritual use of Anadenanthera seeds among South America natives. Neurologia 2007 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17610173/"
+   },
+   {
+    "title": "Lema VS. Contemporary uses of vilca (Anadenanthera colubrina var. cebil): a major ritual plant in the Andes. Plants 2024",
+    "url": "https://doi.org/10.3390/plants13172398"
+   },
+   {
+    "title": "Review of 'Plants of the Gods' and other books on hallucinogens in neuropharmacology. Surg Neurol Int 2021",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8326085/"
+   },
+   {
+    "title": "Ermakova AO et al. A narrative synthesis of research with 5-MeO-DMT. J Psychopharmacol 2022",
+    "url": "https://doi.org/10.1177/02698811211050543"
+   },
+   {
+    "title": "Egger K et al. Neurobiological research on N,N-dimethyltryptamine (DMT) and its potentiation by MAO inhibition. Cell Mol Life Sci 2024",
+    "url": "https://doi.org/10.1007/s00018-024-05353-6"
+   },
+   {
+    "title": "Silva LNR et al. Amazonian useful plants described in 'Le Pays des Amazones' (1885) of Baron de Santa-Anna Nery. J Ethnobiol Ethnomed 2024",
+    "url": "https://doi.org/10.1186/s13002-024-00663-2"
+   },
+   {
+    "title": "GBIF: Anadenanthera peregrina (L.) Speg. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/2952808"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "curcuma-zedoaria",
+  "scientific": "Curcuma zedoaria",
+  "synonyms": [
+   "Curcuma zedoaria (Christm.) Roscoe",
+   "Curcuma zedoaria (Berg) Roscoe"
+  ],
+  "common": "Zedoary",
+  "otherNames": [
+   "White turmeric",
+   "Gajutsu (Japanese)",
+   "Zadōr (Byzantine Greek)"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome",
+   "rhizome essential oil"
+  ],
+  "summary": "A ginger-family plant of tropical Asia, grown in India, Japan and Thailand, whose aromatic rhizome is used in Ayurveda, Thai traditional medicine and Japanese crude-drug practice for digestive complaints, diarrhoea and inflammation. It reached Byzantine and Western European pharmacy as zedoary in the 9th–10th centuries. Evidence is mostly laboratory work, plus one small trial in fatty liver disease.",
+  "actions": [
+   "carminative",
+   "anti-inflammatory",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "liver",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Used in Ayurveda and other folk medicine for flatulence and dyspepsia, according to a 2009 review; supported mainly by lab and animal studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Listed for diarrhoea in Ayurvedic and folk use, and in Thai traditional medicine for diarrhoea and dysentery; anti-diarrhoeal activity has been reported in animal work.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "In a single-blind trial in 68 patients with mild to moderate non-alcoholic fatty liver disease (50 analysed), zedoary powder (500 mg twice daily for 60 days) eased dyspepsia, malaise, loss of appetite and right-sided ache more than vitamin E, with no drug-related adverse events reported. A single small, single-blind trial against an active comparator; not yet replicated.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "An ingredient of the Thai remedy Lom-Am-Ma-Pruek, used to relieve pain from inflammation; its extracts and furanodiene compounds were anti-inflammatory in lab and mouse studies.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "One of ten herbs in a Thai traditional formulation that lowered total and LDL cholesterol in a double-blind randomised trial in borderline hyperlipidaemia; zedoary alone was not tested, though it was the strongest pancreatic-lipase inhibitor among the ingredients in the lab.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "limited",
+    "summary": "A water-balm with 15% zedoary essential oil repelled Aedes aegypti mosquitoes in arm-in-cage tests (median complete protection 150 minutes) and caused no irritation in 12 volunteers' patch tests.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "White turmeric",
+    "uses": "Rhizome used for diarrhoea, flatulence, dyspepsia and cancer, according to a 2009 review of its ethnomedicinal uses."
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Zedoary (Thai traditional medicine)",
+    "uses": "Rhizome used as haematinic and diuretic and for diarrhoea and dysentery; included in the Lom-Am-Ma-Pruek pain remedy, where its spicy flavour is held to correct imbalance of the wind and fire elements, and in blood-lipid formulas."
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Gajutsu",
+    "uses": "Japanese crude drug from C. zedoaria cultivated in Japan (e.g. Kagoshima Prefecture); Ezhu/Gajutsu imported from China often comes from other Curcuma species."
+   },
+   {
+    "tradition": "Byzantine medicine",
+    "name": "Zadōr",
+    "uses": "Appears in one recipe for kidney ailments, with galangal; the only Byzantine mention before the 10th century, becoming common in compound drugs from the late 13th century."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Powdered dried rhizome in capsules.",
+    "amount": "Used in one NAFLD trial (Ashraf 2025): 500 mg twice daily for 60 days. This is a trial dose, not an established recommendation.",
+    "for": [
+     "liver"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ar-turmerone, zingiberene, β-sesquiphellandrene",
+    "note": "main sesquiterpenes of the rhizome essential oil; ar-turmerone proposed as a mosquito repellent"
+   },
+   {
+    "name": "furanodiene and furanodienone",
+    "note": "sesquiterpenes; reduced induced ear inflammation in mice"
+   },
+   {
+    "name": "curcumol, germacrone, β-elemene",
+    "note": "sesquiterpenes studied in cancer cell lines (mostly from related Curcuma species)"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph found. The Chinese drug Ezhu (Curcumae Rhizoma) is defined as the rhizome of C. phaeocaulis, C. kwangsiensis and C. wenyujin, not C. zedoaria, and Curcuma names are used inconsistently between countries, so 'E zhu' products may not be this species. IUCN Red List: Data Deficient (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No drug-related adverse events in one 60-day trial; safety data are otherwise sparse"
+   ],
+   "lookalikes": "Several Curcuma species (C. aromatica, C. phaeocaulis, C. kwangsiensis, C. wenyujin) look alike and are traded under overlapping names; DNA studies of Japanese-market Gajutsu found Chinese material often came from C. phaeocaulis."
+  },
+  "history": "Zedoary (Greek zadōr) entered Mediterranean pharmacy late: a single recipe for kidney ailments in Book 11 of the Byzantine physician Aetios is the only Byzantine mention before the 10th century, and Latin manuscripts show it reaching Western Europe, with galangal, camphor, musk and ambergris, in the 9th and 10th centuries.",
+  "sources": [
+   {
+    "title": "Lobo R et al. Curcuma zedoaria Rosc. (white turmeric): a review of its chemical, pharmacological and ethnomedicinal properties. J Pharm Pharmacol 2009 (abstract)",
+    "url": "https://doi.org/10.1211/jpp/61.01.0003"
+   },
+   {
+    "title": "Ashraf A et al. Evaluation of Curcuma zedoaria Rosc. in the management of non-alcoholic fatty liver disease: a randomized, single blind, controlled trial. Arab J Gastroenterol 2025 (abstract)",
+    "url": "https://doi.org/10.1016/j.ajg.2025.01.004"
+   },
+   {
+    "title": "Itharat A et al. In vitro and in vivo evaluation of anti-inflammatory activities of ethanol extract from Lom-Am-Ma-Pruek remedy for pain relief. Res Pharm Sci 2024",
+    "url": "https://doi.org/10.4103/rps.rps_26_24"
+   },
+   {
+    "title": "Bunmee P et al. Clinical and biological efficacy of Thai herbal blood lipid-lowering formulation for borderline hyperlipidemia: a double-blind multicenter RCT. J Evid Based Integr Med 2025",
+    "url": "https://doi.org/10.1177/2515690x251391671"
+   },
+   {
+    "title": "Sutthanont N et al. Repellent efficacy of water-balm formulation against Aedes aegypti based on zedoary, Curcuma zedoaria. Curr Res Parasitol Vector Borne Dis 2026",
+    "url": "https://doi.org/10.1016/j.crpvbd.2026.100382"
+   },
+   {
+    "title": "Komatsu K. Comprehensive study on genetic and chemical diversity of Asian medicinal plants. J Nat Med 2024",
+    "url": "https://doi.org/10.1007/s11418-023-01770-2"
+   },
+   {
+    "title": "Luo Y et al. Curcumae Rhizoma: an anti-cancer traditional Chinese medicine. Chin Herb Med 2025",
+    "url": "https://doi.org/10.1016/j.chmed.2025.04.006"
+   },
+   {
+    "title": "Pharmacological substances from Asia in late antique medical works: myths and facts. Pharm Hist 2025",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7619475/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "anemarrhena-asphodeloides",
+  "scientific": "Anemarrhena asphodeloides",
+  "synonyms": [
+   "Anemarrhena asphodeloides Bunge"
+  ],
+  "common": "Zhi mu",
+  "otherNames": [
+   "Zhimu (Chinese)",
+   "Anemarrhenae Rhizoma (pharmaceutical name)"
+  ],
+  "family": "Asparagaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "The rhizome of this East Asian perennial is a 'heat-clearing' herb of Chinese medicine, used for fevers, night sweats, cough and thirst and recorded in China, Japan and Korea for a very long time. It is one of the four ingredients of Bai hu tang (White Tiger Decoction), the fever formula of the Shang Han Lun. Its steroidal saponins, especially timosaponin AIII, are widely studied in cells and animals, but human trials of the herb are lacking.",
+  "actions": [
+   "febrifuge",
+   "anti-inflammatory",
+   "antitussive"
+  ],
+  "systems": [
+   "immune",
+   "respiratory",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used for febrile disease, 'tidal fever' and night sweats from yin deficiency, and as an ingredient of Bai hu tang, a classic antipyretic formula. In LPS-induced fever in rats, Bai hu tang lowered temperature and inflammatory markers more than gypsum alone; no human trials of the herb were found.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Traditional Chinese use for cough and coughing of blood (haemoptysis). Not tested in clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Used for 'cold-induced febrile disease with arthralgia' (joint pain) in Chinese medicine; no clinical evidence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "traditional",
+    "summary": "Baihe Zhimu decoction (with lily bulb) has long been used for depression in Chinese medicine; timosaponin AIII from it reaches the blood in rats. Evidence is from animals only.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "Timosaponin AIII improved learning and memory deficits in mice; anti-Alzheimer effects are mainly from lab studies.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Zhi mu",
+    "uses": "Clears heat and is used for febrile disease with joint pain, blood in the stool (haematochezia), tidal fever and night sweats from yin deficiency, 'bone-steaming' fever, cough and haemoptysis, and dry mouth and tongue; also a tonic. Paired with lily bulb (Baihe Zhimu decoction), with Phellodendron bark, and with cinnamon twig and peony.",
+    "text": "Shang Han Lun (Bai hu tang); Compendium of Materia Medica (Bencao Gangmu)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Timosaponins",
+    "uses": "Timosaponin AIII, timosaponin BII and sarsasapogenin studied for cytotoxicity in cancer cells, anti-Alzheimer, antidiabetic, anti-colitis and anticoagulant effects, mostly in vitro."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Usually decocted in multi-herb formulas, e.g. Bai hu tang with gypsum, liquorice and rice, rather than alone.",
+    "for": [
+     "fever"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "timosaponin AIII",
+    "note": "steroidal saponin; cytotoxic to cancer cells in vitro, hepatotoxic in animal studies"
+   },
+   {
+    "name": "timosaponin BII",
+    "note": "major steroidal saponin, less cytotoxic; antiplatelet activity reported; converted to AIII by β-glycosidase"
+   },
+   {
+    "name": "sarsasapogenin",
+    "note": "aglycone to which the timosaponins are metabolised"
+   },
+   {
+    "name": "mangiferin",
+    "note": "xanthone glucoside; antioxidant, reduced timosaponin AIII liver toxicity in studies"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "No EMA, WHO or Commission E monograph found. Total saponins exceed 6% of the rhizome, and timosaponin AIII, BII and sarsasapogenin are used as quality markers of Zhimu-containing formulas. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelet drugs",
+     "effect": "Theoretical: timosaponin BII and the extract show antiplatelet aggregation activity in lab studies.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Timosaponin AIII was cleared slowly from the liver and caused liver toxicity in animal studies, through reactive oxygen species and reduced bile-acid transport; human toxicity data were not found. Reviews call for more toxicity studies before its safe use in humans can be confirmed."
+  },
+  "history": "Bai hu tang, which combines Zhi mu with gypsum, liquorice and rice, comes from the Shang Han Lun (Treatise on Febrile Diseases) and is still used to reduce fever. The plant is described and illustrated in the Compendium of Materia Medica (Bencao Gangmu).",
+  "sources": [
+   {
+    "title": "Wang Y et al. The genus Anemarrhena Bunge: a review on ethnopharmacology, phytochemistry and pharmacology. J Ethnopharmacol 2014 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2014.02.013"
+   },
+   {
+    "title": "Liu C et al. A review of the botany, ethnopharmacology, phytochemistry, pharmacology, toxicology and quality of Anemarrhena asphodeloides Bunge. J Ethnopharmacol 2023 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2022.115857"
+   },
+   {
+    "title": "Pei K et al. Antipyretic mechanism of Bai Hu Tang on LPS-induced fever in rat. Pharmaceuticals 2025",
+    "url": "https://doi.org/10.3390/ph18050610"
+   },
+   {
+    "title": "Lin Y et al. Pharmacological activity, pharmacokinetics, and toxicity of timosaponin AIII, a natural product isolated from Anemarrhena asphodeloides Bunge: a review. Front Pharmacol 2020",
+    "url": "https://doi.org/10.3389/fphar.2020.00764"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "brucea-antidysenterica",
+  "scientific": "Brucea antidysenterica",
+  "synonyms": [
+   "Brucea antidysenterica J.F.Mill."
+  ],
+  "common": "Abalo",
+  "otherNames": [],
+  "family": "Simaroubaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "seeds",
+   "roots",
+   "bark",
+   "fruits"
+  ],
+  "summary": "An evergreen African shrub or small tree, named after the Scottish traveller James Bruce, who stayed in Ethiopia from 1769 to 1771. In Ethiopian folk medicine it is used for dysentery, leprosy, skin diseases, cutaneous leishmaniasis and malaria. Its quassinoid bruceantin was tested as an anticancer drug in the 1970s and 1980s and showed little activity. The other evidence comes from cell and animal studies.",
+  "actions": [
+   "antimalarial",
+   "anthelmintic",
+   "vulnerary",
+   "antibacterial",
+   "bitter"
+  ],
+  "systems": [
+   "digestive",
+   "skin",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "Roots, fruits and bark are used in Ethiopia for dysentery, and boiled plant parts for diarrhoea and stomach ache. Bruceantin, purified from the plant, killed the dysentery amoeba Entamoeba histolytica in the test tube (IC50 0.018 µg/ml); there are no human studies.",
+    "sources": [
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used for malaria in Ethiopia. A leaf extract and its chloroform fraction suppressed Plasmodium berghei parasitaemia by about 33–77% in mice, and bruceantin is highly active against P. falciparum in the lab. No human trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Seed paste is used on wounds in Ethiopian folk medicine. In rats, ointments of the aqueous fraction of a leaf extract sped wound contraction and had antibacterial activity.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "limited",
+    "summary": "Powdered seed is applied to cutaneous leishmaniasis lesions in Ethiopia, and leaf paste to scabies. A seed extract was active against Leishmania aethiopica and L. donovani in the lab (IC50 about 4–60 µg/ml), with moderate toxicity to mammalian cells.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "leprosy",
+    "evidence": "traditional",
+    "summary": "Leaf-powder paste is applied for leprosy, and twigs and leaves prepared with butter, or ripe fruit with honey, are used for leprosy and scrofula in Ethiopia. Not tested clinically.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Roots, fruits and bark, and leaf powder taken with water, are used for intestinal worms in Ethiopian folk medicine.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Ethiopian folk medicine (local name not recorded in sources)",
+    "uses": "Roots, fruits and bark for fever, worms and dysentery; boiled plant parts for indigestion, stomach ache and diarrhoea; roots and leaves cooked with meat for asthma; leaf paste for skin cancer, leprosy, eczema and scabies; seed paste for wounds and venereal disease; powdered seed for cutaneous leishmaniasis; root extracts for rabies. More widely in Africa it is reported for cancer, dysentery, malaria, diarrhoea, stomach aches, worms, fever and asthma."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Bruceantin",
+    "uses": "A quassinoid that inhibits protein synthesis. It was isolated from this plant as an antileukaemic compound and taken into US phase I–II cancer trials around 1979–83, which found dose-limiting low blood pressure, nausea, vomiting and fever, with little antitumour activity."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "poultice",
+    "how": "Ethiopian folk practice: leaf powder made into a paste and applied to the skin, or seed powder applied to wounds and leishmaniasis lesions. No standardised amounts are recorded.",
+    "for": [
+     "wounds",
+     "parasites-skin",
+     "leprosy"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "bruceantin",
+    "note": "quassinoid; inhibits protein synthesis; antileukaemic and antimalarial in the lab; toxic in human cancer trials"
+   },
+   {
+    "name": "hydnocarpin",
+    "note": "flavonolignan from the leaves; antiproliferative against cancer cell lines in vitro"
+   },
+   {
+    "name": "canthin-6-one",
+    "note": "alkaloid isolated from the stem"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No pharmacopoeial or regulatory monograph found. The WHO monograph on Fructus Bruceae covers the related Asian Brucea javanica, not this species. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Leaf extracts caused no deaths or signs of toxicity in mice at 2 g/kg by mouth, and leaf fractions had an LD50 above 2000 mg/kg. The plant's isolated quassinoid bruceantin, given intravenously in cancer trials, caused dose-limiting low blood pressure, nausea, vomiting, fever and sometimes low platelet counts. There are no human safety data for the plant itself."
+  },
+  "history": "The genus honours James Bruce, who travelled in Ethiopia in 1769–1771. Bruceantin, purified from this 'Ethiopian plant used to treat dysentery', was the subject of several US phase I and II cancer trials around 1979–1983, including in breast cancer and melanoma. They showed at most occasional partial responses, and development stopped.",
+  "sources": [
+   {
+    "title": "Ketema T et al. In vitro anti-leishmanial activities of methanol extract of Brucea antidysenterica seeds and its solvent fractions. J Exp Pharmacol 2023",
+    "url": "https://doi.org/10.2147/JEP.S397352"
+   },
+   {
+    "title": "Aragaw TJ, Getahun KA. Antimalarial activity of hydromethanolic crude extract and chloroform fraction of Brucea antidysenterica leaves in Plasmodium berghei-infected mice. Evid Based Complement Alternat Med 2021",
+    "url": "https://doi.org/10.1155/2021/2089114"
+   },
+   {
+    "title": "Wolde B et al. Evaluation of wound healing and antibacterial activities of solvent fractions of 80% methanol leaf extract of Brucea antidysenterica. Infect Drug Resist 2022",
+    "url": "https://doi.org/10.2147/IDR.S360761"
+   },
+   {
+    "title": "Youmbi LM et al. Cytotoxicity of the methanol extracts and compounds of Brucea antidysenterica towards multifactorial drug-resistant human cancer cell lines. BMC Complement Med Ther 2023",
+    "url": "https://doi.org/10.1186/s12906-023-03877-1"
+   },
+   {
+    "title": "Gillin FD, Reiner DS, Suffness M. Bruceantin, a potent amoebicide from a plant, Brucea antidysenterica. Antimicrob Agents Chemother 1982 (abstract)",
+    "url": "https://doi.org/10.1128/AAC.22.2.342"
+   },
+   {
+    "title": "Bedikian AY et al. Initial clinical studies with bruceantin. Cancer Treat Rep 1979 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/526918/"
+   },
+   {
+    "title": "Wiseman CL et al. Phase II trial of bruceantin in metastatic breast carcinoma. Am J Clin Oncol 1982 (abstract); Arseneau JC et al. Phase II study of bruceantin in advanced malignant melanoma. Invest New Drugs 1983 (abstract)",
+    "url": "https://doi.org/10.1097/00000421-198208000-00007"
+   },
+   {
+    "title": "GBIF: Brucea antidysenterica J.F.Mill. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/5555223"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cola-acuminata",
+  "scientific": "Cola acuminata",
+  "synonyms": [
+   "Sterculia acuminata P. Beauv.",
+   "Cola pseudoacuminata Engl."
+  ],
+  "common": "Abata kola",
+  "otherNames": [
+   "Kola nut",
+   "Colae semen (pharmacopoeial name)",
+   "Kolasamen (German)",
+   "Kola, noix de (French)"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds (kola nuts)"
+  ],
+  "summary": "A West and Central African rainforest tree, native from Nigeria to Gabon, whose caffeine-rich seeds are chewed as a stimulant and shared at ceremonies; without kola, hospitality and social ceremonies in Nigeria and much of West Africa are considered incomplete. In Europe the dried seed is a traditional herbal medicine for temporary fatigue. Its effects are essentially those of its caffeine (about 1.5–3.2%), and no clinical trials of the seed itself exist.",
+  "actions": [
+   "stimulant",
+   "diuretic",
+   "astringent"
+  ],
+  "systems": [
+   "whole-body",
+   "nervous",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "fatigue",
+    "evidence": "traditional",
+    "summary": "EMA registers traditional use for symptoms of temporary fatigue and sensation of weakness, and Commission E approved it for mental and physical fatigue. EMA found no clinical trials of kola seed itself, but judged the effect plausible because the maximum daily dose (9 g) contains at least 135 mg caffeine.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "traditional",
+    "summary": "The British Herbal Pharmacopoeia (1974) and British Herbal Compendium (1992) listed kola for 'depressive states' and melancholia, especially with muscular weakness. There is no trial evidence, and EMA did not adopt this indication.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "morning-sickness",
+    "evidence": "traditional",
+    "summary": "In Nigeria the seed is commonly used against nausea and vomiting of pregnancy (emesis gravidarum), as reported in the EMA assessment. EMA nevertheless does not recommend kola in pregnancy because safety is not established and caffeine crosses the placenta.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "migraine",
+    "evidence": "traditional",
+    "summary": "Recorded for migraine in Nigeria and in the British Herbal Pharmacopoeia 1974; not tested in trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "The dried seed is used in African folk medicine as a remedy for dysentery, and the British Herbal Pharmacopoeia listed dysentery and atonic diarrhoea.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "traditional",
+    "summary": "In Western Uganda the seeds are used, roasted, pounded or chewed and taken in tea, porridge or milk, for impotence and erectile dysfunction; in Benin the fruits are mixed with other plants for sterility. No clinical evidence.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Kola, Abata kola",
+    "uses": "Fresh seeds chewed as a masticatory for their stimulating effect; consumers say they suppress hunger, thirst and sleep and strengthen the gums. The dried seed is used as a tonic, mild stimulant, antiemetic, appetite suppressant and for dysentery; powdered seeds are put on cuts to stop bleeding. Central to hospitality and ceremonies in Nigeria and much of West Africa."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Cola, Colae semen",
+    "uses": "British Herbal Pharmacopoeia (1974): depressive states, melancholia, atony, exhaustion, dysentery, atonic diarrhoea, anorexia and migraine; British Herbal Compendium (1992): short-term mental and physical fatigue.",
+    "text": "British Herbal Pharmacopoeia 1974; British Herbal Compendium vol. 1 (1992)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Kolasamen",
+    "uses": "German Commission E (1991) approved powdered nut, extracts, tincture and 'cola wine' for mental and physical fatigue.",
+    "text": "Commission E monograph (1991)"
+   },
+   {
+    "tradition": "Caribbean folk medicine",
+    "name": "Kola",
+    "uses": "In Trinidad and Tobago used for childbirth, fertility and unspecified female problems, and for diabetes and hypertension."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Powdered seed simmered in water as a herbal tea.",
+    "amount": "EMA monograph (2011): 1–3 g powdered seed in 150 ml water as a decoction, 3 times daily (adults).",
+    "for": [
+     "fatigue"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Powdered dried seed in solid oral dosage forms.",
+    "amount": "EMA monograph (2011): 1–3 g, 3 times daily; Commission E: 2–6 g daily.",
+    "for": [
+     "fatigue"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Tincture 1:5 in 60% ethanol, or liquid extract 1:1 in 60% ethanol.",
+    "amount": "EMA monograph (2011): tincture 1–4 ml, or liquid extract 0.6–1.2 ml, 3 times daily.",
+    "for": [
+     "fatigue"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "caffeine",
+    "note": "1.5–3.2% of the dried seed (about 2.5% on average); partly bound to catechins, which may slow its release"
+   },
+   {
+    "name": "theobromine",
+    "note": "traces (about 0.02–0.08%)"
+   },
+   {
+    "name": "catechins and 'kola red'",
+    "note": "polyphenols; in fresh seeds an unstable caffeine–catechin complex oxidises to 'kola red' and free caffeine on drying"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph covers Cola nitida and its varieties together with Cola acuminata, semen. Commission E approved it for mental and physical fatigue. EMA did not create a Community list entry because genotoxicity data are lacking. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 years (lack of adequate data).",
+   "interactions": [
+    {
+     "with": "MAO inhibitors",
+     "effect": "EMA: use with caution; large amounts of caffeine with MAOIs (including furazolidone, procarbazine, selegiline) may cause dangerous arrhythmias or severe hypertension.",
+     "severity": "major"
+    },
+    {
+     "with": "sedatives",
+     "effect": "Like other caffeine sources, reduces the action of sedative drugs (EMA).",
+     "severity": "moderate"
+    },
+    {
+     "with": "sympathomimetics",
+     "effect": "Increases side effects of sympathomimetic drugs such as ephedrine and phenylpropanolamine (EMA).",
+     "severity": "moderate"
+    },
+    {
+     "with": "other caffeine sources",
+     "effect": "Additive caffeine effects with coffee, tea, cola drinks and other stimulants.",
+     "severity": "minor"
+    },
+    {
+     "with": "clozapine, benzodiazepines, propranolol, metoprolol, adenosine, quinolone antibiotics",
+     "effect": "Potential pharmacological interactions noted in the literature reviewed by EMA.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Gastric and duodenal ulcers",
+    "Cardiovascular disorders such as hypertension and arrhythmia",
+    "Hyperthyroidism"
+   ],
+   "sideEffects": [
+    "Sleep disturbance (EMA advises against use before bedtime)",
+    "Over-excitability and nervous restlessness",
+    "Gastric irritation"
+   ],
+   "toxicity": "Toxicity is essentially that of caffeine; EMA notes 3–10 g of caffeine can be lethal (roughly 667 g of seed at 1.5% caffeine). An excess of oral and gastrointestinal cancers has been reported in Northern Nigeria, where kola chewing is most common, though a causal link was not established."
+  },
+  "history": "Early records did not distinguish C. acuminata from C. nitida. C. acuminata's original range runs from Nigeria to Gabon, and it was widely planted elsewhere in West Africa. The dried seeds were shipped worldwide for caffeine extraction and as flavouring for cola-type soft drinks, which Americans have drunk since at least the late 19th century. In Europe the seed has been used medicinally for at least 150 years.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Cola nitida (Vent.) Schott et Endl. and its varieties and Cola acuminata (P. Beauv.) Schott et Endl., semen (2011)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-cola-nitida-vent-schott-et-endl-and-its-varieties-and-cola-acuminata-p-beauv-schott-et-endl-semen_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Cola nitida and Cola acuminata, semen (2011)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-cola-nitida-vent-schott-et-endl-and-its-varieties-and-cola-acuminata-p-beauv-schott-et-endl-semen_en.pdf"
+   },
+   {
+    "title": "GBIF: Cola acuminata (P.Beauv.) Schott & Endl. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/5406685"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "anogeissus-leiocarpa",
+  "scientific": "Anogeissus leiocarpa",
+  "synonyms": [
+   "Terminalia leiocarpa (DC.) Baill. (accepted name, GBIF)",
+   "Anogeissus leiocarpus (DC.) Guill. & Perr."
+  ],
+  "common": "African birch",
+  "otherNames": [],
+  "family": "Combretaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "roots",
+   "leaves"
+  ],
+  "summary": "A tree widespread in Central and West Africa, including Ghana, Nigeria, Senegal and Sudan. Its stem bark is used as a chewing stick and as a remedy in many African traditions, and livestock keepers also use it, especially for worms. The evidence comes from animal and lab studies; there are no human trials.",
+  "actions": [
+   "anthelmintic",
+   "antibacterial",
+   "astringent",
+   "hepatoprotective",
+   "hypoglycaemic",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "mouth-throat",
+   "skin",
+   "liver",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "worms",
+    "evidence": "limited",
+    "summary": "Used against helminths by traditional healers and livestock keepers. In artificially infected sheep, leaf powder cut Haemonchus contortus egg output by about 88% and adult worms by about 63%, less than albendazole (100%). No human studies.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "The stem bark is used as a chewing stick and is reported in traditional use for oral infections and toothache. No clinical studies were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "Used in Nigeria and Togo for liver dysfunction. A stem-bark extract (125–500 mg/kg) reduced markers of liver damage and oxidative stress in rats with chemically induced (CCl4) liver fibrosis.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Roots are used for diabetes in Togo; the same research group reported antihyperglycaemic and lipid-lowering effects of a root extract in animals. No human trials.",
+    "sources": [
+     4,
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Roots are used for wounds and infections in Togolese traditional medicine.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Reported for dysentery and for diarrhoea in animals, as well as other gastrointestinal diseases.",
+    "sources": [
+     0,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "African birch",
+    "uses": "Reported uses include African trypanosomiasis, asthma, cancer, cough, diabetes, dysentery, erectile dysfunction, fever, giardiasis, worms, meningitis, menstrual disorders, oral infections, sickle cell anaemia, snake bite, toothache and urinary schistosomiasis. Stem bark is the part most often named. In Togo the roots are used for wounds, infections, pain, gastrointestinal disease and diabetes; in Nigeria and Togo the bark is used for liver dysfunction."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "African birch (veterinary use)",
+    "uses": "Livestock keepers use it for animal diarrhoea and for worms in sheep and other small ruminants."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Stem bark decoction, as used traditionally; no standardised amount recorded in the sources."
+   },
+   {
+    "form": "fresh plant",
+    "how": "Twigs or stem bark chewed as a chewing stick for cleaning the teeth.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ellagitannins (e.g. castalagin, vescalin, castalin, roburin)",
+    "note": "tannins made up about 39% of a dried stem-bark decoction"
+   },
+   {
+    "name": "ellagic acid derivatives and gallic acid",
+    "note": "polyphenols linked to its antibacterial and antioxidant activity"
+   },
+   {
+    "name": "oleanane triterpenoids",
+    "note": "about 5% of the dried decoction"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "GBIF treats Anogeissus leiocarpa (DC.) Guill. & Perr. as a synonym of Terminalia leiocarpa (DC.) Baill.; the familiar name is kept because the medical literature uses it. No pharmacopoeial or regulatory monograph found. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "A root extract was not toxic in rats at single or 28-day repeated doses of 500–1000 mg/kg, and at 250–1000 mg/kg for 7 days it caused no genotoxicity (micronucleus test) in mice. There are no human safety data."
+  },
+  "history": "The bark is one of West Africa's chewing sticks, and the tree is so widely used by healers and herders that a 2024 review counted uses for more than twenty conditions, from trypanosomiasis to snake bite.",
+  "sources": [
+   {
+    "title": "Adekunle YA et al. Anogeissus leiocarpus (DC.) Guill. & Perr. (Combretaceae): a review of the traditional uses, phytochemistry and pharmacology of African birch. Fitoterapia 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.fitote.2024.105979"
+   },
+   {
+    "title": "Akande T et al. 1H NMR and HPLC-DAD-MS characterization of ellagitannins and triterpenoids of Anogeissus leiocarpus stem bark. Food Chem 2022 (abstract)",
+    "url": "https://doi.org/10.1016/j.foodchem.2021.131813"
+   },
+   {
+    "title": "Kuiseu J et al. In vivo anthelmintic efficacy of Adansonia digitata and Anogeissus leiocarpa against Haemonchus contortus infestation in sheep. Adv Pharmacol Pharm Sci 2024",
+    "url": "https://doi.org/10.1155/2024/3249640"
+   },
+   {
+    "title": "Alejolowo OO et al. Anogeissus leiocarpus extract protected rats against CCl4-induced liver fibrosis. J Taibah Univ Med Sci 2025",
+    "url": "https://doi.org/10.1016/j.jtumed.2025.07.003"
+   },
+   {
+    "title": "Motto AE et al. Genotoxicity assessment and protective effect of Anogeissus leiocarpus roots against cyclophosphamide-induced DNA damage in vivo. J Toxicol 2021",
+    "url": "https://doi.org/10.1155/2021/8020240"
+   },
+   {
+    "title": "GBIF: Terminalia leiocarpa (DC.) Baill. (accepted name for Anogeissus leiocarpa) — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/3698332"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "entada-africana",
+  "scientific": "Entada africana",
+  "synonyms": [
+   "Entada africana Guill. & Perr."
+  ],
+  "common": "African entada",
+  "otherNames": [
+   "Tawatsa (Hausa)",
+   "Ogurobe (Yoruba)"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "roots",
+   "leaves"
+  ],
+  "summary": "A small tree of tropical Africa, 4–10 m tall, used in West and Central Africa above all for liver disease, and also for fevers including malaria, wounds, dysentery and pain. Extracts protect the liver against chemical damage in rats and mice and inhibit hepatitis C virus in cell culture, but no human trials were found. Some extracts were toxic to mice at fairly low doses, and the stem bark is said to cause abortion.",
+  "actions": [
+   "hepatoprotective",
+   "anti-inflammatory",
+   "analgesic",
+   "vulnerary",
+   "antioxidant",
+   "antiviral"
+  ],
+  "systems": [
+   "liver",
+   "skin",
+   "musculoskeletal",
+   "immune",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "Used for liver diseases in West and Central Africa. A stem-bark fraction (EaF10, 25–100 mg/kg) lowered ALT and AST in mice with CCl4 liver injury, apparently by inhibiting CYP2E1 and activating Nrf2. Stem-bark extracts also protected rat liver cells against paracetamol damage, and a root extract protected rat liver against CCl4.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Used for hepatitis in traditional medicine. Stem-bark extracts and the EaF10 fraction inhibited hepatitis C virus replication in replicon cell lines (IC50 about 0.45 µg/ml for EaF10). Cell-culture data only.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Leaves are used as a wound dressing that 'prevents suppuration' in northern Nigeria and Ghana, and the bark and roots for chronic wounds; in northern Benin the leaves are used for fractures, wounds and sprains. Phenolic compounds from the leaves showed anti-inflammatory effects in cell assays.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "traditional",
+    "summary": "A decoction is used for malarial fever in Nigeria and Mali; no clinical evidence was found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "limited",
+    "summary": "In Tchabal (Adamaoua, Cameroon) healers recommend the root-bark decoction for lower abdominal pain. In rats with induced endometriosis, a root extract reduced painful writhing and implant growth.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Decoctions are used for dysentery, diarrhoea and stomach ache.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "traditional",
+    "summary": "Stem bark and roots are used for female infertility.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Tawatsa (Hausa), Ogurobe (Yoruba)",
+    "uses": "In Nigeria a decoction is used for malarial fever, dysentery and stomach ache, as a tonic and for snakebite; in northern Nigeria and Ghana a leaf or bark infusion is a tonic and treatment for stomach ache, and the leaves a wound dressing. In Senegal root and bark decoctions are an anti-poison remedy and macerated bark is used for bronchitis and cough. Roots are reported as fortifying, diuretic and against gonorrhoea and syphilis; a cold root infusion is used as a lotion for sore eyes."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Entada (Benin and Cameroon)",
+    "uses": "Northern Benin: leaves for fractures, wounds, sprains and painful musculoskeletal disorders. Cameroon (Tchabal, Adamaoua): root-bark decoction for lower abdominal pain; also used for liver ailments."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Decoction of the stem bark or roots, as used traditionally; Cameroonian healers boil the dried root bark in water. No attributed human dose is recorded in the sources.",
+    "for": [
+     "liver",
+     "malaria",
+     "menstrual-pain"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Leaves applied as a wound dressing (northern Nigeria and Ghana).",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "apigenin and robinetin",
+    "note": "flavonoids reported from the roots"
+   },
+   {
+    "name": "3′,4′,7-trihydroxyflavone and other phenolics",
+    "note": "isolated from the leaves; anti-inflammatory in cell assays"
+   },
+   {
+    "name": "betulin and triterpene saponins",
+    "note": "from the stem bark and roots; cytotoxic in lab assays"
+   },
+   {
+    "name": "rotenone",
+    "note": "reported at low levels in the bark; used as an insecticide"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No pharmacopoeial or regulatory monograph found. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "drugs metabolised by CYP2E1 (e.g. paracetamol)",
+     "effect": "A stem-bark fraction inhibited CYP2E1 in mice; effects on drug levels in people are unknown.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (the stem bark is reported to have abortive effects)"
+   ],
+   "sideEffects": [],
+   "toxicity": "Methanol extracts of stem bark and leaves had LD50 values of about 147 and 250 mg/kg in mice (route not given in the review), which suggests real toxicity, while an ethyl acetate stem-bark extract was tolerated orally up to 3.8 g/kg. The bark contains small amounts of the insecticide rotenone. There are no human safety data."
+  },
+  "history": "The bark fibre is used for ropes, bands and storage bins, the leaves in sauces, and the bark for its tannins and gum. Cameroonian researchers (Njayou, Moundipa, Kouam and colleagues) have studied its stem bark since the 2000s for liver protection and against hepatitis C.",
+  "sources": [
+   {
+    "title": "Yusuf AJ, Abdullahi MI. The phytochemical and pharmacological actions of Entada africana Guill. & Perr. Heliyon 2019",
+    "url": "https://doi.org/10.1016/j.heliyon.2019.e02332"
+   },
+   {
+    "title": "Kouam AF et al. Inhibition of CYP2E1 and activation of Nrf2 signaling pathways by a fraction from Entada africana alleviate carbon tetrachloride-induced hepatotoxicity. Heliyon 2020",
+    "url": "https://doi.org/10.1016/j.heliyon.2020.e04602"
+   },
+   {
+    "title": "Codo Toafode NM et al. Anti-inflammatory potential of phenolic compounds isolated from Entada africana used in the Republic of Benin. Front Pharmacol 2022",
+    "url": "https://doi.org/10.3389/fphar.2022.931240"
+   },
+   {
+    "title": "Mvondo MA et al. The root aqueous extract of Entada africana inhibits implant growth, alleviates dysmenorrhea, and restores ovarian dynamic in a rat model of endometriosis. Evid Based Complement Alternat Med 2017",
+    "url": "https://doi.org/10.1155/2017/8563909"
+   },
+   {
+    "title": "GBIF: Entada africana Guill. & Perr. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/2976222"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "parkia-biglobosa",
+  "scientific": "Parkia biglobosa",
+  "synonyms": [
+   "Parkia biglobosa (Jacq.) R.Br. ex G.Don"
+  ],
+  "common": "African locust bean",
+  "otherNames": [
+   "Dawadawa, iru, soumbala (names of the fermented seed)"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds (fermented as food)",
+   "fruit pulp",
+   "stem bark",
+   "leaves",
+   "roots"
+  ],
+  "summary": "A tall West African legume tree, 20–30 m high, whose fermented seeds (dawadawa, iru, soumbala) are a staple seasoning across the region. Its bark, leaves, roots and pulp are traditional remedies for hypertension, diabetes, wounds, infections, malaria and diarrhoea. The evidence is mostly from animal and lab studies, plus one observational finding of lower blood pressure in people who regularly eat the fermented seed.",
+  "actions": [
+   "hypotensive",
+   "hypoglycaemic",
+   "antibacterial",
+   "anti-inflammatory",
+   "antioxidant",
+   "vulnerary"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "digestive",
+   "skin",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "Used traditionally for hypertension. People who habitually ate condiments of fermented seed (about 100 g/day in meals) had lower systolic and diastolic blood pressure than those who never ate it, in an observational comparison. In rats and in isolated vessels, seed extracts relaxed the aorta and leaf polyphenols caused endothelium-dependent relaxation and ACE inhibition.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A traditional remedy for type 2 diabetes. Fermented-seed extracts and a leaf fraction lowered blood sugar and corrected lipids in diabetic rats; no human trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Regular eaters of the fermented seed had better TC/HDL and LDL/HDL ratios in the observational comparison above; seed protein isolates reduced diabetes-induced dyslipidaemia in rats.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "limited",
+    "summary": "Bark preparations are used for ulcers and gastrointestinal complaints. Stem-bark extracts protected the stomach in a rat ulcer model, with effects compared with omeprazole.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Reported in West African traditional use for wound healing, skin infections and burns (leaves).",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used for malaria; leaf and stem-bark preparations reduced parasitaemia in Plasmodium berghei-infected mice and were active against P. falciparum in vitro.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Leaves and bark are used for toothache.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "African locust bean",
+    "uses": "Infusions, decoctions, macerations and lotions of seeds, leaves, bark and roots for bacterial infections, malaria, pain, type 2 diabetes, hypertension, dyslipidaemia and inflammation. Bark (as vapour inhalation or maceration) for ulcers, skin infections, ear pain, toothache, bronchitis, pneumonia, diarrhoea, vomiting, oedema and venereal disease; leaves for toothache, burns and haemorrhoids; seed for anxiety; fruit pulp as a mild purgative, diuretic and for fever; root lotion to improve eyesight. In Benin it also has veterinary, medico-magical and cultural uses."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Seeds boiled and fermented into dawadawa, iru or soumbala and used as a seasoning in soups and sauces. The observational blood-pressure finding was in people eating about 100 g a day in meals.",
+    "for": [
+     "hypertension"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Bark, leaf or root decoction, as used traditionally; no attributed human dose in the sources."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "catechins and procyanidins (epicatechin, epigallocatechin gallate)",
+    "note": "leaf polyphenols linked to vasorelaxation and ACE inhibition in lab studies"
+   },
+   {
+    "name": "chlorogenic acid, cichoric acid, caffeine",
+    "note": "detected by HPLC in stem-bark extracts"
+   },
+   {
+    "name": "phytosterols (β-sitosterol, stigmasterol, campesterol)",
+    "note": "in the seed oil"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No pharmacopoeial or regulatory monograph found. The fermented seed is a widely eaten food. IUCN Red List: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "antihypertensive and diabetes medicines",
+     "effect": "Theoretical additive lowering of blood pressure or blood sugar, based on animal studies; not studied in people.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "The fermented seed is a traditional food. Stem-bark extracts given to rats at the OECD limit dose of 2000 mg/kg caused no changes in weight, blood counts or kidney function, though concentrated ethanol extracts killed brine-shrimp larvae at 1.25–10 mg/ml."
+  },
+  "history": "The tree has long been grown mainly for its seeds, which are fermented into a popular seasoning used in many African dishes; in Northern Ghana dawadawa, made by fermentation methods passed down through generations, is a key part of the diet.",
+  "sources": [
+   {
+    "title": "Komolafe K et al. Contemporary insights into the biological mechanisms of Parkia biglobosa. Int J Environ Res Public Health 2024",
+    "url": "https://doi.org/10.3390/ijerph21040394"
+   },
+   {
+    "title": "Dangnon B et al. Gastroprotective, antioxidant, anti-inflammatory, and toxicological evaluation of stem bark extracts of Vitellaria paradoxa and Parkia biglobosa. Pharmaceuticals 2025",
+    "url": "https://doi.org/10.3390/ph18081184"
+   },
+   {
+    "title": "Golly KM et al. Microbial diversity, nutritional composition, and health implications of fermented locust bean seed (dawadawa) from Ghana. Int J Food Sci 2025",
+    "url": "https://doi.org/10.1155/ijfo/8444101"
+   },
+   {
+    "title": "GBIF: Parkia biglobosa (Jacq.) R.Br. ex G.Don — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/5348812"
+   }
+  ],
+  "checked": "2026-10-24"
+ }
+]

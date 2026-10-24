@@ -1,0 +1,4318 @@
+[
+ {
+  "slug": "baccharis-crispa",
+  "scientific": "Baccharis crispa",
+  "synonyms": [
+   "Baccharis trimera (name used in most pharmacological studies)"
+  ],
+  "common": "Carqueja",
+  "otherNames": [
+   "Carqueja-amarga (Portuguese)",
+   "Carqueja-do-mato (Portuguese)",
+   "Vassoura (Portuguese)"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (winged stems)"
+  ],
+  "summary": "A bitter, winged-stemmed shrub of southern Brazil, Paraguay, Uruguay and Argentina, drunk as a tea in folk medicine for stomach and liver complaints, inflammation and weight loss. It is the official carqueja species of the Brazilian Pharmacopoeia. The evidence is from animal and cell studies; no controlled human trials were found, and rat studies raise questions about kidney and liver effects, including in pregnancy.",
+  "actions": [
+   "bitter",
+   "hepatoprotective",
+   "anti-inflammatory",
+   "antioxidant",
+   "anthelmintic"
+  ],
+  "systems": [
+   "digestive",
+   "liver",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Teas of the aerial parts are used in folk medicine for gastrointestinal diseases; a review lists gastric-protective activity among effects seen in laboratory studies, but no human trials were found.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "One of the native Brazilian plants with both many citations in traditional-medicine books for liver disorders and some laboratory support. In rats, pretreatment with the extract reduced liver enzyme rises and tissue damage after an acetaminophen (paracetamol) overdose.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "traditional",
+    "summary": "The most-cited weight-loss plant across 33 Brazilian ethnobotanical surveys, but a systematic review found no scientific basis showing it reduces weight in overweight or obese people.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "traditional",
+    "summary": "Cited in four of sixteen ethnobotanical surveys in Rio Grande do Sul as a popular antidiabetic; the authors judged the studies insufficient to guarantee efficacy or safety.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "The most frequently reported native species in Brazilian ethnopharmacological books for treating intestinal worms; clinical confirmation is lacking.",
+    "sources": [
+     6
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Used in folk medicine for inflammatory processes such as rheumatism. Water and phenolic extracts reduced inflammation in a mouse paw-oedema model and a carrageenan pleurisy model.",
+    "sources": [
+     2,
+     7
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Carqueja",
+    "uses": "In southern Brazilian folk medicine, teas of the aerial parts are taken for gastrointestinal, liver and kidney complaints, inflammatory conditions such as rheumatism, diabetes, worms and weight loss."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Baccharis trimera extracts",
+    "uses": "Flavonoids, terpenes and chlorogenic acids from the aerial parts studied for antioxidant, anti-inflammatory, gastric- and liver-protective, antimicrobial and anti-parasitic activity in cells and animals."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Tea made from the dried aerial parts, the traditional household form.",
+    "for": [
+     "indigestion",
+     "liver"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Hydroethanolic extracts and tinctures of the leaves are sold in Brazil; doses have not been established in trials."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids (apigenin, cirsimaritin, eupatorin, hispidulin, luteolin, quercetin, rutin and others)",
+    "note": "reported from the aerial parts; linked to antioxidant activity"
+   },
+   {
+    "name": "diterpenes and triterpenes",
+    "note": "triterpenes reported as mainly responsible for anti-inflammatory activity in animal models"
+   },
+   {
+    "name": "chlorogenic acids",
+    "note": "major phenolic class of the aerial parts"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Brazilian Pharmacopoeia"
+   ],
+   "notes": "GBIF lists both Baccharis crispa Spreng. and Baccharis trimera (Less.) DC. as accepted names; most pharmacology papers use B. trimera for carqueja, while recent Brazilian ethnobotanical reviews use B. crispa. B. trimera is described as the official species of the Brazilian Pharmacopoeia. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "The plant is said to be widely consumed in pregnancy in Brazil, yet a hydroethanolic extract (8.4 mg/kg) given to pregnant rats caused kidney and liver cell changes, reversible after stopping. In mice, water extracts at 42 mg/kg for 15 days altered kidney weight and caused DNA damage in kidney cells; extracts inhibited the liver detoxifying enzyme glutathione S-transferase. No mutagenicity was found in the Ames test."
+  },
+  "history": "Carqueja is a common shrub of rocky soils and sandy fields from southern Brazil to Argentina, and its bitter tea is one of the most frequently recorded remedies in Brazilian ethnobotanical surveys, cited across books and field studies for digestion, the liver, worms and weight loss.",
+  "sources": [
+   {
+    "title": "Rabelo ACS, Costa DC. A review of biological and pharmacological activities of Baccharis trimera. Chem Biol Interact 2018 (abstract)",
+    "url": "https://doi.org/10.1016/j.cbi.2018.09.002"
+   },
+   {
+    "title": "Pádua BC et al. Protective effect of Baccharis trimera extract on acute hepatic injury in a model of inflammation induced by acetaminophen. Mediators Inflamm 2014",
+    "url": "https://europepmc.org/article/PMC/PMC4244687"
+   },
+   {
+    "title": "de Oliveira CB et al. Phenolic enriched extract of Baccharis trimera presents anti-inflammatory and antioxidant activities. Molecules 2012",
+    "url": "https://europepmc.org/article/PMC/PMC6268486"
+   },
+   {
+    "title": "Antunes C, Arbo MD, Konrath EL. Hepatoprotective native plants documented in Brazilian traditional medicine literature. Chem Biodivers 2022 (abstract)",
+    "url": "https://doi.org/10.1002/cbdv.202100933"
+   },
+   {
+    "title": "Cercato LM et al. A systematic review of medicinal plants used for weight loss in Brazil. J Ethnopharmacol 2015 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2015.10.038"
+   },
+   {
+    "title": "Trojan-Rodrigues M et al. Plants used as antidiabetics in popular medicine in Rio Grande do Sul, southern Brazil. J Ethnopharmacol 2012 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2011.10.034"
+   },
+   {
+    "title": "Kuhn Agnes KN et al. Ethnobotanical knowledge on native Brazilian medicinal plants traditionally used as anthelmintic agents: a review. Exp Parasitol 2023 (abstract)",
+    "url": "https://doi.org/10.1016/j.exppara.2023.108531"
+   },
+   {
+    "title": "Grance SR et al. Baccharis trimera: effect on hematological and biochemical parameters and hepatorenal evaluation in pregnant rats. J Ethnopharmacol 2008 (abstract); with Nogueira NP et al. In vitro and in vivo toxicological evaluation of extract and fractions from Baccharis trimera. J Ethnopharmacol 2011 (abstract), doi:10.1016/j.jep.2011.09.051",
+    "url": "https://doi.org/10.1016/j.jep.2007.12.020"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "croton-eluteria",
+  "scientific": "Croton eluteria",
+  "synonyms": [
+   "Clutia eluteria"
+  ],
+  "common": "Cascarilla",
+  "otherNames": [
+   "Sweet-wood bark",
+   "Eleuthera bark",
+   "Cascarillae cortex (Latin, British Pharmacopoeia)",
+   "China nova (historical trade name)"
+  ],
+  "family": "Euphorbiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "The warm, very bitter, musk-scented bark of a small West Indian tree named after the Bahamian island of Eleuthera. Nineteenth-century American pharmacy used it as an aromatic bitter tonic for indigestion, wind, chronic diarrhoea and vomiting; today it is mainly a flavouring. The only modern pharmacology is a mouse study showing the extract increases stomach-acid secretion.",
+  "actions": [
+   "bitter",
+   "tonic",
+   "carminative",
+   "stimulant"
+  ],
+  "systems": [
+   "digestive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "limited",
+    "summary": "King's American Dispensatory (1898) used it for dyspepsia. In mice, cascarilla extract and its main bitter compound cascarillin significantly increased histamine-induced stomach-acid secretion, which the authors call a first rationale for its use in digestive bitters. No human studies were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Listed for flatulency in King's American Dispensatory (1898).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Listed for chronic diarrhoea in King's American Dispensatory (1898).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "nausea",
+    "evidence": "traditional",
+    "summary": "Used 'to arrest vomiting'; King's says adding cascarilla to cinchona prevented the nausea cinchona could cause.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Given as a tonic and stimulant for the debility of chronic disease and convalescence from acute illness in Eclectic practice.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Cascarilla (U.S.P.)",
+    "uses": "Official in the U.S. Pharmacopoeia in the 1890s; regarded as tonic and stimulant and used in dyspepsia, flatulence, chronic diarrhoea, debility, convalescence and vomiting, given as powder, tincture or infusion.",
+    "text": "Felter & Lloyd, King's American Dispensatory (1898)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cascarilla bark",
+    "uses": "Studied as a cheap commercial source of clerodane diterpenoids (cascarillin, eluterins); one prenylbisabolane from the bark selectively inhibited TNF-α-induced NF-κB activation in T cells in the lab."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "tincture",
+    "how": "Diluted alcohol was considered the best solvent for the bitter principles; Tinctura Cascarillae was an official preparation.",
+    "amount": "King's American Dispensatory (1898, historical): tincture 1–4 fluid drachms; powder 20–40 grains; infusion 1–4 fluid ounces.",
+    "for": [
+     "indigestion"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Water readily extracts the active principles of the bark.",
+    "for": [
+     "indigestion",
+     "bloating"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "cascarillin",
+    "note": "bitter clerodane diterpenoid (a mixture of interconverting γ-lactols); increased gastric acid secretion in mice"
+   },
+   {
+    "name": "eluterins A–J",
+    "note": "further clerodane and halimane diterpenoids isolated from the bark"
+   },
+   {
+    "name": "volatile oil",
+    "note": "gives the bark its musk-like smell when burned"
+   },
+   {
+    "name": "vanillin",
+    "note": "reported in the bark in 1895"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "pharmacopoeia": [
+    "U.S. Pharmacopoeia (historical, 1890s)",
+    "British Pharmacopoeia (historical, as Cascarillae cortex)"
+   ],
+   "notes": "Cascarilla bark (Croton eluteria Benn.) is on the US FDA list of essential oils, oleoresins and natural extractives generally recognised as safe for their intended (flavouring) use, 21 CFR 182.20; this is a food-additive status, not a medicinal approval. The name 'cascarilla' ('little bark') first belonged to cinchona, and in the Andes it still refers to Cinchona bark; Croton eluteria is a West Indian tree imported from the Bahamas and Jamaica. IUCN: Least Concern (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "King's American Dispensatory notes that bark added to tobacco 'produces unpleasant symptoms if used too freely'"
+   ],
+   "toxicity": "No modern toxicity studies were found. Its FDA GRAS status covers flavouring use only."
+  },
+  "history": "The tree grows plentifully on Eleuthera in the Bahamas, from which it was named; in the Bahamas the drug was called Eleutheria or sweet-wood bark. It was once sold as 'China nova' and used to adulterate or replace cinchona bark, and because of its musky smoke it was added to tobacco and fumigating pastilles.",
+  "sources": [
+   {
+    "title": "Felter HW, Lloyd JU. King's American Dispensatory (1898): Cascarilla (U.S.P.) — via Henriette's Herbal",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/croton-elut.html"
+   },
+   {
+    "title": "Appendino G et al. Minor diterpenoids from cascarilla (Croton eluteria Bennet) and evaluation of the cascarilla extract and cascarillin effects on gastric acid secretion. J Agric Food Chem 2003 (abstract)",
+    "url": "https://doi.org/10.1021/jf034780h"
+   },
+   {
+    "title": "Fattorusso E et al. Diterpenoids from cascarilla (Croton eluteria Bennet). J Agric Food Chem 2002 (abstract)",
+    "url": "https://doi.org/10.1021/jf0203693"
+   },
+   {
+    "title": "Campagnuolo C et al. A prenylbisabolane with NF-κB inhibiting properties from cascarilla (Croton eluteria). Bioorg Med Chem 2005 (abstract)",
+    "url": "https://doi.org/10.1016/j.bmc.2005.04.025"
+   },
+   {
+    "title": "US eCFR: 21 CFR 182.20 — Essential oils, oleoresins and natural extractives generally recognized as safe",
+    "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-182/subpart-A/section-182.20"
+   },
+   {
+    "title": "GBIF: Croton eluteria (L.) W.Wright",
+    "url": "https://www.gbif.org/species/3058150"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "zingiber-montanum",
+  "scientific": "Zingiber montanum",
+  "synonyms": [
+   "Zingiber cassumunar (name used in most Thai studies)",
+   "Amomum montanum"
+  ],
+  "common": "Cassumunar ginger",
+  "otherNames": [
+   "Plai / Phlai (Thai)",
+   "Bangle (Indonesian)",
+   "Bulei (Chinese)"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome",
+   "rhizome essential oil"
+  ],
+  "summary": "A ginger relative whose rhizome oil, Plai, is a staple of Thai massage and balms for sprains, bruises and muscle pain, and which Indonesians call bangle. Plai is on the Thai Traditional Medicine list. A systematic review of small trials found a strong trend towards less pain with 14% Plai cream for muscle pain and ankle sprain, and a small trial found a Plai balm eased painful diabetic neuropathy.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic",
+   "antioxidant"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "nervous",
+   "respiratory",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "muscle-pain",
+    "evidence": "limited",
+    "summary": "A 2017 systematic review (six studies, 355 patients) found 14% Plai cream had a strong trend of benefit in reducing muscle pain; the trials were few and small.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "bruises",
+    "evidence": "limited",
+    "summary": "Used in Thailand for bruises and sprains; in the same review Plai cream showed a strong trend of benefit for ankle-sprain pain.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "nerve-pain",
+    "evidence": "limited",
+    "summary": "In a double-blind trial in 31 people with painful diabetic neuropathy already taking gabapentin, 15% Plai balm applied to the feet three times daily lowered pain scores more than placebo at 2 and 4 weeks (about 1.5 points), with no adverse events; quality of life did not differ.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "A folk remedy for arthritis and rheumatism in Thailand and Indonesia. Phenylbutenoids from the rhizome reduced inflammation in rat paw and ear-oedema models and inhibited cartilage-degrading enzymes in human synovial cells.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "The rhizome was used as an anti-asthmatic in Thai traditional medicine and for asthma and cough in Indonesia and Malaysia; no clinical trials were found.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "limited",
+    "summary": "Plai preparations have been tried for acne, but the systematic review judged the evidence unclear.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "allergy",
+    "evidence": "limited",
+    "summary": "An antihistamine effect has been studied in people, but the systematic review found the evidence unclear.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Plai / Phlai (Thai)",
+    "uses": "Rhizome and its oil used for bruises, sprains and musculoskeletal pain, inflammation such as arthritis and rheumatism, asthma, and menstrual and gastrointestinal pain; registered on the Thai Traditional Medicine list since 2011."
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Bangle (Indonesian)",
+    "uses": "Long used in Indonesia and Malaysia for asthma, pneumonia and inflammation."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Zingiber cassumunar phenylbutenoids",
+    "uses": "Phenylbutenoids, curcuminoids and the essential oil studied for anti-inflammatory, antioxidant, anticancer, neurotrophic and antimicrobial activity in cells and animals."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "Creams and balms made with Plai extract or oil, rubbed into sore muscles, sprains or bruises.",
+    "amount": "Trials used 14% Plai cream (systematic review) and 15% w/w Plai balm, 0.5 g to the feet three times daily (diabetic neuropathy trial).",
+    "for": [
+     "muscle-pain",
+     "bruises",
+     "nerve-pain"
+    ]
+   },
+   {
+    "form": "essential oil",
+    "how": "Steam-distilled rhizome oil used in massage products; steam-distilled oil contains about 25% phenylbutenoids.",
+    "for": [
+     "muscle-pain"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "(E)-1-(3,4-dimethoxyphenyl)butadiene (DMPBD) and other phenylbutenoids",
+    "note": "characteristic compounds of the rhizome; anti-inflammatory in rat oedema models"
+   },
+   {
+    "name": "sabinene, terpinen-4-ol",
+    "note": "major monoterpenes of the rhizome essential oil"
+   },
+   {
+    "name": "cassumunins, curcumin",
+    "note": "curcuminoids; antioxidant in cell studies"
+   },
+   {
+    "name": "zerumbone, β-sesquiphellandrene",
+    "note": "sesquiterpenoids"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Plai (Zingiber cassumunar) has been registered on the Thai Traditional Medicine list since 2011. Naming is unsettled: Thai studies use Zingiber cassumunar Roxb., Indonesian studies call bangle Zingiber montanum, and GBIF treats Z. cassumunar as a synonym of Zingiber purpureum Roscoe while keeping Z. montanum as a separate accepted species; this entry follows the given name and covers the literature under both names. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No adverse events were seen with topical Plai balm in a 4-week trial; long-term and oral safety data were not found"
+   ]
+  },
+  "history": "Thai and Indonesian folk medicine have long used the rhizome for pain, inflammation and breathing complaints. Laboratory study of its compounds began in the 1970s, and pharmaceutical and cosmetic products made with the rhizome essential oil have since been developed; Plai was registered on the Thai Traditional Medicine list in 2011.",
+  "sources": [
+   {
+    "title": "Chongmelaxme B et al. Clinical effects of Zingiber cassumunar (Plai): a systematic review. Complement Ther Med 2017 (abstract)",
+    "url": "https://doi.org/10.1016/j.ctim.2017.09.009"
+   },
+   {
+    "title": "Han AR et al. Phytochemicals and bioactivities of Zingiber cassumunar Roxb. Molecules 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8073654"
+   },
+   {
+    "title": "Jatuten N et al. Effect of topical Zingiber cassumunar on painful diabetic neuropathy: a double-blind randomized-controlled trial. F1000Res 2023 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC11364968"
+   },
+   {
+    "title": "Musdja MY. Potential bangle (Zingiber montanum J.König) rhizome extract as a supplement to prevent and reduce symptoms of Covid-19. Saudi J Biol Sci 2021",
+    "url": "https://europepmc.org/article/PMC/PMC7832787"
+   },
+   {
+    "title": "GBIF: Zingiber montanum (J.Koenig) Link ex A.Dietr.; Zingiber cassumunar Roxb. (synonym of Z. purpureum)",
+    "url": "https://www.gbif.org/species/2757202"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "nepeta-cataria",
+  "scientific": "Nepeta cataria",
+  "synonyms": [
+   "Cataria vulgaris"
+  ],
+  "common": "Catnip",
+  "otherNames": [
+   "Catmint",
+   "Catnep",
+   "Herba nepetae / Herba catariae (Latin)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "flowering tops",
+   "essential oil"
+  ],
+  "summary": "A European mint, naturalised across North America, best known for its effect on cats. Nineteenth-century American Eclectic physicians and several Native American nations gave catnip tea to children for colds, fever and colic, and to adults for nervousness. Laboratory work shows its oil relaxes gut and airway muscle and its nepetalactone repels mosquitoes, but no clinical trials in people were found.",
+  "actions": [
+   "diaphoretic",
+   "carminative",
+   "antispasmodic",
+   "mild sedative",
+   "febrifuge",
+   "emmenagogue"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "nervous",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Warm catnip infusion, often with saffron, was a popular Eclectic remedy for colds and feverish illnesses in infants and young children; the Cherokee used catnip syrup with honey for colds and an infusion for babies' colds.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Given in warm infusion as a diaphoretic in fevers (King's American Dispensatory); Cherokee and Chippewa people took an infusion or decoction of the leaves for fever.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "limited",
+    "summary": "Used as a carminative and antispasmodic for the flatulent colic of children (King's) and by the Cherokee for colic. Its essential oil relaxed isolated rabbit gut muscle, apparently by blocking calcium channels, which the authors suggest may explain its traditional use in colic and diarrhoea.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "Widely used for diarrhoea; the spasmolytic effect of the oil on gut tissue has been shown only in isolated-tissue experiments.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "Eclectic physicians used it for nervous irritability, hysteria and restlessness (with valerian and skullcap for nervous headache); Delaware people gave a leaf infusion to soothe infants, and the Cherokee used it for hysterics.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "Used for cough, bronchitis and asthma; Cherokee people took catnip syrup with honey for coughs. The oil relaxed isolated guinea-pig airway muscle in the laboratory.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "irregular-periods",
+    "evidence": "traditional",
+    "summary": "King's American Dispensatory called it an emmenagogue and recommended the expressed juice for absent periods; the Cherokee used an infusion for 'female obstructions'.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "limited",
+    "summary": "Nepetalactone, the main component of catnip oil, repels mosquitoes in laboratory tests by activating the insect irritant receptor TRPA1 (it does not activate the human receptor). It was a better spatial repellent than DEET but a weaker contact repellent.",
+    "sources": [
+     4,
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Cataria (catnip)",
+    "uses": "Diaphoretic and carminative in warm infusion, tonic when cold; also antispasmodic, emmenagogue and diuretic. Used for feverish illness, children's flatulent colic, amenorrhoea and dysmenorrhoea, nervous headache and irritability; leaves chewed for toothache and used as fomentations on painful swellings.",
+    "text": "Felter & Lloyd, King's American Dispensatory (1898)"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Catnip (Cherokee, Chippewa, Delaware)",
+    "uses": "Cherokee: infusion for babies' colds, fever, colic, worms, spasms, hives and hysterics; syrup with honey for colds and coughs; leaf poultice for boils and swellings. Chippewa: leaf decoction for fever. Delaware: leaf infusion to soothe infants; leaves with peach pits as a children's tonic syrup.",
+    "text": "Hamel & Chiltoskey 1975; Densmore 1928; Tantaquidgeon 1942, 1972 (via Native American Ethnobotany Database)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Nepetalactone and catnip oil",
+    "uses": "Essential oil studied for spasmolytic and bronchodilator activity in isolated tissues; nepetalactone studied as a natural insect repellent."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Recently dried herb steeped in boiling water and drunk warm; its virtues pass readily into boiling water.",
+    "amount": "King's American Dispensatory (1898, historical): 1 ounce of recently dried herb to 1 pint of boiling water.",
+    "for": [
+     "cold",
+     "fever",
+     "bloating"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "Cherokee 'syrup' with honey; Delaware syrup of the leaves with peach seeds for children.",
+    "for": [
+     "cold",
+     "cough"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Leaves applied as a poultice or fomentation to boils, swellings and painful inflamed areas."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "nepetalactone",
+    "note": "iridoid; major constituent of catnip essential oil; cat attractant and insect repellent acting on insect TRPA1"
+   },
+   {
+    "name": "1,8-cineole, α-humulene, α-pinene, geranyl acetate",
+    "note": "major components of one analysed essential oil sample"
+   },
+   {
+    "name": "tannins",
+    "note": "noted in King's American Dispensatory"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Not evaluated by IUCN (GBIF). No modern pharmacopoeial monograph was verified."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "Historically given to infants and children, but there are no modern safety studies in children.",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy: historically used as an emmenagogue to bring on menstruation, and by the Cherokee for 'female obstructions'"
+   ],
+   "sideEffects": [],
+   "toxicity": "No human toxicity data were found in the sources reviewed. In isolated guinea-pig heart tissue the oil depressed contraction, but only at 25–80 times the concentrations that relaxed gut and airway muscle."
+  },
+  "history": "Catnip is native to Europe and became a common weed around old buildings and fences in North America, where it entered Cherokee, Chippewa and Delaware medicine. King's American Dispensatory (1898) advised collecting it each June and July in flower, since it deteriorates in storage, and noted cats' fondness for it.",
+  "sources": [
+   {
+    "title": "Felter HW, Lloyd JU. King's American Dispensatory (1898): Cataria — Catnip, via Henriette's Herbal",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/nepeta.html"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Nepeta cataria",
+    "url": "http://naeb.brit.org/uses/search/?string=Nepeta+cataria"
+   },
+   {
+    "title": "Gilani AH et al. Chemical composition and mechanisms underlying the spasmolytic and bronchodilatory properties of the essential oil of Nepeta cataria L. J Ethnopharmacol 2009 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2008.11.004"
+   },
+   {
+    "title": "Nadeem A et al. Phytochemical profiling of antimicrobial and potential antioxidant plant: Nepeta cataria. Front Plant Sci 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9549696"
+   },
+   {
+    "title": "Melo N et al. The irritant receptor TRPA1 mediates the mosquito repellent effect of catnip. Curr Biol 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.cub.2021.02.010"
+   },
+   {
+    "title": "Bernier UR et al. Comparison of contact and spatial repellency of catnip oil and DEET against mosquitoes. J Med Entomol 2005 (abstract)",
+    "url": "https://doi.org/10.1603/0022-2585(2005)042[0306:cocasr]2.0.co;2"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "apium-graveolens",
+  "scientific": "Apium graveolens",
+  "synonyms": [],
+  "common": "Celery",
+  "otherNames": [
+   "Karafs (Arabic, Persian)",
+   "Ajmod (Urdu)",
+   "Ajmud (Hindi)",
+   "Qin cai (Chinese)"
+  ],
+  "family": "Apiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried ripe fruit ('seed')",
+   "leaves",
+   "stalks",
+   "root (food)"
+  ],
+  "summary": "The familiar vegetable, whose small aromatic fruits ('celery seed') are the part used medicinally. Arab and Islamic medicine knew it as karafs, a diuretic for kidney stones and menstrual problems; it is also reported in traditional use for joint problems. Seed extracts lower blood pressure and uric acid in rodents, but there are no good human trials of celery alone. Celery is a significant food allergen and its psoralens can cause light-induced skin burns.",
+  "actions": [
+   "diuretic",
+   "anti-inflammatory",
+   "antispasmodic",
+   "hypotensive",
+   "hepatoprotective",
+   "carminative"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "urinary",
+   "cardiovascular",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "gout",
+    "evidence": "limited",
+    "summary": "Water and oil extracts of celery seed lowered serum uric acid and xanthine oxidase in hyperuricaemic mice and reduced ankle swelling and inflammation in rats with urate-crystal arthritis. No human trials were found.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Celery is reported in traditional use for joint problems; anti-inflammatory activity has been shown in rodent ear-oedema tests.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "In hypertensive rats, celery seed extracts (300 mg/kg, injected) lowered blood pressure by 23–38 mmHg but had no effect in rats with normal pressure; the most active extract was richest in n-butylphthalide. It is used as a heart tonic to lower blood pressure in Trinidad and Tobago folk medicine.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "Ibn al-Qayyim's book on prophetic medicine describes wet celery leaves as diuretic and helpful for kidney stones and menstrual problems.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "limited",
+    "summary": "In a randomised, double-blind trial in 180 Iranian students, a combined extract of saffron, celery seed and anise (500 mg three times daily for three days) reduced period pain more than placebo or mefenamic acid. The contribution of celery alone is unknown.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "Methanolic seed extract protected rat livers against paracetamol- and carbon-tetrachloride-induced damage, comparable to silymarin; human data are lacking.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Middle Eastern",
+    "name": "Karafs",
+    "uses": "Arab and Islamic literature distinguishes five kinds (Bustani, Maiee, Sakhuri, Nabti, Jabli). Wet leaves were said to cool the stomach and liver, act as a diuretic, help menstrual problems and kidney stones, increase semen and relieve bad breath; one authority advised avoiding celery if a scorpion sting was feared.",
+    "text": "Avicenna; al-Razi; al-Biruni; Ibn al-Qayyim, al-Tibb al-Nabawi (Prophetic Medicine)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Celery seed extract",
+    "uses": "Seed extracts studied for blood-pressure-lowering, uric-acid-lowering, liver-protective, anti-inflammatory and mosquito-repellent effects in animals and the laboratory; the seed phthalide n-butylphthalide is linked to the blood-pressure effect."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Celery seed extracts, alone or in combination products; doses for celery alone have not been established in trials.",
+    "amount": "Dysmenorrhoea trial (combination product): 500 mg of saffron, celery seed and anise extract three times daily for three days from the start of bleeding.",
+    "for": [
+     "menstrual-pain"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Stalks, leaves and root eaten as a vegetable; seed used as a spice."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "n-butylphthalide, sedanolide",
+    "note": "phthalides of the seed oil; give celery its aroma; n-butylphthalide linked to blood-pressure lowering in rats"
+   },
+   {
+    "name": "bergapten, isopimpinellin, methoxsalen (8-methoxypsoralen)",
+    "note": "furanocoumarins (psoralens); photosensitisers responsible for phototoxic skin reactions"
+   },
+   {
+    "name": "apiin, apigenin",
+    "note": "flavonoids of the seed"
+   },
+   {
+    "name": "Api g 1, Api g 4 (profilin)",
+    "note": "celery allergens; Api g 1 is the major allergen, and some allergens survive cooking"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Celery seed (Apium graveolens L.) is on the US FDA list of natural extractives generally recognised as safe for flavouring use (21 CFR 182.20); this is a food status, not a medicinal approval. IUCN: Least Concern (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Celery allergy, including pollen-related allergy in people sensitised to birch or mugwort pollen"
+   ],
+   "sideEffects": [
+    "Food allergy: in 32 people with suspected celery allergy, 22 reacted in double-blind challenges; cooked celery and celery spice still triggered reactions in many allergic patients, and anaphylaxis is a recognised risk",
+    "Phototoxic skin reactions (phytophotodermatitis): blistering, peeling rashes healing with dark marks in grocery workers handling celery high in furanocoumarins",
+    "A severe generalised phototoxic burn occurred in a woman who used a tanning bed an hour after eating a large amount of celery root (estimated about 45 mg psoralens)"
+   ],
+   "toxicity": "The main hazards are allergy and photosensitivity from furanocoumarins rather than poisoning; furanocoumarin levels can be higher in disease-resistant celery varieties."
+  },
+  "history": "Celery was first cultivated as a food plant in Europe, mainly Italy. Avicenna, al-Razi and al-Biruni all wrote about karafs, and in the 1980s a US outbreak of blistering rashes among grocery produce workers was traced to a disease-resistant celery variety unusually rich in furanocoumarins.",
+  "sources": [
+   {
+    "title": "Al-Asmari AK, Athar MT, Kadasah SG. An updated phytopharmacological review on medicinal plant of Arab region: Apium graveolens Linn. Pharmacogn Rev 2017",
+    "url": "https://europepmc.org/article/PMC/PMC5414449"
+   },
+   {
+    "title": "Li S et al. Anti-gouty arthritis and anti-hyperuricemia properties of celery seed extracts in rodent models. Mol Med Rep 2019 (abstract)",
+    "url": "https://doi.org/10.3892/mmr.2019.10708"
+   },
+   {
+    "title": "Moghadam MH, Imenshahidi M, Mohajeri SA. Antihypertensive effect of celery seed on rat blood pressure in chronic administration. J Med Food 2013 (abstract)",
+    "url": "https://doi.org/10.1089/jmf.2012.2664"
+   },
+   {
+    "title": "Nahid K et al. The effect of an Iranian herbal drug on primary dysmenorrhea: a clinical controlled trial. J Midwifery Womens Health 2009 (abstract)",
+    "url": "https://doi.org/10.1016/j.jmwh.2008.12.006"
+   },
+   {
+    "title": "Ballmer-Weber BK et al. Celery allergy confirmed by double-blind, placebo-controlled food challenge. J Allergy Clin Immunol 2000 (abstract); Ballmer-Weber BK et al. Influence of food processing on the allergenicity of celery. Allergy 2002 (abstract), doi:10.1034/j.1398-9995.2002.1o3319.x; Wüthrich B et al. Celery allergy associated with birch and mugwort pollinosis. Allergy 1990 (abstract), doi:10.1111/j.1398-9995.1990.tb00941.x",
+    "url": "https://doi.org/10.1067/mai.2000.107196"
+   },
+   {
+    "title": "Berkley SF et al. Dermatitis in grocery workers associated with high natural concentrations of furanocoumarins in celery. Ann Intern Med 1986 (abstract)",
+    "url": "https://doi.org/10.7326/0003-4819-105-3-351"
+   },
+   {
+    "title": "Ljunggren B. Severe phototoxic burn following celery ingestion. Arch Dermatol 1990 (abstract)",
+    "url": "https://doi.org/10.1001/archderm.1990.01670340086014"
+   },
+   {
+    "title": "US eCFR: 21 CFR 182.20 — natural extractives generally recognized as safe",
+    "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-182/subpart-A/section-182.20"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "mesua-ferrea",
+  "scientific": "Mesua ferrea",
+  "synonyms": [],
+  "common": "Ceylon ironwood",
+  "otherNames": [
+   "Nagakesara (Sanskrit)",
+   "Gangaw (Burmese)",
+   "Ironwood tree"
+  ],
+  "family": "Calophyllaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowers and stamens",
+   "leaves",
+   "branches",
+   "stem bark",
+   "roots"
+  ],
+  "summary": "A tropical evergreen tree of South and Southeast Asia whose flowers (Nagakesara) go into Ayurvedic formulas such as Chyavanprash and Brahma Rasayana, a Thai fever remedy, and Uyghur medicine. It is used for fever, cough, asthma, itching, nausea, indigestion and kidney disease. Evidence is from laboratory and mouse studies, notably antimalarial activity; there are no controlled human trials of the plant alone. GBIF lists it as Vulnerable on the IUCN Red List.",
+  "actions": [
+   "antimalarial",
+   "antibacterial",
+   "febrifuge",
+   "expectorant",
+   "carminative",
+   "diuretic",
+   "antioxidant"
+  ],
+  "systems": [
+   "immune",
+   "respiratory",
+   "digestive",
+   "skin",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Ethanolic flower extract and the Thai fever remedy Pra-Sa-Chan-Dang that contains it were active against chloroquine-resistant Plasmodium falciparum; leaf and branch extracts suppressed parasites in infected mice by up to 55–63% at 600 mg/kg. No human trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used for fever across its range; the flowers are an ingredient of Pra-Sa-Chan-Dang, a Thai traditional fever remedy.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Used for cough, colds and asthma and described as an expectorant; not clinically tested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Used for dyspepsia and nausea and described as carminative.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "In Myanmar, flowers are used in traditional remedies; flower extract showed strong antibacterial activity against Proteus vulgaris and Staphylococcus aureus in the laboratory, and coumarins from the plant are being studied against drug-resistant bacteria.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "An ingredient of the Ayurvedic Brahma Rasayana, credited with improving memory. Flower extract inhibited acetylcholinesterase and β-amyloid aggregation in vitro and improved memory in mice given scopolamine.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "In Myanmar the flowers, mixed with thanaka, are used for the skin and for insomnia, palpitations, dizziness and breathlessness.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Nagakesara",
+    "uses": "Ingredient of Chyavanprash and Brahma Rasayana. Nagakesara powder (1 g, with Lodhra and Musta) was part of an Ayurvedic regimen given to 43 people with ulcerative colitis in an uncontrolled hospital study.",
+    "text": "Formulations Chyavanprash and Brahma Rasayana"
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Pra-Sa-Chan-Dang ingredient (Thai); Gangaw (Burmese)",
+    "uses": "Thai: flowers in a traditional fever remedy. Myanmar: flowers mixed with thanaka for the skin, insomnia, palpitations, dizziness and breathlessness."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried flowers or stamens ground to a powder (churna), usually combined with other herbs.",
+    "amount": "Ayurvedic ulcerative-colitis study (combination): Nagakesara churna 1 g three times daily with water, alongside other herbs."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mesua coumarins (4-alkyl- and 4-phenylcoumarins)",
+    "note": "from the flowers; active against chloroquine-resistant P. falciparum and multidrug-resistant bacteria in the lab"
+   },
+   {
+    "name": "xanthones",
+    "note": "from the roots; antiplasmodial in vitro"
+   },
+   {
+    "name": "friedelin, betulin, β-caryophyllene",
+    "note": "identified in leaf extract"
+   },
+   {
+    "name": "vitexin, isovitexin",
+    "note": "abundant flavonoids proposed as quality markers of the flowers"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "GBIF reports an IUCN Red List category of Vulnerable for Mesua ferrea, so sourcing from cultivated or certified-sustainable supplies matters. Mesua ferrea is a recognised Uyghur medicinal material; in Xinjiang the flower buds of Mammea siamensis are commonly sold in place of Mesua ferrea; the two differ in flower morphology but are chemically similar. No source for the traditional Ayurvedic use for bleeding piles could be verified, so it is not listed here; ulcerative colitis has no condition id."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Ethanolic leaf and branch extracts showed no observable toxicity in mice at a single oral dose of 2,000 mg/kg, and a subacute rat study of the flower extract found no serious toxicity at high dose. Human safety data were not found. Substitution with Mammea siamensis is common in some markets."
+  },
+  "history": "Native to Bangladesh, India, Nepal, Sri Lanka, Myanmar and Thailand, its flowers are an ingredient of classical Ayurvedic rasayanas such as Chyavanprash and Brahma Rasayana and of the Thai fever remedy Pra-Sa-Chan-Dang. It is also a medicinal material in Uyghur medicine in Xinjiang, where substitution with the flower buds of Mammea siamensis is widespread.",
+  "sources": [
+   {
+    "title": "Konyanee A et al. Exploring the potential antimalarial properties, safety profile, and phytochemical composition of Mesua ferrea Linn. PLoS One 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11611102"
+   },
+   {
+    "title": "Li T et al. Investigation on the antibacterial and anti-T3SS activity of traditional Myanmar medicinal plants. Evid Based Complement Alternat Med 2018",
+    "url": "https://europepmc.org/article/PMC/PMC6198585"
+   },
+   {
+    "title": "Plekratoke K et al. The effect of ethanol extract from Mesua ferrea Linn flower on Alzheimer's disease and its underlying mechanism. Curr Issues Mol Biol 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10217178"
+   },
+   {
+    "title": "Patel MV, Patel KB, Gupta SN. Effects of Ayurvedic treatment on forty-three patients of ulcerative colitis. Ayu 2010",
+    "url": "https://europepmc.org/article/PMC/PMC3202252"
+   },
+   {
+    "title": "Kuerban M et al. Comparative discriminant analysis of Mesua ferrea L. and its adulterants. Heliyon 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11004703"
+   },
+   {
+    "title": "GBIF: Mesua ferrea L. (IUCN Red List: Vulnerable)",
+    "url": "https://www.gbif.org/species/7330039"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "chamaecrista-absus",
+  "scientific": "Chamaecrista absus",
+  "synonyms": [
+   "Cassia absus"
+  ],
+  "common": "Chaksu",
+  "otherNames": [
+   "Chaksu"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds",
+   "leaves"
+  ],
+  "summary": "A small tropical legume whose seeds, chaksu, have Ayurvedic records for eye inflammation (conjunctivitis), coughs, asthma and bronchitis, skin and liver complaints, piles and wounds. Rat and mouse studies show blood-pressure-lowering, anti-arthritic and anti-seizure effects, but there are no human trials. The plant has reproductive toxicity and has been used as a contraceptive or abortifacient.",
+  "actions": [
+   "anti-inflammatory",
+   "hypotensive",
+   "antibacterial",
+   "antispasmodic"
+  ],
+  "systems": [
+   "eyes-ears",
+   "respiratory",
+   "skin",
+   "cardiovascular",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Used in traditional medicine for conjunctivitis; its anti-inflammatory use in conjunctivitis is described as well reported, but no clinical studies were found.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "bronchitis",
+    "evidence": "traditional",
+    "summary": "Recorded for bronchitis, asthma and cough in traditional medicine.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A crude extract lowered blood pressure and heart rate in anaesthetised rats and relaxed rabbit aorta; repeated doses lost effect (tachyphylaxis). The authors suggest a central or ganglion-blocking action.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Seed extracts (200 mg/kg) reduced paw swelling by 45–61% and lowered inflammatory markers in rats with adjuvant-induced arthritis.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "epilepsy",
+    "evidence": "limited",
+    "summary": "Seed extracts reduced seizure activity in mice kindled with pentylenetetrazole, apparently through the GABA pathway (the effect was probed with flumazenil).",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Listed in traditional medicine for wound healing, venereal ulcers and leucoderma.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "Listed among its traditional uses, along with constipation and headache.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Chaksu",
+    "uses": "Seeds used for bronchitis, asthma, cough, conjunctivitis, leucoderma, kidney and liver diseases, constipation, tumours, venereal ulcers, headache, haemorrhoids and wounds."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cassia absus seed extracts",
+    "uses": "Studied in animals and the laboratory for antihypertensive, antifertility, antifungal, anti-inflammatory, antihyperglycaemic, antibacterial, antioxidant and anticonvulsant activity; the seed alkaloids chaksine and isochaksine are characteristic constituents."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Powdered seeds used in traditional preparations; no attributed doses were found."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "chaksine, isochaksine",
+    "note": "seed alkaloids; the crude extract had d-tubocurarine-like neuromuscular blocking activity in frog muscle"
+   },
+   {
+    "name": "chrysophanol, aloe-emodin",
+    "note": "anthraquinones reported from the plant"
+   },
+   {
+    "name": "saturated and unsaturated fatty acids",
+    "note": "reported constituents"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Accepted name per GBIF is Chamaecrista absus (L.) H.S.Irwin & Barneby; most pharmacological papers use the synonym Cassia absus. The list hint mentions Unani use for eye disease, but no fetched source described Unani use specifically, so only the Ayurvedic record is given. IUCN: Least Concern (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy or trying to conceive: reported reproductive toxicity and use as a birth-control agent or abortifacient"
+   ],
+   "sideEffects": [],
+   "toxicity": "Acute toxicity studies found no toxicity at 2,000 mg/kg, but the plant has reproductive toxicity. The crude extract showed curare-like neuromuscular blocking activity in isolated frog muscle."
+  },
+  "history": "Chaksu has Ayurvedic ethnomedical records, and a 2018 review gathered scientific literature on it reaching back to 1935; the seed alkaloids chaksine and isochaksine are among its characteristic constituents.",
+  "sources": [
+   {
+    "title": "Ahmad S et al. Phytochemistry and pharmacological potential of Cassia absus: a review. J Pharm Pharmacol 2018 (abstract)",
+    "url": "https://doi.org/10.1111/jphp.12816"
+   },
+   {
+    "title": "Aftab K et al. Traditional medicine Cassia absus L. (chaksu): pharmacological evaluation. Phytomedicine 1996 (abstract)",
+    "url": "https://doi.org/10.1016/s0944-7113(96)80045-6"
+   },
+   {
+    "title": "Ullah MI et al. Assessment of in vivo antiepileptic potential and phytochemical analysis of Cassia absus seed extracts. Heliyon 2023 (abstract)",
+    "url": "https://doi.org/10.1016/j.heliyon.2023.e14660"
+   },
+   {
+    "title": "Gul B et al. Cassia absus-mediated upregulation of IL-4, IL-10 and downregulation of IL-1β, IL-6, TNF-α, NF-κB, IFN-γ in CFA-induced arthritis model. Inflammopharmacology 2023 (abstract)",
+    "url": "https://doi.org/10.1007/s10787-023-01185-1"
+   },
+   {
+    "title": "GBIF: Chamaecrista absus (L.) H.S.Irwin & Barneby",
+    "url": "https://www.gbif.org/species/2949868"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "aphloia-theiformis",
+  "scientific": "Aphloia theiformis",
+  "synonyms": [],
+  "common": "Change tree",
+  "otherNames": [
+   "Change écorce / Bois change écorce (Réunion)",
+   "Fandamane, Bois goyave (Mauritius)",
+   "Bois d'anémone (Rodrigues)",
+   "Bois merle (Seychelles)",
+   "Voafotsy, Fandramanana, Maramanana (Madagascar)"
+  ],
+  "family": "Aphloiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves"
+  ],
+  "summary": "A small tree of Madagascar, the Comoros, the Mascarenes, the Seychelles and tropical Africa, the only species in its family; its name means 'tea-shaped', and its leaves are drunk as an herbal tea. It is used for dysentery, fever, rheumatism, jaundice, skin infections, wounds, diabetes and cataract, and is listed in the French Pharmacopoeia among Réunion's medicinal plants. Evidence is laboratory and animal work, much of it on its main compound, mangiferin.",
+  "actions": [
+   "antioxidant",
+   "anti-inflammatory",
+   "antiviral",
+   "antibacterial",
+   "hypoglycaemic",
+   "diuretic",
+   "febrifuge"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "endocrine",
+   "skin",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Used in Mauritius for diabetes and obesity. Leaf extracts and fractions inhibited the carbohydrate-digesting enzymes α-amylase and α-glucosidase, and lipase, in test-tube studies; no human trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Used alone or with other plants for dysentery and gastrointestinal infections.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used for fever and malaria in Indian Ocean ethnomedicine.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Used for rheumatism; a phenolic fraction of the leaves reduced carrageenan-induced paw swelling in rats.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Leaf extract blocked Zika virus and all four dengue serotypes from attaching to human cells in the laboratory by acting directly on virus particles.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used for wound healing, ulcers and skin infections; crude extract was antimicrobial against Staphylococcus aureus and Candida albicans in disc tests.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Used for jaundice.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Reported in ethnomedicine for cataract; untested.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Fandramanana / Voafotsy (Malagasy); Change écorce (Réunion); Fandamane (Mauritius)",
+    "uses": "Leaf tea and preparations used across Madagascar and the Mascarene Islands for dysentery, fever, as a diuretic, for rheumatism, ulcers, jaundice, gut and skin infections, cataract, high cholesterol, diabetes and wound healing."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Aphloia theiformis leaf extract",
+    "uses": "Mangiferin-rich extracts studied for antioxidant, antiviral (Zika, dengue), enzyme-inhibiting antidiabetic, anti-inflammatory, antimicrobial and photoprotective activity."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "The leaves are consumed as an herbal tea; infusions and decoctions contain almost exclusively mangiferin and its derivatives among their polyphenols."
+   },
+   {
+    "form": "decoction",
+    "how": "Leaves boiled in water, alone or with other medicinal plants."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mangiferin",
+    "note": "C-glycosylated xanthone; the main secondary metabolite of the leaves and the dominant polyphenol of its tea"
+   },
+   {
+    "name": "tormentic and hydroxytormentic acids and their glucoside esters",
+    "note": "triterpenoid saponins of the leaves"
+   },
+   {
+    "name": "flavonoids",
+    "note": "reported alongside xanthones in leaf extracts"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "French Pharmacopoeia (Pharmacopée française)"
+   ],
+   "notes": "Listed in the French Pharmacopoeia among the medicinal plants of Réunion Island. Formerly placed in Flacourtiaceae; now the only species of Aphloiaceae. IUCN: Least Concern (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Consumed as an herbal tea and described as edible; no formal human toxicity studies were found. A 2025 zebrafish study set maximum non-toxic concentrations for the aqueous extracts of Réunion medicinal plants including this one."
+  },
+  "history": "The genus name comes from the Greek for 'without bark' and the species name from the Latin for 'tea-shaped'. Long used as a household tea in the islands of the western Indian Ocean, it was among the Réunion plants added to the French Pharmacopoeia in recent years.",
+  "sources": [
+   {
+    "title": "Picot MCN, Mahomoodally F. Effects of Aphloia theiformis on key enzymes related to diabetes mellitus. Pharm Biol 2017",
+    "url": "https://europepmc.org/article/PMC/PMC6130527"
+   },
+   {
+    "title": "Grauzdytė D et al. Mangiferin rich products from Aphloia theiformis (Vahl) Benn leaves: extraction, fractionation, phytochemical characterization, and antioxidant properties. Molecules 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7248941"
+   },
+   {
+    "title": "Clain E et al. Extract from Aphloia theiformis, an edible indigenous plant from Reunion Island, impairs Zika virus attachment to the host cell surface. Sci Rep 2018",
+    "url": "https://europepmc.org/article/PMC/PMC6052117"
+   },
+   {
+    "title": "Checkouri E et al. Evaluation of polyphenol content and antioxidant capacity of aqueous extracts from eight medicinal plants from Reunion Island. Antioxidants 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7650546"
+   },
+   {
+    "title": "Gence L et al. Toxicity and therapeutic effects of aqueous extracts from reunionese medicinal plants: insights from zebrafish models. Biomed Pharmacother 2025 (abstract)",
+    "url": "https://doi.org/10.1016/j.biopha.2025.118305"
+   },
+   {
+    "title": "GBIF: Aphloia theiformis (Vahl) Benn.",
+    "url": "https://www.gbif.org/species/7274054"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cnidoscolus-chayamansa",
+  "scientific": "Cnidoscolus chayamansa",
+  "synonyms": [
+   "Cnidoscolus aconitifolius subsp. aconitifolius (accepted name per GBIF)",
+   "Cnidoscolus aconitifolius"
+  ],
+  "common": "Chaya",
+  "otherNames": [
+   "Chaya, chaycol (Mayan)",
+   "Tree spinach"
+  ],
+  "family": "Euphorbiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves"
+  ],
+  "summary": "A shrub of southern Mexico and Central America whose leaves are a protein- and mineral-rich green vegetable (a 'quelite') of the Yucatán Maya and are used medicinally for diabetes, high blood lipids, inflammation and gut problems. A small uncontrolled trial found a daily chaya drink lowered triglycerides; antidiabetic and kidney-protective effects are shown only in rats. The raw leaves contain toxic cyanogenic (hydrocyanic) glycosides, and cooking is considered essential before eating them.",
+  "actions": [
+   "hypoglycaemic",
+   "antioxidant",
+   "anti-inflammatory",
+   "hepatoprotective"
+  ],
+  "systems": [
+   "endocrine",
+   "cardiovascular",
+   "digestive",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "In a single-arm trial, 30 adults with dyslipidaemia drank 500 ml of chaya beverage daily for 6 weeks; serum triglycerides fell significantly and plasma antioxidant activity rose. There was no control group.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Proposed in Mexico as an herbal medicine for diabetes. Leaf extract had an acute blood-sugar-lowering effect in diabetic rats, but the authors say results are not conclusive. A tamal made with chaya had a somewhat lower glycaemic index than plain tamal in 10 healthy volunteers.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "kidney",
+    "evidence": "limited",
+    "summary": "Leaf extract (100–200 mg/kg) largely prevented the rise in urea and creatinine and the kidney damage caused by long-term alcohol in rats. No human data were found.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "In traditional medicine the leaves are used for inflammatory diseases including arthritis.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Used traditionally for gastrointestinal problems.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Chaya / chaycol (Mayan)",
+    "uses": "Cultivated and eaten by the Indigenous peoples of Yucatán in many traditional dishes of southeast Mexico; considered to reduce the severity of diabetes, and a chaya infusion to lower blood lipids. Leaves also used for inflammatory diseases such as arthritis, for cancer and for gastrointestinal problems."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cnidoscolus aconitifolius leaf",
+    "uses": "Leaf extracts studied for antioxidant, antimutagenic, antidiabetic, kidney- and liver-protective and lipid-lowering effects."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Leaves cooked as a green vegetable; cooking slightly reduces nutrient content but is needed to inactivate the toxic hydrocyanic glycosides.",
+    "for": [
+     "diabetes"
+    ]
+   },
+   {
+    "form": "juice",
+    "how": "Leaf drink made by mixing soaked, disinfected leaves with water.",
+    "amount": "Dyslipidaemia trial: 40 g of leaves per 1 L of water, 500 ml daily for 6 weeks.",
+    "for": [
+     "cholesterol"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried leaves sold and drunk as a tea; the dried leaves keep a high polyphenol content.",
+    "for": [
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "quercetin, kaempferol",
+    "note": "the most abundant phenolics identified in chaya leaf"
+   },
+   {
+    "name": "rutin, protocatechuic acid",
+    "note": "quantified in leaf extract"
+   },
+   {
+    "name": "hydrocyanic (cyanogenic) glycosides",
+    "note": "toxic constituents of the raw leaves, inactivated by cooking"
+   },
+   {
+    "name": "protein, calcium, potassium, iron, ascorbic acid, β-carotene",
+    "note": "leaves contain more of these than spinach"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "GBIF treats Cnidoscolus chayamansa McVaugh as a synonym of Cnidoscolus aconitifolius subsp. aconitifolius; much of the research uses C. aconitifolius, and a comparison found no meaningful nutritional difference between the two chaya types. The given name is kept here."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Eating raw leaves"
+   ],
+   "sideEffects": [],
+   "toxicity": "The leaves contain toxic hydrocyanic (cyanogenic) glycosides; cooking before eating is described as essential to inactivate them. Leaf extract was not toxic to bacteria in mutagenicity tests and was only slightly cytotoxic to human cells in vitro."
+  },
+  "history": "Chaya is one of the main quelites, the edible greens of Mexico and Central America, and is grown in Maya home gardens of the Yucatán. It has been compared with spinach as a richer source of protein, minerals and vitamins.",
+  "sources": [
+   {
+    "title": "Guevara-Cruz M et al. Chaya leaf decreased triglycerides and improved oxidative stress in subjects with dyslipidemia. Front Nutr 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8343181"
+   },
+   {
+    "title": "Loarca-Piña G et al. Antioxidant, antimutagenic, and antidiabetic activities of edible leaves from Cnidoscolus chayamansa Mc. Vaugh. J Food Sci 2010 (abstract)",
+    "url": "https://doi.org/10.1111/j.1750-3841.2009.01505.x"
+   },
+   {
+    "title": "Morales-Guerrero JC et al. Glycemic index and glycemic load of two dishes cooked with alache (Anoda cristata) and chaya (Cnidoscolus aconitifolius) plants from the traditional Mexican diet. J Med Food 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10285376"
+   },
+   {
+    "title": "Adaramoye OA, Aluko A. Methanolic extract of Cnidoscolus aconitifolius attenuates renal dysfunction induced by chronic ethanol administration in Wistar rats. Alcohol Alcohol 2011 (abstract)",
+    "url": "https://doi.org/10.1093/alcalc/agq082"
+   },
+   {
+    "title": "Vargas-Madriz ÁF et al. Comparison of phytochemical composition and untargeted metabolomic analysis of an extract from Cnidoscolus aconitifolius and Porophyllum ruderale. Plants 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10222540"
+   },
+   {
+    "title": "Kuti JO, Kuti HO. Proximate composition and mineral content of two edible species of Cnidoscolus (tree spinach). Plant Foods Hum Nutr 1999 (abstract)",
+    "url": "https://doi.org/10.1023/a:1008081501857"
+   },
+   {
+    "title": "GBIF: Cnidoscolus chayamansa McVaugh (synonym of C. aconitifolius subsp. aconitifolius)",
+    "url": "https://www.gbif.org/species/3073521"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "pittosporum-viridiflorum",
+  "scientific": "Pittosporum viridiflorum",
+  "synonyms": [],
+  "common": "Cheesewood",
+  "otherNames": [
+   "Kasuur (Afrikaans)",
+   "umVusamvu (Zulu)"
+  ],
+  "family": "Pittosporaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark",
+   "leaves"
+  ],
+  "summary": "A tree of South Africa and tropical Africa used extensively in African traditional medicine by many peoples, for general well-being, wounds, stomach and bowel complaints, sexually transmitted diseases, kidney and circulatory problems, tuberculosis and malaria. Laboratory studies show antimicrobial, antiviral and antimalarial activity, but extracts were toxic to mice and to cells at active doses, and no human studies were found.",
+  "actions": [
+   "antibacterial",
+   "antifungal",
+   "antiviral",
+   "antimalarial",
+   "antioxidant",
+   "anti-inflammatory",
+   "tonic"
+  ],
+  "systems": [
+   "immune",
+   "digestive",
+   "skin",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used by the Meru of Kenya for malaria. Water and methanol extracts were toxic to mice, but at a lower dose prolonged survival of mice infected with malaria parasites; the extracts were about as toxic to mammalian cells as to parasites.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Eastern Cape healers use an infusion for opportunistic fungal infections in people with HIV/AIDS, including cryptococcal meningitis. Bark extracts had strong antioxidant activity in vitro, and leaf extracts inhibited Bacillus anthracis (vaccine strain) at 0.08 mg/ml.",
+    "sources": [
+     2,
+     4
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "Used for gastrointestinal diseases in African traditional medicine; antidiarrhoeal activity has been tested in laboratory models.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tuberculosis",
+    "evidence": "traditional",
+    "summary": "Tuberculosis is one of the diseases for which it is used in African traditional medicine.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "limited",
+    "summary": "Methanol and ethanol leaf extracts were among the most active of five South African medicinal plants against influenza A virus in cell culture.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Wounds are one of ten categories of traditional use recorded in a 2017 review.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "Used as a chewing stick for oral hygiene and for oral fungal infections in HIV-positive patients.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "umVusamvu (Zulu); cheesewood",
+    "uses": "Bark and leaves used by various peoples for well-being and as a tonic, wounds, gastrointestinal and sexually transmitted diseases, kidney, circulatory and inflammatory disorders, cancer, tuberculosis and malaria; infusion for opportunistic fungal infections in HIV/AIDS in the Eastern Cape; chewing stick for oral hygiene; also given to cows, camels, goats and sheep to increase milk."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Pittosporum viridiflorum extracts",
+    "uses": "Tested for antimicrobial, antidiarrhoeal, antimalarial, anticancer, anti-inflammatory, antioxidant and acaricidal activity; compounds with antimalarial, anticancer and acaricidal properties have been isolated."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Infusion, as used by Eastern Cape healers for opportunistic fungal infections in HIV/AIDS patients.",
+    "for": [
+     "infection"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Water extracts of bark or leaves, as used in Meru (Kenya) malaria remedies.",
+    "for": [
+     "malaria"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "phenolics, flavonoids, proanthocyanidins",
+    "note": "abundant in the bark; antioxidant in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "IUCN: Least Concern (GBIF). A 2017 review recommends a detailed toxicological study, including genotoxicity, which had not yet been done."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Methanol and water extracts were toxic to mice in a Kenyan antimalarial study and were cytotoxic to Vero cells with a selectivity index of only 1–2.5. Toxicological effects have been reported, and genotoxicity has not been evaluated. Against human Chang liver cells, hexane and acetone extracts showed relatively weak (but not absent) cytotoxicity."
+  },
+  "history": "A widely used medicinal tree of South Africa and tropical Africa, recorded in the medicine of Zulu, Eastern Cape and Meru (Kenya) healers among others; it is one of the plants South African healers use for opportunistic infections in HIV/AIDS.",
+  "sources": [
+   {
+    "title": "Madikizela B, McGaw LJ. Pittosporum viridiflorum Sims (Pittosporaceae): a review on a useful medicinal plant native to South Africa and tropical Africa. J Ethnopharmacol 2017 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2017.05.005"
+   },
+   {
+    "title": "Muthaura CN et al. Antimalarial activity of some plants traditionally used in Meru district of Kenya. Phytother Res 2007 (abstract)",
+    "url": "https://doi.org/10.1002/ptr.2170"
+   },
+   {
+    "title": "Otang WM, Grierson DS, Ndip RN. Phytochemical studies and antioxidant activity of two South African medicinal plants traditionally used for the management of opportunistic fungal infections in HIV/AIDS patients. BMC Complement Altern Med 2012",
+    "url": "https://europepmc.org/article/PMC/PMC3364152"
+   },
+   {
+    "title": "Mehrbod P et al. South African medicinal plant extracts active against influenza A virus. BMC Complement Altern Med 2018",
+    "url": "https://europepmc.org/article/PMC/PMC5872571"
+   },
+   {
+    "title": "Elisha IL et al. The efficacy and safety of nine South African medicinal plants in controlling Bacillus anthracis Sterne vaccine strain. BMC Complement Altern Med 2016",
+    "url": "https://europepmc.org/article/PMC/PMC4705697"
+   },
+   {
+    "title": "Otang WM, Grierson DS, Ndip RN. Cytotoxicity of three South African medicinal plants using the Chang liver cell line. Afr J Tradit Complement Altern Med 2014 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC4202640"
+   },
+   {
+    "title": "GBIF: Pittosporum viridiflorum Sims",
+    "url": "https://www.gbif.org/species/2986302"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "rosa-laevigata",
+  "scientific": "Rosa laevigata",
+  "synonyms": [],
+  "common": "Cherokee rose",
+  "otherNames": [
+   "Jin ying zi (Chinese, fruit; Fructus Rosae laevigatae)",
+   "Jin ying gen / Tuogudan (Chinese, root)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried ripe fruit (hip)",
+   "root"
+  ],
+  "summary": "An evergreen climbing rose whose hips, jin ying zi, are an astringent of Chinese medicine first recorded in the 10th century and listed in the Chinese Pharmacopoeia for spermatorrhoea, frequent urination and bedwetting, uterine bleeding and chronic diarrhoea. The root, jin ying gen, is the main ingredient of Chinese patent medicines for urinary and gynaecological infections. The pharmacology is from cell and animal studies; no controlled human trials were found.",
+  "actions": [
+   "astringent",
+   "antioxidant",
+   "anti-inflammatory",
+   "hepatoprotective",
+   "antibacterial"
+  ],
+  "systems": [
+   "urinary",
+   "reproductive",
+   "digestive",
+   "liver"
+  ],
+  "uses": [
+   {
+    "condition": "overactive-bladder",
+    "evidence": "traditional",
+    "summary": "The Chinese Pharmacopoeia lists the fruit for frequent urination and enuresis ('consolidating the essence and shrinking urine'); it is said to reduce night-time urination. A hospital report attributes improvement in age-related urinary incontinence to root extracts, but no controlled trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Fruit and root are used to 'astringe the intestines and stop diarrhoea', and the root for dysentery.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "heavy-periods",
+    "evidence": "traditional",
+    "summary": "Fruit and root are listed for metrorrhagia (abnormal uterine bleeding); the root also for uterine prolapse.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "Root is a main ingredient of Sanjin Tablets, a Chinese patent medicine indicated for acute and chronic pyelonephritis, cystitis and urinary tract infections; root extracts were antibacterial in vitro.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney",
+    "evidence": "limited",
+    "summary": "Fruit extracts protected the kidneys in diabetic rats, and total flavonoids from the fruit reduced creatinine, urea and oxidative damage in rats with kidney ischaemia-reperfusion injury.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "Total saponins from the fruit protected against carbon-tetrachloride liver fibrosis in rats, and total flavonoids against oxidative liver injury in animal studies.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Jin ying zi (fruit)",
+    "uses": "Enters the kidney, bladder and large-intestine meridians; consolidates essence and reduces urination, stops leucorrhoea, astringes the intestines and stops diarrhoea. Used for spermatorrhoea, frequent urination and enuresis, metrorrhagia and diarrhoea. The Ming-dynasty Compendium warns against taking it 'for no reason' merely to prolong sexual pleasure.",
+    "text": "Han Baosheng, Shu Ben Cao (935–960 AD); Compendium of Materia Medica (Ming dynasty); Chinese Pharmacopoeia 2020"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Jin ying gen / Tuogudan (root)",
+    "uses": "Described as neutral in nature and non-toxic; strengthens the essence and astringes the intestines; used for spermatorrhoea, enuresis, dysentery, diarrhoea, metrorrhagia, uterine prolapse, haemorrhoids and scalds. Main ingredient of Gynaecological Qian Jin Tablets, Sanjin Tablets and Guangdong herbal tea.",
+    "text": "Ri Hua Zi Ben Cao"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Rosa laevigata total flavonoids and saponins",
+    "uses": "About 148 compounds isolated; extracts studied for antioxidant, anti-inflammatory, kidney- and liver-protective, lipid-lowering, cardioprotective, antiviral, antibacterial and antitumour effects in animals and cells."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Chinese patent medicines: the fruit in Shuiluerwei pills and Zhuangyaojianshen pills or tablets; the root in Sanjin Tablets and Gynaecological Qian Jin Tablets or Capsules.",
+    "for": [
+     "uti",
+     "overactive-bladder"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Fruit used in juices, fruit wines and yoghurt; a brown pigment from the fruit is used as a food colouring."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids (total flavonoids of the fruit)",
+    "note": "antioxidant; kidney- and liver-protective in rats"
+   },
+   {
+    "name": "triterpenoids and triterpene saponins",
+    "note": "fruit saponins anti-fibrotic in rat liver"
+   },
+   {
+    "name": "tannins, lignans, polyphenols, polysaccharides",
+    "note": "fruit polysaccharides lowered lipids in high-fat-diet animals"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (Fructus Rosae laevigatae, Jinyingzi)"
+   ],
+   "notes": "The fruit (Jinyingzi) is included in the Chinese Pharmacopoeia. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Relatively few toxicity studies exist. In a 90-day rat study, total fruit flavonoids caused no toxicity at 500 mg/kg/day (the no-observed-adverse-effect level); at 1,000–2,000 mg/kg/day there were mild effects including lower platelet counts and changes in heart and adrenal weight. The fruit's brown pigment was not mutagenic in early tests."
+  },
+  "history": "Jin ying zi was first recorded in the Shu Ben Cao, compiled by Han Baosheng in 935–960 AD, and a Ming-dynasty Compendium discussed when it should and should not be taken. Today its root and fruit are the basis of Chinese patent medicines whose sales a 2022 review put at around US$5 billion.",
+  "sources": [
+   {
+    "title": "Quan XX et al. Traditional uses, phytochemical, pharmacology, quality control and modern applications of two important Chinese medicines from Rosa laevigata Michx.: a review. Front Pharmacol 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9582767"
+   },
+   {
+    "title": "Zhang S et al. Subchronic toxicity study of the total flavonoids from Rosa laevigata Michx fruit in rats. Regul Toxicol Pharmacol 2012 (abstract)",
+    "url": "https://doi.org/10.1016/j.yrtph.2011.12.009"
+   },
+   {
+    "title": "Zhao L et al. Protective effect of the total flavonoids from Rosa laevigata Michx fruit on renal ischemia-reperfusion injury. Molecules 2016 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC6272996"
+   },
+   {
+    "title": "Dong D et al. Protective effect of the total saponins from Rosa laevigata Michx fruit against carbon tetrachloride-induced liver fibrosis in rats. Nutrients 2015 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC4488818"
+   },
+   {
+    "title": "GBIF: Rosa laevigata Michx.",
+    "url": "https://www.gbif.org/species/3002751"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "stellaria-media",
+  "scientific": "Stellaria media",
+  "synonyms": [
+   "Alsine media"
+  ],
+  "common": "Chickweed",
+  "otherNames": [
+   "Star chickweed"
+  ],
+  "family": "Caryophyllaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole fresh herb",
+   "leaves"
+  ],
+  "summary": "A small, brittle-stemmed weed of fields and gardens worldwide, used fresh as a cooling poultice or ointment on ulcers, sore eyes, itching and inflamed skin in American Eclectic medicine, by the Chippewa and Iroquois, and in folk medicine across Asia. Laboratory and rodent studies show anti-inflammatory, antioxidant and anti-obesity effects, but no human trials were found.",
+  "actions": [
+   "demulcent",
+   "emollient",
+   "antipruritic",
+   "anti-inflammatory",
+   "vulnerary",
+   "antioxidant"
+  ],
+  "systems": [
+   "skin",
+   "eyes-ears",
+   "respiratory",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Decoctions are used for their moisturising, soothing properties to relieve skin itching; Eclectic physicians applied an ointment of the bruised fresh leaves in lard to many skin diseases.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Fresh bruised leaves were poulticed on long-standing leg ulcers (King's American Dispensatory); Iroquois people applied a raw compound poultice to cuts and wounds; in India a leaf decoction is used to dress deep wounds and stop bleeding.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Bruised leaves were applied in acute ophthalmia (King's); the Chippewa used a strained leaf decoction as a wash for sore eyes.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "traditional",
+    "summary": "A tincture was recommended for shifting rheumatic pains (King's); Iroquois poultices with other plants were applied to swellings, and in India the pounded plant is used as a plaster for dislocations and swelling.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Used for obesity in India. Extracts and juice inhibited fat- and starch-digesting enzymes and reduced weight-related measures in rodent studies; no human data were found.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "Dried leaves made into pills, powders or decoctions are used for haemorrhoids in Asian and African folk medicine.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "bronchitis",
+    "evidence": "traditional",
+    "summary": "The whole plant is used for asthma, bronchitis and other lung diseases, and leaf decoctions for acute respiratory illness in Asia and tropical Africa.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Stellaria (chickweed)",
+    "uses": "A cooling demulcent; fresh bruised leaves as a poultice changed 2–3 times a day on indolent leg ulcers and in acute ophthalmia; ointment of fresh leaves in lard for erysipelas, ulceration and skin disease; tincture for shifting rheumatic pains.",
+    "text": "Felter & Lloyd, King's American Dispensatory (1898), citing J. King"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Chickweed (Chippewa, Iroquois)",
+    "uses": "Chippewa: strained leaf decoction as an eyewash for sore eyes. Iroquois: raw compound poultice for cuts and wounds; poultice of the plant with others for swellings.",
+    "text": "Densmore 1928; Herrick 1977; Rousseau 1945 (via Native American Ethnobotany Database)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Stellaria media extracts",
+    "uses": "Extracts studied in cells and rodents for anti-inflammatory, analgesic, antioxidant, antimicrobial, anti-obesity, antidiabetic, anxiolytic and antileishmanial activity."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "poultice",
+    "how": "Fresh leaves bruised and applied to the skin, changed two or three times a day (King's American Dispensatory).",
+    "for": [
+     "wounds",
+     "eczema"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Fresh leaves bruised into fresh lard to make a cooling ointment (King's American Dispensatory).",
+    "for": [
+     "eczema",
+     "wounds"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Leaves boiled and strained; used as a wash (e.g. Chippewa eyewash) or taken internally in Asian and African folk use.",
+    "for": [
+     "eyes"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "triterpenoid saponins (gypsogenin and oleanolic acid derivatives)",
+    "note": "isolated from the plant"
+   },
+   {
+    "name": "apigenin and kaempferol glycosides, acacetin glycosides",
+    "note": "main phenolics; antioxidant in skin-cell and test-tube studies"
+   },
+   {
+    "name": "stellariose",
+    "note": "oligosaccharide reported from the plant"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Not evaluated by IUCN (GBIF). No pharmacopoeial or regulatory monograph was verified."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "A methanolic extract had an oral LD50 above 5,000 mg/kg in rats. No human safety studies were found, and a 2020 review called for toxicological evaluation before further development."
+  },
+  "history": "John King, the Eclectic physician, wrote of seeing bruised fresh chickweed leaves bring 'the most decided and immediately beneficial results' on leg ulcers of many years' standing. Probably introduced from Europe, it was by 1898 common throughout the United States around dwellings and in moist, shady fields.",
+  "sources": [
+   {
+    "title": "Felter HW, Lloyd JU. King's American Dispensatory (1898): Stellaria — Chickweed, via Henriette's Herbal",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/stellaria.html"
+   },
+   {
+    "title": "Oladeji OS, Oyebamiji AK. Stellaria media (L.) Vill. — a plant with immense therapeutic potentials: phytochemistry and pharmacology. Heliyon 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7284062"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Stellaria media",
+    "url": "http://naeb.brit.org/uses/search/?string=Stellaria+media"
+   },
+   {
+    "title": "Cusumano G et al. Small steps to the big picture for health-promoting applications through the use of chickweed (Stellaria media). Food Sci Nutr 2024 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC11606822"
+   },
+   {
+    "title": "GBIF: Stellaria media (L.) Vill.",
+    "url": "https://www.gbif.org/species/5384604"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "smilax-china",
+  "scientific": "Smilax china",
+  "synonyms": [],
+  "common": "China root",
+  "otherNames": [
+   "Baqia / Jin gang teng (Chinese)",
+   "Chobchini (Unani)",
+   "Radix (Rhizoma) Chinae (historical Latin)"
+  ],
+  "family": "Smilacaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "A prickly climbing vine of Japan, Korea and China whose knotty rhizome, the 'China root' of Renaissance European commerce, was a famous imported medicine (Vesalius wrote an Epistle on the China Root in 1546) and a substitute for sarsaparilla. In Chinese medicine it is a heat-clearing, dampness-eliminating herb in the Chinese Pharmacopoeia, widely used for pelvic inflammatory disease, gout and arthritis; in Unani medicine it is the chief ingredient of Majoon Chobchini for rheumatoid arthritis. Evidence comes from animal studies; no controlled human trials of the plant were found.",
+  "actions": [
+   "anti-inflammatory",
+   "antioxidant",
+   "diuretic"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "reproductive",
+   "skin",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Used in Chinese medicine for rheumatoid arthritis, and in Unani medicine as the main ingredient of Majoon Chobchini, used in India for rheumatoid arthritis; that compound reduced disease severity and bone-destroying osteoclast activity in arthritic rats.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "gout",
+    "evidence": "limited",
+    "summary": "A traditional Chinese remedy for gout. An ethyl acetate fraction (250 mg/kg) lowered uric acid in hyperuricaemic mice and rats, and its caffeic acid, resveratrol, rutin and oxyresveratrol inhibited xanthine oxidase in vitro.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Extensively used in Chinese medicine for pelvic inflammatory disease, often alongside antibiotics, as granules, syrups, pills and capsules; the supporting evidence cited is mechanistic (network pharmacology and animal studies).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "psoriasis",
+    "evidence": "limited",
+    "summary": "Quercetin isolated from the rhizome produced orthokeratosis in the mouse-tail psoriasis model and the methanol extract reduced inflammation in rats.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "epilepsy",
+    "evidence": "limited",
+    "summary": "In mice, rhizome extracts (200–400 mg/kg) shortened hind-limb extension in electroshock seizures and delayed chemically (pentylenetetrazole) induced seizures, without impairing motor coordination; they did not prevent electroshock seizures outright.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Baqia / Jin gang teng",
+    "uses": "Heat-clearing, detoxicating and dampness-eliminating; used for pelvic inflammatory disease (seen as dampness-heat and blood stasis), gout and rheumatoid arthritis. Illustrated in the Chongxiu Zhenghe Jingshi Zhenglei Beiyong Bencao (1249) and the Compendium of Materia Medica.",
+    "text": "Chinese Pharmacopoeia"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Chobchini",
+    "uses": "Rhizome is the largest ingredient (250 g of 480 g) of Majoon Chobchini, a polyherbal compound with orchid tuber, galangal, borage flower, silk cocoon and other drugs, used in India for rheumatoid arthritis."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "China root (Rhizoma Chinae)",
+    "uses": "Imported from eastern Asia as a commercial drug and used as a substitute for sarsaparilla, though judged less active; Vesalius's 1546 Epistle on the China Root dealt with how to give its decoction.",
+    "text": "Vesalius, Epistola rationem modumque propinandi radicis Chynae decocti (1546); King's American Dispensatory (1898)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Decoction of the rhizome, the form discussed by Vesalius."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Chinese granules, syrups, pills and capsules for pelvic inflammatory disease; the Unani compound Majoon Chobchini.",
+    "for": [
+     "infection",
+     "arthritis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "steroidal saponins",
+    "note": "a principal compound class of the rhizome"
+   },
+   {
+    "name": "flavonoids (engeletin, isorhamnetin, quercetin, rutin)",
+    "note": "linked to anti-inflammatory and anti-fibrotic effects in animal models"
+   },
+   {
+    "name": "stilbenes (resveratrol, oxyresveratrol)",
+    "note": "inhibit xanthine oxidase in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Not evaluated by IUCN (GBIF). The list hint describes China root as a 16th-century syphilis remedy; the fetched sources confirm its Renaissance European use (Vesalius 1546) and use as a sarsaparilla substitute but none stated syphilis explicitly, so that indication is not given."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "sedatives",
+     "effect": "In mice, rhizome extracts potentiated pentobarbitone-induced sleep, suggesting possible additive sedation.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "No human safety data were found. In mice, ethanolic rhizome extract and its ethyl acetate fraction caused no deaths or gross behavioural changes at 2 g/kg orally and did not impair motor coordination."
+  },
+  "history": "The large knotty rhizome reached Europe as 'China root' and was sold as a sarsaparilla substitute. In 1546 Andreas Vesalius, after leaving his post at Padua, published his Epistle on the China Root, a letter on how to administer its decoction that he also used to defend his criticism of Galen.",
+  "sources": [
+   {
+    "title": "Zhang Y et al. The underlying molecular mechanisms involved in traditional Chinese medicine Smilax china L. for the treatment of pelvic inflammatory disease. Evid Based Complement Alternat Med 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8052137"
+   },
+   {
+    "title": "Chen L et al. Anti-hyperuricemic and nephroprotective effects of Smilax china L. J Ethnopharmacol 2011 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2011.03.033"
+   },
+   {
+    "title": "Samarpita S et al. Majoon Chobchini attenuates arthritis disease severity and RANKL-mediated osteoclastogenesis in rheumatoid arthritis. 3 Biotech 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8446481"
+   },
+   {
+    "title": "Vijayalakshmi A et al. Screening of flavonoid quercetin from the rhizome of Smilax china Linn. for anti-psoriatic activity. Asian Pac J Trop Biomed 2012 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC3609293"
+   },
+   {
+    "title": "Vijayalakshmi A et al. Anticonvulsant and neurotoxicity profile of the rhizome of Smilax china Linn. in mice. Indian J Pharmacol 2011",
+    "url": "https://europepmc.org/article/PMC/PMC3062115"
+   },
+   {
+    "title": "Compier AH. Rhazes in the renaissance of Andreas Vesalius. Med Hist 2012",
+    "url": "https://europepmc.org/article/PMC/PMC3314893"
+   },
+   {
+    "title": "Felter HW, Lloyd JU. King's American Dispensatory (1898): Sarsaparilla (related species: Smilax China), via Henriette's Herbal",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/smilax.html"
+   },
+   {
+    "title": "GBIF: Smilax china L.",
+    "url": "https://www.gbif.org/species/5295472"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "melia-azedarach",
+  "scientific": "Melia azedarach",
+  "synonyms": [],
+  "common": "Chinaberry",
+  "otherNames": [
+   "Ku lian (Chinese; bark ku lian pi)",
+   "Pride of India",
+   "Bead-tree",
+   "Persian lilac"
+  ],
+  "family": "Meliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark and root bark",
+   "fruit",
+   "leaves",
+   "flowers"
+  ],
+  "summary": "A tree native to Asia and cultivated in warm climates of Europe and America, whose bitter bark has been a worm-expelling remedy in China since the Shen Nong Ben Cao Jing and was used the same way in the 19th-century American South. Its limonoid toosendanin became a Chinese clinical anti-roundworm drug from the 1950s and has been studied against botulism. The fruit, seeds and bark are poisonous: human poisoning causes weakness, numbness, drooping eyelids and gut, heart and breathing effects, and can be fatal. It is not suitable for home use.",
+  "actions": [
+   "anthelmintic",
+   "antifungal",
+   "analgesic"
+  ],
+  "systems": [
+   "digestive",
+   "skin",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "worms",
+    "evidence": "limited",
+    "summary": "Used in Chinese medicine since the Shen Nong Ben Cao Jing for 'destroying parasites' and recorded as Ascaris-repellent; its limonoid toosendanin has been a clinical anti-Ascaris drug in China since the 1950s. King's American Dispensatory (1898) called the root bark anthelmintic and widely used in the US South. Poisoning risk is high.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "traditional",
+    "summary": "Used topically in Chinese medicine as an antiparasitic and antifungal; in western India a flower poultice was used to kill lice and treat scalp eruptions, and a fruit-pulp ointment against lice and scald-head.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "traditional",
+    "summary": "Ku lian is applied topically as an antifungal agent in traditional Chinese medicine.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Recorded in the Chinese Pharmacopoeia as an insecticide and painkiller; the Bencao Gangmu lists it for stomach ache and hernia.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "limited",
+    "summary": "Toosendanin counteracted botulinum toxin in isolated nerve-muscle preparations, mice and rhesus monkeys, and a 1985 Chinese clinical report found oral toosendanin relieved botulism symptoms, with recovery when combined with antitoxin serum.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "In western India the flowers and leaves were applied locally for nervous headache.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Ku lian (bark: ku lian pi)",
+    "uses": "Destroys parasites, promotes diuresis and treats anxiety (Shen Nong Ben Cao Jing); stomach ache and hernia (Bencao Gangmu, 1578); clears heat (Ben Cao Jing Shu, 1625). Recorded in the Chinese Pharmacopoeia as an insecticide and painkiller with mild toxicity.",
+    "text": "Shen Nong Ben Cao Jing (Eastern Han, AD 25–220); Bencao Gangmu; Chinese Pharmacopoeia 2020"
+   },
+   {
+    "tradition": "Ayurveda",
+    "name": "Azedarach (western Indian materia medica)",
+    "uses": "Flowers and leaves applied for nervous headache; flower poultice to destroy lice and cure scalp eruptions; the poisonous fruit given for scrofula and leprosy.",
+    "text": "Dymock, Materia Medica of Western India (as cited in King's American Dispensatory)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Azedarach (Pride of India)",
+    "uses": "Root bark used as an anthelmintic for 'worm fevers', with a purgative afterwards; fruit pulp ointment for lice and scald-head; seed oil applied to rheumatic pains and ulcers. Narcotic and emetic in large doses.",
+    "text": "Felter & Lloyd, King's American Dispensatory (1898)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Toosendanin and Melia limonoids",
+    "uses": "More than 200 limonoids isolated from the genus; toosendanin studied as an anti-Ascaris drug, insecticide, anti-botulism agent and antitumour lead."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Historically, a root-bark decoction was the usual form of the anthelmintic. Not for home use: poisoning is documented."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "toosendanin",
+    "note": "trichilin-class limonoid found only in Melia toosendan and M. azedarach; anthelmintic, insecticidal and anti-botulism; main cause of toxicity (liver injury and pregnancy toxicity in mice)"
+   },
+   {
+    "name": "azedarachins and other limonoids",
+    "note": "tetranortriterpenoids concentrated in fruit, bark and root bark"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (with Melia toosendan)"
+   ],
+   "drug": "Toosendanin, used as a clinical anti-Ascaris drug in China since the 1950s",
+   "notes": "The Chinese Pharmacopoeia records the herb as having mild toxicity. Neem (Azadirachta indica) is often confused with M. azedarach because of similar appearance and names. IUCN: Least Concern (GBIF)."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "insufficient data",
+   "children": "No safe dose has been established; the plant is poisonous.",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy: toosendanin showed pregnancy toxicity and embryotoxicity in animals",
+    "Liver disease: toosendanin causes liver injury in mice",
+    "Any home or self-treatment"
+   ],
+   "sideEffects": [
+    "Dizziness, dimness of vision, mental confusion, fainting, vomiting, stertorous breathing, dilated pupils, cold sweat, purging and coma with overdose (King's American Dispensatory)"
+   ],
+   "toxicity": "Fruit, seeds and bark are poisonous. In five Taiwanese patients the main signs were neurological (weakness, muscle pain, numbness, ptosis), with onset from hours to three weeks after taking the herb; all recovered with supportive care. Chinese medical literature says poisoning can follow eating six to nine fruits, 30–40 seeds or 400 g of bark, usually within 4–6 hours; gastrointestinal, cardiovascular and respiratory effects and death in severe cases are reported. Dogs have been poisoned by eating the fruits.",
+   "lookalikes": "Neem (Azadirachta indica) is often confused with Melia azedarach because of similar appearance and botanical names."
+  },
+  "history": "The Shen Nong Ben Cao Jing lists ku lian against parasites. The tree's hard nuts were made into rosaries, hence 'bead-tree', and the drug was used early by Arab and Persian physicians. A 2021 review reports that its limonoid toosendanin has been a clinical anti-roundworm drug in China since the 1950s and has been studied as a treatment for botulism since the 1980s.",
+  "sources": [
+   {
+    "title": "Fan W et al. Limonoids from the genus Melia (Meliaceae): phytochemistry, synthesis, bioactivities, pharmacokinetics, and toxicology. Front Pharmacol 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8819599"
+   },
+   {
+    "title": "Phua DH et al. Human Melia azedarach poisoning. Clin Toxicol 2008 (abstract)",
+    "url": "https://doi.org/10.1080/15563650802310929"
+   },
+   {
+    "title": "Felter HW, Lloyd JU. King's American Dispensatory (1898): Azedarach, via Henriette's Herbal",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/melia-azed.html"
+   },
+   {
+    "title": "Ferreiro D et al. Chinaberry tree (Melia azedarach) poisoning in dog: a case report. Top Companion Anim Med 2010 (abstract)",
+    "url": "https://doi.org/10.1053/j.tcam.2009.07.001"
+   },
+   {
+    "title": "GBIF: Melia azedarach L.",
+    "url": "https://www.gbif.org/species/5914287"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "smilax-glabra",
+  "scientific": "Smilax glabra",
+  "synonyms": [],
+  "common": "Chinaroot",
+  "otherNames": [
+   "Tu fu ling (Chinese)",
+   "Smilacis Glabrae Rhizoma"
+  ],
+  "family": "Smilacaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "The starchy rhizome tu fu ling, recorded in Chinese herbals since the 5th–6th century, which the Ming-dynasty Bencao Gangmu and Dian Nan Ben Cao made the leading Chinese remedy for syphilis. The Chinese Pharmacopoeia lists it for syphilis, carbuncles, scrofula and scabies, and it goes into many patent medicines for skin disease, gout and leucorrhoea as well as soups and teas. Most evidence is from laboratory and animal work; one small Chinese trial added it to penicillin for persistent syphilis serology.",
+  "actions": [
+   "anti-inflammatory",
+   "antibacterial",
+   "antiviral",
+   "antioxidant",
+   "diuretic"
+  ],
+  "systems": [
+   "immune",
+   "skin",
+   "musculoskeletal",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Syphilis: recorded in the Bencao Gangmu for syphilitic skin lesions and in the Dian Nan Ben Cao as the best medicine for syphilis; listed for syphilis in the Chinese Pharmacopoeia. In a randomised study of 42 patients with persistent positive syphilis serology after treatment, adding the herb to benzathine penicillin raised serological conversion from 24% to 62%. It does not replace antibiotic treatment.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "gout",
+    "evidence": "limited",
+    "summary": "Believed in Chinese medicine to help hyperuricaemia and gout, and an ingredient of the Pharmacopoeia gout capsule Tongfengding Jiaonang. Its total flavonoids (mostly astilbin stereoisomers) lowered serum uric acid in hyperuricaemic mice.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Used for eczema itching; a main ingredient of Fufang Qingdai Wan for eczema and of Shiduqing capsules for itching skin.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "psoriasis",
+    "evidence": "traditional",
+    "summary": "A main ingredient of Yinxieling Gao ointment, used clinically in China for psoriasis.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "traditional",
+    "summary": "Listed in the Chinese Pharmacopoeia for scabies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "The Qing-dynasty Ben Cao Bei Yao credits it with 'removing rheumatism' and benefiting muscles and bones; an ingredient of Miaoji Wan for rheumatoid arthritis.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hiv",
+    "evidence": "limited",
+    "summary": "Used by traditional practitioners in Thailand for AIDS and other infections; extracts inhibited HIV-1 integrase in vitro. No clinical evidence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "Used by Thai practitioners for cancer, and in Sri Lanka as part of a decoction with Nigella sativa and Hemidesmus indicus given to cancer patients; that decoction protected rats against chemically induced liver cancer. No clinical evidence.",
+    "sources": [
+     0,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Tu fu ling",
+    "uses": "Sweet, neutral and non-toxic (Ben Cao Tu Jing); for syphilitic skin lesions (Bencao Gangmu); 'the best medicine for syphilis' (Dian Nan Ben Cao); anti-infective, removes rheumatism, promotes urination, stops diarrhoea and benefits muscles and bones (Ben Cao Bei Yao). Nourishes yin and clears damp-heat toxicity; Pharmacopoeia indications are syphilis, turbid urine, carbuncles, scrofula and scabies.",
+    "text": "Tao Hongjing, Ben Cao Jing Ji Zhu (420–589 AD); Li Shizhen, Ben Cao Gang Mu; Dian Nan Ben Cao; Wang Ang, Ben Cao Bei Yao; Chinese Pharmacopoeia 2020"
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Smilax glabra (Thai traditional practice)",
+    "uses": "Widely used by Thai traditional practitioners for cancer, AIDS and other infectious diseases."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Rhizome decocted, alone or in formulas; also cooked in soups and drunk as a tea.",
+    "for": [
+     "infection",
+     "gout"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Chinese Pharmacopoeia patent medicines with tu fu ling as a main ingredient include Fuyankang tablets (leucorrhoea), Shenfukang capsules (nephritis oedema), Miaoji pills (rheumatoid arthritis), Fufang Qingdai pills (eczema) and Tongfengding capsules (gout).",
+    "for": [
+     "gout",
+     "eczema",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Yinxieling Gao ointment for psoriasis.",
+    "for": [
+     "psoriasis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "astilbin, neoastilbin, isoastilbin, neoisoastilbin",
+    "note": "flavonoid stereoisomers making up over half of the total flavonoids; lowered uric acid in mice"
+   },
+   {
+    "name": "stilbenes, phenylpropanoids, phenolic acids",
+    "note": "among more than 200 compounds identified"
+   },
+   {
+    "name": "starch",
+    "note": "the rhizome is starchy enough to make cakes and wine"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (since 1963)"
+   ],
+   "notes": "Syphilis has no condition id; it is filed under 'infection'. Not evaluated by IUCN (GBIF). In the West it has been used as an ingredient of draft beer and other drinks for its foaming properties."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Use in place of antibiotic treatment for syphilis or other serious infection"
+   ],
+   "sideEffects": [],
+   "toxicity": "Classical herbals describe it as non-toxic and it is widely eaten in soups and teas, but a 2022 review notes a lack of formal toxicity and clinical studies."
+  },
+  "history": "First recorded by Tao Hongjing in the Ben Cao Jing Ji Zhu (420–589 AD) and listed as a food in the Tang Ben Cao Shi Yi, tu fu ling rose to prominence in the Ming dynasty, when Li Shizhen's Bencao Gangmu and the Dian Nan Ben Cao recommended it for syphilis. It has been in the Pharmacopoeia of the People's Republic of China since 1963.",
+  "sources": [
+   {
+    "title": "Wu H et al. Smilax glabra Roxb.: a review of its traditional usages, phytochemical constituents, pharmacological properties, and clinical applications. Drug Des Devel Ther 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9579009"
+   },
+   {
+    "title": "Huang L et al. The anti-hyperuricemic effect of four astilbin stereoisomers in Smilax glabra on hyperuricemic mice. J Ethnopharmacol 2019 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2019.03.004"
+   },
+   {
+    "title": "Iddamaldeniya SS et al. Protection against diethylnitrosoamine-induced hepatocarcinogenesis by an indigenous medicine comprised of Nigella sativa, Hemidesmus indicus and Smilax glabra: a preliminary study. J Carcinog 2003 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC272933"
+   },
+   {
+    "title": "GBIF: Smilax glabra Roxb.",
+    "url": "https://www.gbif.org/species/5295506"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "platycladus-orientalis",
+  "scientific": "Platycladus orientalis",
+  "synonyms": [
+   "Thuja orientalis",
+   "Biota orientalis"
+  ],
+  "common": "Chinese arborvitae",
+  "otherNames": [
+   "Ce bai ye / Cebaiye (Chinese, leafy twigs; Platycladi Cacumen)",
+   "Bai zi ren / Baiziren (Chinese, seed kernel; Platycladi Semen)"
+  ],
+  "family": "Cupressaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leafy twigs (cacumen)",
+   "seed kernels (semen)"
+  ],
+  "summary": "A conifer whose leafy twigs (ce bai ye) and seeds (bai zi ren) are two separate Chinese medicines. The leaves, used for thousands of years, are classed as a blood-cooling, bleeding-stopping herb and are traditionally used against hair loss in East Asia; the seed kernels are a common ingredient of Chinese formulas for insomnia. The evidence is from mouse and laboratory studies. Seed batches are frequently contaminated with aflatoxin.",
+  "actions": [
+   "styptic",
+   "anti-inflammatory",
+   "antioxidant",
+   "mild sedative",
+   "diuretic"
+  ],
+  "systems": [
+   "skin",
+   "nervous",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "blood-loss",
+    "evidence": "traditional",
+    "summary": "In Chinese medicine the leaves are a blood-cooling, haemostatic herb, usually prescribed with heat-clearing herbs to strengthen the stopping of bleeding. The mechanism has not been worked out and no clinical trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hair",
+    "evidence": "limited",
+    "summary": "Traditionally used in East Asia for baldness and hair loss. Topical hot-water leaf extract brought on the growth phase of hair follicles in mice faster than 1% minoxidil, and cedrol from the leaves (30 mg/ml) gave longer, heavier hair than 2% minoxidil in mice. No human trials were found.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "The seed (Baiziren, Semen Platycladi) is one of the common herbs in Chinese formulas for insomnia of the 'heart and spleen deficiency' pattern and appears in patent sleep formulas such as Zaoren'anshen tablets.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "gout",
+    "evidence": "limited",
+    "summary": "Leaf extract and its flavonoids quercetin and rutin lowered serum uric acid in hyperuricaemic mice and inhibited xanthine oxidase in liver tissue.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Leaf diterpenes (isopimaric and sandaracopimaric acid) enhanced GABA-A receptor currents in vitro and reduced movement in mice, but showed no anxiolytic-like effect.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Ce bai ye (leafy twigs)",
+    "uses": "A blood-cooling, haemostatic herb used for thousands of years, prescribed with heat-clearing herbs for bleeding; also used for hair loss."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Bai zi ren (seed kernel)",
+    "uses": "Used in formulas that 'nourish the heart' for insomnia, alongside herbs such as longan aril, jujube and schisandra."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Platycladus leaf extracts",
+    "uses": "Leaves studied for anti-inflammatory, antioxidant, antimicrobial, insecticidal, anticancer, diuretic, hair-growth, neuroprotective and anti-fibrotic activity; diterpenes and flavonoids are the likely active constituents."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Leafy twigs or seeds decocted, generally within multi-herb formulas.",
+    "for": [
+     "blood-loss",
+     "insomnia"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Seed is an ingredient of Chinese patent sleep tablets such as Zaoren'anshen.",
+    "for": [
+     "insomnia"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "cedrol",
+    "note": "a major leaf constituent; promoted hair growth in mice"
+   },
+   {
+    "name": "quercetin, rutin",
+    "note": "leaf flavonoids; uric-acid-lowering and antioxidant in lab and animal studies"
+   },
+   {
+    "name": "isopimaric acid, sandaracopimaric acid",
+    "note": "leaf diterpenes that modulate GABA-A receptors"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "GBIF lists Platycladus orientalis as Near Threatened on the IUCN Red List. Platycladi Semen is among the herbs for which the Chinese Pharmacopoeia sets aflatoxin limits."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Aflatoxin contamination is a real hazard for the seed: across published surveys about 78% of 279 Semen Platycladi samples tested positive for aflatoxin B1, at up to 592 μg/kg. Oil- and protein-rich seeds are particularly prone to contamination during storage, and aflatoxins carry into decoctions."
+  },
+  "history": "The leaves (Cebaiye) have been used in Chinese medicine for thousands of years as a haemostatic. The species is also known under the older names Thuja orientalis and Biota orientalis, under which much of the pharmacology is published.",
+  "sources": [
+   {
+    "title": "Shan MQ, Shang J, Ding AW. Platycladus orientalis leaves: a systemic review on botany, phytochemistry and pharmacology. Am J Chin Med 2014 (abstract)",
+    "url": "https://doi.org/10.1142/s0192415x14500347"
+   },
+   {
+    "title": "Zhang NN, Park DK, Park HJ. Hair growth-promoting activity of hot water extract of Thuja orientalis. BMC Complement Altern Med 2013 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC3637267"
+   },
+   {
+    "title": "Zhang Y et al. Hair growth promoting activity of cedrol isolated from the leaves of Platycladus orientalis. Biomed Pharmacother 2016 (abstract)",
+    "url": "https://doi.org/10.1016/j.biopha.2016.07.022"
+   },
+   {
+    "title": "Yeung WF et al. Prescription of Chinese herbal medicine and selection of acupoints in pattern-based TCM treatment for insomnia: a systematic review. Evid Based Complement Alternat Med 2012; with Suanzaoren formulae for insomnia (PMC5811769)",
+    "url": "https://europepmc.org/article/PMC/PMC3521464"
+   },
+   {
+    "title": "Zhu JX et al. Effects of Biota orientalis extract and its flavonoid constituents, quercetin and rutin, on serum uric acid levels in oxonate-induced mice. J Ethnopharmacol 2004 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2004.03.037"
+   },
+   {
+    "title": "Zaugg J et al. Identification and characterization of GABA(A) receptor modulatory diterpenes from Biota orientalis that decrease locomotor activity in mice. J Nat Prod 2011 (abstract)",
+    "url": "https://doi.org/10.1021/np200317p"
+   },
+   {
+    "title": "Qin L et al. Occurrence and analysis of mycotoxins in domestic Chinese herbal medicines. Mycology 2020; with Contamination of aflatoxins induces severe hepatotoxicity (PMC7830880)",
+    "url": "https://europepmc.org/article/PMC/PMC7448902"
+   },
+   {
+    "title": "GBIF: Platycladus orientalis (L.) Franco (IUCN: Near Threatened)",
+    "url": "https://www.gbif.org/species/2684855"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "asparagus-cochinchinensis",
+  "scientific": "Asparagus cochinchinensis",
+  "synonyms": [],
+  "common": "Chinese asparagus",
+  "otherNames": [
+   "Tian men dong (Chinese)"
+  ],
+  "family": "Asparagaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried tuberous roots"
+  ],
+  "summary": "A climbing asparagus of China, Japan, Korea and Vietnam whose dried tuberous roots, tian men dong, have been a Chinese medicine since the Shennong Bencao Jing and are in the Chinese Pharmacopoeia. Bitter and cold in nature, it is used alone or in formulas for cough, asthma, tracheitis, constipation, fever and skin complaints. Saponin-rich extracts reduced airway inflammation in asthmatic mice and relieved constipation in rats; human trials were not found.",
+  "actions": [
+   "antitussive",
+   "laxative",
+   "anti-inflammatory",
+   "antioxidant"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "The roots have been used for centuries in China, alone or in combination, for cough and asthma; folk use includes cough, pneumonia and tracheitis.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "A saponin-enriched extract reduced airway inflammatory cells, IgE, mucus-cell overgrowth and airway thickening in a mouse model of allergic asthma, and methyl protodioscin from the root reduced lung inflammatory cytokines in mice.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "limited",
+    "summary": "Used traditionally for constipation. A saponin-enriched extract increased stool number and gut transit in rats with loperamide-induced constipation.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Listed in folk use for fever.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "traditional",
+    "summary": "Folk uses include acne and urticaria; the root is also used in cosmetics.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "Root extract increased nerve growth factor secretion and reduced oxidative stress in mice, and the Chinese formula Qisheng pill, which contains it, has been studied for Alzheimer's disease; no human data.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Tian men dong",
+    "uses": "Bitter in taste and cold in nature; used for asthma, cough, constipation, thrombosis and inflammatory disease, and in folk medicine for fever, pneumonia, stomach ache, tracheitis, rhinitis, cataract, acne and urticaria.",
+    "text": "Shennong Bencao Jing (Eastern Han, 25–220 AD); Ming Yi Bie Lu; Yao Xing Lun; Chinese Pharmacopoeia (since 1977)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Asparagus cochinchinensis saponins",
+    "uses": "More than 90 compounds identified; extracts studied for anti-asthma, anti-inflammatory, antioxidant, antitumour, neuroprotective and gut-health effects. In Korea, multi-herb formulations containing it have been studied for thrombosis."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Dried roots decocted alone or with other herbs; herb-formula water decoctions containing it have been studied for airway inflammation.",
+    "for": [
+     "cough",
+     "asthma"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Used in foods and health products as well as medicines."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "methyl protodioscin, diosgenin and other steroidal saponins",
+    "note": "main bioactive class; reduced airway inflammation in mice"
+   },
+   {
+    "name": "C21 steroids, lignans",
+    "note": "among more than 90 identified compounds"
+   },
+   {
+    "name": "polysaccharides",
+    "note": "studied for gut-health and antioxidant effects"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (since 1977)"
+   ],
+   "notes": "GBIF lists no IUCN assessment."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Mice given 150–600 mg/kg of extract daily for 14 days showed no specific liver or kidney toxicity. No human safety studies were found."
+  },
+  "history": "Tian men dong was first documented in the Shennong Bencao Jing of the Eastern Han dynasty and later in the Ming Yi Bie Lu and the Tang-dynasty Yao Xing Lun. It entered the Pharmacopoeia of the People's Republic of China in 1977 and has stayed in every edition since.",
+  "sources": [
+   {
+    "title": "Wang M et al. Asparagus cochinchinensis: a review of its botany, traditional uses, phytochemistry, pharmacology, and applications. Front Pharmacol 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9748433"
+   },
+   {
+    "title": "Sung JE et al. Saponin-enriched extract of Asparagus cochinchinensis alleviates airway inflammation and remodeling in ovalbumin-induced asthma model. Int J Mol Med 2017 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC5627880"
+   },
+   {
+    "title": "Kim JE et al. Anti-inflammatory response and muscarinic cholinergic regulation during the laxative effect of Asparagus cochinchinensis in loperamide-induced constipation of SD rats. Int J Mol Sci 2019 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC6412595"
+   },
+   {
+    "title": "GBIF: Asparagus cochinchinensis (Lour.) Merr.",
+    "url": "https://www.gbif.org/species/2768772"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "clematis-chinensis",
+  "scientific": "Clematis chinensis",
+  "synonyms": [],
+  "common": "Chinese clematis",
+  "otherNames": [
+   "Wei ling xian / Weilingxian (Chinese)"
+  ],
+  "family": "Ranunculaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried root and rhizome"
+  ],
+  "summary": "A climbing clematis whose root and rhizome, wei ling xian, is one of the most-prescribed Chinese herbs for joint pain: it was in 7% of all Chinese-medicine prescriptions for osteoarthritis in Taiwan in 2002. Its triterpene saponin clematichinenoside reduced arthritis in rats; no controlled human trials of the herb alone were found. A review of kidney-toxic Chinese herbs lists it in connection with aristolochic acids, so product identity and quality matter.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic",
+   "antispasmodic"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "mouth-throat",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Wei ling xian is a standard Chinese anti-arthritic herb found in many Chinese Pharmacopoeia formulas, and was the eighth most-prescribed single herb for osteoarthritis in Taiwan's national insurance data (7.3% of prescriptions). The saponin clematichinenoside (AR-6) reduced paw swelling and synovial TNF-α in rats with collagen-induced arthritis.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "The Maonan people of China take a decoction of root and leaf for tonsillitis.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "migraine",
+    "evidence": "traditional",
+    "summary": "Taken by the Maonan people for migraine, as well as jaundice and rheumatism.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Used for jaundice in Maonan folk medicine.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Wei ling xian",
+    "uses": "Dried root and rhizome (of C. chinensis, C. hexapetala or C. manshurica) used to treat arthritis and rheumatic pain, often in formulas such as those prescribed for osteoarthritis and paired with Notopterygium for rheumatoid arthritis.",
+    "text": "Chinese Pharmacopoeia"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Weilingxian (Maonan ethnic medicine)",
+    "uses": "Wild-collected root and leaf ground or decocted and taken for tonsillitis, jaundice, migraine and rheumatism."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Clematichinenosides",
+    "uses": "Triterpene saponins from the root studied for anti-inflammatory and anti-arthritic effects in rats and cells."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Root (and, in Maonan use, leaf) ground or decocted, usually with other herbs.",
+    "for": [
+     "arthritis",
+     "sore-throat"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "clematichinenoside AR / AR-6",
+    "note": "triterpene saponin; reduced arthritis in rat models"
+   },
+   {
+    "name": "triterpene saponins",
+    "note": "main studied constituent class of the root"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (wei ling xian, from C. chinensis, C. hexapetala or C. manshurica)"
+   ],
+   "notes": "The drug 'wei ling xian' may come from three Clematis species. A 2016 review of kidney-toxic ingredients in Chinese medicine (abstract only) lists Clematis chinensis among the sources of aristolochic acids alongside Aristolochia species; the basis for this listing was not examined, but it underlines the risk of confusion or contamination in herbal supply. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Kidney disease, given the reported association with aristolochic-acid nephrotoxicity in a review"
+   ],
+   "sideEffects": [],
+   "toxicity": "A 2016 review of nephrotoxic Chinese medicines lists Clematis chinensis among sources of aristolochic acids, which are toxic to the kidneys. No human toxicity data specific to properly identified wei ling xian were found."
+  },
+  "history": "Wei ling xian is a mainstay of Chinese prescriptions for joint disease: among 32,050 Chinese-herb prescriptions for osteoarthritis in Taiwan in 2002, it appeared in 2,354.",
+  "sources": [
+   {
+    "title": "Han W et al. Anti-arthritic effects of clematichinenoside (AR-6) on PI3K/Akt signaling pathway and TNF-α associated with collagen-induced arthritis. Pharm Biol 2013 (abstract)",
+    "url": "https://doi.org/10.3109/13880209.2012.698287"
+   },
+   {
+    "title": "Chen FP et al. Chinese herbal prescriptions for osteoarthritis in Taiwan: analysis of National Health Insurance dataset. BMC Complement Altern Med 2014",
+    "url": "https://europepmc.org/article/PMC/PMC3973832"
+   },
+   {
+    "title": "Xu XX et al. A network pharmacology approach to determine the synergetic mechanisms of herb couple for treating rheumatic arthritis. Drug Des Devel Ther 2018; with Succinate/NLRP3 inflammasome… clematichinenoside AR (PMC5141240)",
+    "url": "https://europepmc.org/article/PMC/PMC5923250"
+   },
+   {
+    "title": "Hong L et al. Ethnobotanical study on medicinal plants used by Maonan people in China. J Ethnobiol Ethnomed 2015",
+    "url": "https://europepmc.org/article/PMC/PMC4449599"
+   },
+   {
+    "title": "Xu XL, Yang LJ, Jiang JG. Renal toxic ingredients and their toxicology from traditional Chinese medicine. Expert Opin Drug Metab Toxicol 2016 (abstract)",
+    "url": "https://doi.org/10.1517/17425255.2016.1132306"
+   },
+   {
+    "title": "GBIF: Clematis chinensis Osbeck",
+    "url": "https://www.gbif.org/species/7474713"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "hibiscus-rosa-sinensis",
+  "scientific": "Hibiscus rosa-sinensis",
+  "synonyms": [],
+  "common": "Chinese hibiscus",
+  "otherNames": [
+   "Pokuru wada / Shoe flower (Sri Lanka)",
+   "China rose"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowers",
+   "leaves",
+   "roots"
+  ],
+  "summary": "The familiar red garden hibiscus, native to China and grown as a hedge across India. Ayurvedic literature credits it with antifertility effects, Sri Lankan practitioners boil its leaves and flowers in coconut or sesame oil as a hair oil, and Caribbean and Brazilian folk medicine use the flowers for 'female complaints' and diabetes. Rat studies support hair-growth and wound-healing effects and show strong anti-implantation (contraceptive) activity, which makes it unsuitable when trying to conceive or in pregnancy.",
+  "actions": [
+   "emollient",
+   "vulnerary",
+   "antioxidant"
+  ],
+  "systems": [
+   "skin",
+   "reproductive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "hair",
+    "evidence": "limited",
+    "summary": "Oil made by boiling leaves and flowers in coconut or sesame oil is a popular Sri Lankan Ayurvedic and traditional application for hair growth, early greying, hair fall and dandruff. A 1% leaf extract applied to rats' skin promoted hair growth more than flower extract.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "contraception",
+    "evidence": "limited",
+    "summary": "Ayurvedic literature attributes antifertility activity to the plant. Ethanolic root extract at 400 mg/kg completely prevented embryo implantation in rats and had oestrogen-like effects on the uterus; flowers have shown anti-implantation and antispermatogenic activity. Not tested or suitable as a human contraceptive.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "In Trinidad and Tobago the flowers are among plants used for menstrual pain and unspecified 'female complaints'.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "An ethanolic flower extract (5–10% ointment) sped wound contraction and increased collagen in excision, incision and dead-space wound models in rats.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Widely used in Brazilian folk medicine for diabetes. In pregnant diabetic rats, the flower extract improved some maternal and fetal outcomes, but in non-diabetic pregnant rats it worsened lipid risk indices and increased pre-implantation embryo loss.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "Anthocyanidin-rich flower extracts reduced immobility in mouse despair tests, comparable to imipramine.",
+    "sources": [
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Hibiscus rosa-sinensis (Ayurvedic literature; Sri Lankan Ayurveda)",
+    "uses": "Attributed with antifertility activity in Ayurvedic literature; in Sri Lanka, Ayurvedic physicians and traditional practitioners use leaves and flowers boiled in oil for hair growth, greying, hair fall and dandruff, and for skin care."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Hibiscus rosa-sinensis extracts",
+    "uses": "Root and flower extracts studied for anti-implantation and oestrogenic effects; leaf and flower extracts for hair growth and wound healing; flower anthocyanins for antidepressant-like effects, all in rodents."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infused oil",
+    "how": "Leaves and flowers boiled in coconut or sesame oil and applied to the scalp (Sri Lankan practice).",
+    "for": [
+     "hair"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Flower preparations, including the aqueous extracts used in Brazilian folk medicine.",
+    "for": [
+     "diabetes",
+     "menstrual-pain"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "anthocyanins and anthocyanidins",
+    "note": "flower pigments; antidepressant-like in mice"
+   },
+   {
+    "name": "flavonoids",
+    "note": "present in the flowers"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Uses recorded in Trinidad and Tobago and in Brazilian folk medicine are given in the uses section without a tradition heading. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy or trying to conceive: root and flower extracts prevented implantation in rats, and flower extract increased pre-implantation loss in pregnant rats"
+   ],
+   "sideEffects": [],
+   "toxicity": "In a rat teratology study the flowers did not appear to cause birth defects at the doses tested, and flower extract caused no general toxicity in pregnant rats, but it had harmful effects on lipid indices and reproduction."
+  },
+  "history": "Native to China and commonly grown as a hedge or garden shrub in India, the China rose has a long reputation in Indian medicine for regulating fertility, and in Sri Lanka it ranks among the most important plants for hair and skin care in a 2021 survey of Ayurvedic and traditional practitioners.",
+  "sources": [
+   {
+    "title": "Gamage DGND et al. Ethnopharmacological survey on medicinal plants used for cosmetic treatments in traditional and Ayurveda systems of medicine in Sri Lanka. Evid Based Complement Alternat Med 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8257331"
+   },
+   {
+    "title": "Adhirajan N et al. In vivo and in vitro evaluation of hair growth potential of Hibiscus rosa-sinensis Linn. J Ethnopharmacol 2003 (abstract)",
+    "url": "https://doi.org/10.1016/s0378-8741(03)00231-9"
+   },
+   {
+    "title": "Vasudeva N, Sharma SK. Post-coital antifertility activity of Hibiscus rosa-sinensis Linn. roots. Evid Based Complement Alternat Med 2008",
+    "url": "https://europepmc.org/article/PMC/PMC2249740"
+   },
+   {
+    "title": "Lans C. Ethnomedicines used in Trinidad and Tobago for reproductive problems. J Ethnobiol Ethnomed 2007",
+    "url": "https://europepmc.org/article/PMC/PMC1838898"
+   },
+   {
+    "title": "Bhaskar A, Nithya V. Evaluation of the wound-healing activity of Hibiscus rosa sinensis L. in Wistar albino rats. Indian J Pharmacol 2012 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC3523494"
+   },
+   {
+    "title": "Afiune LAF et al. Beneficial effects of Hibiscus rosa-sinensis L. flower aqueous extract in pregnant rats with diabetes. PLoS One 2017 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC5482446"
+   },
+   {
+    "title": "Shewale PB, Patil RA, Hiray YA. Antidepressant-like activity of anthocyanidins from Hibiscus rosa-sinensis flowers. Indian J Pharmacol 2012 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC3469946"
+   },
+   {
+    "title": "Nath D et al. Commonly used Indian abortifacient plants with special reference to their teratologic effects in rats. J Ethnopharmacol 1992 (abstract)",
+    "url": "https://doi.org/10.1016/0378-8741(92)90015-j"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "pulsatilla-chinensis",
+  "scientific": "Pulsatilla chinensis",
+  "synonyms": [],
+  "common": "Chinese pasque flower",
+  "otherNames": [
+   "Bai tou weng (Chinese)"
+  ],
+  "family": "Ranunculaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "A pasque flower of China, Korea and the Russian Far East whose root, bai tou weng, has been used in China for thousands of years; the ancient Treatise on Febrile and Miscellaneous Diseases records it as anti-dysenteric, and it is still used clinically in China for bacillary dysentery, enteritis and intestinal amoebiasis, chiefly in Pulsatilla decoction. Its triterpenoid saponins are antibacterial and are being studied for colitis and cancer. Saponin fractions have damaged rat livers, so liver toxicity is a concern.",
+  "actions": [
+   "antibacterial",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "digestive",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "Recorded as anti-dysenteric in the Shang Han Za Bing Lun and used clinically in China for bacillary dysentery, enteritis and intestinal amoebiasis. The root and its saponins inhibit Staphylococcus aureus, Pseudomonas, E. coli and other bacteria in vitro, and root powder reduced E. coli diarrhoea in mice. No controlled human trials were found in the sources reviewed.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "traditional",
+    "summary": "The Shennong Bencao Jing records it for 'malaria fever', for dispelling damp-heat and cooling the blood.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "Saponins such as pulsatilla saponin A, D and anemoside B4 inhibit many tumour cell types in the laboratory and in mice. Small Chinese clinical reports describe Pulsatilla-based compound formulas used as adjuncts in colorectal and cervical cancer care, for example easing chemotherapy side effects in 66 patients.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used in the Shennong Bencao Jing for 'malignant sores'.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Bai tou weng",
+    "uses": "Bitter and cold; treats malaria fever, dispels damp-heat, cools the blood, relieves pain and treats malignant sores (Shennong Bencao Jing). Recorded as anti-dysenteric in the Shang Han Za Bing Lun; the chief herbal source of Pulsatilla decoction, used for diseases caused by bacteria.",
+    "text": "Shennong Bencao Jing; Shang Han Za Bing Lun (Treatise on Febrile and Miscellaneous Diseases)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Pulsatilla saponins",
+    "uses": "68 saponins in the genus; anemoside B4 studied for ulcerative colitis in rats and for protecting the kidneys against cisplatin, other saponins for anticancer, neuroprotective and antimicrobial effects."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Pulsatilla decoction (Bai Tou Weng Tang), of which the root is the chief herb, for dysentery. Vinegar processing of the root has been studied as a way to reduce saponin toxicity.",
+    "for": [
+     "diarrhoea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "anemoside B4 (pulchinenoside C)",
+    "note": "most-studied saponin; anti-inflammatory in rat colitis and protects rat kidneys against cisplatin"
+   },
+   {
+    "name": "pulsatilla saponins A and D, raddeanoside R13",
+    "note": "pentacyclic triterpenoid saponins with antitumour activity in lab and animal studies"
+   },
+   {
+    "name": "anemonin",
+    "note": "reported in early analyses of the root"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not evaluated by IUCN (GBIF). No controlled clinical trials of the herb alone were found in the sources reviewed."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Liver disease"
+   ],
+   "sideEffects": [],
+   "toxicity": "Hepatotoxicity is described as a major clinical and experimental concern. Fourteen of 36 isolated saponins were cytotoxic to a human liver cell line. Saponin powder was practically non-toxic in acute tests, but rats showed mild liver and kidney lesions, and longer exposure disturbed ceramide/sphingomyelin balance, raising liver enzymes and eventually causing chronic liver injury. Toxicity is considered one of the main obstacles to clinical use."
+  },
+  "history": "Bai tou weng was described in the Shijing (Book of Songs) of the Western Zhou and listed as a medicine in the Shennong Bencao Jing. The Shang Han Za Bing Lun recorded its use against dysentery, and the root remains one of the most commonly used Chinese medicines.",
+  "sources": [
+   {
+    "title": "Zhong J et al. Pharmacological activities and molecular mechanisms of Pulsatilla saponins. Chin Med 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9125917"
+   },
+   {
+    "title": "Li H et al. Pulsatilla chinensis (Bge.) Regel: a systematic review on anticancer of its pharmacological properties, clinical researches and pharmacokinetic studies. Front Oncol 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9259996"
+   },
+   {
+    "title": "GBIF: Pulsatilla chinensis (Bunge) Regel",
+    "url": "https://www.gbif.org/species/7278009"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "rubus-chingii",
+  "scientific": "Rubus chingii",
+  "synonyms": [],
+  "common": "Chinese raspberry",
+  "otherNames": [
+   "Fu pen zi / Fu-Pen-Zi (Chinese)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried unripe fruit",
+   "ripe fruit (food)",
+   "leaves"
+  ],
+  "summary": "A raspberry of eastern and southern China whose dried unripe fruit, fu pen zi, is the only one of China's 194 Rubus species in the Chinese Pharmacopoeia. It is a food-medicine 'kidney tonic' used for centuries for bedwetting, frequent urination, impotence, premature ejaculation and spermatorrhoea, notably in the patent pill Wuzi Yanzong Wan. The pharmacology is from laboratory and animal studies; clinical trials were not found.",
+  "actions": [
+   "tonic",
+   "astringent",
+   "antioxidant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "urinary",
+   "reproductive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "overactive-bladder",
+    "evidence": "traditional",
+    "summary": "The dried fruits have been widely used in Chinese medicine for 'kidney' enuresis (bedwetting) and urinary frequency for centuries; no clinical trials were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "traditional",
+    "summary": "A classic Chinese tonic for impotence, premature ejaculation and spermatorrhoea, alone or in formulas such as Wuzi Yanzong Wan, where it 'tonifies the kidney and benefits essence'.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Treated as a food-medicine for 'kidney deficiency'; the fresh ripe fruit is eaten and the plant is on China's 2002 list of substances that are both food and medicine.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "osteoporosis",
+    "evidence": "limited",
+    "summary": "An alkaloid from the fruit (2-hydroxyquinoline-4-carboxylic acid) has been reported to have anti-osteoporosis and phytoestrogenic activity in laboratory work.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "Reported in laboratory and animal studies to improve learning and memory and to delay ageing; not tested in people.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Fu pen zi",
+    "uses": "Tonic for enuresis, kidney deficiency, impotence, premature ejaculation, frequent urination and spermatorrhoea; tonifies the kidney, strengthens essence and is astringent. Ingredient of Wuzi Yanzong Wan (with goji, dodder seed, schisandra and plantain seed), Shenbao Heji and Yishenling granules.",
+    "text": "Compendium of Materia Medica; Bencao Mengquan; Leigong Paozhi Lun; Qianjin Yi Fang; Chinese Pharmacopoeia 2015"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Rubus chingii fruit and leaf",
+    "uses": "Terpenoids, flavonoids, alkaloids, phenolic acids (ellagic acid), polysaccharides and sterols studied for antioxidant, anti-inflammatory, antitumour, anticoagulant, antidiabetic, liver-protective, neuroprotective and anti-osteoporosis activity."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Chinese patent medicines in the Pharmacopoeia, such as Wuzi Yanzong pills, Shenbao Heji and Yishenling granules.",
+    "for": [
+     "sexual-function",
+     "overactive-bladder"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The fresh ripe fruit is eaten; the leaves have been proposed as a protein-rich food raw material."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ellagic acid",
+    "note": "phenolic dilactone; antioxidant, anti-inflammatory"
+   },
+   {
+    "name": "fupenzic acid, oleanolic acid, ursolic acid",
+    "note": "abundant in young and mature fruit; oleanolic and ursolic acids are triterpenes studied for anti-inflammatory and antitumour effects"
+   },
+   {
+    "name": "2-hydroxyquinoline-4-carboxylic acid, rubusine",
+    "note": "alkaloids; the former reported anti-osteoporotic and phytoestrogenic"
+   },
+   {
+    "name": "polysaccharides",
+    "note": "antioxidant and anti-inflammatory in lab studies"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (dried unripe fruit)"
+   ],
+   "notes": "Listed in China's 2002 catalogue of substances traditionally considered both food and Chinese medicine; named one of Zhejiang's 'eight famous herbs' in 2018. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "The maximum tolerated oral dose in mice exceeded 20 g/kg, with no mutagenicity in micronucleus, Ames or sperm-abnormality tests; leaf extract given to rats for 90 days at up to 10 g/kg/day caused no deaths or abnormal blood, biochemistry or tissue findings. Reviewers note that safety research remains limited."
+  },
+  "history": "Fu pen zi appears in classical Chinese herbals including the Compendium of Materia Medica, the Leigong Paozhi Lun and the Qianjin Yi Fang as a tonic for the kidney and essence. It is grown mainly in Zhejiang, Jiangsu, Anhui, Jiangxi, Fujian, Guangxi and Hubei.",
+  "sources": [
+   {
+    "title": "He B et al. Bioactive components, pharmacological effects, and drug development of traditional herbal medicine Rubus chingii Hu (Fu-Pen-Zi). Front Nutr 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9868258"
+   },
+   {
+    "title": "Yu G et al. Rubus chingii Hu: a review of the phytochemistry and pharmacology. Front Pharmacol 2019",
+    "url": "https://europepmc.org/article/PMC/PMC6646936"
+   },
+   {
+    "title": "GBIF: Rubus chingii Hu",
+    "url": "https://www.gbif.org/species/2999165"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "akebia-quinata",
+  "scientific": "Akebia quinata",
+  "synonyms": [],
+  "common": "Chocolate vine",
+  "otherNames": [
+   "Mu tong / Mutong (Chinese)",
+   "Akebiae caulis (Latin, stem)",
+   "Akebia stem"
+  ],
+  "family": "Lardizabalaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem (Akebiae caulis)",
+   "fruit"
+  ],
+  "summary": "A climbing vine of China, Japan and Korea whose stem, mu tong (Akebiae caulis), is a Chinese and Japanese diuretic herb for urinary-tract inflammation, and whose fruit is eaten. It matters for safety because the name 'mutong' was historically allowed to be filled with guan mutong, the root of Aristolochia manshuriensis, which contains aristolochic acid and has been tied to kidney failure and urinary-tract cancer. True Akebia stem showed no toxicity in mice at high doses and has had a European Pharmacopoeia monograph since 2018.",
+  "actions": [
+   "diuretic",
+   "anti-inflammatory",
+   "analgesic"
+  ],
+  "systems": [
+   "urinary",
+   "musculoskeletal",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "The stem has been used to treat urinary-tract inflammatory disease; it is a traditional diuretic. No clinical trials were found.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "Used as an analgesic and anti-inflammatory in traditional medicine. A stem extract (100–250 mg/kg by mouth) and its sapogenins hederagenin and oleanolic acid reduced pain responses in mice and paw swelling in rats.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Used in Korea as a crude drug for obesity; fruit extract (400 mg/kg/day) reduced weight gain, fat mass and blood lipids in mice on a high-fat diet.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Triterpenoids and saponins isolated from the plant increased glucose-stimulated insulin secretion in pancreatic beta cells in vitro.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Mu tong (Akebiae caulis)",
+    "uses": "Stem used for urinary-tract inflammation and as a diuretic. TCM practice permitted mu tong to be substituted with guan mutong (Aristolochia manshuriensis root) or chuan mutong (Clematis armandii), which exposed patients to aristolochic acid when the Aristolochia herb was dispensed."
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Akebiae Caulis (Japanese medicine)",
+    "uses": "Akebia stems have long been used in traditional Chinese and Japanese medicines and are mainly produced in western Japan; DNA methods have been developed to tell genuine Akebiae Caulis from crude drugs of non-Akebia origin."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Akebia saponins",
+    "uses": "Triterpenoid saponins dominate the chemistry; extracts studied for anti-inflammatory, analgesic, anti-obesity, insulin-secretion and PTP1B-inhibiting effects."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Dried stem decocted, usually within formulas. Because of past Aristolochia substitution, the botanical identity of any 'mu tong' should be verified as Akebia.",
+    "for": [
+     "uti"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The ripe fruit is eaten."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "triterpenoid saponins (akebia saponin PA, hederacoside C, kalopanaxsaponin A)",
+    "note": "dominant secondary metabolites of the stem"
+   },
+   {
+    "name": "hederagenin, oleanolic acid, maslinic acid",
+    "note": "sapogenins; analgesic and anti-inflammatory in rodents"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Ph. Eur. (Akebiae caulis, since Supplement 9.6, 2018; A. quinata, A. trifoliata or a mixture)"
+   ],
+   "notes": "The European Pharmacopoeia monograph allows Akebia quinata, A. trifoliata or a mixture. Aristolochia herbs, including guan mutong (A. manshuriensis), were banned in Taiwan in November 2003 and in many other countries after IARC classified Aristolochia-containing remedies as group 1 human carcinogens. A 'mu tong' product of uncertain botanical identity may contain aristolochic acid. Not evaluated by IUCN (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Any 'mu tong' product not verified as Akebia (risk of Aristolochia substitution)"
+   ],
+   "sideEffects": [],
+   "toxicity": "In a 28-day mouse study, genuine Akebia quinata stem caused no significant changes even above 3 g/kg/day (over 25 times the usual human dose), whereas Aristolochia manshuriensis caused weight loss and kidney damage above 0.24 g/kg/day. In Taiwan, being prescribed more than 60 g of (Aristolochia-containing) Mu Tong was linked to a 1.6- to 2.1-fold higher risk of urinary-tract cancer, rising with dose."
+  },
+  "history": "Under the Chinese herb name 'mutong', Akebia stem could be replaced by guan mutong from Aristolochia manshuriensis. Population studies in Taiwan later linked prescriptions of aristolochic-acid-containing Mu Tong to urinary-tract cancer, and Taiwan banned such herbs in 2003. Genuine Akebia stem entered the European Pharmacopoeia in 2018.",
+  "sources": [
+   {
+    "title": "Maciąg D et al. Akebia quinata and Akebia trifoliata: a review of phytochemical composition, ethnopharmacological approaches and biological studies. J Ethnopharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2021.114486"
+   },
+   {
+    "title": "Wu KM et al. Complexities of the herbal nomenclature system in TCM: lessons learned from the misuse of Aristolochia-related species. Phytomedicine 2007 (abstract)",
+    "url": "https://doi.org/10.1016/j.phymed.2006.05.009"
+   },
+   {
+    "title": "Lai MN et al. Population-based case-control study of Chinese herbal products containing aristolochic acid and urinary tract cancer risk. J Natl Cancer Inst 2010",
+    "url": "https://europepmc.org/article/PMC/PMC2815723"
+   },
+   {
+    "title": "Choi J et al. Antinociceptive and anti-inflammatory effects of the saponin and sapogenins obtained from the stem of Akebia quinata. J Med Food 2005 (abstract)",
+    "url": "https://doi.org/10.1089/jmf.2005.8.78"
+   },
+   {
+    "title": "Sung YY, Kim DS, Kim HK. Akebia quinata extract exerts anti-obesity and hypolipidemic effects in high-fat diet-fed mice. J Ethnopharmacol 2015 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2015.03.051"
+   },
+   {
+    "title": "Lee D et al. Bioactive phytochemicals isolated from Akebia quinata enhances glucose-stimulated insulin secretion by inducing PDX-1. Plants 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7570369"
+   },
+   {
+    "title": "Xue X et al. Comparative 28-day repeated oral toxicity of Longdan Xieganwan, Akebia trifoliata, Akebia quinata and Caulis aristolochiae manshuriensis in mice. J Ethnopharmacol 2008 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2008.05.037"
+   },
+   {
+    "title": "Kitaoka F et al. Molecular characterization of akebia plants and the derived traditional herbal medicine. Biol Pharm Bull 2009 (abstract)",
+    "url": "https://doi.org/10.1248/bpb.32.665"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "ziziphus-spina-christi",
+  "scientific": "Ziziphus spina-christi",
+  "synonyms": [
+   "Zizyphus spina-christi"
+  ],
+  "common": "Christ's thorn jujube",
+  "otherNames": [
+   "Sidr, nabq, dum (Arabic)",
+   "Sheisaf (Hebrew)",
+   "Kanari (Talmud)",
+   "Lote tree (Qur'anic, as commonly identified)"
+  ],
+  "family": "Rhamnaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit",
+   "seeds",
+   "roots",
+   "bark",
+   "branches",
+   "resin"
+  ],
+  "summary": "A thorny tree of the Middle East and north-east Africa, held holy by Muslims as the lote tree of the Qur'an and traditionally identified with Christ's crown of thorns. Its leaves, fruit, bark and roots are used across the region for hair and scalp care, skin diseases, wounds, toothache, stomach complaints and diarrhoea, and its leaves are used to wash the dead. Leaf saponin christinin-A lowered blood sugar in diabetic rats; there are no human trials.",
+  "actions": [
+   "astringent",
+   "emollient",
+   "hypoglycaemic",
+   "anti-inflammatory",
+   "vulnerary"
+  ],
+  "systems": [
+   "skin",
+   "digestive",
+   "endocrine",
+   "musculoskeletal",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "hair",
+    "evidence": "traditional",
+    "summary": "Liquid from branches, fruit, leaves, seeds or resin is used for hair problems by Arabs and Iraqi Jews and in south-western Saudi Arabia and Dhofar, a use recorded in 10th- and 13th-century sources; women of Egypt and the Levant combed their hair with sidr.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Fruit juice is applied to wounds (Iraqi Jews, Arabs, ancient Egypt, Dhofar); boiled or crushed leaves and resin are used for skin diseases, and leaf cataplasms for abscesses and boils in Morocco.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A leaf butanol extract and its saponin christinin-A (100 mg/kg) lowered blood glucose and raised insulin in type-2 diabetic rats, but not in type-1 diabetic rats, with a sulfonylurea-like action; four weeks' treatment also improved glucose handling in diabetic rats in an earlier study.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Fruit or leaf infusions are taken for diarrhoea by Sinai and Negev Bedouins, Yemenite and Iraqi Jews, in Morocco, and in ancient Egyptian and medieval sources.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Root powder or bark is rubbed on the teeth and gums for toothache and gum problems by Arabs and Bedouins.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "A paste of crushed roots, leaves or branches, or steam from branches and leaves, is used for arthritis and muscle pain in Bedouin and Arabian practice; it is also widely used for rheumatic diseases in Jazan, Saudi Arabia.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Decoctions of seeds, leaves or fruit are drunk for stomach aches, constipation and heartburn, recorded from ancient Egypt to present-day Arab communities.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Fruit, seed or leaf infusions are used as an anthelmintic by Arabs, Bedouins and Iraqi Jews and in Morocco.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Middle Eastern",
+    "name": "Sidr / nabq",
+    "uses": "Among Arabs and Bedouins of the Levant and Arabia, used for toothache, arthritis and muscle pain, eye inflammation, stomach disorders, worms, diarrhoea, wounds, skin disease and hair problems; leaves used to wash the dead, a custom apparently unique to this tree and Islam. Regarded as holy because the Qur'anic lote tree is identified with it.",
+    "text": "Qur'an LIII:13–18 and LVI:28–32; 10th- and 13th-century Arabic medical sources"
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Christ-thorn in Egyptian and Moroccan medicine",
+    "uses": "Ancient Egyptians used the fruit as food (baked into bread, also used warm for dressings) and the plant as a tonic, stomachic, diuretic and wound remedy; in Morocco, infusions are used for measles, fever, diarrhoea and worms, and leaf poultices for boils. Used in Egyptian folk medicine for diabetes."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Christinin-A",
+    "uses": "The leaf saponin glycoside studied for insulin-releasing, blood-glucose-lowering effects in rats."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Fruit or leaf infusion, drunk for diarrhoea and stomach complaints.",
+    "for": [
+     "diarrhoea",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Crushed roots, leaves or branches made into a paste, or boiled leaves as a cataplasm, applied to painful joints, boils or skin conditions.",
+    "for": [
+     "arthritis",
+     "wounds"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Root powder or bark rubbed on teeth and gums; powdered leaves used as an infant powder in Yemen.",
+    "for": [
+     "toothache"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "christinin-A",
+    "note": "major leaf saponin glycoside; insulin-releasing and hypoglycaemic in rats"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "IUCN: Least Concern (GBIF). 'Sidr' is also used for the related lotus jujube (Ziziphus lotus) in some regions, so names alone do not identify the species."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "diabetes drugs (e.g. glibenclamide)",
+     "effect": "In rats the leaf extract and christinin-A enhanced the blood-sugar-lowering effect of glibenclamide; additive hypoglycaemia is possible.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Fruits are eaten widely. The leaf butanol extract had an oral LD50 of 3,820 mg/kg in mice; 100 mg/kg for 3 months caused no liver, kidney or blood changes in rats, but much higher doses depressed the central nervous system."
+  },
+  "history": "Theophrastus described the Egyptian 'Christ-thorn' and its sweet red fruit, and ancient Egyptians made its fruit into bread, as Bedouins still make fruit paste today. Christian tradition identifies it with the crown of thorns, and the Qur'an's lote tree is commonly identified with it, making it the closest thing to a holy tree in the Middle East.",
+  "sources": [
+   {
+    "title": "Dafni A, Levy S, Lev E. The ethnobotany of Christ's thorn jujube (Ziziphus spina-christi) in Israel. J Ethnobiol Ethnomed 2005",
+    "url": "https://europepmc.org/article/PMC/PMC1277088"
+   },
+   {
+    "title": "Abdel-Zaher AO et al. Antidiabetic activity and toxicity of Zizyphus spina-christi leaves. J Ethnopharmacol 2005 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2005.04.007"
+   },
+   {
+    "title": "Glombitza KW et al. Hypoglycemic and antihyperglycemic effects of Zizyphus spina-christi in rats. Planta Med 1994 (abstract)",
+    "url": "https://doi.org/10.1055/s-2006-959468"
+   },
+   {
+    "title": "Tounekti T, Mahdhi M, Khemira H. Ethnobotanical study of indigenous medicinal plants of Jazan region, Saudi Arabia. Evid Based Complement Alternat Med 2019",
+    "url": "https://europepmc.org/article/PMC/PMC6582903"
+   },
+   {
+    "title": "GBIF: Ziziphus spina-christi (L.) Desf.",
+    "url": "https://www.gbif.org/species/8228089"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "lysimachia-christinae",
+  "scientific": "Lysimachia christinae",
+  "synonyms": [],
+  "common": "Christina loosestrife",
+  "otherNames": [
+   "Jin qian cao (Chinese)"
+  ],
+  "family": "Primulaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole herb"
+  ],
+  "summary": "A creeping loosestrife whose whole herb, jin qian cao, has long been used extensively in China for gallstones, gallbladder inflammation and kidney stones, and as a diuretic. In mice its water extract almost entirely dissolved diet-induced cholesterol gallstones, promoted bile flow and lowered cholesterol; a flavonoid extract reduced calcium oxalate crystal formation in rats. No controlled human trials were found.",
+  "actions": [
+   "cholagogue",
+   "diuretic",
+   "anti-inflammatory",
+   "antioxidant",
+   "hepatoprotective"
+  ],
+  "systems": [
+   "liver",
+   "urinary",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "gallbladder",
+    "evidence": "limited",
+    "summary": "Long and extensively used in China for gallstones (cholelithiasis) and cholecystitis. In mice, the aqueous extract almost entirely eliminated pre-formed cholesterol gallstones within 2–4 weeks, increased bile secretion and lowered bile and blood cholesterol; it also prevented gallstone formation on a lithogenic diet, and reduced gallbladder inflammation in guinea pigs.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "limited",
+    "summary": "A traditional Chinese medicine for kidney stones; a flavonoid extract inhibited calcium oxalate crystal formation in a rat model of hyperoxaluria. The supporting network-pharmacology analysis is computational.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "An ethanol extract (200–400 mg/kg) and quercetin isolated from it reduced alcohol-induced liver enzyme rises and oxidative stress in mice.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "Described as a traditional Chinese medicine with diuretic and detumescent (swelling-reducing) effects.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Jin qian cao",
+    "uses": "Diuretic, detumescent and detoxifying; used for gallstones, cholecystitis and as a cholagogue, and for kidney stones. Gives its name to Fu-Fang-Jin-Qian-Cao granules, a traditional formula used for kidney stones."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Lysimachia christinae flavonoids",
+    "uses": "Flavonoids (including quercetin) studied for antioxidant, liver-protective, endothelial-protective and anti-crystal effects; the water extract for cholesterol- and lipid-lowering effects in mice."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Whole dried herb boiled in water; the aqueous extract is the form tested for gallstones in mice.",
+    "for": [
+     "gallbladder",
+     "kidney-stones"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Fu-Fang-Jin-Qian-Cao granules, a traditional Chinese formula for kidney stones that protected mouse kidneys against calcium oxalate crystal injury.",
+    "for": [
+     "kidney-stones"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "quercetin",
+    "note": "about 1% of an ethanol extract; liver-protective in mice"
+   },
+   {
+    "name": "flavonoids, phenolics, polysaccharides",
+    "note": "concentrated in the n-butanol fraction; antioxidant in endothelial cells"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not evaluated by IUCN (GBIF). The gallstone and kidney-stone results come from animals and have not been confirmed in people."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "A single dose of aqueous extract equivalent to 50 g of herb per kg caused no deaths or changes in organs, blood counts or biochemistry in mice; after eight weeks of treatment, heart, kidney and spleen were unaffected, and the authors considered it non-toxic. Human safety data were not found."
+  },
+  "history": "Jin qian cao is one of the herbs Chinese medicine has relied on for stones, both of the gallbladder and of the kidney, long before modern lithotripsy; it has been extensively used as a remedy for cholelithiasis in China.",
+  "sources": [
+   {
+    "title": "Deng J et al. Lysimachia christinae Hance regresses preestablished cholesterol gallstone in mice. J Ethnopharmacol 2015 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2015.03.031"
+   },
+   {
+    "title": "Liu S et al. Aqueous extract of Lysimachia christinae Hance prevents cholesterol gallstone in mice by affecting the intestinal microflora. J Microbiol Biotechnol 2021 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC9706107"
+   },
+   {
+    "title": "Yang X et al. Evaluation of Lysimachia christinae Hance extracts as anticholecystitis and cholagogic agents in animals. J Ethnopharmacol 2011 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2011.04.029"
+   },
+   {
+    "title": "Yu K, Zhang P, Xie ZG. A network pharmacology study on the mechanisms of the herbal extract, Christina loosestrife, for the treatment of nephrolithiasis. Med Sci Monit 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7154562"
+   },
+   {
+    "title": "Wang J et al. Protective effect of Lysimachia christinae against acute alcohol-induced liver injury in mice. Biosci Trends 2012 (abstract)",
+    "url": "https://doi.org/10.5582/bst.2012.v6.2.89"
+   },
+   {
+    "title": "Wu NH et al. Evaluation of the antioxidant and endothelial protective effects of Lysimachia christinae Hance (Jin Qian Cao) extract fractions. BMC Complement Altern Med 2018 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC5894240"
+   },
+   {
+    "title": "Liu WR et al. Fu-Fang-Jin-Qian-Cao herbal granules protect against the calcium oxalate-induced renal EMT by inhibiting the TGF-β/smad pathway. Pharm Biol 2020 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC7671650"
+   },
+   {
+    "title": "GBIF: Lysimachia christinae Hance",
+    "url": "https://www.gbif.org/species/7290577"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "psorospermum-febrifugum",
+  "scientific": "Psorospermum febrifugum",
+  "synonyms": [],
+  "common": "Christmas berry",
+  "otherNames": [
+   "Kanzironziro (Mabira, Uganda)",
+   "Ekiana (Bukoba, Tanzania)"
+  ],
+  "family": "Hypericaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "root bark",
+   "roots",
+   "leaves"
+  ],
+  "summary": "A shrub or small tree of tropical Africa whose bark and roots are used across East Africa for skin diseases (acne, rashes, scabies, eczema, wounds, leprosy) and for opportunistic infections in people with HIV, such as shingles and cryptococcal meningitis; the genus is also used as a febrifuge. Laboratory work shows antibacterial, anti-lipase and antioxidant activity relevant to acne, and its xanthone psorospermin was isolated as an antileukaemic compound that damages DNA. No human trials were found.",
+  "actions": [
+   "antibacterial",
+   "antifungal",
+   "antiviral",
+   "febrifuge",
+   "vulnerary"
+  ],
+  "systems": [
+   "skin",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "acne",
+    "evidence": "limited",
+    "summary": "Traditionally used for acne. Stem-bark and leaf extracts inhibited the acne bacterium Propionibacterium acnes and sebum lipase in laboratory studies, and showed antioxidant, anti-inflammatory and keratolytic properties; a 2025 review proposes topical gels or creams but no clinical trials exist.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "traditional",
+    "summary": "Used for scabies and craw-craw (parasitic skin disease).",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Used for eczema and dermatitis; around Mabira Forest in Uganda the leaves are pounded, dried, mixed with Vaseline and smeared on skin rashes.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used for subcutaneous wounds; in Uganda the pounded plant is mixed with water to bathe wounds.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "leprosy",
+    "evidence": "traditional",
+    "summary": "The genus is used traditionally for leprosy.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "traditional",
+    "summary": "In Bukoba, Tanzania, bark and root are used for herpes zoster and herpes simplex in people with HIV/AIDS; a priority plant of Ugandan traditional practitioners treating HIV/AIDS and its opportunistic infections.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "A root decoction is drunk for dry cough around Mabira Forest, Uganda.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Members of the genus have been used as febrifuges, as the species name suggests.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Kanzironziro (Uganda); Ekiana (Bukoba, Tanzania)",
+    "uses": "Bark, root and leaf used for skin rashes, wounds, acne, scabies, eczema, insect bites, leprosy, epilepsy, dry cough, and for opportunistic infections in HIV/AIDS (herpes zoster and simplex, cryptococcal meningitis, skin infections); also used by the Kamba of Kenya and the Shambaa of Tanzania for skin infections."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Psorospermin and Psorospermum xanthones",
+    "uses": "Psorospermin, a dihydrofuranoxanthone isolated in 1980, was active against P388 leukaemia in mice and causes DNA strand breaks, abasic sites and protein-DNA cross-links. Bark extracts also contain garcinone E, mangiferin, betulinic acid, vismione D and emodin derivatives."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "Pounded, dried leaves mixed with Vaseline and applied to rashes (Ugandan practice).",
+    "for": [
+     "eczema"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Root decoction drunk for dry cough (Ugandan practice).",
+    "for": [
+     "cough"
+    ]
+   },
+   {
+    "form": "bath",
+    "how": "Pounded plant mixed with water to bathe wounds.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "psorospermin",
+    "note": "dihydrofuranoxanthone first isolated from the roots; antileukaemic in mice; damages DNA"
+   },
+   {
+    "name": "garcinone E, mangiferin, betulinic acid",
+    "note": "bark constituents linked to anti-acne activity"
+   },
+   {
+    "name": "vismione D, emodin and geranyl-emodin derivatives, xanthonolignoids",
+    "note": "other reported constituents"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "IUCN: Least Concern (GBIF). The fever use is recorded for the genus generally; no species-specific fever study was found. Shingles and herpes are filed under 'viral'."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Stem-bark extracts caused no deaths or signs of toxicity in mice at oral doses up to 5,000 mg/kg, and aqueous bark extract applied to rabbit skin up to 10,000 mg/kg caused no skin, liver or kidney effects. However, its constituent psorospermin is a DNA-damaging cytotoxic compound, root-bark extracts are strongly cytotoxic to tumour cells in vitro, and ethanol extracts were moderately cytotoxic to other human cells; long-term safety is unknown."
+  },
+  "history": "In 1980 Kupchan and colleagues isolated psorospermin from the plant by following its antileukaemic activity in mice, and later work showed how the xanthone damages DNA. Locally, the plant remains one of the remedies Ugandan and Tanzanian healers use for skin conditions and HIV-related infections.",
+  "sources": [
+   {
+    "title": "Kaweesa SP et al. A mini review validating the therapeutic potential of Psorospermum febrifugum Spach extracts in the treatment of acne vulgaris. ScientificWorldJournal 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12510769"
+   },
+   {
+    "title": "Anywar G et al. A review of the toxicity and phytochemistry of medicinal plant species used by herbalists in treating people living with HIV/AIDS in Uganda. Front Pharmacol 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8082237"
+   },
+   {
+    "title": "Tugume P et al. Ethnobotanical survey of medicinal plant species used by communities around Mabira Central Forest Reserve, Uganda. J Ethnobiol Ethnomed 2016",
+    "url": "https://europepmc.org/article/PMC/PMC4712608"
+   },
+   {
+    "title": "Kisangau DP et al. Use of traditional medicines in the management of HIV/AIDS opportunistic infections in Tanzania: a case in the Bukoba rural district. J Ethnobiol Ethnomed 2007",
+    "url": "https://europepmc.org/article/PMC/PMC1941724"
+   },
+   {
+    "title": "Lamorde M et al. Medicinal plants used by traditional medicine practitioners for the treatment of HIV/AIDS and related conditions in Uganda. J Ethnopharmacol 2010 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2010.04.004"
+   },
+   {
+    "title": "Kupchan SM, Streelman DR, Sneden AT. Psorospermin, a new antileukemic xanthone from Psorospermum febrifugum. J Nat Prod 1980 (abstract)",
+    "url": "https://doi.org/10.1021/np50008a010"
+   },
+   {
+    "title": "Permana PA et al. Mechanism of action of the antileukemic xanthone psorospermin: DNA strand breaks, abasic sites, and protein-DNA cross-links. Cancer Res 1994 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8205539/"
+   },
+   {
+    "title": "GBIF: Psorospermum febrifugum Spach",
+    "url": "https://www.gbif.org/species/3714548"
+   }
+  ],
+  "checked": "2026-10-24"
+ }
+]

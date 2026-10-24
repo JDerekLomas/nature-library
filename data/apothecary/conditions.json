@@ -568,5 +568,41 @@
   "name": "Polycystic ovary syndrome",
   "system": "endocrine",
   "redFlags": ""
+ },
+ {
+  "id": "dementia",
+  "name": "Dementia",
+  "system": "mind",
+  "redFlags": "Memory loss that is getting worse needs a medical assessment; some causes are treatable."
+ },
+ {
+  "id": "warts",
+  "name": "Warts and molluscum",
+  "system": "skin",
+  "redFlags": "A growth that bleeds, changes or grows quickly, or warts on the genitals, need a clinician."
+ },
+ {
+  "id": "ibd",
+  "name": "Inflammatory bowel disease (Crohn's, colitis)",
+  "system": "digestive",
+  "redFlags": "Bloody diarrhoea, fever, weight loss or severe pain need medical care; never stop prescribed treatment."
+ },
+ {
+  "id": "sickle-cell",
+  "name": "Sickle-cell disease",
+  "system": "whole-body",
+  "redFlags": "Severe pain, fever, breathlessness, chest pain or stroke signs in sickle-cell disease are emergencies."
+ },
+ {
+  "id": "copd",
+  "name": "COPD and emphysema",
+  "system": "respiratory",
+  "redFlags": "Worsening breathlessness, blue lips or confusion need emergency care. Herbs do not replace inhalers or oxygen."
+ },
+ {
+  "id": "itch",
+  "name": "Itching and hives",
+  "system": "skin",
+  "redFlags": "Hives with swelling of the lips, tongue or throat, or difficulty breathing, is anaphylaxis: call emergency services."
  }
 ]

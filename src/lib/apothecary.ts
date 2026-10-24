@@ -79,7 +79,7 @@ export const countFor = (condition: string) => REMEDIES.reduce((n, r) => n + (r.
 
 /** Normalised traditions for browsing ("Ayurveda / Unani" counts for both). */
 export const TRADITION_FAMILIES = [
-  "Ayurveda", "Unani", "Siddha", "Traditional Chinese Medicine", "Kampo", "Tibetan", "Western herbalism", "European folk medicine", "Ancient Greek medicine",
+  "Ayurveda", "Unani", "Siddha", "Traditional Chinese Medicine", "Kampo", "Korean medicine", "Tibetan", "Western herbalism", "European folk medicine", "Ancient Greek medicine",
   "African traditional medicine", "Indigenous North American", "Andean / Amazonian", "Mesoamerican", "Middle Eastern", "Southeast Asian", "Pacific / Polynesian", "Aboriginal Australian", "Modern pharmacology",
 ];
 export function traditionFamily(t: string) {
@@ -95,6 +95,7 @@ export function traditionFamily(t: string) {
     if (k === "andean / amazonian") return /andean|amazon|quechua|aymara|inca|peru|bolivia|brazil/.test(s);
     if (k === "mesoamerican") return /mesoamerica|aztec|maya|mexic|nahua/.test(s);
     if (k === "middle eastern") return /arab|persian|middle east|islamic|prophetic|bedouin/.test(s);
+    if (k === "korean medicine") return /korean/.test(s);
     if (k === "southeast asian") return /southeast asia|jamu|thai|philippine|filipino|malay|indonesia|vietnam/.test(s);
     if (k === "modern pharmacology") return /modern|pharmacolog|clinical|biomedical|drug/.test(s);
     return s.includes(k.split(" ")[0]);
