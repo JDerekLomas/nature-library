@@ -484,5 +484,23 @@
   "name": "Fluid retention",
   "system": "urinary",
   "redFlags": "Swollen legs with breathlessness may be heart failure."
+ },
+ {
+  "id": "kidney",
+  "name": "Kidney disease",
+  "system": "urinary",
+  "redFlags": "Kidney disease needs medical care. Many herbs are cleared by the kidneys or can damage them (aristolochic acid causes kidney failure); never add herbs without your kidney team."
+ },
+ {
+  "id": "parkinsons",
+  "name": "Parkinson's disease",
+  "system": "nervous",
+  "redFlags": "Parkinson's medicines must not be stopped or changed without a neurologist; plant sources of levodopa vary in strength and can interact with prescribed levodopa."
+ },
+ {
+  "id": "heavy-periods",
+  "name": "Heavy periods",
+  "system": "reproductive",
+  "redFlags": "Soaking through a pad or tampon every hour, bleeding between periods or after sex, or feeling faint needs medical assessment."
  }
 ]

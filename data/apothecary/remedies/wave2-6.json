@@ -1,0 +1,3808 @@
+[
+ {
+  "slug": "nicotiana-tabacum",
+  "scientific": "Nicotiana tabacum",
+  "common": "Tobacco",
+  "otherNames": [
+   "Cultivated tobacco"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf"
+  ],
+  "summary": "A sacred and medicinal plant across the Americas, used in ceremony and for earache, toothache, wounds and worms long before European trade turned it into the world's most deadly consumer product. WHO counts more than 7 million deaths a year from tobacco. Its alkaloid nicotine, given as patches, gum and sprays, is a proven aid to stopping smoking; the leaf itself is not a safe medicine in any form.",
+  "actions": [
+   "psychoactive",
+   "stimulant",
+   "anthelmintic"
+  ],
+  "systems": [
+   "nervous",
+   "mind",
+   "eyes-ears",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "addiction",
+    "evidence": "strong",
+    "summary": "Purified nicotine, not tobacco: a 2018 Cochrane review of 133 trials (64,640 people) found that any form of nicotine replacement raised long-term quit rates by about 55% (RR 1.55); patches, gum, lozenges, inhalators and nasal spray all worked. The evidence was judged high quality.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "ears",
+    "evidence": "traditional",
+    "summary": "Mohegan, Rappahannock and Shinnecock healers blew tobacco smoke into the ear for earache; Mi'kmaq used the leaves.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Montauk, Rappahannock and Shinnecock people placed tobacco in an aching tooth; Cherokee blew the smoke on it.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Poultices of the leaf were used for boils, cuts and sores by the Cherokee, Hesquiat and Thompson peoples, and in Hawaiian medicine to draw pus from scrofulous sores.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "traditional",
+    "summary": "A Cherokee poultice of the beaten plant was applied to insect bites, and the juice to snakebite.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Recorded as a Cherokee anthelmintic; a Peruvian Amazonian tobacco healer listed intestinal and skin parasites among his main indications.",
+    "sources": [
+     0,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Tobacco (sacred plant)",
+    "uses": "Cherokee used it extensively in ritual and as an analgesic, emetic, cathartic, diuretic and expectorant, for colic, dropsy, ague and fainting; for the Navajo it is a sacred plant painted with corn, beans and squash in the Mountain Chant; Thompson people offered it in the sweat house; Haisla and Hanaksiala rubbed the juice on hands and feet for rheumatism.",
+    "text": "Native American Ethnobotany Database (Moerman), citing Hamel & Chiltoskey 1975 and others"
+   },
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Tabaco (healer: tabaquero)",
+    "uses": "In the Peruvian Amazon, specialised healers (maestros tabaqueros) give tobacco as an oral liquid in ritual settings for 'problems of the mind', respiratory illness, parasites, gout and spiritual-energetic conditions. The species used is mainly Nicotiana rustica rather than N. tabacum."
+   },
+   {
+    "tradition": "Pacific / Polynesian",
+    "name": "Tobacco",
+    "uses": "Hawaiian herbal medicine used the plant to draw pus from sores and boils and its smoke on cuts.",
+    "text": "Akana, Hawaiian Herbs of Medicinal Value (1922)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Nicotine",
+    "uses": "Nicotine replacement therapy (patch, gum, lozenge, inhalator, nasal spray) for smoking cessation."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "poultice",
+    "how": "Recorded Indigenous practice: leaves beaten or chewed and laid on boils, cuts, bruises or bites.",
+    "for": [
+     "wounds",
+     "insect-bites"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Medicinal nicotine is a licensed pharmaceutical product (patches, gum, lozenges, sprays), not a herbal preparation of the leaf.",
+    "for": [
+     "addiction"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "nicotine",
+    "note": "pyridine alkaloid; highly addictive stimulant of nicotinic acetylcholine receptors; absorbed through skin, lungs and mouth"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Nicotine replacement therapy (patches, gum, lozenges, inhalator, nasal spray) for smoking cessation",
+   "notes": "Tobacco is controlled as a harmful product, not a medicine: the WHO Framework Convention on Tobacco Control (2003) has 182 countries and the European Union as Parties."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Nicotine is highly addictive and harmful to children, adolescents and young adults, whose brains are still developing (WHO).",
+   "interactions": [],
+   "contraindications": [
+    "Not for home medicinal use in any form"
+   ],
+   "sideEffects": [
+    "Nicotine dependence",
+    "From replacement therapy: skin irritation from patches, irritation of the mouth and throat from oral products"
+   ],
+   "toxicity": "WHO: tobacco damages nearly every organ, causing cancer, heart disease, stroke, lung disease, reduced fertility and premature death, with no safe level of exposure; it kills more than 7 million people a year, including over 1.6 million non-smokers. Handling wet green leaves causes green tobacco sickness in harvesters, nicotine poisoning through the skin with nausea, vomiting, dizziness, headache, sweating, abdominal pain, weakness and sometimes low blood pressure; prevalence among tobacco workers ranges from 8 to 47%."
+  },
+  "history": "Tobacco was a medicinal and sacred herb for Indigenous peoples across the Americas; after European contact in the 15th century its large-scale commodification turned it into a mass, addictive habit. In the Peruvian Amazon, a region of origin of the genus, healers still use it therapeutically, and the first clinical field studies of their practice were published only in the 2020s.",
+  "sources": [
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Nicotiana tabacum, 44 uses",
+    "url": "http://naeb.brit.org/uses/search/?string=nicotiana+tabacum"
+   },
+   {
+    "title": "Hartmann-Boyce J et al. Nicotine replacement therapy versus control for smoking cessation. Cochrane Database Syst Rev 2018",
+    "url": "https://doi.org/10.1002/14651858.cd000146.pub5"
+   },
+   {
+    "title": "Berlowitz I et al. 'Tobacco is the chief medicinal plant in my work': therapeutic uses of tobacco in Peruvian Amazonian medicine exemplified by the work of a maestro tabaquero. Front Pharmacol 2020",
+    "url": "https://doi.org/10.3389/fphar.2020.594591"
+   },
+   {
+    "title": "WHO fact sheet: Tobacco and nicotine (2026)",
+    "url": "https://www.who.int/news-room/fact-sheets/detail/tobacco"
+   },
+   {
+    "title": "Green tobacco sickness: a brief review. Indian J Occup Environ Med 2017",
+    "url": "https://doi.org/10.4103/ijoem.ijoem_160_17"
+   },
+   {
+    "title": "Traditional Indigenous-Amazonian therapy involving ceremonial tobacco drinking as medicine. Health Educ Behav 2024 (abstract)",
+    "url": "https://doi.org/10.1177/10901981231213348"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "tolypocladium-inflatum",
+  "scientific": "Tolypocladium inflatum",
+  "synonyms": [
+   "Cordyceps subsessilis (sexual stage)"
+  ],
+  "common": "Tolypocladium",
+  "family": "Ophiocordycipitaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "cultured mycelium (fermentation source of ciclosporin)"
+  ],
+  "summary": "An inconspicuous soil fungus that parasitises beetle larvae, and the original source of ciclosporin (cyclosporin A), the immunosuppressant that turned organ transplantation from an experiment into a routine, life-saving operation. It has no history as a folk remedy: its medicine is a purified drug, made by fermentation and given only under specialist supervision.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "immune",
+   "skin",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "immune",
+    "evidence": "strong",
+    "summary": "Ciclosporin is a prescription immunosuppressant used with other medicines to prevent rejection of kidney, liver and heart transplants. It binds cyclophilin, and the complex blocks calcineurin and so the T-cell signals (NF-AT, interleukin-2) that drive rejection.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "psoriasis",
+    "evidence": "strong",
+    "summary": "The modified (microemulsion) form is approved for psoriasis in certain patients not helped by other treatments.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "strong",
+    "summary": "The modified form is approved, alone or with methotrexate, for rheumatoid arthritis not controlled by methotrexate alone.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ciclosporin (cyclosporin A, Sandimmune)",
+    "uses": "Discovered in a general screening programme at Sandoz, where Jean Borel and Hartmann Stähelin characterised its immunosuppressive, non-cytotoxic profile; it became first-line treatment for preventing transplant rejection and is also used in some autoimmune diseases."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Purified ciclosporin produced by fermentation, given as prescription capsules, oral solution or injection, with dosing set and monitored by a transplant or specialist team. There is no home or herbal preparation of the fungus."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ciclosporin (cyclosporin A)",
+    "note": "cyclic peptide made by a nonribosomal peptide synthetase (simA); binds cyclophilin A and inhibits calcineurin"
+   },
+   {
+    "name": "other cyclosporins (B–Z) and peptaibols (tolypocladamides)",
+    "note": "related metabolites; studied in the laboratory only"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Ciclosporin (cyclosporine; Sandimmune, Neoral and generics): prescription immunosuppressant for transplant rejection, rheumatoid arthritis and psoriasis",
+   "notes": "The draft genome was sequenced from strain NRRL 8044 (ATCC 34921), the isolate from which cyclosporin was first isolated. The fungus is not sold or used as an herbal product."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "grapefruit and grapefruit juice",
+     "effect": "MedlinePlus advises avoiding grapefruit while taking ciclosporin.",
+     "severity": "major"
+    },
+    {
+     "with": "St John's wort",
+     "effect": "Listed among products that interact with ciclosporin; do not start while on ciclosporin without medical advice.",
+     "severity": "major"
+    },
+    {
+     "with": "other immunosuppressants",
+     "effect": "Raise the risk of infection and cancer, especially lymphoma and skin cancer.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Use only as prescribed under specialist monitoring"
+   ],
+   "sideEffects": [
+    "High blood pressure and kidney damage",
+    "Increased risk of serious infections",
+    "Increased risk of lymphoma and skin cancer"
+   ],
+   "toxicity": "Ciclosporin is a potent prescription drug whose risks include kidney damage, high blood pressure, serious infection and cancer. MedlinePlus notes it may increase the risk of premature birth; use in pregnancy is a specialist decision."
+  },
+  "history": "Cyclosporin's immunosuppressive effect was found in a general screening programme at Sandoz; both Jean Borel and Hartmann Stähelin contributed to recognising that it suppressed immunity without killing cells, and the credit for the discovery has been publicly contested. It went on to turn organ transplantation into a routine procedure. In 1996 the fungus was shown to be the asexual stage of the insect pathogen Cordyceps subsessilis.",
+  "sources": [
+   {
+    "title": "Bushley KE et al. The genome of Tolypocladium inflatum: evolution, organization, and expression of the cyclosporin biosynthetic gene cluster. PLoS Genet 2013",
+    "url": "https://doi.org/10.1371/journal.pgen.1003496"
+   },
+   {
+    "title": "MedlinePlus: Cyclosporine (drug information)",
+    "url": "https://medlineplus.gov/druginfo/meds/a601207.html"
+   },
+   {
+    "title": "Stähelin HF. The history of cyclosporin A (Sandimmune) revisited: another point of view. Experientia 1996 (abstract)",
+    "url": "https://doi.org/10.1007/bf01922409"
+   },
+   {
+    "title": "Heusler K, Pletscher A. The controversial early history of cyclosporin. Swiss Med Wkly 2001 (abstract)",
+    "url": "https://doi.org/10.4414/smw.2001.09702"
+   },
+   {
+    "title": "Hartmann Stähelin (1925–2011) and the contested history of cyclosporin A. Clin Transplant 2013 (abstract)",
+    "url": "https://doi.org/10.1111/ctr.12072"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "huperzia-serrata",
+  "scientific": "Huperzia serrata",
+  "common": "Toothed clubmoss",
+  "otherNames": [
+   "Qian ceng ta (Chinese)"
+  ],
+  "family": "Lycopodiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole plant"
+  ],
+  "summary": "A slow-growing Asian clubmoss, recorded in Chinese medicine as Qian ceng ta, from which Chinese scientists isolated huperzine A in the 1980s, a reversible acetylcholinesterase inhibitor that works like the dementia drugs donepezil and galantamine. Chinese trials report gains on memory scores in Alzheimer's disease, but most are of poor quality, and the one large US trial missed its main goal at the lower dose.",
+  "actions": [
+   "nervine"
+  ],
+  "systems": [
+   "mind",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "A 2013 meta-analysis of 20 randomised trials (1,823 people with Alzheimer's disease, nearly all Chinese) found better scores on the Mini-Mental State Examination and daily-living scales with huperzine A than with placebo, but most trials had a high risk of bias. In a US multicentre trial of 210 patients, 200 µg twice daily did not improve the main cognitive score (ADAS-Cog) at 16 weeks; 400 µg twice daily showed a smaller, secondary improvement.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "focus",
+    "evidence": "limited",
+    "summary": "A 2019 meta-analysis of nine trials in mild cognitive impairment reported higher memory-quotient and MMSE scores than placebo, while warning that the underlying studies were of low quality.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "A systematic review of three small, open-label Chinese trials found no difference in depressive symptoms when huperzine A was added to antidepressants; any effect on cognition in depression is unproven.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Qian ceng ta",
+    "uses": "The whole plant was used for lung abscess, contusions, strains, swelling and poisoning; a 2025 review lists pain relief, stopping bleeding, 'detoxification', 'dehumidification' and clearing heat.",
+    "text": "First documented in the Qing-dynasty Zhi Wu Ming Shi Tu Kao"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Huperzine A",
+    "uses": "Identified in China in the 1980s as a potent, reversible, selective acetylcholinesterase inhibitor, the same mechanism as donepezil, rivastigmine and galantamine; studied for Alzheimer's disease, vascular dementia and cognitive impairment."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Trials used purified huperzine A in tablets or capsules, not the crude herb.",
+    "amount": "Doses in the trials pooled in the 2013 meta-analysis ranged from 0.2 to 0.8 mg daily (average about 0.37 mg); the US phase II trial tested 200 µg and 400 µg twice daily.",
+    "for": [
+     "memory"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "huperzine A",
+    "note": "lycopodium alkaloid; reversible, selective acetylcholinesterase inhibitor; present at only about 0.007% of the plant"
+   },
+   {
+    "name": "other lycopodium alkaloids, triterpenoids, flavonoids",
+    "note": "over 94 compounds reported from the plant"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Described in a 2026 conservation-genetics study as an endangered lycophyte; wild populations are reported to be declining rapidly, and the plant takes 8–10 years to grow, (preprint, 2020), which has driven research into cell cultures and huperzine-producing endophytic fungi as alternative sources."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "other cholinesterase inhibitors (donepezil, rivastigmine, galantamine)",
+     "effect": "Huperzine A acts by the same mechanism, so combining them would be expected to add cholinergic side effects (theoretical; not studied).",
+     "severity": "moderate"
+    }
+   ],
+   "sideEffects": [
+    "In the trials pooled in the 2013 meta-analysis: nausea, loss of appetite, dizziness, vomiting, constipation, insomnia and excitability, generally mild",
+    "Side effects in Alzheimer's trials were mostly cholinergic in nature (2009 meta-analysis)"
+   ],
+   "toxicity": "No trial in the 2013 meta-analysis reported severe adverse events, but long-term safety data are limited."
+  },
+  "history": "Qian ceng ta enters the written record in the Qing-dynasty botanical work Zhi Wu Ming Shi Tu Kao. In the 1980s Chinese researchers isolated huperzine A from it and identified it as an acetylcholinesterase inhibitor; it was then tested in many Chinese dementia trials and, in 2011, in a US Alzheimer's Disease Cooperative Study trial.",
+  "sources": [
+   {
+    "title": "Li M et al. Evaluation of genetic diversity and structure of the endangered medicinal plant genus Huperzia (Lycopodiaceae) in China based on EST-SSR markers. PhytoKeys 2026",
+    "url": "https://doi.org/10.3897/phytokeys.274.180449"
+   },
+   {
+    "title": "Yang G et al. Huperzine A for Alzheimer's disease: a systematic review and meta-analysis of randomized clinical trials. PLoS One 2013",
+    "url": "https://doi.org/10.1371/journal.pone.0074916"
+   },
+   {
+    "title": "Rafii MS et al. A phase II trial of huperzine A in mild to moderate Alzheimer disease. Neurology 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21502597/"
+   },
+   {
+    "title": "Wang BS et al. Efficacy and safety of natural acetylcholinesterase inhibitor huperzine A in the treatment of Alzheimer's disease: an updated meta-analysis. J Neural Transm 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19221692/"
+   },
+   {
+    "title": "Efficacy and safety of huperzine A in treating patients with mild cognitive impairment: a systematic review and meta-analysis. Zhongguo Zhong Yao Za Zhi 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30989926/"
+   },
+   {
+    "title": "Zheng W et al. Huperzine A for treatment of cognitive impairment in major depressive disorder: a systematic review of randomized controlled trials. Shanghai Arch Psychiatry 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27605862/"
+   },
+   {
+    "title": "Pharmacology, phytochemistry, and traditional uses of Huperzia serrata. Fitoterapia 2025 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39571762/"
+   },
+   {
+    "title": "The development of a novel and powerful biosynthesis platform for expressing huperzine A for the Alzheimer's disease (Research Square preprint, 2020; abstract)",
+    "url": "https://doi.org/10.21203/rs.3.rs-24161/v1"
+   },
+   {
+    "title": "Antioxidant, anti-inflammatory, and chemical composition analysis of in vitro Huperzia serrata thallus and wild Huperzia serrata. Molecules 2026 (abstract)",
+    "url": "https://doi.org/10.3390/molecules31010195"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "mucuna-pruriens",
+  "scientific": "Mucuna pruriens",
+  "common": "Velvet bean",
+  "otherNames": [
+   "Kapikacchu (Sanskrit)",
+   "Cowhage"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed"
+  ],
+  "summary": "A tropical climbing legume whose seeds contain levodopa (L-dopa), the main drug for Parkinson's disease, at roughly 4–6% (reported up to 9.5%) of dry weight. In Ayurveda, as kapikacchu, it was used for a trembling, rigid condition called kampavata; small modern trials suggest seed powder can match pharmaceutical levodopa, but it is an unregulated, potent dopaminergic drug and specialists advise using it only under a neurologist.",
+  "actions": [
+   "tonic"
+  ],
+  "systems": [
+   "nervous",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "parkinsons",
+    "evidence": "limited",
+    "summary": "A 2025 systematic review of five clinical trials (108 participants) comparing mucuna with levodopa found consistent symptom improvement, but rated only one trial high quality. In a 2017 double-blind crossover trial in 18 people with advanced Parkinson's, a single high dose of roasted-seed powder met non-inferiority to dispersible levodopa/benserazide, with fewer dyskinesias. A 12-month trial in 32 untreated patients in Ghana found mucuna powder non-inferior to standard levodopa.",
+    "sources": [
+     0,
+     1,
+     2,
+     5
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "traditional",
+    "summary": "The seeds are traditionally used as an aphrodisiac and for fertility; reviews report mostly animal and laboratory work, and a few small human studies of semen quality that are not enough to judge benefit.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Kapikacchu",
+    "uses": "Used for centuries for tremor, rigidity and slowness, a picture called kampavata that likely represents parkinsonism; prepared as powder (choorna), decoction (kashaya) or boiled in milk (ksheerapaka), often after classical purification (shodhana); also valued as an aphrodisiac."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Levodopa source",
+    "uses": "Studied as a low-cost, locally grown levodopa source for people with Parkinson's disease in low- and middle-income countries; not approved or registered for Parkinson's by the FDA or EMA."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "In the 2017 Italian crossover trial, powder from roasted seeds without further pharmaceutical processing was taken by mouth as single doses under study supervision.",
+    "amount": "2017 trial: 12.5 mg/kg and 17.5 mg/kg body weight as single doses (research doses, not guidance).",
+    "for": [
+     "tonic"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The beans have been eaten as food in India, the Philippines, Nigeria, Ghana, Brazil and Malawi, after processing to reduce L-dopa, lectins, tannins and protease inhibitors."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "L-dopa (levodopa)",
+    "note": "dopamine precursor; about 4–6% of the seed, reported up to 9.5% of dry weight"
+   },
+   {
+    "name": "serotonin-like alkaloids / tryptamines",
+    "note": "implicated, with other neurotoxic metabolites, in poisonings from improperly processed seed"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not approved or registered as a Parkinson's treatment by the US FDA or the EMA; sold as an unregulated supplement in high-income countries. Levodopa content and bioavailability vary between products: in one kinetic study, a commercial capsule labelled 100 mg L-dopa gave much lower blood levels than standard levodopa/carbidopa."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "levodopa, dopamine agonists, MAO-B and COMT inhibitors (Parkinson's drugs)",
+     "effect": "Combinations are poorly studied; unsupervised addition can unpredictably potentiate or destabilise treatment, and there is no guidance on reducing prescribed drugs.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Self-substitution for prescribed Parkinson's medication without a neurologist"
+   ],
+   "sideEffects": [
+    "Nausea and other gastrointestinal effects (more so than levodopa with a decarboxylase inhibitor)",
+    "Dyskinesia and motor fluctuations with overuse",
+    "Dopamine dysregulation syndrome: compulsive overuse with psychosis, punding and impulse-control disorders"
+   ],
+   "toxicity": "Improperly processed seed has caused serious poisoning: a cluster of severe intoxications and deaths in Mozambique in 1989, during a food shortage, with vomiting, diarrhoea, confusion and coma; and cases on Réunion Island of psychosis, agitation and hallucinations after use as a traditional remedy."
+  },
+  "history": "Ayurvedic physicians used kapikacchu for a trembling disorder, kampavata,, a picture the 2026 review links to parkinsonism. Interest revived when Italian and Ghanaian trials tested it as an affordable levodopa source for patients who cannot pay for marketed drugs.",
+  "sources": [
+   {
+    "title": "Cilia R, Katzenschlager R. 'To bean or not to bean': advice to people with Parkinson in my clinic about Mucuna pruriens. J Parkinsons Dis 2026 (full text)",
+    "url": "https://doi.org/10.1177/1877718x261442075"
+   },
+   {
+    "title": "Hammoud F et al. Mucuna pruriens treatment for Parkinson disease: a systematic review of clinical trials. Parkinsons Dis 2025",
+    "url": "https://doi.org/10.1155/padi/1319419"
+   },
+   {
+    "title": "Cilia R et al. Mucuna pruriens in Parkinson disease: a double-blind, randomized, controlled, crossover study. Neurology 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28679598/"
+   },
+   {
+    "title": "A comprehensive review of the therapeutic potential of Mucuna pruriens. Molecules 2026 (abstract)",
+    "url": "https://doi.org/10.3390/molecules31050868"
+   },
+   {
+    "title": "A systematic review on use of medicinal plants for male infertility treatment. J Family Reprod Health 2021 (abstract)",
+    "url": "https://doi.org/10.18502/jfrh.v15i2.6447"
+   },
+   {
+    "title": "Salethoor SN et al. Impact of Ayurvedic purification (Shodhana) on Mucuna pruriens ... Front Med 2026 (abstract)",
+    "url": "https://doi.org/10.3389/fmed.2026.1889543"
+   },
+   {
+    "title": "Pugalenthi M et al. Alternative food/feed perspectives of an underutilized legume Mucuna pruriens var. utilis: a review. Plant Foods Hum Nutr 2005 (abstract)",
+    "url": "https://doi.org/10.1007/s11130-005-8620-4"
+   },
+   {
+    "title": "Mucuna pruriens in Parkinson disease: a kinetic-dynamic comparison with levodopa standard formulations. Clin Neuropharmacol 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26366963/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "forsythia-suspensa",
+  "scientific": "Forsythia suspensa",
+  "synonyms": [
+   "Forsythiae Fructus (drug name)"
+  ],
+  "common": "Weeping forsythia",
+  "otherNames": [
+   "Lian qiao (Chinese)",
+   "Rengyō (Japanese)"
+  ],
+  "family": "Oleaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit"
+  ],
+  "summary": "The dried fruit, lian qiao, is a bitter, 'cold' Chinese herb for fever and inflammation and, paired with honeysuckle flower, a principal herb of Yin qiao san, the classical formula for colds with fever and sore throat. It is listed in the Japanese Pharmacopoeia. All the clinical trials test multi-herb formulas, never forsythia alone.",
+  "actions": [
+   "anti-inflammatory",
+   "febrifuge",
+   "antibacterial",
+   "antiviral",
+   "bitter"
+  ],
+  "systems": [
+   "immune",
+   "respiratory",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "In a Korean placebo-controlled trial, Yin qiao san granules (Lonicera and Forsythia formula) improved cold-symptom and quality-of-life scores, but only 128 of a planned 375 participants were enrolled before COVID-19 stopped the trial. The effect of forsythia on its own is unknown.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "limited",
+    "summary": "Lianhua Qingwen, a Chinese patent medicine of 13 herbs including forsythia, was better than conventional drugs alone in a 2024 meta-analysis of 32 Chinese trials (3,592 patients) for influenza; reviews of Lianhua Qingwen rate most of the evidence low or very low quality.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Chinese herbal texts and the Chinese Pharmacopoeia describe Forsythiae Fructus as heat-clearing and detoxifying, used for fever, inflammation, carbuncles and erysipelas.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Lignans and phenylethanoid glycosides from the fruit (forsythiaside, phillyrin) are antibacterial, antiviral and anti-inflammatory in laboratory and animal studies; human data are lacking.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Lian qiao (qing qiao when green, lao qiao when ripe)",
+    "uses": "Bitter, slightly cold, entering the lung meridian; clears heat and toxins in fever, inflammation, gonorrhoea, carbuncles and erysipelas. Paired with honeysuckle flower (jin yin hua) in Yin qiao san for 'wind-heat' colds with chills, fever without sweating, headache, sore throat and cough.",
+    "text": "Yin qiao san: Wu Jutong, Wen Bing Tiao Bian (Systematized Identification of Warm Diseases)"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Rengyō",
+    "uses": "Crude drug Forsythiae Fructus, listed in the Japanese Pharmacopoeia XIX."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Forsythiaside, phillyrin",
+    "uses": "More than 230 compounds identified; lignans and phenylethanoid glycosides studied as the anti-inflammatory and antiviral constituents. Forsythia is one of 13 herbs in Lianhua Qingwen, a Chinese patent medicine for influenza and COVID-19."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Traditionally decocted with other herbs as part of a formula such as Yin qiao san, rather than alone."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "In the Korean trial, Yin qiao san was given as granules three times a day for up to 8 days.",
+    "amount": "Korean trial (2023): each sachet contained extract equivalent to 0.41 g Forsythiae Fructus and 0.41 g Lonicerae Flos, among 10 ingredients, three times daily.",
+    "for": [
+     "cold"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "forsythiaside (forsythoside A)",
+    "note": "phenylethanoid glycoside; higher in the green fruit"
+   },
+   {
+    "name": "phillyrin and phillygenin",
+    "note": "lignans; anti-inflammatory and antioxidant in lab studies"
+   },
+   {
+    "name": "rutin",
+    "note": "flavonoid"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia",
+    "Japanese Pharmacopoeia"
+   ],
+   "notes": "Green (qingqiao) and ripe (laoqiao) fruits are both official; the green fruit contains more forsythiaside and is used more often in prescriptions."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No severe adverse events in the Korean Yin qiao san trial"
+   ],
+   "toxicity": "A 2018 review found no reports of toxicity of the fruit, apart from slight toxicity of forsythiaside reported in local Chinese publications; safety has not been formally studied for the herb alone."
+  },
+  "history": "Yin qiao san was recorded by the Qing physician Wu Jutong in Wen Bing Tiao Bian (Systematized Identification of Warm Diseases) and remains a commonly used cold formula in East Asia, called Eunkyosan in Korea. Forsythia is also one of the 13 herbs of Lianhua Qingwen, a Chinese patent medicine used for influenza and for pneumonia caused by coronavirus.",
+  "sources": [
+   {
+    "title": "Wang Z et al. Phytochemistry, pharmacology, quality control and future research of Forsythia suspensa (Thunb.) Vahl: a review. J Ethnopharmacol 2018 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2017.08.040"
+   },
+   {
+    "title": "Effects of herbal medicines (Eunkyosan/Yin qiao san and Samsoeum/Shen su yin) for treating the common cold: a randomized, placebo-controlled, multicenter clinical trial. Integr Med Res 2023",
+    "url": "https://doi.org/10.1016/j.imr.2023.101005"
+   },
+   {
+    "title": "Efficacy and safety of Lianhua Qingwen as an adjuvant treatment for influenza in Chinese patients: a meta-analysis. Medicine (Baltimore) 2024",
+    "url": "https://doi.org/10.1097/md.0000000000036986"
+   },
+   {
+    "title": "Overview of meta-analyses of Lianhua Qingwen preparations in treatment of viral diseases. Zhongguo Zhong Yao Za Zhi 2022 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36046880/"
+   },
+   {
+    "title": "β-Glucuronidase inhibitors isolated from the fruit of Forsythia suspensa. J Nat Med 2026 (abstract)",
+    "url": "https://doi.org/10.1007/s11418-026-02070-1"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "isatis-tinctoria",
+  "scientific": "Isatis tinctoria",
+  "synonyms": [
+   "Isatis indigotica",
+   "Isatidis radix (root, drug name)",
+   "Isatidis folium (leaf, drug name)"
+  ],
+  "common": "Woad",
+  "otherNames": [
+   "Ban lan gen (Chinese, root)",
+   "Da qing ye (Chinese, leaf)",
+   "Dyer's woad",
+   "Chinese woad"
+  ],
+  "family": "Brassicaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root",
+   "leaf"
+  ],
+  "summary": "Europe's old blue dye plant and, as ban lan gen (the root), one of the most popular Chinese remedies for sore throat, flu and fever, sold as granules dissolved in hot water. It was among the medicines the Chinese government recommended during the SARS outbreak. Laboratory studies show antiviral activity, but its clinical safety and efficacy as a single herb have not been tested in good trials, and much of what is sold as ban lan gen is a different plant.",
+  "actions": [
+   "antiviral",
+   "antibacterial",
+   "anti-inflammatory",
+   "febrifuge",
+   "vulnerary"
+  ],
+  "systems": [
+   "immune",
+   "respiratory",
+   "mouth-throat",
+   "skin",
+   "liver"
+  ],
+  "uses": [
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "In Chinese medicine ban lan gen granules are taken to bring down temperature and soothe the throat, and are indicated for pharyngitis and laryngitis; no good single-herb trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "traditional",
+    "summary": "Root and leaf are used for influenza and other epidemic febrile diseases; the plant inhibits influenza and other viruses in laboratory studies, and is one of 13 herbs in the patent medicine Lianhua Qingwen, which has only low-quality trial evidence.",
+    "sources": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "traditional",
+    "summary": "Used in China for mumps, viral hepatitis, herpes simplex and zoster, and was one of eight medicines the Chinese government recommended against SARS; this rests on tradition and lab work, not trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Classified in Chinese medicine as heat-clearing and detoxifying; the bitter root was used in Europe against scarlet fever.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Hippocrates recommended woad for wounds, ulcers and haemorrhoids, and Galen and Pliny also recommended it; the name Isatis is linked to this wound-healing use.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Ban lan gen (root), Da qing ye (leaf), Qing dai (indigo powder)",
+    "uses": "Clears heat and toxins and cools the blood; the root for eruptive epidemic disease, pharyngitis, scarlet fever, erysipelas, carbuncles, mumps, flu and hepatitis; the leaf for encephalitis B, mumps, influenza and leptospirosis.",
+    "text": "Chinese Pharmacopoeia (three monographs)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Woad",
+    "uses": "From the 12th to the 17th century, while grown on a huge scale for indigo, it was used for snakebite, wounds, haemorrhoids, ulcers and tumours; the leaves for St Anthony's fire (erysipelas) and skin complaints, the root for scarlet fever.",
+    "text": "Hippocrates; Renaissance and Baroque herbals"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Indirubin, tryptanthrin",
+    "uses": "Indirubin was purified from the plant after its traditional use for leukaemia, and has been tested in Chinese patients with chronic myelocytic leukaemia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "In China the dried root is processed into granules (Banlangen keli), most often dissolved in hot water or tea.",
+    "for": [
+     "sore-throat",
+     "flu"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "epigoitrin",
+    "note": "Chinese Pharmacopoeia marker compound for the root"
+   },
+   {
+    "name": "indirubin",
+    "note": "indole alkaloid; marker compound for the leaf; studied in chronic myelocytic leukaemia"
+   },
+   {
+    "name": "tryptanthrin",
+    "note": "alkaloid; anti-inflammatory in lab studies"
+   },
+   {
+    "name": "polysaccharides",
+    "note": "studied for antiviral and immunomodulatory effects in lab and animal work"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "The root (Isatidis radix) has had a European Pharmacopoeia monograph since 2011. Chinese sources usually call the plant Isatis indigotica, treated as a synonym of I. tinctoria. A 2025 DNA-barcoding survey of the Hong Kong market found only one genuine sample: most 'ban lan gen' and 'da qing ye' was Strobilanthes (nan ban lan gen), which lacks the pharmacopoeial markers."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "Nausea and vomiting in some patients (the only adverse effects listed in Chinese herbal texts)"
+   ],
+   "toxicity": "Clinical trials have not assessed the safety of the leaf or root preparations (2020 review). Products are often substituted with other species."
+  },
+  "history": "Woad was Europe's source of blue dye from prehistory: Caesar, in De Bello Gallico, described Celtic peoples colouring themselves with it, and Pliny wrote of British women painting their bodies blue for ceremonies. Once woad lost its importance as a dye, its medicinal use in Europe faded, while in China ban lan gen remained a household remedy and was one of eight medicines the government recommended against SARS.",
+  "sources": [
+   {
+    "title": "Speranza J et al. Isatis tinctoria L. (woad): a review of its botany, ethnobotanical uses, phytochemistry, biological activities, and biotechnological studies. Plants 2020",
+    "url": "https://doi.org/10.3390/plants9030298"
+   },
+   {
+    "title": "Isatis indigotica: a review of phytochemistry, pharmacological activities and clinical applications. J Pharm Pharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1093/jpp/rgab014"
+   },
+   {
+    "title": "Quality assessment of medicinal material Daqingye and Banlangen from Isatis tinctoria reveals widespread substitution with Strobilanthes species. PLoS One 2025 (abstract)",
+    "url": "https://doi.org/10.1371/journal.pone.0323084"
+   },
+   {
+    "title": "Efficacy and safety of Lianhua Qingwen as an adjuvant treatment for influenza in Chinese patients: a meta-analysis. Medicine (Baltimore) 2024",
+    "url": "https://doi.org/10.1097/md.0000000000036986"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "digitalis-lanata",
+  "scientific": "Digitalis lanata",
+  "common": "Woolly foxglove",
+  "family": "Plantaginaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf (industrial extraction only)"
+  ],
+  "summary": "The foxglove whose leaves are the source of digoxin, a cardiac glycoside prescribed for heart failure and abnormal heart rhythms. The whole plant is poisonous, digoxin itself needs ECG and blood-test monitoring, and people have died after mistaking foxglove leaves for comfrey. It has no place as a home remedy.",
+  "actions": [
+   "cardiotonic",
+   "diuretic"
+  ],
+  "systems": [
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "heart",
+    "evidence": "strong",
+    "summary": "Digoxin is an approved prescription drug for heart failure and abnormal heart rhythms. In the 1997 DIG trial of 6,800 patients with heart failure, digoxin did not change overall mortality (35% in both groups) but reduced hospitalisation for worsening heart failure (26.8% vs 34.7%).",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "Foxglove (historically D. purpurea, later also D. lanata) was used for 'dropsy', the fluid retention of heart failure, which William Withering described in 1785; this is now treated with prescribed drugs, never the leaf.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Digoxin, lanatoside C",
+    "uses": "Digoxin inhibits the Na+/K+-ATPase pump of heart-muscle cells, raising intracellular calcium and the force of contraction, and slows the heart rate. It was approved by the US FDA in 1954 for heart failure."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Foxglove (digitalis)",
+    "uses": "Foxglove appears in the prescriptions of the Welsh Physicians of Myddfai from about 1250 and was used erratically for dropsy until Withering's account; in Denmark leaves of D. purpurea or D. lanata were standardised as digitalis powder for tinctures, infusions and tablets.",
+    "text": "William Withering, An Account of the Foxglove (1785)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Only as purified digoxin tablets, capsules, elixir or injection, prescribed with ECG and blood-level monitoring. No preparation of the plant is safe to make at home."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "digoxin",
+    "note": "cardiac glycoside; Na+/K+-ATPase inhibitor; aglycone digoxigenin"
+   },
+   {
+    "name": "digitoxin",
+    "note": "cardiac glycoside also present in the leaves"
+   },
+   {
+    "name": "lanatoside C",
+    "note": "cardiac glycoside named for the species; studied in cancer cell lines"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Digoxin (Lanoxin and generics): heart failure and atrial arrhythmias",
+   "notes": "Digoxin is derived from D. lanata; because its biosynthetic pathway is only partly known, production in yeast and other hosts by synthetic biology is still at the research stage."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Plant: deadly poisonous; keep away from children. The drug is used in children only under specialist care.",
+   "interactions": [
+    {
+     "with": "St John's wort",
+     "effect": "Listed by MedlinePlus as interacting with digoxin.",
+     "severity": "major"
+    },
+    {
+     "with": "antacids, proton-pump inhibitors (omeprazole, esomeprazole, lansoprazole), calcium supplements, activated charcoal, neomycin",
+     "effect": "Listed by MedlinePlus as interacting with digoxin; doses may need changing.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Any self-medication with the plant"
+   ],
+   "sideEffects": [
+    "Digoxin: dizziness, drowsiness, blurred or yellow vision, rash, irregular heartbeat; nausea, vomiting, diarrhoea and loss of appetite can signal toxicity"
+   ],
+   "toxicity": "All parts contain cardiac glycosides. Poisoning causes nausea, vomiting, weakness, slow heart rate, high potassium, heart block and ventricular arrhythmias. In a 2017 case, a woman who drank tea made from foxglove she mistook for comfrey died of refractory ventricular arrhythmia despite digoxin antibody fragments and ECMO.",
+   "lookalikes": "Foxglove leaves have been mistaken for comfrey, with fatal results."
+  },
+  "history": "Withering's 1785 Account of the Foxglove, based on Digitalis purpurea, made foxglove a standard remedy for dropsy. Woolly foxglove later became the industrial source of digoxin, which the US FDA approved in 1954 and which is still prescribed today.",
+  "sources": [
+   {
+    "title": "MedlinePlus: Digoxin (drug information)",
+    "url": "https://medlineplus.gov/druginfo/meds/a682301.html"
+   },
+   {
+    "title": "Digitalis Investigation Group. The effect of digoxin on mortality and morbidity in patients with heart failure. N Engl J Med 1997",
+    "url": "https://doi.org/10.1056/nejm199702203360801"
+   },
+   {
+    "title": "Norn S, Kruse PR. Cardiac glycosides: from ancient history through Withering's foxglove to endogeneous cardiac glycosides. Dan Medicinhist Arbog 2004 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15685783/"
+   },
+   {
+    "title": "Zeng V et al. Subcellular localization of enzymes involved in the biosynthesis of digoxin in Digitalis lanata. Front Plant Sci 2026",
+    "url": "https://doi.org/10.3389/fpls.2026.1703671"
+   },
+   {
+    "title": "Wu IL et al. Fatal cardiac glycoside poisoning due to mistaking foxglove for comfrey. Clin Toxicol 2017",
+    "url": "https://doi.org/10.1080/15563650.2017.1317350"
+   },
+   {
+    "title": "Lanatoside C inhibits proliferation and induces apoptosis in human prostate cancer cells. Int J Mol Sci 2025 (abstract)",
+    "url": "https://doi.org/10.3390/ijms26062558"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "corydalis-yanhusuo",
+  "scientific": "Corydalis yanhusuo",
+  "synonyms": [
+   "Corydalis rhizoma / Rhizoma Corydalis (drug name)"
+  ],
+  "common": "Yan hu suo",
+  "otherNames": [
+   "Yan hu suo / Yuan hu (Chinese)"
+  ],
+  "family": "Papaveraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "tuber (rhizome)"
+  ],
+  "summary": "A small poppy-family plant whose tuber is one of the principal pain-relieving herbs of Chinese medicine, combined with herbs such as dong quai and myrrh for chest, back and abdominal pain. Its alkaloids, chiefly tetrahydropalmatine and dehydrocorybulbine, relieve pain and sedate in animal studies, but there are almost no controlled trials of the herb in people.",
+  "actions": [
+   "analgesic",
+   "mild sedative",
+   "antispasmodic"
+  ],
+  "systems": [
+   "nervous",
+   "digestive",
+   "reproductive",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "In Chinese practice the tuber is combined with Angelica sinensis, myrrh, cinnamon twig and red peony for chest pain, lumbago and abdominal pain. Analgesic effects of the extract and of dehydrocorybulbine and tetrahydropalmatine are shown in animals; no good human trials of the herb were found.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "limited",
+    "summary": "Tetrahydropalmatine reduced the severity of experimental primary dysmenorrhoea in animals and has been proposed for treating dysmenorrhoea; clinical evidence is lacking.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "Sedative effects of the herb are reported in animal studies. Tetrahydropalmatine, its best-known alkaloid, is sold in Vietnam (as rotundine) as an over-the-counter sedative and sleep aid, but its effect on sleep has not been tested in good trials.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "In a small randomised, double-blind trial in 24 cocaine users, l-tetrahydropalmatine 30 mg twice daily for 4 days was well tolerated and did not alter cocaine's effects or pharmacokinetics; it was a safety study, not a test of benefit.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Yan hu suo (Yuan hu)",
+    "uses": "Used for pain, combined with Angelicae Sinensis Radix, Myrrha, Cinnamomi Ramulus and Paeoniae Radix Rubra for chest pain, lumbago and abdominal pain. Grown mainly in Zhejiang, Shaanxi and Jiangsu."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Tetrahydropalmatine (rotundine), dehydrocorybulbine",
+    "uses": "THP blocks dopamine and other monoamine receptors and has been studied for addiction, pain and inflammation; dehydrocorybulbine has been studied in animal models of acute and neuropathic pain."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Usually decocted as one ingredient of a multi-herb Chinese formula rather than alone."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "tetrahydropalmatine (THP)",
+    "note": "tetrahydroprotoberberine isoquinoline alkaloid; poorly absorbed and rapidly cleared; dopamine-receptor blocker"
+   },
+   {
+    "name": "dehydrocorybulbine (DHCB)",
+    "note": "alkaloid; reduces acute and neuropathic pain in rodents"
+   },
+   {
+    "name": "more than 160 compounds",
+    "note": "mostly alkaloids, also anthraquinones, organic acids and essential oils"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Described as a limited resource; long monoculture degrades soil, and crop rotation is being studied to sustain cultivation."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "sedatives, alcohol and other CNS depressants",
+     "effect": "THP causes central nervous system depression in overdose; additive sedation is expected (inferred from its sedative action).",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Heart disease: a 2022 review notes THP or corydalis has been used with caution in patients with heart disease because of potential cardiac and neurotoxic effects"
+   ],
+   "sideEffects": [
+    "Sedation and drowsiness (expected from THP's sedative action)"
+   ],
+   "toxicity": "Toxicity of THP is little studied. In 37 Vietnamese patients with acute rotundine (THP) overdose, central nervous system depression predominated, occasionally needing intensive care and mechanical ventilation, and QTc prolongation on the ECG was relatively common; most recovered."
+  },
+  "history": "Yan hu suo is a standard pain herb of Chinese prescriptions, paired with blood-moving herbs such as dong quai and myrrh. Its alkaloid tetrahydropalmatine, which also occurs in Stephania and Phellodendron species, has become a medicine in its own right and is sold in Vietnam as rotundine, a sedative and sleep aid.",
+  "sources": [
+   {
+    "title": "Ethnomedicine, botany, phytochemistry, pharmacology, pharmacokinetics, and toxicity of Rhizoma Corydalis: a systematic review. Am J Chin Med 2025 (abstract)",
+    "url": "https://doi.org/10.1142/s0192415x25500557"
+   },
+   {
+    "title": "Du Q et al. A comprehensive review on the chemical properties, plant sources, pharmacological activities, pharmacokinetic and toxicological characteristics of tetrahydropalmatine. Front Pharmacol 2022",
+    "url": "https://doi.org/10.3389/fphar.2022.890078"
+   },
+   {
+    "title": "Role of dehydrocorybulbine in neuropathic pain after spinal cord injury mediated by P2X4 receptor. Mol Cells 2019 (abstract)",
+    "url": "https://doi.org/10.14348/molcells.2018.0028"
+   },
+   {
+    "title": "Clinical characteristics and predictors of severe toxicity following acute rotundine poisoning: a retrospective study of 37 patients in Vietnam. Toxicol Rep 2026 (abstract)",
+    "url": "https://doi.org/10.1016/j.toxrep.2026.102312"
+   },
+   {
+    "title": "Hassan HE et al. Pharmacokinetics and safety assessment of l-tetrahydropalmatine in cocaine users: a randomized, double-blind, placebo-controlled study. J Clin Pharmacol 2017",
+    "url": "https://doi.org/10.1002/jcph.789"
+   },
+   {
+    "title": "Rotation of Corydalis yanhusuo with different crops enhances its quality and soil nutrients. BMC Plant Biol 2025 (abstract)",
+    "url": "https://doi.org/10.1186/s12870-025-07594-4"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cinchona-calisaya",
+  "scientific": "Cinchona calisaya",
+  "common": "Yellow cinchona",
+  "otherNames": [
+   "Yellow bark",
+   "Quina tree"
+  ],
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "An Andean tree of Bolivia and Peru whose 'yellow bark' proved the richest source of quinine, the drug that was the only effective treatment for malaria for centuries. Quinine is still a prescription antimalarial, but it is a toxic drug: regulators warn against using it for leg cramps, and bark preparations cannot be dosed safely at home.",
+  "actions": [
+   "antimalarial",
+   "febrifuge",
+   "bitter"
+  ],
+  "systems": [
+   "immune",
+   "musculoskeletal",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "strong",
+    "summary": "Quinine is an approved prescription antimalarial, used alone or with other drugs to treat (not prevent) malaria. Cinchona alkaloids were the most effective malaria treatment until chloroquine and other synthetics arrived in the 1940s; drug resistance has since driven the search for others, such as artemisinin.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "limited",
+    "summary": "Night-time leg cramps: a 2015 Cochrane review of 23 trials found quinine 200–500 mg a day reduced cramp number by 28% and cramp days by 20% (low-quality evidence), with more minor side effects. Despite this, MedlinePlus states quinine should not be used to treat or prevent night-time leg cramps because of the risk of severe bleeding, kidney damage, irregular heartbeat and severe allergy.",
+    "sources": [
+     2,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "The bark's reputation began as a remedy for the intermittent fevers of malaria, discovered by Jesuits in Loja (Ecuador) in the 17th century.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Quina",
+    "uses": "Bark of the Andean 'quina' trees, whose fever-curing value was first recorded around Loja, Ecuador, in the 17th century; the Bolivian yellow bark (C. calisaya) was later sought as the most productive species."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Cinchona bark",
+    "uses": "Imported to Europe from the 17th century for fevers, at up to half a million kilograms of bark a year (mainly red bark, C. pubescens)."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Quinine, quinidine",
+    "uses": "Quinine (isolated 1820) treats malaria; quinidine, another of the four main cinchona alkaloids, has been used as an antiarrhythmic."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Prescription quinine sulfate capsules only, taken with food under medical supervision for malaria.",
+    "amount": "MedlinePlus: usually taken three times a day (every 8 hours) for 3 to 7 days, as prescribed.",
+    "for": [
+     "malaria"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "quinine",
+    "note": "quinoline alkaloid; antimalarial; bitter"
+   },
+   {
+    "name": "quinidine",
+    "note": "one of the four major cinchona alkaloids; antimalarial and antiarrhythmic"
+   },
+   {
+    "name": "cinchonine and cinchonidine",
+    "note": "the other two major cinchona alkaloids; also antimalarial"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Quinine sulfate: prescription treatment of malaria (not for prevention, not for leg cramps)",
+   "notes": "Quinine content varies widely between species and between wild populations, depending on genetic lineage and environment, which historically made the most productive bark hard to identify."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "antacids containing magnesium or aluminium",
+     "effect": "Should not be taken at the same time as quinine.",
+     "severity": "moderate"
+    },
+    {
+     "with": "cimetidine, ranitidine, sodium bicarbonate, dextromethorphan",
+     "effect": "Listed by MedlinePlus as interacting with quinine.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Allergy to quinine, quinidine or mefloquine",
+    "Use for leg cramps (MedlinePlus/FDA warning)",
+    "Home preparation of the bark for malaria"
+   ],
+   "sideEffects": [
+    "Ringing in the ears, hearing difficulty, nausea, restlessness, confusion",
+    "Low blood sugar",
+    "Serious: bleeding and bruising (low platelets), kidney damage, irregular heartbeat, vision changes, severe allergic reactions"
+   ],
+   "toxicity": "Quinine may cause serious or life-threatening bleeding problems, kidney damage, irregular heartbeat and severe allergic reactions; overdoses can be fatal. Malaria is a medical emergency that needs diagnosis and proper drug treatment, not bark."
+  },
+  "history": "Jesuits in Loja learned of the bark's power over fever in the 17th century, and European demand soon outstripped wild supply. The British, Dutch and French then searched the Andes for the most productive tree to grow in plantations, and the Bolivian yellow bark, C. calisaya, proved the richest. Quinine was isolated in 1820.",
+  "sources": [
+   {
+    "title": "Maldonado C et al. Phylogeny predicts the quantity of antimalarial alkaloids within the iconic yellow Cinchona bark (Cinchona calisaya). Front Plant Sci 2017",
+    "url": "https://doi.org/10.3389/fpls.2017.00391"
+   },
+   {
+    "title": "MedlinePlus: Quinine (drug information)",
+    "url": "https://medlineplus.gov/druginfo/meds/a682322.html"
+   },
+   {
+    "title": "El-Tawil S et al. Quinine for muscle cramps. Cochrane Database Syst Rev 2015",
+    "url": "https://doi.org/10.1002/14651858.cd005044.pub3"
+   },
+   {
+    "title": "Effect of medium pH and light on quinidine production in Cinchona calisaya endophytic fungi. Turk J Pharm Sci 2021 (abstract)",
+    "url": "https://doi.org/10.4274/tjps.galenos.2020.35761"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "pausinystalia-johimbe",
+  "scientific": "Pausinystalia johimbe",
+  "synonyms": [
+   "Corynanthe johimbe",
+   "Pausinystalia yohimbe"
+  ],
+  "common": "Yohimbe",
+  "otherNames": [
+   "Johimbi"
+  ],
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "An evergreen tree of central and western Africa whose bark, long used as an aphrodisiac and mild hallucinogen, contains yohimbine, an α2-adrenergic blocker. Yohimbine helped some men with erectile dysfunction in small trials, but the supplements are often mislabelled and have been linked to heart rhythm problems, heart attacks and seizures, so many countries restrict or ban them.",
+  "actions": [
+   "stimulant",
+   "psychoactive"
+  ],
+  "systems": [
+   "reproductive",
+   "cardiovascular",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "sexual-function",
+    "evidence": "limited",
+    "summary": "A 2021 meta-analysis of eight placebo-controlled trials found yohimbine (the purified alkaloid, not the bark) roughly doubled the odds of improved erectile function (OR 2.08). NCCIH concludes there is not enough research to say whether yohimbe as a dietary supplement helps erectile dysfunction, and notes supplements may not work like the prescription drug.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Promoted for weight loss and athletic performance; NCCIH finds not enough research to say it helps.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Yohimbe",
+    "uses": "Bark used traditionally as an aphrodisiac and sexual-performance enhancer and as a mild hallucinogen."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Yohimbine",
+    "uses": "Indole alkaloid that mainly blocks α2-adrenergic receptors, with weaker effects on serotonin, dopamine and α1 receptors; yohimbine is also a prescription medicine, distinct from bark supplements."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Sold in the US as dietary supplements, which vary greatly: in a 2015 analysis of 49 brands, yohimbine per serving ranged from none to 12.1 mg, only 11 labels stated an amount and most of those were inaccurate (23–147% of label), and some contained synthetic yohimbine."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "yohimbine",
+    "note": "indole alkaloid; α2-adrenergic receptor antagonist; sympathomimetic effects"
+   },
+   {
+    "name": "rauwolscine and corynanthine",
+    "note": "related alkaloids of the bark; their absence in supplements suggests synthetic or highly processed yohimbine"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Name: the GBIF Backbone Taxonomy now accepts Corynanthe johimbe, with Pausinystalia johimbe as a synonym; the slug keeps the familiar name. NCCIH: because of inaccurate labelling and serious side effects, yohimbe supplements are restricted or banned in many countries; in the US it is illegal to market an over-the-counter yohimbine product for erectile dysfunction without FDA approval."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "interactions": [
+    {
+     "with": "MAO inhibitors and tricyclic antidepressants",
+     "effect": "NCCIH: do not use yohimbe with these antidepressants.",
+     "severity": "major"
+    },
+    {
+     "with": "antihypertensives and stimulants",
+     "effect": "Yohimbine interacts with drugs acting on the adrenergic and serotonergic systems, which may potentiate or alter its effects.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pre-existing heart, neurological or psychiatric conditions (the 2024 review urges particular caution and medical supervision)",
+    "Anxiety and panic disorders, which yohimbine can worsen"
+   ],
+   "sideEffects": [
+    "Anxiety, nervousness, insomnia",
+    "Fast heart rate and raised blood pressure",
+    "Nausea, vomiting and stomach upset"
+   ],
+   "toxicity": "Yohimbine has been associated with cardiac arrhythmia, blood-pressure problems, heart attacks, seizures and kidney failure. In a 7-year review of California Poison Control calls, people calling about yohimbe were more likely to need medical care than other callers. Blood levels after the same dose can vary more than 20-fold between people, depending on liver enzymes."
+  },
+  "history": "Yohimbe bark has a long history in traditional medicine as an aphrodisiac, and its alkaloid yohimbine became a prescription drug. Its recent history is largely one of supplements: hundreds of US products contain it, and a 2015 analysis found only 2 of 49 brands gave both an accurate dose and safety information.",
+  "sources": [
+   {
+    "title": "NCCIH: Yohimbe: usefulness and safety (May 2025)",
+    "url": "https://www.nccih.nih.gov/health/yohimbe"
+   },
+   {
+    "title": "Yohimbine as a treatment for erectile dysfunction: a systematic review and meta-analysis. Turk J Urol 2021",
+    "url": "https://doi.org/10.5152/tud.2021.21206"
+   },
+   {
+    "title": "Cohen PA et al. Pharmaceutical quantities of yohimbine found in dietary supplements in the USA. Drug Test Anal 2016",
+    "url": "https://doi.org/10.1002/dta.1849"
+   },
+   {
+    "title": "Nowacka A et al. Multifaced nature of yohimbine: a promising therapeutic potential or a risk? Int J Mol Sci 2024",
+    "url": "https://doi.org/10.3390/ijms252312856"
+   },
+   {
+    "title": "GBIF Backbone Taxonomy: Pausinystalia johimbe (synonym of Corynanthe johimbe)",
+    "url": "https://api.gbif.org/v1/species/match?name=Pausinystalia%20johimbe"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "ocimum-gratissimum",
+  "scientific": "Ocimum gratissimum",
+  "common": "African basil",
+  "otherNames": [
+   "Scent leaf",
+   "Clove basil",
+   "Wild basil",
+   "Ram tulasi (Hindi)",
+   "Vriddhutulsi / Nimma tulasi (Nepali)",
+   "Umnandi, Uqabukhulu (isiZulu)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf",
+   "aerial parts",
+   "essential oil"
+  ],
+  "summary": "A strongly aromatic shrubby basil found across Africa, Asia and South America, eaten as 'scent leaf' in West African soups and used across the continent for colds, coughs, fever and diarrhoea. Its essential oil is rich in eugenol and thymol and is antimicrobial in the laboratory, but no clinical trials have tested it in people.",
+  "actions": [
+   "antibacterial",
+   "antifungal",
+   "carminative",
+   "expectorant",
+   "febrifuge",
+   "anthelmintic"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive",
+   "immune",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "In Cameroon the leaf juice is used for colds, cough, headache and giddiness and the infusion as a chest tonic; in Togo the infusion relieves cough. A 2026 review lists colds and flu as its leading uses.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Used as an expectorant and cough suppressant, and in Benin as a stem decoction for cough and asthma.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Recommended for diarrhoea in Nigeria; the fresh leaf juice is used against diarrhoea and dysentery in Togo. Antidiarrhoeal effects are reported in animal studies only.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used as a febrifuge and as an ingredient in several West African malaria remedies; antimalarial effects have been studied only in mice.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "Described as an excellent wash for sore throat and tonsillitis, and the oil has been used in toothpaste and mouthwash; lab studies show antibacterial action against Streptococcus mutans.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "limited",
+    "summary": "Used in Côte d'Ivoire for skin diseases and in Benin for candidiasis; the essential oil inhibited Candida biofilms and acted with clotrimazole in laboratory tests on clinical isolates. Not tested in patients.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Used against gastrointestinal worms in people and animals (Sofowora, Nigeria).",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Scent leaf / African basil",
+    "uses": "Across West Africa for colds, cough, fever, diarrhoea, dysentery, worms, conjunctivitis (crushed leaves), ear infections and skin disease; in Benin for colic, painful periods, haemorrhoids and hepatitis; the oil in wound dressings and to prevent postnatal sepsis; also a common soup herb.",
+    "text": "Sofowora (1970); Kpoviessi et al. (2014), cited in 2021 review"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Leaves steeped in hot water, drunk for cough and as a tonic (Cameroon, Togo)."
+   },
+   {
+    "form": "juice",
+    "how": "Fresh leaves crushed and the juice taken for colds, headache, diarrhoea or dysentery."
+   },
+   {
+    "form": "food",
+    "how": "Fresh leaves cooked in soups and stews, or dried and powdered as a seasoning."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "eugenol",
+    "note": "phenylpropanoid; with thymol, named as a key active constituent of the essential oil"
+   },
+   {
+    "name": "thymol",
+    "note": "monoterpene phenol; antimicrobial"
+   },
+   {
+    "name": "rosmarinic acid, luteolin, apigenin",
+    "note": "polyphenols and flavonoids of the leaf"
+   }
+  ],
+  "evidence": "traditional",
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No adverse-effect data from human studies were found"
+   ],
+   "toxicity": "Widely eaten as a culinary herb. Safety of medicinal doses and of the concentrated essential oil has not been established in human studies; reviews call for clinical trials to set safe doses."
+  },
+  "history": "Scent leaf is so common in West African kitchens and home medicine that ethnobotanical surveys describe it as treating 'a plethora of diseases'. Reviews from 2021 and 2026 collect extensive laboratory and animal work but note the absence of human trials.",
+  "sources": [
+   {
+    "title": "Ugbogu OC et al. A review on the traditional uses, phytochemistry, and pharmacological activities of clove basil (Ocimum gratissimum L.). Heliyon 2021",
+    "url": "https://doi.org/10.1016/j.heliyon.2021.e08404"
+   },
+   {
+    "title": "Ocimum gratissimum: chemical composition, phytochemical properties, antioxidants, and pharmacological activities: a review. Plants 2026",
+    "url": "https://doi.org/10.3390/plants15111662"
+   },
+   {
+    "title": "Antifungal resistance and Ocimum gratissimum essential oil–clotrimazole interactions in clinical Candida isolates from Vietnam. Future Microbiol 2026 (abstract)",
+    "url": "https://doi.org/10.1080/17460913.2026.2665051"
+   },
+   {
+    "title": "Nano-based mouthwash containing white basil essential oil: a potent alternative for oral hygiene. Iran J Microbiol 2025 (abstract)",
+    "url": "https://doi.org/10.18502/ijm.v17i5.19888"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "siphonochilus-aethiopicus",
+  "scientific": "Siphonochilus aethiopicus",
+  "common": "African ginger",
+  "otherNames": [
+   "Wild ginger"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome",
+   "root"
+  ],
+  "summary": "A ginger-family plant of sub-Saharan Africa whose aromatic rhizome is chewed in southern Africa for colds, coughs, flu, asthma and period pain. Laboratory and mouse studies support anti-inflammatory and anti-allergic effects, but there are no human trials. Overharvesting for the muthi trade has made it critically endangered in South Africa, where wild plants are now largely gone.",
+  "actions": [
+   "anti-inflammatory",
+   "expectorant",
+   "analgesic",
+   "antimalarial"
+  ],
+  "systems": [
+   "respiratory",
+   "immune",
+   "reproductive",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Used by South African traditional health practitioners for colds, chest wheezing, coughs, influenza and sinus problems; the fresh rhizome is chewed.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "Used for mild asthma. Extracts and a furanoterpenoid (siphonochilone) blocked histamine H1 and glucocorticoid receptor binding and phosphodiesterase IV in vitro, and reduced lung inflammation in allergic mice without changing airway hyperreactivity. A patented extract for asthma and allergies was developed, but no human trials were found.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Rhizomes are chewed for dysmenorrhoea, and women chew them during menstruation.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used traditionally for malaria; a diarylheptanoid from the rhizome inhibited Plasmodium falciparum growth by 69–74% in vitro without cytotoxicity.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Chewed for pain and body pains; sold in Limpopo markets for asthma, colds, cough, body pains, flu and HIV symptoms.",
+    "sources": [
+     2,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "African ginger (muthi)",
+    "uses": "Fresh rhizome chewed for asthma, hysteria, colds, flu, coughs, pain, dysmenorrhoea and malaria; also used in spiritual healing, washes against bad luck and evil spirits, to guard a healer's divining bones (ditaola), and by Zulu people as a lightning repellent."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "The fresh rhizome is chewed (South African practice)."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "South African companies formulate tablets, capsules and syrups from cultivated material."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "siphonochilone",
+    "note": "furanoterpenoid; anti-inflammatory and anti-allergic activity in vitro"
+   },
+   {
+    "name": "eucalyptol (1,8-cineole)",
+    "note": "volatile oil constituent of roots and rhizomes"
+   },
+   {
+    "name": "diarylheptanoids",
+    "note": "antiplasmodial and anti-leishmanial activity in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Critically Endangered on the Red List of South African Plants (formerly 'Not Threatened'), because of unsustainable harvesting for the muthi trade; described as largely extinct in the wild in South Africa, and by 2000 about 60% of known subpopulations had fewer than 100 plants. Choose only cultivated material; micropropagation and hydroponic cultivation are being developed for conservation."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No human safety data were found"
+   ],
+   "toxicity": "In cell studies, aqueous extracts were not cytotoxic, whereas ethanol and diethyl-ether extracts reduced the viability of liver (HepG2) and another cell line at higher concentrations; there are no clinical safety studies."
+  },
+  "history": "African ginger is one of the most valued plants of South Africa's traditional medicine trade, and demand has outstripped wild supply: its Red List status moved from 'Not Threatened' to 'Critically Endangered'. Researchers have since developed propagation methods and a patented anti-asthma extract.",
+  "sources": [
+   {
+    "title": "Adebayo SA et al. Ethnomedicinal uses, biological activities, phytochemistry and conservation of African ginger (Siphonochilus aethiopicus). J Ethnopharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2020.113459"
+   },
+   {
+    "title": "Fouche G et al. Investigation of in vitro and in vivo anti-asthmatic properties of Siphonochilus aethiopicus. J Ethnopharmacol 2011 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2010.11.014"
+   },
+   {
+    "title": "Fajinmi OO, Olarewaju OO, Van Staden J. Propagation of medicinal plants for sustainable livelihoods, economic development, and biodiversity conservation in South Africa. Plants 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36904034/"
+   },
+   {
+    "title": "Antiplasmodial activity of a novel diarylheptanoid from Siphonochilus aethiopicus. Nat Prod Res 2021 (abstract)",
+    "url": "https://doi.org/10.1080/14786419.2020.1799358"
+   },
+   {
+    "title": "Rasethe MT, Semenya SS, Maroyi A. Medicinal plants traded in informal herbal medicine markets of the Limpopo Province, South Africa. Evid Based Complement Alternat Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31118951/"
+   },
+   {
+    "title": "In-vitro cytotoxicity of various Siphonochilus aethiopicus extracts in combination with selected tableting excipients. J Pharm Pharmacol 2019 (abstract)",
+    "url": "https://doi.org/10.1111/jphp.13160"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "sarcocephalus-latifolius",
+  "scientific": "Sarcocephalus latifolius",
+  "synonyms": [
+   "Nauclea latifolia"
+  ],
+  "common": "African peach",
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root",
+   "root bark",
+   "stem bark",
+   "leaf"
+  ],
+  "summary": "A West African member of the coffee family (Rubiaceae) and one of the most used plants in the region's traditional treatment of malaria and fever, and also used for pain and to deworm livestock. Root extracts reduce fever, pain and malaria parasites in rodents, but it has not been tested in human trials, and one alkaloid-rich extract damaged DNA in laboratory and animal tests.",
+  "actions": [
+   "antimalarial",
+   "febrifuge",
+   "analgesic",
+   "anti-inflammatory",
+   "anthelmintic"
+  ],
+  "systems": [
+   "immune",
+   "nervous",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used across West Africa for uncomplicated malaria. A root fraction reduced Plasmodium berghei parasites in infected mice (growth inhibition up to 83%), and alkaloid-rich extracts are antimalarial in lab work; no clinical trials were found.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "limited",
+    "summary": "Aqueous root-bark extract (50–200 mg/kg by mouth) reduced yeast-induced fever, pain and inflammation in rats and mice, supporting its traditional use for the symptoms of malaria fever.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "Used traditionally for painful conditions; anti-nociceptive effects shown only in rodent pain tests.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "limited",
+    "summary": "Fulani herders in Nigeria use the leaf to deworm animals; two leaf alkaloids, vincosamide and strictosamide, killed Haemonchus worms in vitro without harming mammalian cells below 200 µg/ml.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "African peach (Nauclea latifolia)",
+    "uses": "West Africa: roots and bark for malaria, fever and painful conditions; Fulani use of the leaf to deworm livestock; in Sudan the bark is used for many diseases."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Root or bark preparations are made for malaria and fever in West African practice; herbal products vary, and a validated method to check their content of angustoline and strictosamide has been published."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "strictosamide and vincosamide",
+    "note": "indole alkaloid glycosides (epimers); main bioactive marker compounds; anthelmintic in vitro"
+   },
+   {
+    "name": "angustoline",
+    "note": "indole alkaloid used as a quality-control marker"
+   },
+   {
+    "name": "betulinic and ursolic acids",
+    "note": "triterpenes from the roots proposed as antimalarial leads"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Name: the GBIF Backbone Taxonomy treats Sarcocephalus latifolius as a synonym of Nauclea latifolia; both names are used in the literature, and the slug keeps the given name."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No human safety data were found"
+   ],
+   "toxicity": "An alkaloid-rich antimalarial extract interacted with DNA in bacterial and mammalian cells, caused heritable DNA damage and G2-M cell-cycle arrest in vitro, and produced DNA strand breaks in liver, kidney and blood cells of animals (2000 study), a reason for caution with long or repeated use. Malaria needs proper diagnosis and approved drugs."
+  },
+  "history": "African peach is described as one of the most used plants in West African traditional medicine for malaria. Laboratory and animal studies from Nigeria, Mali and Sudan have examined its alkaloids, and in 2023 the first quality-control method for its herbal preparations was published.",
+  "sources": [
+   {
+    "title": "Tittikpina NK et al. Strategy for the quality control of herbal preparations made of Sarcocephalus latifolius. Phytochem Anal 2023 (abstract)",
+    "url": "https://doi.org/10.1002/pca.3183"
+   },
+   {
+    "title": "Abbah J et al. Pharmacological evidence favouring the use of Nauclea latifolia in malaria ethnopharmacy: effects against nociception, inflammation, and pyrexia in rats and mice. J Ethnopharmacol 2010 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2009.09.045"
+   },
+   {
+    "title": "Asanga EE et al. Betulinic and ursolic acids from Nauclea latifolia roots mediate their antimalarial activities. BMC Complement Med Ther 2024 (abstract)",
+    "url": "https://doi.org/10.1186/s12906-023-04324-x"
+   },
+   {
+    "title": "Aderibigbe SA et al. Bioactivity and cytotoxicity profiling of vincosamide and strictosamide, anthelmintic epimers from Sarcocephalus latifolius leaf. J Ethnopharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2020.113142"
+   },
+   {
+    "title": "Traore F et al. Toxicity and genotoxicity of antimalarial alkaloid rich extracts derived from Mitragyna inermis and Nauclea latifolia. Phytother Res 2000 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11113997/"
+   },
+   {
+    "title": "Osama A et al. Antioxidant activity, acetylcholinesterase inhibitory potential and phytochemical analysis of Sarcocephalus latifolius bark used in traditional medicine in Sudan. BMC Complement Altern Med 2017 (abstract)",
+    "url": "https://doi.org/10.1186/s12906-017-1772-6"
+   },
+   {
+    "title": "GBIF Backbone Taxonomy: Sarcocephalus latifolius (synonym of Nauclea latifolia)",
+    "url": "https://api.gbif.org/v1/species/match?name=Sarcocephalus%20latifolius"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "hypoxis-hemerocallidea",
+  "scientific": "Hypoxis hemerocallidea",
+  "synonyms": [
+   "Hypoxis rooperi"
+  ],
+  "common": "African potato",
+  "otherNames": [
+   "iLabatheka",
+   "iNkomfe",
+   "Moli",
+   "Star lily",
+   "Starflower",
+   "Yellow stars",
+   "Magic muthi"
+  ],
+  "family": "Hypoxidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "corm (tuberous rootstock)"
+  ],
+  "summary": "A yellow star-flowered plant of southern Africa whose corm is sold as an immune tonic and was widely taken by people living with HIV. Its main compound, hypoxoside, turns into the antioxidant rooperol in the gut. Apart from small uncontrolled studies and a short safety study, there is no clinical evidence that it helps HIV or any other condition, and wild populations are declining from overharvesting.",
+  "actions": [
+   "immunomodulant",
+   "tonic",
+   "anti-inflammatory",
+   "antioxidant"
+  ],
+  "systems": [
+   "immune",
+   "whole-body",
+   "urinary",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "Used mainly as an immune stimulant, including by people with HIV. In the mid-1990s Albrecht gave a methanolic extract to HIV patients for two years and reported stable CD4 counts and falling p24 antigen, but without a control group. A 2020 systematic review found the mechanisms unknown and the claims unsubstantiated.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Corm decoctions are taken as tonics for wasting diseases, tuberculosis and cancers.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "prostate",
+    "evidence": "traditional",
+    "summary": "Now used for an enlarged prostate, as well as headache, dizziness, burns and ulcers; no trials were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Hypoglycaemic effects are reported only in preclinical studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Traditionally used for intestinal parasites, urinary infections, barrenness, impotence, bad dreams and 'insanity'.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "iLabatheka / iNkomfe / moli",
+    "uses": "Corm decoctions as tonics for wasting illness, tuberculosis, testicular tumours and other cancers; for barrenness, impotence, bad dreams, intestinal parasites, urinary infection and heart disease. The only Hypoxis species included in the African Herbal Pharmacopoeia."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Hypoxoside / rooperol",
+    "uses": "Hypoxoside is converted in the gut to rooperol, an antioxidant studied for cancer, inflammation and HIV in laboratory and early clinical work."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "The corm is boiled in water and drunk as a tonic (southern African practice)."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Tablets, tinctures, tonics and lotions are sold commercially. In a Zimbabwean safety study, African potato tablets supplied hypoxoside at 15 mg/kg once daily for 10 days.",
+    "amount": "A 2020 review reports 15 mg/kg/day of hypoxoside as the dose 'reportedly' therapeutic; this is not an established dose."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hypoxoside",
+    "note": "glycoside converted rapidly to rooperol in the gut"
+   },
+   {
+    "name": "rooperol",
+    "note": "antioxidant aglycone; anti-inflammatory and antineoplastic in lab studies"
+   },
+   {
+    "name": "sterols, sterol glycosides and stanols",
+    "note": "screens of the corm also detected cardiac glycosides, saponins, terpenoids and tannins"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "African Herbal Pharmacopoeia"
+   ],
+   "notes": "Under 'tremendous stress' from use as a cure-all: the corm is the part harvested, so collection kills the plant, and wild populations are declining rapidly; conservation and propagation are recommended. Prefer cultivated sources."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "antiretrovirals and other CYP450 / P-gp substrates",
+     "effect": "In vitro, extracts inhibited CYP1A2, 2B6, 2C8, 2C9, 2D6 and 3A4/5 and OATP transporters and induced P-glycoprotein; concentrations reached in the gut may affect drug absorption. In people, however, it did not change the pharmacokinetics of efavirenz or lopinavir/ritonavir.",
+     "severity": "moderate"
+    }
+   ],
+   "sideEffects": [
+    "Nausea and vomiting, which subside over time"
+   ],
+   "toxicity": "In 26 HIV-positive Zimbabweans on tenofovir/lamivudine/efavirenz, 10 days of hypoxoside (15 mg/kg/day) caused no clinically significant change in liver or kidney tests; long-term safety is unstudied. The corm contains cardiac glycosides, a class with a narrow therapeutic index."
+  },
+  "history": "In the mid-1990s the researcher Albrecht gave an African potato extract to HIV patients for two years and concluded that rooperol had properties 'relevant to cancer, inflammation and HIV', which fuelled its commercial popularity as an immune remedy. Unsustainable wild harvesting has since made it a conservation concern.",
+  "sources": [
+   {
+    "title": "Matyanga CMJ et al. African potato (Hypoxis hemerocallidea): a systematic review of its chemistry, pharmacology and ethno medicinal properties. BMC Complement Med Ther 2020",
+    "url": "https://doi.org/10.1186/s12906-020-02956-x"
+   },
+   {
+    "title": "Fasinu PS et al. The potential of Hypoxis hemerocallidea for herb-drug interaction. Pharm Biol 2013 (abstract)",
+    "url": "https://doi.org/10.3109/13880209.2013.796393"
+   },
+   {
+    "title": "Impact of acute, oral ingestion of hypoxoside from African potato on hepatic and renal function tests in HIV infected patients on combination antiretroviral therapy. J Herb Med 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.hermed.2021.100427"
+   },
+   {
+    "title": "Fajinmi OO, Olarewaju OO, Van Staden J. Propagation of medicinal plants for sustainable livelihoods, economic development, and biodiversity conservation in South Africa. Plants 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36904034/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "artemisia-afra",
+  "scientific": "Artemisia afra",
+  "common": "African wormwood",
+  "otherNames": [
+   "Umhlonyane (Nguni)",
+   "Lengana (Tswana)"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf"
+  ],
+  "summary": "An aromatic silver-grey shrub growing from the Cape to Ethiopia and one of southern Africa's most used home remedies, boiled as a tea for coughs, colds, flu and fever. Unlike its Chinese relative Artemisia annua it contains little or no artemisinin; the large malaria trial that claimed it worked was retracted, and in mice it showed no antimalarial effect.",
+  "actions": [
+   "expectorant",
+   "febrifuge",
+   "antibacterial",
+   "bitter"
+  ],
+  "systems": [
+   "respiratory",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Long used against coughs, colds and fever; in a Northern Cape community study it was the most popular remedy for colds and flu, including during COVID-19, drunk as a boiled tea and also to prevent flu. No clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "The boiled leaf tea is given to people with a cough or difficulty breathing (Tswana practice).",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "traditional",
+    "summary": "Taken for influenza, often boiled with ginger.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "against",
+    "summary": "Tea infusions are used for malaria traditionally, but A. afra has little or no artemisinin. The only large clinical trial (A. afra and A. annua teas vs artesunate-amodiaquine) was retracted for ethical and methodological concerns, and in 2024 A. afra powder showed no antimalarial activity in infected mice, where A. annua did. It should not replace malaria treatment.",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Extracts and an O-methylflavone from the plant killed Mycobacterium tuberculosis, including non-replicating bacteria, in laboratory studies; no human data.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Umhlonyane / Lengana",
+    "uses": "Leaves boiled as a tea for cough, fever, breathing trouble, colds and influenza, taken morning and evening, sometimes with ginger; also used for malaria and other fevers."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Tswana practice recorded in 2025: a few leaves boiled in water, strained through a clean cloth, and drunk two or three times a day for up to a week.",
+    "for": [
+     "cold",
+     "cough",
+     "flu"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "thujone and artemisia ketone",
+    "note": "monoterpenes of the essential oil; inhibit CYP2B6 in vitro"
+   },
+   {
+    "name": "methoxylated flavones",
+    "note": "an O-methylflavone kills M. tuberculosis in vitro"
+   },
+   {
+    "name": "artemisinin",
+    "note": "absent or present only in trace amounts, unlike A. annua"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "International malaria guidelines oppose using Artemisia infusions to treat malaria because of the risk of sub-therapeutic dosing and drug resistance; A. afra is not a substitute for proper malaria treatment."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "drugs metabolised by CYP2B6 and CYP3A4 (including artemisinin)",
+     "effect": "A. afra infusion inhibited CYP2B6 and CYP3A4 in vitro; clinical relevance unknown.",
+     "severity": "minor"
+    }
+   ],
+   "sideEffects": [
+    "No adverse-effect data from human studies were found"
+   ],
+   "toxicity": "Aqueous leaf extracts showed low toxicity in rodents (oral LD50 about 8,960 mg/kg in one study; no organ damage in sub-acute tests) and were not cytotoxic to cells. The safety of the concentrated essential oil, which contains thujone, was not established in the sources reviewed."
+  },
+  "history": "African wormwood has been a household remedy across southern Africa for generations. It drew international attention when large clinical trials published in Phytomedicine in 2018 and 2019 reported that A. afra and A. annua teas treated schistosomiasis and malaria; both papers were retracted in 2020.",
+  "sources": [
+   {
+    "title": "Secondary metabolites isolated from Artemisia afra and Artemisia annua and their anti-malarial, anti-inflammatory and immunomodulating properties: a review. Metabolites 2023",
+    "url": "https://doi.org/10.3390/metabo13050613"
+   },
+   {
+    "title": "Coping with COVID-19 using traditional medicine: perspectives from Joe Morolong, Northern Cape. Health SA 2025",
+    "url": "https://doi.org/10.4102/hsag.v30i0.2773"
+   },
+   {
+    "title": "Retraction notice: Artemisia annua and Artemisia afra tea infusions vs. artesunate-amodiaquine (ASAQ) in treating Plasmodium falciparum malaria. Phytomedicine 2020",
+    "url": "https://doi.org/10.1016/j.phymed.2020.153304"
+   },
+   {
+    "title": "In vivo antimalarial efficacy of Artemisia afra powder suspensions. Phytomedicine 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.phymed.2024.155644"
+   },
+   {
+    "title": "An O-methylflavone from Artemisia afra kills non-replicating hypoxic Mycobacterium tuberculosis. J Ethnopharmacol 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2024.118500"
+   },
+   {
+    "title": "Comparative bioactive compounds and mineral properties of South African and Lesotho Artemisia afra genotypes. Plants 2024",
+    "url": "https://doi.org/10.3390/plants13081126"
+   },
+   {
+    "title": "Retraction notice: Effect of Artemisia annua and Artemisia afra tea infusions on schistosomiasis in a large clinical trial. Phytomedicine 2020",
+    "url": "https://doi.org/10.1016/j.phymed.2020.153303"
+   },
+   {
+    "title": "Public health perspectives on integrating Artemisia annua tea for uncomplicated malaria treatment (DRC). Trop Med Infect Dis 2026 (abstract)",
+    "url": "https://doi.org/10.3390/tropicalmed11040105"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "laricifomes-officinalis",
+  "scientific": "Laricifomes officinalis",
+  "synonyms": [
+   "Fomitopsis officinalis"
+  ],
+  "common": "Agarikon",
+  "otherNames": [
+   "Agaricum (Dioscorides)"
+  ],
+  "family": "Fomitopsidaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruit body (conk)",
+   "cultured mycelium"
+  ],
+  "summary": "A slow-growing bracket fungus of old-growth forests, used for lung complaints from Dioscorides' time through the Alps, Siberia and the Pacific Northwest, where the Haisla took it for tuberculosis. Extracts are antibacterial and antiviral in the lab; the only human trials tested a mycelium blend with turkey tail and were small safety studies. It is listed as Endangered by the IUCN, so wild conks should not be harvested.",
+  "actions": [
+   "antibacterial",
+   "antiviral",
+   "immunomodulant"
+  ],
+  "systems": [
+   "respiratory",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Used for millennia particularly against pulmonary diseases. Lab studies report activity against Mycobacterium tuberculosis, Yersinia and Staphylococcus aureus, from chlorinated coumarins in the mycelium and lanostane triterpenoids in the fruit body; in one comparison the minimum inhibitory concentrations were very high.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Haisla and Hanaksiala people took a decoction of the ground fungus for tuberculosis.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Mycelial fractions are active against poxviruses and influenza A in the lab. In a phase I trial (50 people with mild-to-moderate COVID-19), a capsule of agarikon plus turkey-tail mycelium was safe and well tolerated; exploratory symptom improvements need confirmation. A second trial (90 people) found it safe as an adjunct to COVID-19 vaccination.",
+    "sources": [
+     1,
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Agarikon (agaricum)",
+    "uses": "First recorded by Dioscorides (1st century AD); used later across the Alps, central and eastern Europe, the Urals and Siberia, chiefly for pulmonary diseases.",
+    "text": "Dioscorides, De materia medica"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Agarikon",
+    "uses": "Haisla and Hanaksiala: decoction of the ground fungus for tuberculosis; in North America the fungus also acquired mythic and ritual significance.",
+    "text": "Compton 1993, via Native American Ethnobotany Database"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Agarikon",
+    "uses": "Used in Alpine, central and eastern European and Russian folk medicine against lung diseases."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Haisla practice: the ground fungus boiled in water and drunk.",
+    "for": [
+     "cough"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Modern products use cultivated mycelium rather than wild conks; the trials used a mycelium blend with Trametes versicolor."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lanostane triterpenoids (eburicoic, officinalic, laricinolic acids)",
+    "note": "fruit-body constituents studied for antimicrobial activity"
+   },
+   {
+    "name": "agaric acid",
+    "note": "reported constituent of the fruit body"
+   },
+   {
+    "name": "chlorinated coumarins",
+    "note": "from mycelium; antibacterial against M. tuberculosis in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "IUCN Red List: Endangered. Fruit bodies grow slowly and are largely confined to old-growth forest; use only cultivated mycelium products and never collect wild conks. Name: Laricifomes officinalis and Fomitopsis officinalis are both in use; the GBIF Backbone Taxonomy currently treats Laricifomes officinalis as a synonym of Fomitopsis officinalis."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No adverse events in the 90-person vaccine-adjunct trial; a minor fall in estimated kidney filtration rate in the COVID-19 trial, without more people moving to abnormal values"
+   ],
+   "toxicity": "Human safety data are limited to the two short trials of a mycelium blend."
+  },
+  "history": "Agarikon is first recorded by Dioscorides in the 1st century AD. It remained in European and Russian folk medicine for lung disease, and in 2026 its genome was sequenced as part of efforts to study an endangered medicinal polypore.",
+  "sources": [
+   {
+    "title": "Girometta C. Antimicrobial properties of Fomitopsis officinalis in the light of its bioactive metabolites: a review. Mycology 2019",
+    "url": "https://doi.org/10.1080/21501203.2018.1536680"
+   },
+   {
+    "title": "Adaptive resilience: agarikon mycelium modulates immune responses and provides oxidative stress buffering in human immune cells. Front Immunol 2026",
+    "url": "https://doi.org/10.3389/fimmu.2026.1946950"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Fomitopsis officinalis",
+    "url": "http://naeb.brit.org/uses/search/?string=fomitopsis"
+   },
+   {
+    "title": "Safety, feasibility, and preliminary clinical findings of an oral polypore fungi combination with mild-to-moderate COVID-19: a randomized, placebo-controlled phase I trial (medRxiv preprint 2026, abstract)",
+    "url": "https://doi.org/10.64898/2026.06.01.26354267"
+   },
+   {
+    "title": "Polypore mushroom mycelia as an adjunct to COVID-19 vaccination: a randomized clinical trial. BMC Immunol 2026 (abstract of preprint)",
+    "url": "https://doi.org/10.1186/s12865-026-00809-9"
+   },
+   {
+    "title": "Genomic characterization of the endangered medicinal polypore agarikon (Laricifomes officinalis syn. Fomitopsis officinalis). G3 2026 (abstract)",
+    "url": "https://doi.org/10.1093/g3journal/jkag237"
+   },
+   {
+    "title": "GBIF Backbone Taxonomy: Laricifomes officinalis",
+    "url": "https://api.gbif.org/v1/species/match?name=Laricifomes%20officinalis"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "aquilaria-malaccensis",
+  "scientific": "Aquilaria malaccensis",
+  "common": "Agarwood",
+  "otherNames": [
+   "Agar (South Asian languages)",
+   "Oud / Oudh (Arabic)",
+   "Jinkoh (Japanese)"
+  ],
+  "family": "Thymelaeaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "resinous heartwood (agarwood)",
+   "essential oil (oud oil)",
+   "leaf"
+  ],
+  "summary": "A South and Southeast Asian tree that, when wounded or infected, forms a dark, fragrant resin in its heartwood: agarwood or oud, among the most expensive natural products on earth. It is used in incense, perfume and religious ritual, and as a qi-regulating medicine for digestion, cough and pain in Chinese medicine. There are no human clinical trials, and wild trees are critically endangered from overharvesting.",
+  "actions": [
+   "carminative",
+   "anti-inflammatory",
+   "mild sedative",
+   "antibacterial"
+  ],
+  "systems": [
+   "digestive",
+   "respiratory",
+   "musculoskeletal",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "In Traditional Chinese Medicine agarwood is a 'precious carminative and qi-regulating herb' prescribed for gastrointestinal distress.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Prescribed in Chinese medicine for respiratory disorders including cough and asthma; anti-inflammatory effects (NF-κB and MAPK inhibition) are shown in lab and animal studies only.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Southeast Asian folk medicine applies it to rheumatism and arthritis, and Chinese medicine to rheumatic conditions and pain; no clinical trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "A 2024 scoping review found antimicrobial and anti-inflammatory activity in laboratory studies of agarwood and leaf extracts, but no clinical trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2024 scoping review found only in vitro and animal studies (enzyme inhibition, lower blood sugar in animals) and no clinical trials.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Agarwood",
+    "uses": "A precious carminative that regulates qi: for gastrointestinal distress, cough and asthma, rheumatic conditions, fever and pain."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Oud",
+    "uses": "Arabian traditional medicine uses agarwood essential oil in aromatherapy; oud is also a major perfume and incense material."
+   },
+   {
+    "tradition": "Southeast Asian (Jamu, Thai, Philippine…)",
+    "name": "Agarwood",
+    "uses": "Folk medicine applies it to inflammatory conditions such as rheumatism and arthritis; leaves are drunk as herbal tea in southern China and Southeast Asia for inflammation, infection and stress."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "inhalation",
+    "how": "Burned as incense or used as oud oil in aromatherapy."
+   },
+   {
+    "form": "infusion",
+    "how": "Aquilaria leaves are consumed as herbal tea in southern China and Southeast Asia."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "2-(2-phenylethyl)chromones",
+    "note": "characteristic resin constituents; anti-inflammatory in lab studies"
+   },
+   {
+    "name": "sesquiterpenes (α- and β-guaiene, agarospirol, agarol)",
+    "note": "fragrant constituents of oud oil; antimicrobial in lab studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "CITES Appendix II: all Aquilaria species have been listed since 2004 because of heavy international trade and wild exploitation, so international trade needs permits. IUCN Red List: A. malaccensis is Critically Endangered globally; in parts of its range it survives in the wild only in intact forest patches. Wild agarwood is scarce from overharvesting and illegal felling; prefer certified plantation material (plantations exist in Malaysia, Indonesia and north-east India). A kilogram of top-grade agarwood can cost up to US$30,000, and the global trade is estimated at US$6–8 billion a year."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No human safety data were found"
+   ],
+   "toxicity": "No clinical studies; safety in humans has not been established. Adulterated and synthetic agarwood are on the market, and natural agarwood can be told apart only by spectroscopy or DNA analysis."
+  },
+  "history": "Agarwood has been burned in religious rituals across Asia for centuries and has long been part of Traditional Chinese Medicine. Its price and the slow, unpredictable way the resin forms drove overharvesting of wild trees, leading to the CITES listing of the whole genus in 2004 and to research into inducing resin in plantation trees.",
+  "sources": [
+   {
+    "title": "Anti-inflammatory properties of agarwood (Aquilaria spp.): an integrated review of phytochemistry, molecular mechanisms, and therapeutic applications. Drug Des Devel Ther 2026",
+    "url": "https://doi.org/10.2147/dddt.s559380"
+   },
+   {
+    "title": "The therapeutic potential of agarwood as an antimicrobial and anti-inflammatory agent: a scoping review. Antibiotics 2024",
+    "url": "https://doi.org/10.3390/antibiotics13111074"
+   },
+   {
+    "title": "The potential therapeutic use of agarwood for diabetes: a scoping review. Pharmaceuticals 2024 (abstract)",
+    "url": "https://doi.org/10.3390/ph17111548"
+   },
+   {
+    "title": "Agarwood in the modern era: integrating biotechnology and pharmacology for sustainable use. Int J Mol Sci 2025",
+    "url": "https://doi.org/10.3390/ijms26178468"
+   },
+   {
+    "title": "Modelling habitat suitability of the critically endangered agarwood (Aquilaria malaccensis) in the Indian East Himalayan region. Biodivers Conserv 2024 (abstract)",
+    "url": "https://doi.org/10.1007/s10531-023-02727-3"
+   },
+   {
+    "title": "Phylogenetic analysis of the Critically Endangered Aquilaria khasiana using barcode markers and chloroplast genome. Sci Rep 2025 (abstract; CITES Appendix II listing of Aquilaria and Gyrinops)",
+    "url": "https://doi.org/10.1038/s41598-025-08606-x"
+   },
+   {
+    "title": "Aquilaria leaves (Thymelaeaceae): a comprehensive review of ethnobotany, traditional applications, phytochemistry, pharmacology, toxicity and quality evaluation. J Ethnopharmacol 2026 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2026.122510"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "agrimonia-eupatoria",
+  "scientific": "Agrimonia eupatoria",
+  "synonyms": [
+   "Agrimoniae herba (drug name)"
+  ],
+  "common": "Agrimony",
+  "otherNames": [
+   "Odermennig (German)",
+   "Aigremoine (French)",
+   "Agrimonia (Spanish, Italian)",
+   "Småborre (Swedish)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts (herb)"
+  ],
+  "summary": "A tannin-rich European meadow herb used as an astringent tea for mild diarrhoea, a gargle for sore mouth and throat, and a wash for small wounds. The EU recognises these as traditional uses; the only clinical study is a small, uncontrolled one, and no side effects or interactions have been reported.",
+  "actions": [
+   "astringent",
+   "anti-inflammatory",
+   "vulnerary"
+  ],
+  "systems": [
+   "digestive",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "EU traditional-use indication for the symptomatic treatment of mild diarrhoea; Commission E also approved it for mild non-specific acute diarrhoea. See a doctor if it lasts more than 3 days, recurs, or there is blood in the stools.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "EU traditional-use indication as a gargle for minor inflammation of the mouth and throat; Commission E approved it for inflammation of the oral and pharyngeal mucosa.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "Covered by the same EU gargle indication for minor mouth inflammation.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "EU traditional-use indication for minor skin inflammation and small superficial wounds, as a dressing or bath.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Older English herbals recommended it for jaundice and liver complaints; this is not part of the EU indications and has not been tested.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Agrimony",
+    "uses": "Salmon (1710) used it to stop bleeding and dry up catarrh; Hill (1756) for obstructions of the viscera and jaundice; Grieve (1931) as an astringent tonic for coughs, diarrhoea and as an excellent gargle for a relaxed throat.",
+    "text": "Salmon, English Herbal (1710); Hill, British Herbal (1756); Grieve, A Modern Herbal (1931)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Odermennig / Agrimony",
+    "uses": "Tea for diarrhoea, liver and gallbladder complaints and bladder inflammation; a lotion for inflamed mouth and throat and for wounds; applied to sprains; reputed for jaundice."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Pour boiling water over the cut dried herb and steep before straining.",
+    "amount": "EU monograph (2015), mild diarrhoea: 1.5–4 g in up to 250 ml boiling water, 2–3 times daily (adolescents and adults).",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "An infusion or decoction used as a gargle.",
+    "amount": "EU monograph (2015): infusion of 1.5 g in 150 ml, 2–4 times daily, or decoction of 3–4.5 g in up to 250 ml, 2–3 times daily, as a gargle.",
+    "for": [
+     "sore-throat",
+     "mouth"
+    ]
+   },
+   {
+    "form": "compress",
+    "how": "A decoction applied as a soaked dressing or added to a bath.",
+    "amount": "EU monograph (2015): decoction of 3–10 g in up to 250 ml water as a dressing, or twice daily as a bath additive for up to 30 minutes.",
+    "for": [
+     "wounds"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Tincture 1:5 in 45% ethanol.",
+    "amount": "EU monograph (2015): 1–4 ml, 3 times daily (orally for diarrhoea or as a gargle).",
+    "for": [
+     "diarrhoea",
+     "sore-throat"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "tannins (3–11%)",
+    "note": "mainly proanthocyanidins with some ellagitannins; agrimoniin is the major tannin; Ph. Eur. requires at least 2% tannins"
+   },
+   {
+    "name": "flavonoids",
+    "note": "luteolin, apigenin, quercetin and kaempferol derivatives"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EU herbal monograph adopted 28 January 2015 (traditional use only; the single clinical study was insufficient for well-established use). Commission E approved internal use for mild acute diarrhoea and inflammation of the mouth and throat, and external use for mild superficial skin inflammation. The only clinical study (20 patients with cutaneous porphyria, uncontrolled) was judged too weak to draw conclusions."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12 years (lack of adequate data); acceptable for adolescents.",
+   "interactions": [],
+   "contraindications": [
+    "Hypersensitivity to agrimony"
+   ],
+   "sideEffects": [
+    "None known (EMA); no adverse events reported by EU member states or in the literature"
+   ],
+   "toxicity": "Genotoxicity, carcinogenicity and reproductive toxicity have not been tested. EMA: use in pregnancy and breastfeeding is not recommended for lack of data."
+  },
+  "history": "Agrimony has a long run in English herbals, from Salmon's English Herbal (1710) and Hill's British Herbal (1756) to Grieve's Modern Herbal (1931), and it is included in a number of European pharmacopoeias. In 2015 the EU registered it as a traditional herbal medicine.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Agrimonia eupatoria L., herba (2015)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-agrimonia-eupatoria-l-herba-first-version_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Agrimonia eupatoria L., herba (2015)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-agrimonia-eupatoria-l-herba-first-version_en.pdf"
+   },
+   {
+    "title": "EMA: Agrimoniae herba – herbal medicinal product page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/agrimoniae-herba"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "trachyspermum-ammi",
+  "scientific": "Trachyspermum ammi",
+  "common": "Ajwain",
+  "family": "Apiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit ('seed')",
+   "essential oil",
+   "aromatic water (distillate)"
+  ],
+  "summary": "A small, sharply aromatic seed of the carrot family used as a kitchen spice and, in Persian and Unani medicine, as a digestive and chest remedy. Its essential oil is mostly thymol, which is strongly antifungal and antibacterial in the laboratory. Small trials suggest a numbing effect on the gums and a benefit in gingivitis mouthwashes; an ajwain cream did not help chemotherapy nerve pain.",
+  "actions": [
+   "carminative",
+   "antispasmodic",
+   "antifungal",
+   "antibacterial",
+   "anthelmintic"
+  ],
+  "systems": [
+   "digestive",
+   "mouth-throat",
+   "respiratory",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Classed as carminative; the seeds were recorded as effective against flatulence, atonic dyspepsia and diarrhoea (Bentley and Trimen), and in Iranian traditional medicine the aromatic water is used for gastrointestinal disorders. No modern trials of ajwain alone for digestion were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Persian sources (Aghili-Shirazi) describe the seeds for digestive discomfort, nausea, vomiting, stomach cramps, loss of appetite and liver and spleen disorders.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Avicenna recorded the seeds for cough, pleurisy and hoarseness.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 108 children with gingivitis, a mouthwash of ajwain plus Achyranthes aspera was non-inferior to chlorhexidine for plaque and gum scores and reduced periodontal bacteria. The effect of ajwain alone is unknown.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 52 children aged 6–10, ajwain oil applied to the gum reduced pain from dental anaesthetic injections more than 15% lidocaine spray. A single small trial.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "nerve-pain",
+    "evidence": "limited",
+    "summary": "A pilot double-blind trial (60 cancer patients) found ajwain cream no better than placebo for taxane-induced peripheral neuropathy after four weeks.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "limited",
+    "summary": "The aromatic water and its thymol-rich oil inhibited Candida species and biofilms in laboratory and animal tests.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Unani",
+    "name": "Ajwain (Trachyspermum ammi)",
+    "uses": "Hot and dry in temperament with a slight bitter-acidic quality; for cough, pleurisy and hoarseness, for paralysis, tremor and palsy, and for digestive, liver and spleen complaints; also used as anthelmintic, galactagogue, aphrodisiac and diuretic, and on the skin for leukoderma and pityriasis.",
+    "text": "Avicenna, Canon of Medicine; Aghili-Shirazi"
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Ajwain aromatic water",
+    "uses": "In Iranian traditional medicine the distilled aromatic water is drunk for gastrointestinal disorders."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Seeds used whole or ground as a culinary spice."
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "Thymol-rich ajwain oil is used in toothpaste and, in trials, in herbal mouthwash.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "thymol",
+    "note": "monoterpene phenol; about 78% of the essential oil in one analysis; antifungal, antibacterial and antispasmodic"
+   },
+   {
+    "name": "carvacrol",
+    "note": "about 8% of the oil; antimicrobial"
+   },
+   {
+    "name": "γ-terpinene",
+    "note": "monoterpene of the oil"
+   }
+  ],
+  "evidence": "limited",
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "The pilot neuropathy trial reported a promising safety profile for the cream; no other adverse-effect data were found"
+   ],
+   "toxicity": "Widely eaten as a spice. Medicinal doses and the concentrated essential oil have not been studied for safety in humans."
+  },
+  "history": "Ajwain appears in Avicenna's Canon and in the writings of the Persian physician Aghili-Shirazi as a hot, dry remedy for the chest, the gut and the nerves. British materia medica (Bentley and Trimen) recorded the seeds for flatulence and diarrhoea, and the thymol-rich oil has been used in toothpastes.",
+  "sources": [
+   {
+    "title": "Biomedical and industrial applications of Trachyspermum ammi-derived nanoparticles: a comprehensive review. Discov Nano 2026 (introduction on traditional uses)",
+    "url": "https://doi.org/10.1186/s11671-026-04436-6"
+   },
+   {
+    "title": "Arabi Monfared A et al. Trachyspermum ammi aromatic water: a traditional drink with considerable anti-Candida activity. Curr Med Mycol 2020",
+    "url": "https://doi.org/10.18502/cmm.6.3.3979"
+   },
+   {
+    "title": "Clinical and microbial evaluation of mouthwash containing Achyranthes aspera and Trachyspermum ammi: a randomized controlled non-inferiority trial. J Oral Biol Craniofac Res 2024",
+    "url": "https://doi.org/10.1016/j.jobcr.2024.06.006"
+   },
+   {
+    "title": "Effectiveness of topical ajwain oil in reducing pain during local anaesthesia administration in paediatric dental patients: a randomized controlled trial. J Oral Biol Craniofac Res 2025",
+    "url": "https://doi.org/10.1016/j.jobcr.2025.09.008"
+   },
+   {
+    "title": "Exploring the effectiveness of ajwain cream in treating taxane-induced peripheral neuropathy in cancer patients: a pilot, randomised and double-blind clinical trial. Indian J Palliat Care 2024",
+    "url": "https://doi.org/10.25259/ijpc_32_2023"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "picralima-nitida",
+  "scientific": "Picralima nitida",
+  "common": "Akuamma",
+  "otherNames": [
+   "Akuamma seed"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed",
+   "bark",
+   "leaf"
+  ],
+  "summary": "A West African tree whose seeds are a traditional remedy for pain and fever, and whose plant parts are also used for malaria and diabetes. The seed alkaloids, chiefly akuammine and akuammicine, act on opioid receptors; akuamma is sold in the US alongside other unscheduled psychoactive botanicals and has turned up in kava-style drinks. There are no clinical trials, and an opioid-like withdrawal has been reported.",
+  "actions": [
+   "analgesic",
+   "febrifuge",
+   "antimalarial",
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "Seeds are used traditionally for pain. The isolated alkaloids bind mu and kappa opioid receptors, but in a 2021 study the mu-acting alkaloids showed limited pain relief in mice, contradicting earlier reports. In a 2024 US web survey, 28 of 369 respondents had tried akuamma, mostly for pain or opioid substitution, and 61% of them reported relief; there are no controlled trials.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Seeds are traditionally used to treat fever.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "Used in folk medicine for malaria; several seed alkaloids, notably alstonine, showed antiplasmodial activity in vitro.",
+    "sources": [
+     4,
+     5
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "traditional",
+    "summary": "Listed among folk uses (with cancers); no clinical evidence.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "Some US users take it as an opioid substitute. A 2026 case report described severe opioid-like withdrawal, relieved by buprenorphine, after heavy use of a 'kava' shot whose label listed akuamma; kratom derivatives were also found in the product.",
+    "sources": [
+     2,
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Akuamma",
+    "uses": "West African use of the seeds for pain and fever, and of the plant for malaria, diabetes and cancers."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Akuammine, akuammicine",
+    "uses": "Indole alkaloids whose main targets are opioid receptors; akuammicine is a potent kappa-opioid agonist and akuammine, pseudo-akuammigine and akuammiline act at mu-opioid receptors at micromolar potency. Studied as scaffolds for new opioid drugs."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "In the US the seeds are sold whole or powdered, and in capsules or drinks, as unregulated products; doses and contents are not standardised."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "akuammine",
+    "note": "indole alkaloid; mu-opioid receptor agonist (micromolar)"
+   },
+   {
+    "name": "akuammicine",
+    "note": "potent kappa-opioid receptor agonist"
+   },
+   {
+    "name": "pseudo-akuammigine, akuammiline, picraline",
+    "note": "other major seed alkaloids"
+   },
+   {
+    "name": "alstonine",
+    "note": "seed alkaloid with antiplasmodial activity in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not approved as a medicine. Sold in the United States alongside other unscheduled psychoactive botanicals such as kratom and kava; products may be mislabelled or adulterated."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "interactions": [
+    {
+     "with": "opioids, sedatives, alcohol and other CNS depressants",
+     "effect": "The alkaloids are opioid-receptor agonists, so additive effects are expected (theoretical; not studied).",
+     "severity": "major"
+    },
+    {
+     "with": "kratom and other opioid-active botanicals",
+     "effect": "Often co-formulated or co-used; a case of dependence and withdrawal involved a product containing both.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "History of opioid use disorder"
+   ],
+   "sideEffects": [
+    "Opioid-like dependence and withdrawal reported (one case)",
+    "Pruritus and gastrointestinal and autonomic symptoms in that case"
+   ],
+   "toxicity": "Human toxicity and safe doses are unknown. In rat liver microsomes akuammine and akuammiline were broken down quickly (half-lives 13.5 and 30.3 minutes). Because the alkaloids are opioid-active, akuamma should be treated as a drug with dependence potential."
+  },
+  "history": "Akuamma seeds have long been part of West African medicine for pain and fever. Their use in the United States, often alongside kratom and kava, has prompted pharmacological studies confirming opioid-receptor activity and semi-synthetic work on akuammine analogues as possible new pain drugs.",
+  "sources": [
+   {
+    "title": "Gour A et al. Comprehensive pharmacokinetics and ADME evaluation of akuamma alkaloids. J Chromatogr B 2025 (abstract)",
+    "url": "https://doi.org/10.1016/j.jchromb.2025.124713"
+   },
+   {
+    "title": "Creed SM et al. Isolation and pharmacological characterization of six opioidergic Picralima nitida alkaloids. J Nat Prod 2021 (abstract)",
+    "url": "https://doi.org/10.1021/acs.jnatprod.0c01036"
+   },
+   {
+    "title": "Akuamma seed (Picralima nitida) use in the U.S.: findings from a web-based survey. J Psychoactive Drugs 2026 (abstract)",
+    "url": "https://doi.org/10.1080/02791072.2026.2618033"
+   },
+   {
+    "title": "Semi-synthesis in the exploration of opioid-targeting natural products. Nat Prod Rep 2025 (abstract)",
+    "url": "https://doi.org/10.1039/d5np00029g"
+   },
+   {
+    "title": "Antiplasmodial and anti-trypanosomial monoterpene indole alkaloids from Picralima nitida. Nat Prod Res 2026 (abstract)",
+    "url": "https://doi.org/10.1080/14786419.2024.2434710"
+   },
+   {
+    "title": "Picralima nitida as a potential source of antibacterial agents. Adv Bot Res 2023 (chapter abstract)",
+    "url": "https://europepmc.org/article/AGR/IND609261382"
+   },
+   {
+    "title": "When 'kava' isn't kava: opioid-like withdrawal responsive to buprenorphine: a case study. J Addict Med 2026 (abstract)",
+    "url": "https://doi.org/10.1097/adm.0000000000001748"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "quercus-infectoria",
+  "scientific": "Quercus infectoria",
+  "synonyms": [
+   "Gallae / Quercus infectoria galls (drug name)"
+  ],
+  "common": "Aleppo oak",
+  "otherNames": [
+   "Māzū (Unani)",
+   "Gall oak",
+   "Oak gall"
+  ],
+  "family": "Fagaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "galls (formed on twigs after gall-wasp attack)"
+  ],
+  "summary": "An oak whose galls, hard growths caused by wasps laying eggs in the twigs, contain up to 50–70% gallotannins. That makes them one of the strongest astringents in traditional medicine, used in Unani, Chinese and Uyghur practice for diarrhoea, bleeding, piles, sore gums and skin disease. Clinical evidence is limited to small multi-herb or uncontrolled trials.",
+  "actions": [
+   "astringent",
+   "styptic",
+   "antibacterial",
+   "anti-inflammatory",
+   "vulnerary"
+  ],
+  "systems": [
+   "digestive",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "haemorrhoids",
+    "evidence": "limited",
+    "summary": "In a single-arm Unani trial, 30 adults with piles used alum sitz baths followed by gall ointment (Marham-e-Māzū) twice daily for 2 weeks; pain, itching, bleeding and quality of life improved and no adverse events were reported, but there was no control group.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "Used traditionally for tonsillitis and dental and gum problems. In a randomised trial in 110 schoolchildren, a Unani mouthwash containing the galls with three other herbs was comparable to chlorhexidine for plaque and gum scores over 30 days. Effect of the galls alone is untested.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "A long-standing use in traditional Chinese and Uyghur medicine; protective effects on the stomach and colon have been shown only in rodents.",
+    "sources": [
+     3,
+     1
+    ]
+   },
+   {
+    "condition": "blood-loss",
+    "evidence": "traditional",
+    "summary": "Used to stop haemorrhage in traditional Chinese, Uyghur and Unani medicine; Unani texts describe the galls as a powerful astringent with anti-haemorrhagic action.",
+    "sources": [
+     3,
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Traditionally used for wounds and skin disorders; gall extract has accelerated wound healing in diabetic animal models and protected oxidatively damaged skin fibroblasts in cell studies. No human wound trials were found.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "limited",
+    "summary": "Gall extract killed Streptococcus pyogenes, the bacterium of strep throat, and reduced its virulence factors in the laboratory.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Unani",
+    "name": "Māzū",
+    "uses": "A powerful astringent, antiseptic and wound-healing drug; Marham-e-Māzū (gall ointment) is a classical preparation for piles (bawāsīr).",
+    "text": "Qarabadeen-e-Majidi; al-Razi, al-Hawi"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Oak galls (Quercus infectoria galls)",
+    "uses": "Diarrhoea, haemorrhage and skin disease."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Oak gall",
+    "uses": "Used medicinally in Greece, Asia Minor, Syria and Iran, and in traditional Uyghur medicine for diarrhoea, bleeding and skin disease."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "Unani Marham-e-Māzū: ground galls worked into a wax-based ointment, applied to piles after an alum sitz bath (as in the 2022 trial).",
+    "for": [
+     "haemorrhoids"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "Gall powder or extract in multi-herb mouthwashes and tooth powders (Unani practice).",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "gallotannins",
+    "note": "hydrolysable tannins making up roughly 50–70% of the gall; astringent and antimicrobial"
+   },
+   {
+    "name": "gallic acid, ellagic acid, syringic acid",
+    "note": "phenolic acids used as quality markers"
+   },
+   {
+    "name": "β-sitosterol, triterpenoids, flavonoids",
+    "note": "minor constituents"
+   }
+  ],
+  "evidence": "limited",
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "oral medicines generally",
+     "effect": "Drug-interaction research is limited; tannins bind proteins and could reduce absorption of drugs taken at the same time (theoretical).",
+     "severity": "minor"
+    }
+   ],
+   "sideEffects": [
+    "No adverse events in the haemorrhoid trial or the children's mouthwash trial"
+   ],
+   "toxicity": "A 2021 review found comprehensive toxicity studies lacking and called for clinical trials before medicinal integration."
+  },
+  "history": "Oak galls were used medicinally in Greece, Asia Minor, Syria and Iran and became a staple of Chinese, Uyghur and Unani pharmacy. Unani gall ointment for piles is drawn from classical formularies including al-Razi's al-Hawi, and in 2022 it was given its first clinical test.",
+  "sources": [
+   {
+    "title": "Chaush S et al. The efficacy of alum sitz baths followed by topical gall ointment in hemorrhoids: a single-arm clinical trial. Orient Pharm Exp Med 2022",
+    "url": "https://doi.org/10.1007/s13596-022-00634-6"
+   },
+   {
+    "title": "Gastroprotective effect of Quercus infectoria Olivier galls on ethanol-induced gastritis in rats. 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38638752/"
+   },
+   {
+    "title": "Effect of prepared herbal mouthwash in maintaining the oral health of school children: a single-blind randomised control trial. Explore 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.explore.2023.12.003"
+   },
+   {
+    "title": "Elham A et al. A review of the phytochemical, pharmacological, pharmacokinetic, and toxicological evaluation of Quercus infectoria galls. J Ethnopharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2020.113592"
+   },
+   {
+    "title": "Wunnoo S et al. Quercus infectoria gall ethanolic extract accelerates wound healing through attenuating inflammation and oxidative injuries in skin fibroblasts. Antioxidants 2024 (abstract)",
+    "url": "https://doi.org/10.3390/antiox13091094"
+   },
+   {
+    "title": "Rapid bactericidal and anti-virulence effects of Quercus infectoria gall extract against the pharyngitis causing pathogen Streptococcus pyogenes. J Ethnopharmacol 2026 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2025.121149"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "scutellaria-lateriflora",
+  "scientific": "Scutellaria lateriflora",
+  "common": "American skullcap",
+  "otherNames": [
+   "Blue skullcap"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (leaves and stems)",
+   "root (Cherokee use)"
+  ],
+  "summary": "A North American mint-family herb used in Cherokee medicine and later in Western herbalism as a nervine for anxiety, stress and sleeplessness. Two small controlled trials report better mood and sleep, but the evidence is thin, and skullcap products have been linked to occasional liver injury, usually in mixtures with other herbs.",
+  "actions": [
+   "nervine",
+   "anxiolytic",
+   "mild sedative"
+  ],
+  "systems": [
+   "nervous",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "In a crossover trial in 43 mostly non-anxious healthy volunteers, 350 mg three times daily for two weeks did not change anxiety scores (Beck Anxiety Inventory) versus placebo, though total mood disturbance fell; the authors called for trials in anxious people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "In a 2025 randomised, double-blind crossover trial of 66 adults with mild to moderate primary insomnia, 400 mg a day of a standardised extract for 56 days improved Pittsburgh Sleep Quality Index scores and other sleep measures versus placebo, with no adverse effects reported. A single, industry-linked trial.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "stress",
+    "evidence": "traditional",
+    "summary": "Traditionally used for anxiety, stress and insomnia in North America; the Cherokee took a decoction 'for nerves'.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Cherokee used an infusion of the root for the monthly period and a compound to expel the afterbirth; recorded as an abortifacient use, so it is not for pregnancy.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "A chewing gum combining skullcap with Cistus × incanus improved gum bleeding and gingival indices over 3 months versus placebo in 60 adults; skullcap's own contribution is unknown.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Blue skullcap",
+    "uses": "Cherokee: root infusion for the monthly period and diarrhoea, decoction for nerves, compound for breast pains and to expel the afterbirth, root compound as kidney medicine; Iroquois: infusion of powdered roots to prevent smallpox and keep the throat clean.",
+    "text": "Hamel & Chiltoskey 1975; Herrick 1977 (via Native American Ethnobotany Database)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Skullcap / Scullcap",
+    "uses": "A long-standing herb of western materia medica for anxiety and related disorders, used as tea or extract for stress and insomnia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Freeze-dried herb or standardised extract in capsules, as used in trials.",
+    "amount": "Trials: 350 mg three times daily (2014 mood study); 400 mg a day of a standardised extract (2025 sleep study).",
+    "for": [
+     "anxiety",
+     "insomnia"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried leaves and stems taken as a tea (traditional use)."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "baicalin",
+    "note": "flavone glycoside; in fruit flies it accounted for improvements in mobility"
+   },
+   {
+    "name": "other flavonoids",
+    "note": "the extract's composition depends strongly on preparation method"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Sold as a dietary supplement in the US. Authenticate the species: trial material was verified by HPLC, and the liver-injury literature often refers to 'skullcap' or Scutellaria spp. without confirming species."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "sedatives, alcohol and sleep medicines",
+     "effect": "Possible additive sedation (theoretical, based on traditional sedative use; not studied).",
+     "severity": "minor"
+    },
+    {
+     "with": "drugs or supplements that can injure the liver",
+     "effect": "Skullcap has been linked to liver injury, mostly in multi-herb products.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (Cherokee abortifacient and afterbirth uses)",
+    "Existing liver disease"
+   ],
+   "sideEffects": [
+    "None reported in the 2025 sleep trial"
+   ],
+   "toxicity": "LiverTox notes several instances of clinically apparent liver injury, usually with other botanicals. In reviewed cases, hepatocellular injury began one week to three months after starting doses of 400 mg to 16 g daily and usually resolved within 12 weeks of stopping, but a systematic review recorded a 14.2% mortality rate among published cases (likely inflated by reporting bias), and one case of autoimmune hepatitis has been described."
+  },
+  "history": "Cherokee and Iroquois healers used the root for women's complaints, nerves and the throat, and the herb became an important remedy for anxiety in North American traditional medicine and western materia medica. A small acute study suggested anxiolytic effects with little loss of energy or cognition, followed by larger controlled trials in 2014 and 2025.",
+  "sources": [
+   {
+    "title": "Brock C et al. American skullcap (Scutellaria lateriflora): a randomised, double-blind placebo-controlled crossover study of its effects on mood in healthy volunteers. Phytother Res 2014",
+    "url": "https://doi.org/10.1002/ptr.5044"
+   },
+   {
+    "title": "Efficacy and tolerability of a chemically characterized Scutellaria lateriflora extract-based food supplement for sleep management: a randomized, crossover, double-blind trial. Nutrients 2025 (abstract)",
+    "url": "https://doi.org/10.3390/nu17091491"
+   },
+   {
+    "title": "LiverTox: Skullcap (NIDDK, 2012–; abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31644066/"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Scutellaria lateriflora",
+    "url": "http://naeb.brit.org/uses/search/?string=scutellaria+lateriflora"
+   },
+   {
+    "title": "Efficacy and tolerability of a Scutellaria lateriflora and Cistus × incanus-based chewing gum on the symptoms of gingivitis. Nutrients 2024 (abstract)",
+    "url": "https://doi.org/10.3390/nu16060862"
+   },
+   {
+    "title": "Insights into skullcap herb-induced liver injury. World J Hepatol 2024",
+    "url": "https://doi.org/10.4254/wjh.v16.i2.120"
+   },
+   {
+    "title": "Drug induced autoimmune hepatitis: an unfortunate case of herbal toxicity from skullcap supplement. World J Hepatol 2023 (abstract)",
+    "url": "https://doi.org/10.4254/wjh.v15.i12.1333"
+   },
+   {
+    "title": "Scutellaria lateriflora extract supplementation provides resilience to age-related phenotypes in Drosophila melanogaster. Int J Mol Sci 2026 (abstract)",
+    "url": "https://doi.org/10.3390/ijms27010461"
+   },
+   {
+    "title": "Brock C. American skullcap (Scutellaria lateriflora L.): a study of its effects on mood in healthy volunteers (thesis, 2012; abstract)",
+    "url": "https://doi.org/10.34737/8z40y"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "brugmansia-arborea",
+  "scientific": "Brugmansia arborea",
+  "common": "Angel's trumpet",
+  "otherNames": [
+   "Misha, Campachu (Peru)",
+   "Borrachero (Colombia, for Brugmansia species)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "flowers"
+  ],
+  "summary": "A South American shrub of the nightshade family, used by Andean healers in northern Peru as one of the most powerful 'magical' plants for divination and sorcery, and also for inflammation and rheumatic pain. All parts contain tropane alkaloids (hyoscine/scopolamine, atropine), and people who drink flower or leaf teas suffer severe anticholinergic poisoning with delirium and hallucinations. It is not a home remedy in any form.",
+  "actions": [
+   "psychoactive",
+   "antispasmodic",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "nervous",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Peruvian healers use it as an anti-inflammatory and for rheumatic pains; flower flavonoids and extracts were anti-inflammatory in mice. No human studies, and the alkaloid content makes self-treatment dangerous.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "In mice, a methanol extract and its alkaloids reduced the development and expression of morphine dependence and altered the rewarding effects of morphine and cocaine; there are no human data.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Misha / campachu",
+    "uses": "In northern Peru, used by shamans in magic and sorcery 'to get in touch with the gods'; regarded as one of the most powerful magical plants, a 'hot' species acting on the mind; also as an anti-inflammatory and for rheumatic pains. In Colombia, Brugmansia species including B. arborea are known collectively as borrachero and used as hallucinogens.",
+    "text": "De Feo 2004, The ritual use of Brugmansia species in traditional Andean medicine in northern Peru"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Tropane alkaloids",
+    "uses": "Source of hyoscine (scopolamine), atropine and related alkaloids, muscarinic receptor blockers; extracts are spasmolytic on isolated gut and bind serotonin, dopamine and adrenergic receptors in vitro."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hyoscine (scopolamine)",
+    "note": "tropane alkaloid; muscarinic antagonist"
+   },
+   {
+    "name": "atropine, apoatropine, 3α-tigloyloxytropane",
+    "note": "tropane alkaloids of leaves and flowers"
+   },
+   {
+    "name": "flavonoids (kaempferol glycosides, acetyl-rutin)",
+    "note": "anti-inflammatory in mice"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "No medicinal approval. Native to South America and widely cultivated in Europe as an ornamental; most medical reports concern accidental or recreational poisoning."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Highly poisonous; keep children away from flowers, leaves and seeds.",
+   "interactions": [
+    {
+     "with": "anticholinergic drugs, antihistamines, tricyclic antidepressants",
+     "effect": "Additive anticholinergic toxicity (inferred from its atropine and scopolamine content).",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any ingestion"
+   ],
+   "sideEffects": [
+    "Anticholinergic toxidrome: agitated delirium, visual hallucinations, incoherent speech, dilated pupils, fast heart rate, dry mouth and skin"
+   ],
+   "toxicity": "All parts are poisonous. In a 2026 case, a 16-year-old who drank Brugmansia flower tea needed intravenous benzodiazepines and restraint for over 36 hours. Eating angel's trumpet flowers mistaken for pumpkin flowers caused stupor, seizures and a stroke in a 76-year-old woman (B. suaveolens). Poisoning is a medical emergency.",
+   "lookalikes": "Flowers have been eaten by mistake for pumpkin (squash) flowers."
+  },
+  "history": "Brugmansia species are ritual plants of traditional Andean medicine; in northern Peru misha is used by shamans in magic and sorcery. The plant later spread as a garden ornamental, and today most medical reports about it concern poisoning.",
+  "sources": [
+   {
+    "title": "Mattioli L et al. Effects of Brugmansia arborea extract and its secondary metabolites on morphine tolerance and dependence in mice. Evid Based Complement Alternat Med 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22454681/"
+   },
+   {
+    "title": "Anti-inflammatory effect of flavonoids from Brugmansia arborea flowers. 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31986558/"
+   },
+   {
+    "title": "Anti-inflammatory, antioxidant, and acute toxicity of Brugmansia arborea extracts from wild plants and shoots obtained by indirect organogenesis. 2025 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40101586/"
+   },
+   {
+    "title": "A methanol extract of Brugmansia arborea affects the reinforcing and motor effects of morphine and cocaine in mice. 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23533488/"
+   },
+   {
+    "title": "Martínez A et al. Brugmansia poisoning: a case report highlighting a preventable port call hazard for seafarers and travelers. Int Marit Health 2026 (abstract)",
+    "url": "https://doi.org/10.5603/imh.111342"
+   },
+   {
+    "title": "Exploring Colombian medicinal flora used in indigenous and campesino health systems for neuropsychiatric disorders: an ethnopharmacological review. Front Pharmacol 2026",
+    "url": "https://doi.org/10.3389/fphar.2026.1729887"
+   },
+   {
+    "title": "Ischemic stroke and provoked seizure as a manifestation of Brugmansia suaveolens (angel's trumpet) acute intoxication. Clin Neuropharmacol 2021 (abstract)",
+    "url": "https://doi.org/10.1097/wnf.0000000000000478"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "calotropis-procera",
+  "scientific": "Calotropis procera",
+  "common": "Apple of Sodom",
+  "otherNames": [
+   "Aak / Arka (India)",
+   "Sodom apple",
+   "Giant milkweed",
+   "Rubber bush",
+   "King's crown"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf",
+   "latex (milky sap)",
+   "root bark"
+  ],
+  "summary": "A tough evergreen shrub of dry regions of Asia and Africa whose leaves and milky latex are used in Ayurveda and Arabian folk medicine for rheumatic pain, skin disease, wounds, cough and fever. The latex and plant contain potent cardiac glycosides (calotropin, related to digoxin) and burn the eyes and mouth on contact; it is not a home remedy, and there are almost no human trials.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic",
+   "antibacterial",
+   "vulnerary"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "skin",
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "In Ayurveda the dried leaves are used for rheumatic pain and paralysis; Saudi Arabian folk medicine uses a decoction of the aerial parts for joint and muscular pain. Pain relief has been shown only in mice.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Powdered leaves are used to speed wound healing, and the plant for various skin diseases and sinus fistula; no human trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Dried leaves are used as an expectorant in Ayurveda; colds and asthma are also traditional indications.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used for fever in Saudi Arabian and other traditional medicine.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "migraine",
+    "evidence": "traditional",
+    "summary": "Tender leaves are used for migraine in Ayurveda.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 60 children aged 9–12, a mouthrinse made with C. procera extract reduced plaque over 14 days about as well as chlorhexidine, with better taste acceptance. A small single study of a formulated extract; raw latex applied to the gums has caused chemical burns.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Arka / Aak",
+    "uses": "Dried leaves for rheumatic pain, paralysis and as an expectorant; tender leaves for migraine; powdered leaves for wounds, as a laxative and for indigestion. In India the leaves are also offered to the gods in temples."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Calotropis (Saudi Arabian folk medicine)",
+    "uses": "Decoction of the aerial parts for constipation, joint pain, fever and muscular pain."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Calotropin",
+    "uses": "A potent cardenolide, chemically similar to digoxin and digitoxin, that inhibits Na+/K+-ATPase; studied as an anticancer lead in cell and animal work."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "calotropin",
+    "note": "cardenolide (cardiac glycoside); Na+/K+-ATPase inhibitor"
+   },
+   {
+    "name": "other cardenolides (strophanthidin, gitoxigenin)",
+    "note": "found in leaf extracts"
+   },
+   {
+    "name": "latex cysteine peptidases",
+    "note": "proteolytic enzymes of the latex"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Not approved as a medicine. Considered an environmental weed in many parts of the world and invasive in Brazil's Caatinga."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Keep children away from the latex and plant.",
+   "interactions": [
+    {
+     "with": "digoxin and other heart medicines",
+     "effect": "Calotropin is a cardiac glycoside like digoxin; combined exposure would be expected to add to cardiac toxicity (inferred).",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any internal self-medication",
+    "Applying latex near the eyes or to mouth and gums"
+   ],
+   "sideEffects": [
+    "Latex in the eye: kerato-conjunctivitis with conjunctival congestion, corneal oedema and Descemet's membrane folds, reducing vision (362 patients in one Indian eye-hospital network over 10 years)",
+    "Latex on the gums: chemical burn"
+   ],
+   "toxicity": "The plant contains cardiac glycosides of the class used as African arrow poisons and in heart drugs; ingestion is dangerous. Animal tests of the aqueous leaf extract showed low acute toxicity, which does not make the latex or whole plant safe."
+  },
+  "history": "Calotropis is described in older pharmacopoeias, and in India its leaves have been offered to the gods since ancient times; eye injuries from accidental contact with the latex are a recognised, if rare, emergency there. Its cardenolides are now studied as possible cancer drugs.",
+  "sources": [
+   {
+    "title": "Calotropis procera and the pharmacological properties of its aqueous leaf extract: a review. Cureus 2024",
+    "url": "https://doi.org/10.7759/cureus.60354"
+   },
+   {
+    "title": "Phytochemical profile, toxicity evaluation and antinociceptive effect of the n-butanolic fraction from the leaves of Calotropis procera. Plants 2025 (abstract)",
+    "url": "https://doi.org/10.3390/plants14233622"
+   },
+   {
+    "title": "Calotropis procera: a comprehensive review of its phytochemistry, ethnomedicinal uses, and pharmacological potential. S Afr J Bot 2025 (abstract)",
+    "url": "https://europepmc.org/search?query=%22Calotropis%20procera%3A%20A%20comprehensive%20review%20of%20its%20phytochemistry%22"
+   },
+   {
+    "title": "Assessment of the efficacy of Alstonia scholaris, Calotropis procera, and chlorhexidine mouthrinses on oral health of children aged 9–12 years: a randomized clinical trial. Int J Clin Pediatr Dent 2025 (abstract)",
+    "url": "https://doi.org/10.5005/jp-journals-10005-3329"
+   },
+   {
+    "title": "Oral injury from Calotropis procera: a case report on inadvertent gingival damage. Clin Adv Periodontics 2026 (abstract)",
+    "url": "https://doi.org/10.1002/cap.70003"
+   },
+   {
+    "title": "Demographics and clinical profile of patients with ocular Calotropis poisoning in India. Indian J Ophthalmol 2021 (abstract)",
+    "url": "https://doi.org/10.4103/ijo.ijo_3434_20"
+   },
+   {
+    "title": "An updated pharmacological insight into calotropin as a potential therapeutic agent in cancer. Front Pharmacol 2023",
+    "url": "https://doi.org/10.3389/fphar.2023.1160616"
+   },
+   {
+    "title": "From temple to emergency room: a chemical injury case report. Cureus 2024 (abstract)",
+    "url": "https://doi.org/10.7759/cureus.63851"
+   },
+   {
+    "title": "Allelopathy as a strategy for biological invasion: Calotropis procera and its impact on plant succession. Chem Biodivers 2026 (abstract)",
+    "url": "https://doi.org/10.1002/cbdv.202501711"
+   },
+   {
+    "title": "Calotropis induced ocular toxicity: in silico strategy (Research Square preprint 2024, abstract)",
+    "url": "https://doi.org/10.21203/rs.3.rs-4107760/v1"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "saraca-asoca",
+  "scientific": "Saraca asoca",
+  "common": "Ashoka tree",
+  "otherNames": [
+   "Ashoka / Asoka (Sanskrit, Hindi)"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "A sacred tree of Indian tradition whose bark is one of Ayurveda's principal women's medicines, taken as Ashokarishta and other preparations for heavy menstrual bleeding, leucorrhoea and uterine complaints. The only recent trial is an uncontrolled, company-funded study of a multi-herb syrup. Overharvesting has made the tree Vulnerable on the IUCN Red List, and over 80% of 'ashoka' bark sampled in Indian markets was another plant.",
+  "actions": [
+   "astringent",
+   "anti-inflammatory",
+   "analgesic"
+  ],
+  "systems": [
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "heavy-periods",
+    "evidence": "limited",
+    "summary": "Called asrigdara in Ayurveda. In an open-label, single-arm study of 228 women funded by the manufacturer, 15 ml twice daily of an ashoka-based multi-herb syrup for 90 days cut estimated menstrual blood loss by 54%, with no significant adverse events. Without a control group the effect cannot be separated from placebo or natural variation. Ashokarishta is indicated for menorrhagia in Ayurvedic classics and the Ayurvedic Formulary of India but had never been tested in a clinical trial; one against tranexamic acid is planned.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "limited",
+    "summary": "In the same uncontrolled study, 68% of women reported complete resolution of period pain by day 90.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "traditional",
+    "summary": "The bark is used for leucorrhoea and other uterine disorders; anti-inflammatory, antibacterial, antipyretic, anthelmintic and analgesic activities are reported from laboratory work.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Ashoka",
+    "uses": "Bark for gynaecological disorders, especially asrigdara / raktapradara (heavy menstrual bleeding), leucorrhoea and uterine complaints; given as Ashokarishta. The tree is revered as sacred in Indian tradition.",
+    "text": "Ayurvedic classics; Ayurvedic Formulary of India (Ashokarishta)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "syrup",
+    "how": "Ashokarishta is a classical liquid Ayurvedic preparation of the bark; proprietary ashoka syrups are also sold.",
+    "amount": "Planned RCT protocol (2025): 20 ml Ashokarishta twice daily for 3 months, with Trinakantamani pishti and iron; 2026 open-label study: 15 ml of a multi-herb ashoka syrup twice daily for 90 days (study doses, not recommendations).",
+    "for": [
+     "blood-loss"
+    ]
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "IUCN Red List: Vulnerable. Indiscriminate extraction to meet market demand has sharply reduced wild populations in India. A DNA-barcoding and NMR study of market samples from 25 shops found more than 80% were spurious, from at least seven other plant families, so authenticated or cultivated sources matter for both safety and conservation."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Heavy or irregular bleeding that has not been medically investigated (fibroids, cancer and other causes need diagnosis)"
+   ],
+   "sideEffects": [
+    "No clinically significant adverse events in the 2026 open-label study"
+   ],
+   "toxicity": "Safety, pharmacology and toxicology reports for traditional formulations are still lacking (2023 review). Widespread adulteration means the plant actually in a product is often unknown."
+  },
+  "history": "Ashoka is held sacred in Indian tradition and its bark has been prescribed for women's disorders for centuries, as recorded in classical Ayurvedic texts and pharmacopoeias. Demand for the bark has stripped wild trees, leading to its IUCN Vulnerable status and to a market flooded with substitutes.",
+  "sources": [
+   {
+    "title": "Dhiman K et al. Efficacy and safety of an Ayurvedic Menohelp syrup in the management of heavy menstrual bleeding (menorrhagia): an open-label clinical study. Drugs Context 2026",
+    "url": "https://doi.org/10.7573/dic.2026-3-1"
+   },
+   {
+    "title": "Ayurveda management of menorrhagia (raktapradara): protocol for a randomized controlled trial. JMIR Res Protoc 2025 (abstract)",
+    "url": "https://doi.org/10.2196/60801"
+   },
+   {
+    "title": "Urumarudappa SK et al. DNA barcoding and NMR spectroscopy-based assessment of species adulteration in the raw herbal trade of Saraca asoca. Int J Legal Med 2016 (abstract)",
+    "url": "https://doi.org/10.1007/s00414-016-1436-y"
+   },
+   {
+    "title": "A comprehensive review on Saraca asoca (Fabaceae): historical perspective, traditional uses, biological activities, and conservation. J Ethnopharmacol 2023 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2023.116861"
+   }
+  ],
+  "checked": "2026-10-24"
+ }
+]

@@ -1,0 +1,4077 @@
+[
+ {
+  "slug": "chondrodendron-tomentosum",
+  "scientific": "Chondrodendron tomentosum",
+  "synonyms": [],
+  "common": "Curare vine",
+  "otherNames": [
+   "Curare, arrow poison",
+   "Parreira-brava (Portuguese, Brazil)"
+  ],
+  "family": "Menispermaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stems and roots (boiled into curare paste)",
+   "root (Brazilian folk medicine)"
+  ],
+  "summary": "An Amazonian liana that is one of the main ingredients of curare, the arrow poison Indigenous hunters boiled from forest plants. Its alkaloid tubocurarine paralyses muscles by blocking the nerve signal; introduced into anaesthesia in 1942, it made modern surgery under light anaesthesia possible. It is a poison, not a home remedy.",
+  "actions": [
+   "diuretic"
+  ],
+  "systems": [
+   "urinary",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "Listed under the name parreira-brava in Brazilian traditional medicine for kidney stones (nephrolithiasis); no clinical studies.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Curare",
+    "uses": "Indigenous peoples of the Americas boiled C. tomentosum, other Menispermaceae and Strychnos species to a paste smeared on arrowheads; struck animals died within minutes. Among the Canelos of the Ecuadorian Amazon, healers held the knowledge of identifying the plants and preparing the poison. An Indigenous expert told Humboldt that neither the steam nor swallowing curare was dangerous, and Humboldt drank it to show that only entry into the body through a wound kills."
+   },
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Parreira-brava",
+    "uses": "In Brazilian folk medicine the plant is used for kidney stones.",
+    "text": "Moraes Carlesso et al. 2025 (review of Brazilian ethnomedicine)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "d-Tubocurarine (Intocostrin)",
+    "uses": "A competitive antagonist at the nicotinic acetylcholine receptors of the nerve–muscle junction, causing paralysis including of the breathing muscles; the parent of the non-depolarising muscle relaxants used in anaesthesia."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "d-tubocurarine",
+    "note": "alkaloid; competitive antagonist of nicotinic acetylcholine receptors at the neuromuscular junction (non-depolarising muscle relaxant); releases histamine"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "drug": "Tubocurarine (Intocostrin, Squibb, 1942), the first muscle relaxant in anaesthesia, now largely superseded by synthetic successors such as atracurium",
+   "notes": "IUCN Red List: Least Concern. The 1938 Gill expedition carried 11.3 kg of crude curare and 75 plant specimens out of Canelos territory in Ecuador; a 2026 analysis argues the Indigenous originators were excluded from the value chain and proposes benefit-sharing."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for any home use.",
+   "interactions": [],
+   "contraindications": [
+    "Any use outside anaesthesia with breathing support"
+   ],
+   "sideEffects": [
+    "Paralysis of all skeletal muscles including breathing",
+    "Histamine release (tubocurarine)"
+   ],
+   "toxicity": "Curare entering the body through a wound, dart or injection causes rapid paralysis, including of the breathing muscles, and death unless breathing is supported. Swallowed, it was reported harmless (Humboldt drank it). Tubocurarine is used only by anaesthetists, with ventilation."
+  },
+  "history": "Peter Martyr d'Anghiera described the South American arrow poison in De Orbe Novo; Walter Raleigh, Charles-Marie de la Condamine and later Claude Bernard investigated it, and Alexander von Humboldt studied its preparation on his 1800 journey towards Esmeralda. In 1938 Richard Gill spent four months with the Canelos people of Ecuador and brought back 11.3 kg of crude curare and plant specimens, chiefly Chondrodendron, from which Squibb made Intocostrin. On 23 January 1942 Harold Griffith and Enid Johnson gave it to a young man having his appendix removed, opening the era of muscle relaxants in surgery.",
+  "sources": [
+   {
+    "title": "Carl J et al. Curare — a curative poison: a scientometric analysis. PLoS One 2014;9:e112026",
+    "url": "https://europepmc.org/article/PMC/PMC4237325"
+   },
+   {
+    "title": "Ortiz-Prado E. Channeling ancestral knowledge into production: from Ecuadorian curare to a shared-benefit model that breaks Indigenous poverty. Front Public Health 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13433757"
+   },
+   {
+    "title": "Moraes Carlesso et al. Nephroprotective plant species used in Brazilian traditional medicine for renal diseases. Plants 2025",
+    "url": "https://europepmc.org/article/PMC/PMC11901925"
+   },
+   {
+    "title": "Akkol EK et al. Effects of natural products on neuromuscular junction. Curr Neuropharmacol 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9608237"
+   },
+   {
+    "title": "GBIF: Chondrodendron tomentosum Ruiz & Pav. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/3033958"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "angelica-sinensis",
+  "scientific": "Angelica sinensis",
+  "synonyms": [
+   "Radix Angelicae Sinensis / Angelicae sinensis radix (drug name)",
+   "Angelica polymorpha var. sinensis Oliv. (basionym; synonymy debated)"
+  ],
+  "common": "Dong quai",
+  "otherNames": [
+   "Dang gui (Chinese, 当归)",
+   "Tang-kuei",
+   "Chinese angelica",
+   "Hashyshat almalak (Arabic, as listed by WHO)"
+  ],
+  "family": "Apiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "The aromatic root that Chinese medicine prescribes to 'nourish and move the blood', a 'women's herb' for menstrual problems. In the West it is sold for menopausal symptoms, but the one placebo-controlled trial found it no better than placebo; it can strengthen warfarin and contains phototoxic and genotoxic constituents.",
+  "actions": [
+   "emmenagogue",
+   "analgesic",
+   "laxative",
+   "tonic"
+  ],
+  "systems": [
+   "reproductive",
+   "cardiovascular",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "menopause",
+    "evidence": "against",
+    "summary": "In a 24-week double-blind trial in 71 postmenopausal women, 4.5 g of root daily was no more helpful than placebo for hot flushes and had no oestrogen-like effect on the womb lining or vaginal cells. WHO concludes no use is supported by clinical data.",
+    "sources": [
+     3,
+     1
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "The Chinese Pharmacopoeia and WHO record use for irregular menstruation, absent periods and painful periods. An observational study of 200 gynaecology outpatients in China was not designed to assess efficacy.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "traditional",
+    "summary": "In Chinese medicine it is the chief herb 'to enrich the blood'; WHO lists anaemia among pharmacopoeial uses. A single case report described an improvement in anaemia in a patient resistant to erythropoietin.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "WHO lists use as an analgesic for rheumatic joint pain, abdominal pain and after operations, from pharmacopoeias and traditional systems.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "The Chinese Pharmacopoeia records it 'to relax the bowels'; WHO lists constipation among traditional uses.",
+    "sources": [
+     2,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Dang gui (当归)",
+    "uses": "Used 'to enrich blood, activate blood circulation, regulate menstruation, relieve pain and relax bowels'. Different parts of the root are given for different purposes: the head (dang gui tou) to quicken the blood and stop bleeding, the body (dang gui shen) to nourish the blood, the tails (dang gui wei) to break up blood stasis.",
+    "text": "Pharmacopoeia of the People's Republic of China (as cited by EMA, 2012)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Eumenol (Merck, 1899–1946)",
+    "uses": "A fluid extract and tablets of the Chinese root sold from 1899 to 1946 as an emmenagogue for amenorrhoea and dysmenorrhoea, 'especially when the latter was thought to be of nervous origin'; dose 1 coffee-spoon 3 times daily.",
+    "text": "Merck's Index, 3rd ed. (as cited by EMA, 2012)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Dong quai (dietary supplement)",
+    "uses": "Sold in the West as a 'women's herb' for menstrual cramps, irregular periods and menopausal symptoms; tested as a phyto-oestrogen and found to show none."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In Chinese practice the dried, sliced root is simmered, usually with other herbs in a formula.",
+    "amount": "WHO monograph (citing the Chinese Pharmacopoeia): 4.5–9 g of crude root a day.",
+    "for": [
+     "menstrual-pain",
+     "anaemia"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Powdered root or dried water extract in capsules, as sold in Western supplements.",
+    "amount": "In the Hirata menopause trial: 4.5 g root equivalent a day (3 capsules 3 times daily) for 24 weeks — no benefit over placebo.",
+    "for": [
+     "menopause"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "(Z)-ligustilide",
+    "note": "alkyl phthalide, the main constituent of the essential oil (over 5% of the root)"
+   },
+   {
+    "name": "(E)-ferulic acid",
+    "note": "phenolic acid; the marker for quality in the Ph. Eur. monograph (at least 0.05%)"
+   },
+   {
+    "name": "furocoumarins (bergapten, xanthotoxin)",
+    "note": "cause photosensitivity; some are carcinogenic with UV light"
+   },
+   {
+    "name": "safrole and isosafrole",
+    "note": "minor essential-oil components; safrole is a genotoxic carcinogen"
+   },
+   {
+    "name": "polysaccharides",
+    "note": "affected blood-cell formation in mouse studies"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "EMA/HMPC public statement (2013): no EU monograph could be established — no evidence of 30 years' medicinal use including 15 in the EU, efficacy not recognised, and 'preliminary evidence of toxicological concerns' (safrole, isosafrole and phototoxic furocoumarins, with no data on genotoxicity, carcinogenicity or reproductive toxicity). In the EU it is sold mainly as a food supplement. WHO vol. 2 covers Radix Angelicae Sinensis."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "WHO: should not be given to children.",
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Case report of a more than two-fold rise in prothrombin time/INR after 4 weeks of dong quai in a woman stable on warfarin, resolving after stopping; altered clotting times also seen in rabbits. WHO advises against use with anticoagulants without medical supervision.",
+     "severity": "major"
+    },
+    {
+     "with": "antiplatelet drugs",
+     "effect": "LactMed notes it may increase bleeding risk with antiplatelet drugs as well as warfarin.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy and breastfeeding (WHO)",
+    "Children (WHO)",
+    "Bleeding disorders and heavy menstrual bleeding (WHO)",
+    "Diarrhoea (WHO)"
+   ],
+   "sideEffects": [
+    "Headache in sensitive people (WHO)",
+    "Mild nausea (observational study)",
+    "Photosensitivity reactions (LactMed)"
+   ],
+   "toxicity": "Contains safrole, a genotoxic carcinogen, and phototoxic furocoumarins in unknown amounts; EMA found no data on genotoxicity, carcinogenicity or reproductive toxicity. The WHO adverse-reaction database held 35 reports by 2012, including liver injury, bleeding and prolonged prothrombin time, none proven to be caused by the herb."
+  },
+  "history": "Long used in Chinese medicine as a 'women's herb', it is often part of postpartum herbal mixtures in Asia. It reached Europe early: Merck sold a fluid extract of the 'Chinese root tang-kui' as Eumenol from 1899 for absent and painful periods, authorised in Sweden from 1939 to 1946. After that it vanished from European medicine until it returned as a food supplement, and EMA in 2012 found no medicinal product containing it on the European market.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Public statement on Angelica sinensis (Oliv.) Diels, radix (EMA/HMPC/681574/2012)",
+    "url": "https://www.ema.europa.eu/en/documents/public-statement/final-public-statement-angelica-sinensis-oliv-diels-radix-first-version_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Radix Angelicae Sinensis",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Angelica sinensis (Oliv.) Diels, radix (EMA/HMPC/614586/2012)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-angelica-sinensis-oliv-diels-radix-first-version_en.pdf"
+   },
+   {
+    "title": "Hirata JD et al. Does dong quai have estrogenic effects in postmenopausal women? A double-blind, placebo-controlled trial. Fertil Steril 1997;68:981–6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9418683/"
+   },
+   {
+    "title": "Page RL, Lawrence JD. Potentiation of warfarin by dong quai. Pharmacotherapy 1999;19:870–6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10417036/"
+   },
+   {
+    "title": "LactMed: Dong Quai (NICHD Drugs and Lactation Database)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30000896/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "viscum-album",
+  "scientific": "Viscum album",
+  "synonyms": [
+   "Visci albi herba (drug name)"
+  ],
+  "common": "European mistletoe",
+  "otherNames": [
+   "Mistel (German)",
+   "Gui (French)",
+   "Vischio (Italian)",
+   "Muérdago (Spanish)",
+   "Iscador, Helixor, abnobaVISCUM, Iscucin, Lektinol (injectable extract brands)"
+  ],
+  "family": "Viscaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leafy shoots (herb)",
+   "whole plant extracts for injection"
+  ],
+  "summary": "A semi-parasitic evergreen of apple, oak, pine and elm, a panacea of European legend and folklore, and since the 1920s the basis of injected extracts given to cancer patients, especially in German-speaking countries. Despite more than a century of use and dozens of trials, the best-designed studies show no survival benefit; its berries and leaves are poisonous by mouth.",
+  "actions": [
+   "immunomodulant",
+   "hypotensive"
+  ],
+  "systems": [
+   "immune",
+   "cardiovascular",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "Injected extracts are prescription drugs in parts of Europe. A 2008 Cochrane review (21 trials, 3,484 patients) found the evidence for longer survival weak and none of the positive survival trials of high quality; a 2019 systematic review found that especially high-quality studies show no survival benefit. In advanced pancreatic cancer an open Serbian trial (2013) reported longer survival without other cancer treatment, but the double-blind Swedish MISTRAL trial (290 patients, 2024) found no effect on survival or quality of life. NCCIH and NCI say it should not be used to treat cancer outside clinical trials. The Cochrane review found some evidence of better quality of life during breast-cancer chemotherapy, needing replication.",
+    "sources": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "Long used for high blood pressure (NCI). EMA declined to register any cardiovascular indication in 2012, because efficacy was not established and such conditions need medical supervision.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "NCCIH and NCI record traditional use for seizures, headache, menopausal symptoms, nervous tension and asthma, without clinical support.",
+    "sources": [
+     6,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Viscum",
+    "uses": "Hippocrates recommended mistletoe for diseases of the spleen and menstrual complaints; Dioscorides also records its healing properties.",
+    "text": "Hippocratic corpus; Dioscorides, De materia medica (as reviewed by Nicoletti 2023)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Mistel / gui",
+    "uses": "Paracelsus described it for epilepsy and Hildegard von Bingen for spleen and liver disease (Nicoletti 2023). NCI records use for seizures, high blood pressure, headache, infertility, menopausal symptoms, nervous tension, asthma and dermatitis, and that it was reportedly used by the Druids."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Anthroposophic mistletoe therapy (Iscador and others)",
+    "uses": "In 1920 Rudolf Steiner, founder with Ita Wegman of anthroposophic medicine, introduced a mistletoe extract for cancer. Extracts are prepared by host tree (apple, pine, oak, elm), fermented or unfermented, some homeopathically, and injected under the skin by a doctor."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fluid extract",
+    "how": "Prescription aqueous extracts injected under the skin, usually several times a week in escalating doses under medical supervision (e.g. 0.01 mg rising to 10 mg three times weekly in a 2013 pancreatic-cancer trial). Not a home preparation.",
+    "for": [
+     "cancer-support"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mistletoe lectins (ML-I, viscumin)",
+    "note": "carbohydrate-binding toxic proteins (type-2 ribosome-inactivating proteins) that kill cells and stimulate immune cells in lab studies"
+   },
+   {
+    "name": "viscotoxins",
+    "note": "small cell-killing proteins (thionins)"
+   },
+   {
+    "name": "polysaccharides",
+    "note": "immunologically active in lab studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "notes": "EMA/HMPC public statement (November 2012): no EU herbal monograph could be established — cardiovascular indications lacked recognised efficacy and need medical supervision, and cancer use is injected, prescription-only and lacks a well-established-use basis. Injected extracts are prescription drugs in several European countries; they are not approved by the US FDA for any condition."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "No data supporting use; berries are a poisoning risk to children.",
+   "interactions": [
+    {
+     "with": "chemotherapy and other cancer drugs",
+     "effect": "NCCIH advises discussing with the care team before combining; a small NCI/NCCIH safety trial found injected extract plus a cancer drug was tolerated. Interactions have been studied only in the lab.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (NCCIH: probably unsafe)",
+    "Known allergy to mistletoe preparations"
+   ],
+   "sideEffects": [
+    "Soreness, redness and swelling at injection sites (66% vs 1% with placebo in MISTRAL)",
+    "Headache, fever, chills, flu-like symptoms",
+    "Rare severe allergic reactions including anaphylactic shock"
+   ],
+   "toxicity": "The berries and leaves can cause serious harm when eaten (NCCIH); NCI notes the plant and berries are considered poisonous. Not for home use. European mistletoe is a different plant from American mistletoe, the holiday decoration in the US (NCCIH)."
+  },
+  "history": "Mistletoe was reportedly used by the Druids and ancient Greeks and appears in legend as a panacea. By the late 19th century it had been dismissed as folklore, until Rudolf Steiner proposed a mistletoe extract for cancer in 1920. In German-speaking countries such extracts became among the most prescribed complementary cancer drugs, and most of the early clinical studies were published only in German.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Public statement on Viscum album L., herba (EMA/HMPC/57109/2011, 20 November 2012)",
+    "url": "https://www.ema.europa.eu/en/documents/public-statement/final-public-statement-viscum-album-l-herba_en.pdf"
+   },
+   {
+    "title": "National Cancer Institute PDQ: Mistletoe Extracts (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mistletoe-pdq"
+   },
+   {
+    "title": "Horneber MA et al. Mistletoe therapy in oncology. Cochrane Database Syst Rev 2008;(2):CD003297",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18425885/"
+   },
+   {
+    "title": "Freuding M et al. Mistletoe in oncological treatment: a systematic review. Part 1: survival and safety. J Cancer Res Clin Oncol 2019;145:695–707",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30673873/"
+   },
+   {
+    "title": "Tröger W et al. Viscum album [L.] extract therapy in patients with locally advanced or metastatic pancreatic cancer: a randomised clinical trial on overall survival. Eur J Cancer 2013;49:3788–97",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23890767/"
+   },
+   {
+    "title": "Wode K et al. Mistletoe extract in patients with advanced pancreatic cancer: a double-blind, randomized, placebo-controlled trial (MISTRAL). Dtsch Arztebl Int 2024;121:347–54",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38915151/"
+   },
+   {
+    "title": "NCCIH: European Mistletoe (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/european-mistletoe"
+   },
+   {
+    "title": "Nicoletti M. The anti-inflammatory activity of Viscum album. Plants (Basel) 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10096603"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "oenothera-biennis",
+  "scientific": "Oenothera biennis",
+  "synonyms": [
+   "Oleum Oenotherae Biennis (drug name: evening primrose oil)",
+   "Onagra biennis Scop.",
+   "Oenothera communis Lév."
+  ],
+  "common": "Evening primrose",
+  "otherNames": [
+   "Common evening-primrose, king's cureall (English)",
+   "Nachtkerze (German)",
+   "Onagre (French)",
+   "Enotera (Italian)",
+   "Teunisbloem (Dutch)",
+   "Mematsuyoigusa (Japanese)"
+  ],
+  "family": "Onagraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed oil",
+   "root, leaves and whole plant (Indigenous North American use)"
+  ],
+  "summary": "A biennial whose yellow flowers open at dusk. Its seed oil, rich in gamma-linolenic acid (GLA), was widely promoted for eczema, breast pain and premenstrual symptoms; WHO in 2002 counted some of these as clinically supported, but later and larger trials, pooled by Cochrane in 2013, found it no better than placebo for eczema.",
+  "actions": [
+   "anti-inflammatory",
+   "emollient",
+   "vulnerary"
+  ],
+  "systems": [
+   "skin",
+   "reproductive",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "eczema",
+    "evidence": "against",
+    "summary": "A 2013 Cochrane review of 19 trials found oral evening primrose oil no better than placebo for overall eczema symptoms, judged by patients or doctors, and concluded further trials would be hard to justify. An earlier meta-analysis of 9 small trials, cited by WHO, had been positive.",
+    "sources": [
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "pms",
+    "evidence": "limited",
+    "summary": "WHO calls trial results in premenstrual syndrome conflicting; NCCIH finds insufficient evidence either way.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "against",
+    "summary": "For cyclical breast pain (mastalgia), WHO listed it as clinically supported in 2002, but NCCIH now judges it probably no more effective than placebo.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "nerve-pain",
+    "evidence": "limited",
+    "summary": "WHO lists diabetic neuropathy among uses supported by clinical data, based on two older trials.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Trials in rheumatoid arthritis are conflicting (WHO); NCCIH finds insufficient evidence.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "menopause",
+    "evidence": "against",
+    "summary": "WHO: trial results do not support use for menopausal (climacteric) symptoms; NCCIH also finds insufficient evidence.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "limited",
+    "summary": "Taken orally or vaginally to try to start labour at term; studies have given inconsistent results and long-term safety of this use is not established (NCCIH).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "The Cherokee used a hot root poultice for piles, and the Iroquois a compound root decoction drunk and used as a wash.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Evening primrose",
+    "uses": "Cherokee: infusion for 'overfatness', hot root poultice for piles, leaves eaten as greens and roots boiled like potatoes. Iroquois: compounds for boils, piles and 'laziness'; chewed roots rubbed on athletes' muscles for strength. Ojibwa: poultice of the soaked whole plant on bruises. Potawatomi: the tiny seeds valued as medicine. NCCIH adds that juices of stem and leaves were put on inflamed skin and minor wounds, and leaves taken for stomach complaints and sore throats.",
+    "text": "Hamel & Chiltoskey 1975; Herrick 1977; Smith 1932, 1933 (via Native American Ethnobotany Database)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Evening primrose oil (GLA)",
+    "uses": "Seed oil valued for gamma-linolenic acid, tested in trials for eczema, breast pain, PMS, rheumatoid arthritis, diabetic neuropathy and to start labour."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Cold-pressed seed oil in soft capsules.",
+    "amount": "WHO monograph (2002): 320–480 mg a day of GLA (from the oil) in divided doses for eczema; 240–320 mg for breast pain. (Cochrane later found no benefit for eczema.)",
+    "for": [
+     "eczema",
+     "pain"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Cherokee practice: a hot poultice of the root; Ojibwa: the whole plant soaked and laid on bruises.",
+    "for": [
+     "haemorrhoids",
+     "bruises"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "linoleic acid",
+    "note": "omega-6 fatty acid, 65–80% of the oil"
+   },
+   {
+    "name": "gamma-linolenic acid (GLA)",
+    "note": "omega-6 fatty acid, 8–14% of the oil; the constituent the oil is valued for"
+   },
+   {
+    "name": "oleic, palmitic and stearic acids",
+    "note": "minor fatty acids"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": true,
+   "notes": "WHO vol. 2 (2002) covers Oleum Oenotherae Biennis. Sold in the US as a dietary supplement."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "NCCIH: less is known about safety in children; WHO advises medical supervision.",
+   "interactions": [
+    {
+     "with": "warfarin and other anticoagulants",
+     "effect": "Inhibits platelet aggregation in animals and platelet-activating factor in humans; Cochrane cites a study suggesting increased bleeding with warfarin. WHO advises close monitoring.",
+     "severity": "moderate"
+    },
+    {
+     "with": "phenothiazines and other drugs that lower the seizure threshold",
+     "effect": "WHO: may bring out undiagnosed temporal-lobe epilepsy, especially in people with schizophrenia taking phenothiazines.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "History of epilepsy, especially with schizophrenia or phenothiazine treatment (WHO: use with caution)"
+   ],
+   "sideEffects": [
+    "Abdominal pain, nausea, loose stools or diarrhoea, headache (NCCIH, WHO)"
+   ],
+   "toxicity": "Generally well tolerated in short trials. Cochrane notes a case report suggesting a possible risk of inflammation, thrombosis and immunosuppression with use over more than a year."
+  },
+  "history": "NCCIH describes the plant as native to the Americas (WHO says Europe, naturalised in North America); its flowers open in the evening and wilt after one night. Indigenous peoples of eastern North America used its roots and leaves as food and medicine. In modern times its seed oil became a popular supplement for eczema and women's complaints, until a 2013 Cochrane review concluded it does not work for eczema.",
+  "sources": [
+   {
+    "title": "NCCIH: Evening Primrose Oil (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/evening-primrose-oil"
+   },
+   {
+    "title": "Bamford JTM et al. Oral evening primrose oil and borage oil for eczema. Cochrane Database Syst Rev 2013;(4):CD004416",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23633319/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Oleum Oenotherae Biennis",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Oenothera biennis",
+    "url": "http://naeb.brit.org/uses/search/?string=Oenothera+biennis"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "reynoutria-multiflora",
+  "scientific": "Reynoutria multiflora",
+  "synonyms": [
+   "Polygonum multiflorum Thunb. (name used in most literature)",
+   "Polygoni Multiflori Radix (drug name)"
+  ],
+  "common": "Fo-ti",
+  "otherNames": [
+   "He shou wu (何首乌, Chinese)",
+   "Heshouwu"
+  ],
+  "family": "Polygonaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "tuberous root (raw or processed)"
+  ],
+  "summary": "A perennial Chinese vine whose root, he shou wu, is one of the best-known tonics of Chinese medicine for greying hair, ageing and weakness. Clinical evidence for these uses is scant, while it is repeatedly linked to drug-induced liver injury, especially in people carrying the HLA-B*35:01 gene variant.",
+  "actions": [
+   "tonic",
+   "laxative",
+   "antioxidant"
+  ],
+  "systems": [
+   "whole-body",
+   "skin",
+   "liver"
+  ],
+  "uses": [
+   {
+    "condition": "hair",
+    "evidence": "traditional",
+    "summary": "Processed root is used in Chinese medicine for premature greying and hair loss; animal studies show increased melanin and black hair, but there are no good human trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Used to 'nourish the liver and kidneys, tonify the blood' and against ageing; recorded for weakness of the lower back and knees, tinnitus, limb numbness and neurasthenia (processed root).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "traditional",
+    "summary": "The Kai Bao Ben Cao records it for anaemia and postpartum disease.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "The Chinese Pharmacopoeia (Zhong Hua Yao Dian) lists it for constipation and high blood lipids; no good clinical trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "against",
+    "summary": "Not a liver remedy: it is reported to cause inflammation-associated, idiosyncratic liver injury. In a prospective study of 72 outpatients taking it for 4 weeks, asymptomatic liver-enzyme rises occurred in 37.5% of HLA-B*35:01 carriers versus 4.7% of non-carriers.",
+    "sources": [
+     1,
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "He shou wu (何首乌)",
+    "uses": "Processed root (zhi he shou wu, steamed with black-soybean juice, yellow rice wine or other excipients) nourishes liver and kidney yin and blood and blackens the hair; raw root was used for postpartum fever and sores. Later classics added lower-back and knee pain, headache, haemorrhoids and itching.",
+    "text": "Kai Bao Ben Cao; Compendium of Materia Medica; Jing Yue Quan Shu (as cited by Qian et al. 2024)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Fo-ti (supplement)",
+    "uses": "Sold in the West as fo-ti for hair and longevity; in a recombinant-cell bioassay it showed considerable oestrogenic activity."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In Chinese practice the root is usually processed first (steamed with black-soybean juice or other excipients), which lowers its stilbene-glucoside and quinone content and is held to reduce toxicity; raw and processed roots are used for different purposes.",
+    "for": [
+     "tonic",
+     "hair"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "2,3,5,4'-tetrahydroxystilbene-2-O-β-D-glucoside (TSG)",
+    "note": "characteristic stilbene glucoside; the cis isomer has been identified as a susceptibility component for liver injury"
+   },
+   {
+    "name": "emodin, physcion and their glucosides",
+    "note": "anthraquinones; implicated in liver toxicity"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Name: accepted as Reynoutria multiflora in the GBIF backbone; almost all medical literature uses Polygonum multiflorum. He shou wu has been official in Chinese materia medica for over a millennium. Hepatotoxicity, nephrotoxicity and embryotoxicity have been reported; processing and combination are traditional ways of reducing toxicity."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "No safety data; not advised.",
+   "interactions": [],
+   "contraindications": [
+    "Liver disease",
+    "Known HLA-B*35:01 carrier status",
+    "Previous liver reaction to he shou wu"
+   ],
+   "sideEffects": [
+    "Liver injury (raised liver enzymes, hepatitis), sometimes without symptoms"
+   ],
+   "toxicity": "Idiosyncratic drug-induced liver injury, strongly associated with the HLA-B*35:01 allele (found in 45% of affected Han Chinese patients versus 2.7% of the population; odds ratio about 30). In animal models, a mild inflammatory challenge made otherwise non-toxic doses injure the liver. Alcohol extracts and raw root appear more hepatotoxic in some experiments, though results conflict. Kidney toxicity and embryotoxicity have also been reported in research."
+  },
+  "history": "He shou wu was first recorded in the Kai Bao Ben Cao for sores, ageing, anaemia and postpartum disease, and has been an official Chinese medicine for more than 1,200 years. Reports of liver injury and the 2019 discovery of an HLA risk gene have made it a textbook example of herb-induced liver injury.",
+  "sources": [
+   {
+    "title": "Qian J et al. Phytochemistry, pharmacology, toxicology and detoxification of Polygonum multiflorum Thunb.: a comprehensive review. Front Pharmacol 2024;15:1427019",
+    "url": "https://europepmc.org/article/PMC/PMC11215120"
+   },
+   {
+    "title": "Li C et al. HLA-B*35:01 allele is a potential biomarker for predicting Polygonum multiflorum-induced liver injury in humans. Hepatology 2019;70:346–57",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30985007/"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Angelica sinensis radix (2012), citing Klein 2003 on oestrogenic activity of fo-ti",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-angelica-sinensis-oliv-diels-radix-first-version_en.pdf"
+   },
+   {
+    "title": "GBIF: Reynoutria multiflora (Thunb.) Moldenke (accepted name)",
+    "url": "https://www.gbif.org/species/4038333"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cryptolepis-sanguinolenta",
+  "scientific": "Cryptolepis sanguinolenta",
+  "synonyms": [],
+  "common": "Ghana quinine",
+  "otherNames": [
+   "Nibima (Twi)",
+   "Kadze (Ewe)",
+   "Nurubima (Guan)",
+   "Paran pupa (Yoruba)",
+   "Gangnamau (Hausa)",
+   "Kɔli mekari"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "A thin-stemmed scrambling shrub of West Africa whose root, nibima, is widely used against fever and malaria in West African communities. It is one of a handful of 'improved traditional medicines' for malaria approved by a government, and a small uncontrolled study of root tea bags cleared parasites in all patients within a week. Its alkaloid cryptolepine intercalates DNA, and the extract harmed fertility and pregnancy in animal studies.",
+  "actions": [
+   "antimalarial",
+   "febrifuge",
+   "antibacterial",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "immune",
+   "digestive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "limited",
+    "summary": "In an uncontrolled clinical study of 44 people with uncomplicated falciparum malaria, a tea-bag preparation (2.5 g root powder three times daily for 5 days) cleared parasites in half within 3 days and in all by day 7; fever, chills and vomiting resolved within 72 hours, with an overall cure rate of 93.5% (two recrudescences). It is one of six improved traditional antimalarials approved by at least one government. There are no randomised trials against standard artemisinin combination therapy.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "The root is used in West Africa for fever, and roots and leaves for pyrexia, malaria, hypertension and inflammation.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Used traditionally for upper respiratory and urinary infections, septicaemia and tuberculosis; extracts and cryptolepine kill many bacteria in the lab (e.g. E. coli, Salmonella Typhi, Klebsiella), but there are no clinical trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Fresh aerial parts and roots are used for diarrhoea, amoebiasis and stomach and intestinal disorders.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Traditional use for diabetes; cryptolepine lowered blood glucose in mouse models, without human studies.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Nibima (Twi) / Kadze (Ewe)",
+    "uses": "Root preparations for malaria and fever, respiratory and urinary infections, septicaemia, tuberculosis, diarrhoea and amoebiasis, hypertension, insomnia, hepatitis and wounds; the long twining stems serve as rope in house-building and the powdered root as a dye."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cryptolepine",
+    "uses": "Indoloquinoline alkaloid first isolated in 1931, antiplasmodial, antibacterial and hypoglycaemic in lab and animal studies; it intercalates DNA and inhibits topoisomerase II, and has been studied as an anticancer and antimalarial lead."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Powdered root in tea bags, steeped in hot water, as in the Ghanaian clinical study.",
+    "amount": "Clinical study cited by Osafo et al. 2017: 2.5 g root powder three times daily for 5 days (adults with uncomplicated malaria).",
+    "for": [
+     "malaria"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "cryptolepine",
+    "note": "major indoloquinoline alkaloid of the root; DNA intercalator, topoisomerase II inhibitor; also antimuscarinic and α-adrenoceptor blocking"
+   },
+   {
+    "name": "other indoloquinoline alkaloids",
+    "note": "contribute to antibacterial activity"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Government-approved as an improved traditional antimalarial in at least one country (Willcox 2011). Not assessed on the IUCN Red List. Malaria is a medical emergency; confirmed malaria should be treated with recommended antimalarial drugs."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "No safety data in children.",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy or trying to conceive (animal studies: reduced fertility, pregnancy loss, fetal growth restriction)",
+    "Severe or complicated malaria (needs hospital treatment)"
+   ],
+   "sideEffects": [
+    "No major blood or liver-enzyme changes in the clinical study"
+   ],
+   "toxicity": "In cell studies the extract and cryptolepine were cytotoxic and possibly weak mutagens; above 100 mg/kg by mouth the extract caused apoptotic-like kidney damage in mice. In animals the extract reduced male and female fertility and sperm counts, terminated early pregnancies and caused fetal death."
+  },
+  "history": "Cryptolepine was isolated from the root in 1931. Known in Ghana as 'Ghana quinine', the plant was developed into standardised tea-bag preparations, one of the few African herbal antimalarials to be taken through clinical study and government approval.",
+  "sources": [
+   {
+    "title": "Osafo N, Mensah KB, Yeboah OK. Phytochemical and pharmacological review of Cryptolepis sanguinolenta (Lindl.) Schlechter. Adv Pharmacol Sci 2017:3026370",
+    "url": "https://europepmc.org/article/PMC/PMC5661077"
+   },
+   {
+    "title": "Willcox M. Improved traditional phytomedicines in current use for the clinical treatment of malaria. Planta Med 2011;77:662–71",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21204042/"
+   },
+   {
+    "title": "GBIF: Cryptolepis sanguinolenta (Lindl.) Schltr. (Apocynaceae)",
+    "url": "https://www.gbif.org/species/5524969"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "heloderma-suspectum",
+  "scientific": "Heloderma suspectum",
+  "synonyms": [],
+  "common": "Gila monster",
+  "otherNames": [
+   "Gila monster (English)"
+  ],
+  "family": "Helodermatidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "venom / saliva (source of exendin-4; the drug is now made synthetically)"
+  ],
+  "summary": "A venomous lizard of the deserts of the south-western United States and north-western Mexico. In 1992 exendin-4 was isolated from its venom, a peptide that mimics the gut hormone GLP-1 but resists breakdown; made synthetically as exenatide, it became in 2005 the first GLP-1 receptor agonist drug for type 2 diabetes and opened the way to today's GLP-1 medicines. The animal itself is protected and its bite is dangerous.",
+  "actions": [
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "strong",
+    "summary": "Not the animal but its drug: exenatide (Byetta, twice-daily injection, FDA 2005; extended-release form 2012) is approved as an adjunct to diet and exercise to improve blood-sugar control in adults with type 2 diabetes. It raises insulin release only when glucose is high, suppresses glucagon and slows stomach emptying.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "moderate",
+    "summary": "Exenatide produces modest weight loss through reduced appetite, useful in overweight people with type 2 diabetes; its successor liraglutide is also marketed as Saxenda (2014). The lizard and its venom are not a weight-loss remedy.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Gila monster",
+    "uses": "Revered in Navajo culture and folklore long before its medical value was known.",
+    "text": "Dyson et al. 2026 (abstract)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Exendin-4 → exenatide",
+    "uses": "A 39-amino-acid peptide with about 53% similarity to human GLP-1 but resistant to the enzyme DPP-4, giving a half-life of about 2.5 hours instead of 1–2 minutes; it led to the GLP-1 receptor agonist class (exenatide, liraglutide, semaglutide)."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "exendin-4",
+    "note": "39-amino-acid venom peptide; GLP-1 receptor agonist; synthetic form is exenatide"
+   },
+   {
+    "name": "exendin-(9-39)",
+    "note": "truncated peptide that blocks the GLP-1 receptor; a research tool"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Exenatide (Byetta, 2005; extended-release exenatide, 2012), first GLP-1 receptor agonist for type 2 diabetes",
+   "notes": "CITES Appendix II since 1 July 1975, so international trade in the animals or their parts needs export permits. IUCN Red List: Near Threatened. Exenatide is made synthetically, so no lizards are needed for the medicine."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Exenatide is licensed for adults.",
+   "interactions": [
+    {
+     "with": "insulin and sulfonylureas",
+     "effect": "Exenatide raises the risk of hypoglycaemia, sometimes severe; doses of these drugs may need lowering (FDA label).",
+     "severity": "major"
+    },
+    {
+     "with": "warfarin",
+     "effect": "Post-marketing reports of raised INR, sometimes with bleeding; monitor more often (FDA label).",
+     "severity": "moderate"
+    },
+    {
+     "with": "oral medicines",
+     "effect": "Slowed stomach emptying may change their absorption (FDA label).",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Exenatide: previous severe allergy to exenatide; previous exenatide-induced immune thrombocytopenia (FDA label)",
+    "Exenatide: not recommended in severe gastroparesis"
+   ],
+   "sideEffects": [
+    "Exenatide: nausea (usually easing), vomiting, diarrhoea, hypoglycaemia, jitteriness, dizziness, headache, indigestion, constipation",
+    "Exenatide: rare acute pancreatitis, acute kidney injury from dehydration, gallbladder disease, anaphylaxis, immune thrombocytopenia"
+   ],
+   "toxicity": "Gila monster bites cause pain, low blood pressure, fast heart rate, nausea and vomiting; teeth left in the wound may not show on X-ray, and at least 6 hours' observation is advised. Severe reactions include angioedema, circulatory instability and heart attack, and a 2026 report described a death. Wild Gila monsters should not be handled."
+  },
+  "history": "A 1982 study described the action of Gila monster venom on pancreatic cells. In 1992 Eng and colleagues at the Bronx Veterans Affairs Medical Center isolated exendin-4 from the venom, and in 1993 it was shown to be a potent agonist at the GLP-1 receptor. Because native GLP-1 lasts only 1–2 minutes in the blood, the DPP-4-resistant lizard peptide was developed into exenatide, approved by the FDA in 2005 as the first drug of the class that now includes liraglutide and semaglutide.",
+  "sources": [
+   {
+    "title": "Eng J et al. Isolation and characterization of exendin-4, an exendin-3 analogue, from Heloderma suspectum venom. J Biol Chem 1992;267:7402–5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1313797/"
+   },
+   {
+    "title": "FDA label: BYETTA (exenatide) injection, AstraZeneca (DailyMed, revised 2025)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=53d03c03-ebf7-418d-88a8-533eabd2ee4f"
+   },
+   {
+    "title": "Kim E et al. Animal venom in modern medicine: a review of therapeutic applications. Toxins (Basel) 2025;17:371",
+    "url": "https://europepmc.org/article/PMC/PMC12390438"
+   },
+   {
+    "title": "Khalifa O, Arredouani A. GLP-1 RAs for treating metabolic dysfunction-associated steatotic liver disease: from GLP-1 discovery to FDA approval. Pharmaceuticals (Basel) 2026;19:408",
+    "url": "https://europepmc.org/article/PMC/PMC13029481"
+   },
+   {
+    "title": "Dyson S, Hoenig L, Levell NJ. From Gila monster venom to dermatology: the history of GLP-1 receptor agonists. Clin Dermatol 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42749027/"
+   },
+   {
+    "title": "Hooker KR, Caravati EM, Hartsell SC. Gila monster envenomation. Ann Emerg Med 1994;24:731–5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8092603/"
+   },
+   {
+    "title": "Massengill D et al. Fatality following Gila monster envenomation. Wilderness Environ Med 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42101458/"
+   },
+   {
+    "title": "CITES Species+: Heloderma suspectum (Appendix II, effective 1 July 1975)",
+    "url": "https://speciesplus.net/species#/taxon_concepts/6879/legal"
+   },
+   {
+    "title": "GBIF: Heloderma suspectum Cope, 1869 — IUCN Red List category Near Threatened",
+    "url": "https://www.gbif.org/species/2460817"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "galega-officinalis",
+  "scientific": "Galega officinalis",
+  "synonyms": [
+   "Galegae herba (drug name)"
+  ],
+  "common": "Goat's rue",
+  "otherNames": [
+   "Galega, French lilac, Italian fitch, Spanish sainfoin, professor weed (English)"
+  ],
+  "family": "Fabaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts (herb)"
+  ],
+  "summary": "A European legume once used to relieve the copious urination of diabetes. In 1918 its guanidine compounds were shown to lower blood sugar, and the line of research that followed led to metformin, now the most prescribed glucose-lowering drug in the world. The herb itself is poisonous to grazing sheep and is still sold as a galactagogue, with little evidence.",
+  "actions": [
+   "hypoglycaemic",
+   "galactagogue",
+   "diuretic"
+  ],
+  "systems": [
+   "endocrine",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "strong",
+    "summary": "Through its descendant: metformin (dimethylbiguanide), first used for diabetes by Jean Sterne in France in 1957, is the preferred first-line oral drug for type 2 diabetes, with long-term cardiovascular benefit shown in the UK Prospective Diabetes Study (1998). The herb itself was historically used for the excessive urination of diabetes and is still used in Bulgaria and the UK as a complementary remedy, but has not been tested in good trials and can cause low blood sugar.",
+    "sources": [
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "condition": "lactation",
+    "evidence": "limited",
+    "summary": "Widely used as a galactagogue; LactMed finds no scientifically valid trials, only old poorly controlled studies. A randomised trial of a combination product (silymarin plus galega) in mothers of preterm babies reported more exclusive breast-milk feeding at 3 months, but cannot isolate galega's effect.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Historically used for malignant fevers, bubonic plague, tuberculosis, epilepsy, worms and other infections; no evidence.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Galega / goat's rue",
+    "uses": "The flowering herb was a traditional medicine of medieval Europe, used for the polyuria of diabetes, for plague, malignant fevers, tuberculosis, epilepsy and worms, and to increase milk in nursing mothers."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Goat's rue (Galegae herba)",
+    "uses": "Still used in Bulgaria and the UK for early type 2 diabetes or as complementary treatment, where the British Herbal Medicine Association recommends it for diabetes; a textbook dose of 4 g of herb a day is many times lower than the dose toxic to sheep."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Galegine → guanidine → metformin",
+    "uses": "Galegine (isoamylene guanidine) and hydroxygalegine lower blood glucose. Guanidine derivatives were used for diabetes in the 1920s–30s but dropped for toxicity; metformin, rediscovered in antimalarial research in the 1940s, was introduced in 1957 and reached the USA in 1995."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried flowering tops steeped in hot water.",
+    "amount": "Youngken's Textbook of Pharmacognosy gives a human dose of 4 g of herb a day (as cited by Bednarska et al. 2020).",
+    "for": [
+     "diabetes",
+     "lactation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "galegine (isoamylene guanidine)",
+    "note": "guanidine alkaloid, about 0.46% of the plant; lowers blood glucose; thought responsible for poisoning in sheep"
+   },
+   {
+    "name": "hydroxygalegine",
+    "note": "related guanidine"
+   },
+   {
+    "name": "rutin and other flavonoids, hydroxycinnamic acids",
+    "note": "antioxidant in lab tests"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "drug": "Metformin (dimethylbiguanide), developed from the guanidine chemistry of galegine; the world's most prescribed glucose-lowering drug",
+   "notes": "Sold in the US as a dietary supplement (mainly as a galactagogue). Classed as a poisonous plant for livestock in the US, which limited its use as a forage crop."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data.",
+   "interactions": [
+    {
+     "with": "insulin and other diabetes medicines",
+     "effect": "Galegine may cause hypoglycaemia; LactMed advises caution in women taking antidiabetic drugs.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Use as a replacement for diabetes treatment"
+   ],
+   "sideEffects": [
+    "Hypoglycaemia",
+    "Liver enzyme rises and enlarged liver reported in women taking it with other galactagogue herbs (LactMed case reports)"
+   ],
+   "toxicity": "Poisonous to sheep at about 0.8 g dried herb per kg body weight a day: rapid shallow breathing, frothy discharge, fluid in the chest and lungs, and death. Galegine is believed responsible."
+  },
+  "history": "Goat's rue was a herbal medicine of medieval Europe. In 1918 guanidine, which the plant is rich in, was shown to lower blood glucose, and guanidine-type drugs were briefly used for diabetes in the 1920s–30s. Metformin, first described in 1922, was rediscovered during antimalarial work in the 1940s; French physician Jean Sterne reported its use for diabetes in 1957. After phenformin and buformin were withdrawn for lactic acidosis in the late 1970s, metformin alone survived to become first-line therapy.",
+  "sources": [
+   {
+    "title": "Bailey CJ. Metformin: historical overview. Diabetologia 2017;60:1566–76",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28776081/"
+   },
+   {
+    "title": "LactMed: Goat's Rue (NICHD Drugs and Lactation Database, updated 2026)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30000876/"
+   },
+   {
+    "title": "Bednarska K, Kuś P, Fecka I. Investigation of the phytochemical composition, antioxidant activity, and methylglyoxal trapping effect of Galega officinalis L. herb in vitro. Molecules 2020;25:5810",
+    "url": "https://europepmc.org/article/PMC/PMC7764533"
+   },
+   {
+    "title": "Serrao F et al. The long-term efficacy of a galactagogue containing sylimarin-phosphatidylserine and galega on milk production of mothers of preterm infants. Breastfeed Med 2018;13:67–9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29148822/"
+   },
+   {
+    "title": "Keeler RF, Baker DC, Panter KE. Concentration of galegine in Verbesina encelioides and Galega officinalis and the toxic and pathologic effects induced by the plants. J Environ Pathol Toxicol Oncol 1992;11:11–7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1573558/"
+   },
+   {
+    "title": "Metformin: beyond type 2 diabetes mellitus. Cureus 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11486535"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "lycium-barbarum",
+  "scientific": "Lycium barbarum",
+  "synonyms": [
+   "Di gu pi (root bark, drug name)"
+  ],
+  "common": "Goji",
+  "otherNames": [
+   "Gou qi zi (枸杞子, Chinese, the fruit)",
+   "Wolfberry",
+   "Di gu pi (地骨皮, root bark)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (berry)",
+   "root bark",
+   "leaves"
+  ],
+  "summary": "A shrub of north-western China whose red berries, gou qi zi, are both a food and a classic Chinese tonic, now sold worldwide as goji. Small trials suggest modest effects on blood sugar and blood fats and an increase in protective macular pigment in the eye; the clearest safety issue is a strong interaction with warfarin.",
+  "actions": [
+   "tonic",
+   "antioxidant",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "whole-body",
+   "eyes-ears",
+   "endocrine",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "eyes",
+    "evidence": "limited",
+    "summary": "In 114 people with early age-related macular degeneration, daily goji for 90 days raised blood zeaxanthin and macular pigment density compared with controls; in a 27-person pilot trial in healthy adults, 28 g of goji berries five times a week for 90 days raised macular pigment, while a lutein–zeaxanthin supplement did not. Whether this slows vision loss is unproven.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2017 meta-analysis of 7 randomised trials (548 people) found goji lowered fasting glucose by about 0.36 mmol/L, with no clear effect on cholesterol, weight or blood pressure.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A 2022 meta-analysis of 10 trials found wolfberry lowered triglycerides slightly (about 0.14 mmol/L) and raised HDL cholesterol; the 2017 meta-analysis found no significant change in total cholesterol.",
+    "sources": [
+     5,
+     4
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "The Shennong Bencao Jing says long-term use 'strengthens muscles and bones, lightens the body, and prevents ageing'; it remains a staple Chinese tonic food.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Gou qi zi (fruit); di gu pi (root bark)",
+    "uses": "The fruit is a tonic taken long-term to strengthen muscles and bones and delay ageing; the root bark, di gu pi, is used to cool the blood. Leaves, bark and fruit have all been used, and the plant is mostly grown in Ningxia, Gansu, Qinghai, Xinjiang and Inner Mongolia.",
+    "text": "Shennong Bencao Jing (as cited by Peng et al. 2025)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Goji (Lycium barbarum polysaccharides)",
+    "uses": "Sold as dried berries, juice and supplements; at least 285 compounds identified, including polysaccharides, flavonoids, zeaxanthin pigments and alkaloids."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Dried berries eaten as food or, as traditionally in China, steeped as a tea.",
+    "amount": "Chinese Pharmacopoeia (as cited by Peng et al. 2025): 6–12 g of fruit a day. Eye trial (Li et al. 2021): 28 g of berries five times a week.",
+    "for": [
+     "tonic",
+     "eyes"
+    ]
+   },
+   {
+    "form": "juice",
+    "how": "Commercial goji juice; in one case report four days of goji juice led to dangerous bleeding in a woman taking warfarin.",
+    "for": [
+     "tonic"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "Lycium barbarum polysaccharides (LBP)",
+    "note": "main bioactive group studied for metabolic and immune effects"
+   },
+   {
+    "name": "zeaxanthin",
+    "note": "carotenoid pigment abundant in the berry; raised blood zeaxanthin and macular pigment in trials"
+   },
+   {
+    "name": "flavonoids, phenolic acids, alkaloids",
+    "note": "found in fruit, leaves and root bark"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Fruit dose in the Chinese Pharmacopoeia 6–12 g a day; no acute toxicity at up to 45 g/kg in animal tests. Sold as a food in most countries."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Eaten as a food; no data on concentrated supplements.",
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Case reports of markedly raised INR and bleeding (nosebleeds, bruising, rectal bleeding) after a few days of goji tea or juice; the authors advise against combining.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Warfarin therapy (avoid goji tea, juice and supplements)"
+   ],
+   "sideEffects": [
+    "Generally well tolerated as a food"
+   ],
+   "toxicity": "No acute toxicity at very high doses in animal tests."
+  },
+  "history": "Recorded in the Shennong Bencao Jing as a long-life tonic, gou qi zi is grown mainly in the arid north-west of China, which supplies most of the world's goji products. Goji juice has become a widely available drink in the US.",
+  "sources": [
+   {
+    "title": "Peng M et al. Health benefits and food applications of bioactive constituents from different medicinal parts (bark, leaf, and fruit) of Lycium barbarum. Food Sci Nutr 2025;13:e71018",
+    "url": "https://europepmc.org/article/PMC/PMC12481216"
+   },
+   {
+    "title": "Rivera CA et al. Probable interaction between Lycium barbarum (goji) and warfarin. Pharmacotherapy 2012;32:e50–3",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22392461/"
+   },
+   {
+    "title": "Li S et al. Macular pigment and serum zeaxanthin levels with goji berry supplement in early age-related macular degeneration. Int J Ophthalmol 2018;11:970–5",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29977809/"
+   },
+   {
+    "title": "Li X, Holt RR, Keen CL et al. Goji berry intake increases macular pigment optical density in healthy adults: a randomized pilot trial. Nutrients 2021;13:4409",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34959963/"
+   },
+   {
+    "title": "Guo XF et al. The effects of Lycium barbarum L. on cardiometabolic risk factors: a meta-analysis of randomized controlled trials. Food Funct 2017;8:1741–8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28401234/"
+   },
+   {
+    "title": "Toh DWK, Low JHM, Kim JE. Cardiovascular disease risk reduction with wolfberry consumption: a systematic review and meta-analysis of randomized controlled trials. Eur J Nutr 2022;61:1177–86",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34839399/"
+   },
+   {
+    "title": "Lam AY, Elmer GW, Mohutsky MA. Possible interaction between warfarin and Lycium barbarum L. Ann Pharmacother 2001;35:1199–201",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11675844/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "gentiana-lutea",
+  "scientific": "Gentiana lutea",
+  "synonyms": [
+   "Gentianae radix / Radix Gentianae Luteae (drug name)",
+   "Asterias lutea Borckh.",
+   "Swertia lutea Vest"
+  ],
+  "common": "Great yellow gentian",
+  "otherNames": [
+   "Yellow gentian, bitterwort, felwort (English)",
+   "Gelber Enzian (German)",
+   "Gentiane jaune (French)",
+   "Genziana maggiore (Italian)",
+   "Genciana amarilla (Spanish)",
+   "Jintiana / juntiyana (Arabic, as listed by WHO)"
+  ],
+  "family": "Gentianaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root and rhizome"
+  ],
+  "summary": "A tall mountain plant of central and southern Europe whose intensely bitter root is the classic European 'bitter', taken before meals to stir appetite and digestion and used to flavour gentian spirits. Its uses rest on tradition: there are no controlled trials.",
+  "actions": [
+   "bitter",
+   "tonic",
+   "carminative"
+  ],
+  "systems": [
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA registers gentian root as a traditional remedy for temporary loss of appetite; WHO lists it as an appetite stimulant during convalescence, based on pharmacopoeias rather than trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for mild dyspeptic and gastrointestinal complaints. WHO finds no controlled trials; an uncontrolled study of 205 people with dyspepsia reported relief of bloating, appetite loss, heartburn and nausea, and a small study found a single dose before a meal increased stomach-juice secretion.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "WHO lists feelings of distension and flatulence among the digestive complaints described in pharmacopoeias.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "WHO records traditional use as a febrifuge and tonic, with no clinical data.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "traditional",
+    "summary": "In Iranian traditional medicine, gentian roots (the texts cover several Gentiana species) were applied with vinegar to scorpion and viper bites and taken as an antidote to animal venoms. There is no evidence this works; venomous bites need emergency treatment.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Gelber Enzian / gentiane jaune",
+    "uses": "Bitter root taken before meals for poor appetite and after meals for indigestion; macerated in spirits for digestive bitters. WHO also records use as a carminative, febrifuge, tonic, emmenagogue and to ease labour."
+   },
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Gentiane",
+    "uses": "According to Dioscorides, the plant was named after King Gentius of Illyria, said to have discovered its virtues (a review dates his use of the root to an epidemic in 167 BC).",
+    "text": "Dioscorides, De materia medica III (as cited in Mirzaee et al. 2017)"
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Jintiana (Iranian traditional medicine)",
+    "uses": "Classed as hot and dry in the third degree. The root macerated in water was drunk for swelling of the liver, spleen and stomach, for muscle weakness, amenorrhoea and urinary retention; a vinegar plaster was put on wounds and venomous bites. Texts warn that it was also used to cause abortion.",
+    "text": "Avicenna, Canon of Medicine, and later Persian texts (as reviewed by Mirzaee et al. 2017)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Cut dried root steeped in boiling water; for appetite taken about half an hour before a meal.",
+    "amount": "EMA monograph (2018): 0.6–2 g in 150 ml boiling water, 1–3 times daily (0.6–6 g a day), adults only.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Root macerated in 45–70% ethanol.",
+    "amount": "EMA monograph (2018): 1 ml, 1–3 times daily. WHO: tincture 1:5, 1 ml three times daily.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Dry root extract in tablets or capsules, taken an hour before meals for appetite.",
+    "amount": "EMA monograph (2018): 240 mg dry extract 2–3 times daily.",
+    "for": [
+     "appetite"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "amarogentin",
+    "note": "secoiridoid glycoside, only 0.03–0.08% of the root but the bitterest compound in it"
+   },
+   {
+    "name": "gentiopicroside (gentiopicrin)",
+    "note": "main bitter secoiridoid, 2–8% of the root"
+   },
+   {
+    "name": "swertiamarin, sweroside",
+    "note": "further bitter secoiridoids"
+   },
+   {
+    "name": "gentisin, isogentisin",
+    "note": "yellow xanthones"
+   },
+   {
+    "name": "gentianose",
+    "note": "sugar, 2.5–8%"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EU monograph Revision 1 (November 2018): traditional use for loss of appetite and mild digestive complaints; a further revision was under consultation in 2026. WHO vol. 3 (Radix Gentianae Luteae) finds no uses supported by controlled clinical data."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 (no adequate data). WHO: not for small children.",
+   "interactions": [],
+   "contraindications": [
+    "Stomach or duodenal ulcer, hyperacidity (WHO)",
+    "High blood pressure (WHO)",
+    "Pregnancy and breastfeeding (WHO: potential mutagenic activity and traditional use as an emmenagogue)",
+    "Hypersensitivity to gentian"
+   ],
+   "sideEffects": [
+    "Occasional headache (WHO)",
+    "Nausea or vomiting in overdose (WHO)"
+   ],
+   "lookalikes": "White false hellebore (Veratrum album) is highly poisonous and easily mistaken for yellow gentian. Gentian spirits accidentally made with Veratrum root have caused vomiting, dangerously slow heart rate and low blood pressure."
+  },
+  "history": "Dioscorides tied the name to Gentius, a king of Illyria in the 2nd century BC. Roots of 4–6-year-old plants are dug in autumn, and fresh roots go to make alcoholic drinks. Poisoning cases in Italy and Germany show the risk of confusing it with Veratrum album when roots are wild-collected for home-made gentian liquor.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Gentiana lutea L., radix, Revision 1 (EMA/HMPC/607861/2017, 20 November 2018)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-herbal-monograph-gentiana-lutea-l-radix-revision-1_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 3 (2007): Radix Gentianae Luteae",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA: Gentianae radix, herbal medicinal product page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/gentianae-radix"
+   },
+   {
+    "title": "Mirzaee F et al. Medicinal, biological and phytochemical properties of Gentiana species. J Tradit Complement Med 2017",
+    "url": "https://europepmc.org/article/PMC/PMC5634738"
+   },
+   {
+    "title": "Zagler B et al. Dietary poisoning with Veratrum album: a report of two cases. Wien Klin Wochenschr 2005;117:106–8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15773425/"
+   },
+   {
+    "title": "Grobosch T et al. Accidental intoxication with Veratrum album. J Anal Toxicol 2008;32:768–73",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19021933/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "aristolochia-fangchi",
+  "scientific": "Aristolochia fangchi",
+  "synonyms": [
+   "Isotrema fangchi (Y.C.Wu ex L.D.Chow & S.M.Hwang) X.X.Zhu, S.Liao & J.S.Ma (accepted name in the GBIF backbone)",
+   "Radix Aristolochiae Fangchi (drug name)"
+  ],
+  "common": "Guang fang ji",
+  "otherNames": [
+   "Guang fang ji (广防己, Chinese)",
+   "Fang ji (shared name with Stephania tetrandra, han fang ji)"
+  ],
+  "family": "Aristolochiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "A Chinese birthwort root sold as guang fang ji, the herb behind 'Chinese-herb nephropathy': in Belgium in the early 1990s it was substituted for the similarly named han fang ji in slimming pills, and more than 100 women developed kidney failure, many later urinary-tract cancers. Its aristolochic acids are nephrotoxic and carcinogenic, and the herb is banned in many countries. It has no safe use.",
+  "actions": [
+   "diuretic"
+  ],
+  "systems": [
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Aristolochic acid nephropathy: progressive scarring of the kidney's interstitial tissue, often silent until kidney failure, and a high rate of cancer of the ureter, renal pelvis and bladder. Of 39 Belgian patients with end-stage disease who had their native kidneys and ureters removed, 18 (46%) had urothelial carcinoma; all tissue carried aristolochic-acid DNA adducts, and a cumulative dose above 200 g of the herb raised the cancer risk.",
+    "sources": [
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "Used in Chinese practice as a diuretic (and as an 'immune modulator'); aristolochic-acid herbs were prescribed in Taiwan for many conditions including oedema, arthralgia and urinary infections before being banned. Any benefit is outweighed by the risk of irreversible kidney damage and cancer.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "against",
+    "summary": "Belgian slimming pills that were supposed to contain Stephania tetrandra but contained A. fangchi caused kidney failure requiring dialysis or transplantation in many of the women who took them.",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Guang fang ji (广防己)",
+    "uses": "One of the 'fang ji' roots, considered interchangeable in practice with han fang ji (Stephania tetrandra) and other similar-named herbs; used as a diuretic. Fang ji is recorded in the Shennong Bencao Jing. The confusion of names is what led to the Belgian disaster.",
+    "text": "Shennong Bencao Jing (as cited by Lan et al. 2026)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Aristolochic acids I and II",
+    "uses": "Aristolochic acids form specific DNA adducts in kidney and urothelial tissue, which are both markers of exposure and drivers of tumour formation; herbal remedies containing Aristolochia species are classified by IARC as Group 1 (carcinogenic to humans)."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "aristolochic acids (AA I, AA II)",
+    "note": "nephrotoxic and carcinogenic; form specific DNA adducts used as biomarkers of exposure"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Name: GBIF's backbone treats A. fangchi as a synonym of Isotrema fangchi; the slug keeps the name used in the medical literature. Regulation: US FDA alert on aristolochic acid (2001); Taiwan prohibited most AA herbs from 2003 and Hong Kong from 2004; China removed guang fang ji from the Chinese Pharmacopoeia in 2004; Korea banned AA ingredients from 2005; enforcement of the EU traditional herbal medicines directive (2011) bars AA-containing remedies. Despite this, AA herbs have been sold on the internet. IARC classifies herbal remedies containing Aristolochia species as Group 1 carcinogens."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Never to be used.",
+   "interactions": [],
+   "contraindications": [
+    "Any use whatsoever"
+   ],
+   "sideEffects": [
+    "Nausea, fatigue, poor appetite and oedema in some cases; often no symptoms until kidney function is lost"
+   ],
+   "toxicity": "Aristolochic acid nephropathy may progress to end-stage kidney failure needing dialysis or transplantation, with a high rate of urothelial cancer. In Chinese herbal practice Aristolochia species have been considered interchangeable with other ingredients and mistaken for Stephania tetrandra, Akebia, Asarum, Clematis and Cocculus, so products naming those herbs can contain it by substitution. Belgian doctors offered affected patients regular cystoscopy and removal of their native kidneys and ureters."
+  },
+  "history": "In 1993 Vanherweghem and colleagues in Brussels reported in The Lancet rapidly progressive kidney fibrosis in women who had taken slimming pills. Analysis showed the pills contained aristolochic acids instead of tetrandrine: guang fang ji had replaced han fang ji, the two sharing the 'fang ji' name. The Belgian cohort grew past 100 patients, and a 2000 NEJM study found urothelial cancer in nearly half of those with end-stage disease. The same toxin was later linked to Balkan endemic nephropathy and to an epidemic of upper urinary tract cancer in Taiwan.",
+  "sources": [
+   {
+    "title": "Debelle FD, Vanherweghem JL, Nortier JL. Aristolochic acid nephropathy: a worldwide problem. Kidney Int 2008;74:158–69",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18418355/"
+   },
+   {
+    "title": "Nortier JL et al. Urothelial carcinoma associated with the use of a Chinese herb (Aristolochia fangchi). N Engl J Med 2000;342:1686–92",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10841870/"
+   },
+   {
+    "title": "Nortier JL, Vanherweghem JL. Renal interstitial fibrosis and urothelial carcinoma associated with the use of a Chinese herb (Aristolochia fangchi). Toxicology 2002;181–182:577–80",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12505369/"
+   },
+   {
+    "title": "Yang HY, Chen PC, Wang JD. Chinese herbs containing aristolochic acid associated with renal failure and urothelial carcinoma: a review from epidemiologic observations to causal inference. Biomed Res Int 2014",
+    "url": "https://europepmc.org/article/PMC/PMC4241283"
+   },
+   {
+    "title": "Overview of aristolochic acid nephropathy: an update. Kidney Res Clin Pract 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10565449"
+   },
+   {
+    "title": "Lan YS, Chen PH, Chen YP et al. Policy evaluation for regulating toxic traditional Chinese medicines in Taiwan. Risk Manag Healthc Policy 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13021543"
+   },
+   {
+    "title": "GBIF: Aristolochia fangchi — synonym of Isotrema fangchi",
+    "url": "https://www.gbif.org/species/3589659"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "commiphora-wightii",
+  "scientific": "Commiphora wightii",
+  "synonyms": [
+   "Commiphora mukul (Hook. ex Stocks) Engl.",
+   "Balsamodendron mukul Hook. ex Stocks",
+   "Gummi Gugguli (drug name)",
+   "Guggulipid / gugulipid (standardised ethyl-acetate extract)"
+  ],
+  "common": "Guggul",
+  "otherNames": [
+   "Guggulu (Sanskrit, Ayurveda)",
+   "Guggal, gugal, mugul (names listed by WHO)",
+   "Moql, moqle-azraqi (Unani names listed by WHO)",
+   "Kungiliyam, gukkal",
+   "Indian bdellium, mukul myrrh tree (English)"
+  ],
+  "family": "Burseraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "oleo-gum resin from the cut bark"
+  ],
+  "summary": "A thorny shrub of the dry lands of India and Pakistan whose fragrant resin, guggulu, is a cornerstone of Ayurvedic formulas for joints, weight and fat metabolism. Indian trials of a resin extract (gugulipid) reported lower cholesterol, but a careful US trial found it slightly raised LDL cholesterol and caused rashes. The wild plant is listed as Critically Endangered.",
+  "actions": [
+   "anti-inflammatory",
+   "emmenagogue",
+   "expectorant"
+  ],
+  "systems": [
+   "cardiovascular",
+   "musculoskeletal",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "against",
+    "summary": "WHO lists high cholesterol as supported by clinical data, mostly from older Indian trials. But in a 2003 US double-blind trial (103 adults, 8 weeks), gugulipid at 1 g or 2 g three times daily raised LDL cholesterol by 4–5% while placebo lowered it 5%, with no effect on other lipids. A 2005 evidence review found the effects unclear and not enough evidence to support guggul for any condition.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Guggul is one of the commonest ingredients in Ayurvedic arthritis formulas. An uncontrolled study of 30 people with knee osteoarthritis taking 500 mg extract three times daily reported improved pain and function over 2 months; no placebo-controlled trials were found.",
+    "sources": [
+     4,
+     1
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "against",
+    "summary": "WHO reports that clinical studies of the resin for obesity were negative.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "WHO lists use as an expectorant and for cough and sore throat in Indian pharmacopoeias and traditional medicine, without clinical testing.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Used traditionally as an emmenagogue (to bring on menstruation); in trials it shortened the menstrual cycle and increased flow (WHO).",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Guggulu",
+    "uses": "Resin used 'since time immemorial' for inflammation, gout, rheumatism, obesity and disorders of fat metabolism; listed in the Ayurvedic Pharmacopoeia of India for atherosclerosis, rheumatic conditions, cough, sore throat and menopausal symptoms, and as an emmenagogue. WHO also records use as an insect repellent.",
+    "text": "Ayurvedic Pharmacopoeia of India, Part I, vol. I (as cited by WHO)"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Moql / muql",
+    "uses": "Listed in the Unani Pharmacopoeia of India; WHO records traditional internal use for diarrhoea, fatigue, headache, jaundice and indigestion and external use on burns.",
+    "text": "Unani Pharmacopoeia of India, Part 1, vol. 1 (as cited by WHO)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Gugulipid (guggulsterones)",
+    "uses": "An ethyl-acetate extract of the resin developed in India and tested as a cholesterol-lowering agent in trials of the 1970s–80s; in 2002 guggulsterones were found to block the bile-acid receptor FXR, a plausible mechanism, but a 2003 US trial found no cholesterol benefit."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Purified, powdered resin, usually compounded with other herbs into Ayurvedic tablets (guggulu formulations).",
+    "amount": "WHO monograph (2007): resin 3–4.5 g a day in two or three divided doses.",
+    "for": [
+     "cholesterol",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised extracts (e.g. gugulipid, 2.5% guggulsterones) in tablets.",
+    "amount": "WHO monograph: petroleum-ether extract 500 mg two or three times daily. In the US trial: 1,000 or 2,000 mg three times daily (no benefit).",
+    "for": [
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "E- and Z-guggulsterone",
+    "note": "plant sterols, up to 15% of the resin; characteristic of this species; antagonists of the farnesoid X (bile-acid) receptor"
+   },
+   {
+    "name": "guggulsterols I–V",
+    "note": "related sterols"
+   },
+   {
+    "name": "myrcene, camphorene, cembrene A, mukulol",
+    "note": "terpenes of the essential oil and resin"
+   },
+   {
+    "name": "sesamin, guggullignans",
+    "note": "lignans"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": true,
+   "pharmacopoeia": [
+    "Ayurvedic Pharmacopoeia of India",
+    "Indian Pharmacopoeia",
+    "Unani Pharmacopoeia of India"
+   ],
+   "notes": "IUCN Red List: Critically Endangered. CITES Appendix II since 5 March 2026, covering extracts (including resins, gums and essential oils) and powder, but not finished retail products such as tablets and capsules; international trade in the raw resin is therefore regulated. Genetic studies of remaining Thar Desert populations describe an endangered plant needing conservation management. WHO vol. 3 (2007) covers Gummi Gugguli under the name C. mukul."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "A 2005 evidence review advises avoiding it in children.",
+   "interactions": [
+    {
+     "with": "propranolol and diltiazem",
+     "effect": "A single 1 g dose of gugulipid significantly lowered peak levels and total exposure of both drugs in healthy volunteers, which could make them less effective.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (WHO: traditional emmenagogue, safety not established)",
+    "Breastfeeding"
+   ],
+   "sideEffects": [
+    "Allergic skin rash (6 of 67 people in the US trial, none on placebo)",
+    "Stomach upset (17.5% in one trial), mild diarrhoea, restlessness (WHO)",
+    "Contact dermatitis from extracts on the skin",
+    "Shorter menstrual cycles and heavier periods (WHO)"
+   ],
+   "toxicity": "Safety beyond about 4 months has not been well studied (2005 review)."
+  },
+  "history": "Guggulu has been used in Ayurveda for a very long time; WHO lists dozens of names for it across South Asia and the Arab world, including devadhupa and Indian bdellium. Indian researchers developed gugulipid from the resin and reported cholesterol reductions in trials from the 1970s, and in 2002 guggulsterones were shown to block a cholesterol-regulating receptor. A 2003 JAMA trial in Philadelphia then found no benefit. The wild shrub, now Critically Endangered, was added to CITES Appendix II in 2026.",
+  "sources": [
+   {
+    "title": "GBIF: Commiphora wightii (Arn.) Bhandari — IUCN Red List category Critically Endangered",
+    "url": "https://www.gbif.org/species/3992808"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 3 (2007): Gummi Gugguli",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Szapary PO et al. Guggulipid for the treatment of hypercholesterolemia: a randomized controlled trial. JAMA 2003;290:765–72",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12915429/"
+   },
+   {
+    "title": "Ulbricht C et al. Guggul for hyperlipidemia: a review by the Natural Standard Research Collaboration. Complement Ther Med 2005;13:279–90",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16338199/"
+   },
+   {
+    "title": "Singh BB et al. The effectiveness of Commiphora mukul for osteoarthritis of the knee: an outcomes study. Altern Ther Health Med 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12776478/"
+   },
+   {
+    "title": "Dalvi SS et al. Effect of gugulipid on bioavailability of diltiazem and propranolol. J Assoc Physicians India 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7852226/"
+   },
+   {
+    "title": "CITES Species+: Commiphora wightii (Appendix II, effective 5 March 2026)",
+    "url": "https://speciesplus.net/species#/taxon_concepts/104877/legal"
+   },
+   {
+    "title": "Harish et al. Conservation genetics of endangered medicinal plant Commiphora wightii in Indian Thar Desert. Gene 2014;535:266–72",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24295888/"
+   },
+   {
+    "title": "Sarup P, Bala S, Kamboj S. Pharmacology and phytochemistry of oleo-gum resin of Commiphora wightii (Guggulu). Scientifica 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26587309/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "gymnema-sylvestre",
+  "scientific": "Gymnema sylvestre",
+  "synonyms": [],
+  "common": "Gurmar",
+  "otherNames": [
+   "Gurmar, 'sugar destroyer' (Hindi)",
+   "Chigengteng (Chinese)",
+   "Gymnema"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves"
+  ],
+  "summary": "A woody climbing vine used across India, whose leaf compounds temporarily block the taste of sugar, earning the Hindi name gurmar, 'sugar destroyer'. A key Ayurvedic herb for diabetes, it lowered fasting blood sugar and blood fats in a meta-analysis of six small, low-quality trials; it can add to the effect of diabetes medicines and has rarely been linked to liver injury.",
+  "actions": [
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "endocrine",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2023 meta-analysis of six randomised trials found gymnema supplements lowered fasting blood sugar, with notable heterogeneity and low study quality; larger, longer trials are needed. Lab and animal studies show it slows intestinal glucose absorption, stimulates insulin release and protects pancreatic β-cells.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "The same meta-analysis found lower triglycerides, total and LDL cholesterol, from low-quality trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "Diastolic blood pressure fell modestly in the pooled trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "Gymnemic acids suppress sweet taste for a short time; a systematic review of 33 human studies found inconsistent effects on appetite and food intake afterwards. Promoted in the US for weight loss without good evidence.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Gurmar",
+    "uses": "Described in the Charaka and Sushruta Samhitas for metabolic disease; an ingredient of formulations such as Mahavisagarbha Taila, Ayaskrti and Nyagrodhadi Churna. Leaves, roots, flowers, fruit and bark are used for diabetes and also for digestive, liver, respiratory, heart, skin and eye complaints.",
+    "text": "Charaka Samhita; Sushruta Samhita (as cited by Ziyanok-Demirtas et al. 2026)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Gymnemic acids, gurmarin",
+    "uses": "Leaf extracts standardised for gymnemic acids are sold as supplements for blood-sugar control and weight; first experimental studies of its antidiabetic effect date from the 1930s."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried leaf powder taken by mouth.",
+    "amount": "In one trial in Nepal (40 people with type 2 diabetes), 6 g a day of dried leaf powder (as cited by Ziyanok-Demirtas et al. 2026).",
+    "for": [
+     "diabetes"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised leaf extract in capsules.",
+    "for": [
+     "diabetes",
+     "weight"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "gymnemic acids",
+    "note": "triterpenoid saponins; block sweet-taste receptors and intestinal glucose uptake"
+   },
+   {
+    "name": "gurmarin",
+    "note": "peptide that suppresses sweet taste"
+   },
+   {
+    "name": "flavonoids, sterols",
+    "note": "minor constituents"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Sold as a dietary supplement in the US. Not assessed on the IUCN Red List."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data.",
+   "interactions": [
+    {
+     "with": "insulin and oral diabetes drugs",
+     "effect": "It lowers blood glucose and stimulates insulin release, so combined use may increase the risk of hypoglycaemia; glucose should be monitored and treatment reviewed by a doctor.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Use in place of prescribed diabetes treatment"
+   ],
+   "sideEffects": [
+    "Temporary loss of sweet taste after oral contact with the leaf or extract",
+    "Rare liver injury (case reports)"
+   ],
+   "toxicity": "LiverTox notes isolated, rare reports of liver injury from products containing Gymnema, usually with weak attribution; one 2010 case of toxic hepatitis in a patient taking it for diabetes, and a 2022 report of hepatitis with aplastic anaemia after Gymnema plus homeopathic remedies."
+  },
+  "history": "Classical Ayurvedic texts describe gurmar for metabolic disease, and its sugar-blocking taste effect gave the plant its name. Scientific studies of its antidiabetic action began in the 1930s, and it has since become one of the most extensively studied medicinal plants for diabetes, popular in the US as a blood-sugar and weight-loss supplement.",
+  "sources": [
+   {
+    "title": "Zamani M et al. The effects of Gymnema sylvestre supplementation on lipid profile, glycemic control, blood pressure, and anthropometric indices in adults: a systematic review and meta-analysis. Phytother Res 2023;37:949–64",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36580574/"
+   },
+   {
+    "title": "Ziyanok-Demirtas S et al. Gymnema sylvestre as a multi-target antidiabetic agent: mechanistic insights and metabolic regulation. Int J Mol Sci 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13299998"
+   },
+   {
+    "title": "Rayo-Morales R et al. Suppression of sweet taste-related responses by plant-derived bioactive compounds and eating. Part I: a systematic review in humans. Heliyon 2023;9:e19733",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37817998/"
+   },
+   {
+    "title": "LiverTox: Gymnema (NIDDK, updated 2024)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39666848/"
+   },
+   {
+    "title": "Shiyovich A, Sztarkier I, Nesher L. Toxic hepatitis induced by Gymnema sylvestre, a natural remedy for type 2 diabetes mellitus. Am J Med Sci 2010;340:514–7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20856101/"
+   },
+   {
+    "title": "Toxic hepatitis-associated aplastic anaemia after dual homeopathic remedies and Gymnema sylvestre use. BMJ Case Rep 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35318201/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "camptotheca-acuminata",
+  "scientific": "Camptotheca acuminata",
+  "synonyms": [],
+  "common": "Happy tree",
+  "otherNames": [
+   "Xi shu (Chinese)",
+   "Camptotheca"
+  ],
+  "family": "Nyssaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark, wood and fruit (as raw material for camptothecin)"
+  ],
+  "summary": "A fast-growing tree native to southern China in whose bark Monroe Wall and Mansukh Wani discovered camptothecin in 1966. The raw alkaloid proved too toxic, but its semi-synthetic descendants irinotecan and topotecan, which block the DNA enzyme topoisomerase I, are standard cancer drugs, and camptothecin derivatives now arm antibody–drug conjugates. The plant itself is poisonous and is not a home remedy.",
+  "actions": [],
+  "systems": [
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "strong",
+    "summary": "Not the plant but its drugs: topotecan (FDA 1996; ovarian cancer and relapsed small-cell lung cancer) and irinotecan (first approved in Japan, 1994; colorectal, gastric and pancreatic cancer, e.g. in FOLFIRI and FOLFIRINOX) are approved chemotherapies derived from camptothecin, as is belotecan; the FDA-approved antibody–drug conjugates trastuzumab deruxtecan and sacituzumab govitecan carry camptothecin-derived payloads.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Xi shu",
+    "uses": "Known in China as xi shu, and described in a 2024 review title as 'a traditional Chinese herb'; the sources checked here do not document its specific traditional uses."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Camptothecin and the 'tecans'",
+    "uses": "Camptothecin, a monoterpene indole alkaloid, traps topoisomerase I on DNA so that dividing cells die. Sodium camptothecin trials in the late 1960s–70s were stopped because of haemorrhagic bladder inflammation and bone-marrow and gut toxicity; water-soluble analogues irinotecan (developed by Yakult Honsha, 1983) and topotecan (NCI with SmithKline Beecham, 1980s) followed."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "camptothecin",
+    "note": "quinoline (monoterpene indole) alkaloid; topoisomerase I inhibitor; poorly soluble, with an unstable lactone ring"
+   },
+   {
+    "name": "10-hydroxycamptothecin",
+    "note": "hydroxylated camptothecin; the starting point for synthesising topotecan"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Irinotecan (Camptosar), topotecan (Hycamtin), belotecan; payloads of trastuzumab deruxtecan (Enhertu) and sacituzumab govitecan (Trodelvy)",
+   "notes": "Not assessed on the IUCN Red List. Rising demand for camptothecin has led to over-harvesting of wild source plants including C. acuminata and Nothapodytes nimmoniana, prompting work on plant-cell, hairy-root and endophyte production."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for any home use.",
+   "interactions": [
+    {
+     "with": "P-glycoprotein and MRP2 transport (irinotecan)",
+     "effect": "Irinotecan and its active metabolite SN-38 are eliminated by ABC transporters including P-gp and MRP2; drugs affecting them can alter exposure. Managed by oncologists.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any self-medication with the plant or crude camptothecin"
+   ],
+   "sideEffects": [
+    "Irinotecan: neutropenia, diarrhoea, nausea, vomiting, hair loss, fatigue",
+    "Topotecan: severe neutropenia, acute and delayed diarrhoea"
+   ],
+   "toxicity": "Crude camptothecin caused haemorrhagic cystitis, low white-cell and platelet counts and gastrointestinal toxicity in early trials. Its drugs are given intravenously by oncology teams only."
+  },
+  "history": "In 1966 Monroe Wall and Mansukh Wani isolated camptothecin from the bark of this Chinese tree. Early clinical trials of its sodium salt began in the late 1960s but were halted in the 1970s because of severe toxicity; two decades of chemistry then produced irinotecan, approved in Japan in 1994, and topotecan, approved by the FDA in 1996.",
+  "sources": [
+   {
+    "title": "Pérez-Ortega HU et al. Camptothecin in cancer therapy: current challenges and emerging strategies with nanoemulsions. Pharmaceutics 2025;17:1414",
+    "url": "https://europepmc.org/article/PMC/PMC12655487"
+   },
+   {
+    "title": "Banadka A et al. Biotechnological approaches for the production of camptothecin. Appl Microbiol Biotechnol 2024;108:382",
+    "url": "https://europepmc.org/article/PMC/PMC11186875"
+   },
+   {
+    "title": "Abang AM. The clinical pharmacology of topoisomerase I inhibitors. Semin Hematol 1998;35(3 Suppl 4):13–21",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9779877/"
+   },
+   {
+    "title": "GBIF: Camptotheca acuminata Decne. (Nyssaceae)",
+    "url": "https://www.gbif.org/species/3082210"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "eucommia-ulmoides",
+  "scientific": "Eucommia ulmoides",
+  "synonyms": [
+   "Eucommiae Cortex (drug name, bark)"
+  ],
+  "common": "Hardy rubber tree",
+  "otherNames": [
+   "Du zhong (杜仲, Chinese)",
+   "Eucommia"
+  ],
+  "family": "Eucommiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark",
+   "leaves"
+  ],
+  "summary": "A deciduous tree native to China whose bark, du zhong, is a classic Chinese tonic for aching lower back and knees and for 'calming the fetus'; its latex is a rubber-like gum. A small placebo-controlled trial found a bark extract modestly lowered blood pressure in mild hypertension; most other clinical evidence is weak.",
+  "actions": [
+   "hypotensive",
+   "tonic",
+   "antioxidant"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "cardiovascular",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "In a 4-week double-blind trial in 58 people with grade 1 hypertension, Quanduzhong capsules (bark extract) lowered office blood pressure by about 7.6/4.7 mmHg with mild side effects; few other outcomes differed from placebo. In China it is often combined with Western drugs for hypertension.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "back-pain",
+    "evidence": "traditional",
+    "summary": "The core Chinese indication: lower-back and knee pain and weakness of tendons and bones from 'liver and kidney deficiency'. Used in patent medicines for osteoporosis, osteoarthritis and lumbar disc disease, but evidence is mostly observational or small studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Part of traditional formulas such as Duhuo Jisheng decoction for joint disease; bone-protective effects are shown mainly in rats.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Ranked a superior herb in the Shennong Bencao Jing for 'tonifying essence, strengthening tendons and bones, enhancing mental fortitude and promoting longevity'.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Du zhong (杜仲)",
+    "uses": "Dried bark tonifies the liver and kidneys, strengthens bones and muscles and prevents miscarriage; indicated for lower-back and knee pain, weak tendons and bones, dizziness, blurred vision, bleeding in pregnancy and 'restless fetus'. Often combined with Taxillus, Achyranthes, Dipsacus and Epimedium.",
+    "text": "Shennong Bencao Jing (superior class), as cited by Xie et al. 2026"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Quanduzhong capsules; pinoresinol diglucoside",
+    "uses": "Standardised bark extracts are tested for hypertension; the Chinese Pharmacopoeia sets pinoresinol diglucoside (at least 0.10%) as the bark's quality marker."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Dried, often stir-fried bark simmered in water, usually within a formula.",
+    "for": [
+     "back-pain",
+     "tonic"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised bark extract (e.g. Quanduzhong capsules) as tested in the hypertension trial.",
+    "for": [
+     "hypertension"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Leaves are made into du zhong tea and other health foods.",
+    "for": [
+     "hypertension"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "pinoresinol diglucoside",
+    "note": "lignan; considered the main blood-pressure-lowering constituent and the pharmacopoeial quality marker"
+   },
+   {
+    "name": "aucubin, geniposide, geniposidic acid",
+    "note": "iridoid glycosides of bark and leaves"
+   },
+   {
+    "name": "chlorogenic acid",
+    "note": "phenolic acid; quality marker for the leaves"
+   },
+   {
+    "name": "Eucommia ulmoides gum (trans-polyisoprene)",
+    "note": "rubber-like latex, an isomer of natural rubber"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "IUCN Red List: Vulnerable in the wild. The bark is the main medicinal part; leaves are increasingly used in teas and health foods."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data.",
+   "interactions": [
+    {
+     "with": "antihypertensive drugs",
+     "effect": "It lowers blood pressure and is often given alongside them in China; additive lowering is possible, so blood pressure should be monitored.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "Mild adverse events, similar to placebo, in a 4-week trial; no liver or kidney damage seen"
+   ],
+   "toxicity": "No serious toxicity reported in the trial; long-term safety data are limited."
+  },
+  "history": "Du zhong was recorded over 2,000 years ago in the Shennong Bencao Jing as a superior herb. The tree, native to central, south-western and north-western China, is now also valued for its gum, which China is developing as an alternative natural-rubber resource.",
+  "sources": [
+   {
+    "title": "Xie W et al. From traditional medicinal plant to modern pharmacotherapy: a comprehensive review of the bioactive compounds and health applications of Eucommia ulmoides. Nutrients 2026;18:234",
+    "url": "https://europepmc.org/article/PMC/PMC12845223"
+   },
+   {
+    "title": "Xu X et al. Quanduzhong capsules for the treatment of grade 1 hypertension patients with low-to-moderate risk: a multicenter, randomized, double-blind, placebo-controlled clinical trial. Front Pharmacol 2023;13:1014410",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36703729/"
+   },
+   {
+    "title": "GBIF: Eucommia ulmoides Oliv. — IUCN Red List category Vulnerable",
+    "url": "https://www.gbif.org/species/3723584"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "crataegus-monogyna",
+  "scientific": "Crataegus monogyna",
+  "synonyms": [
+   "Crataegi folium cum flore (drug name: hawthorn leaf and flower, also from C. laevigata and related species)",
+   "Crataegus oxyacantha (name used in older trials)"
+  ],
+  "common": "Hawthorn",
+  "otherNames": [
+   "Common hawthorn, may, whitethorn (English)",
+   "Weissdorn (German)",
+   "Aubépine (French)",
+   "Biancospino (Italian)",
+   "Espino blanco, majuelo (Spanish)",
+   "Sorkh valik (Persian)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves with flowers",
+   "berries (in herbal practice)"
+  ],
+  "summary": "The hedgerow thorn of Europe, whose flowering tops became one of the best-studied heart herbs: a standardised extract was approved in Germany for mild heart failure. The trials are mixed: a Cochrane review found better symptoms and exercise capacity, but the two largest modern trials found no effect on their main endpoints.",
+  "actions": [
+   "cardiotonic",
+   "hypotensive",
+   "mild sedative",
+   "antioxidant"
+  ],
+  "systems": [
+   "cardiovascular",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "heart",
+    "evidence": "limited",
+    "summary": "A 2008 Cochrane review of 10 placebo-controlled trials (855 patients with chronic heart failure, NYHA I–III, mostly alongside standard drugs) found better maximal workload (about 5 W), exercise tolerance and symptoms such as breathlessness and fatigue. But the 2,681-patient SPICE trial (WS 1442, 900 mg/day for 2 years) found no effect on time to first cardiac event, and the 120-patient HERB CHF trial found no benefit on walking distance or quality of life when added to modern therapy. WHO lists NYHA stage II heart failure as a use supported by clinical data.",
+    "sources": [
+     2,
+     3,
+     4,
+     1
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "EMA registers hawthorn as a traditional remedy for temporary nervous heart complaints (palpitations, extra beats felt because of mild anxiety) only after a doctor has excluded serious heart disease. NCCIH says it is unclear whether hawthorn affects anxiety.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "stress",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication for relief of mild symptoms of mental stress, based on long use rather than trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "EMA traditional use 'to aid sleep'; WHO records its use as a sedative for insomnia in folk medicine, unsupported by experimental or clinical data.",
+    "sources": [
+     0,
+     5
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "In one UK trial in 79 people with type 2 diabetes, 1,200 mg/day of hawthorn extract for 16 weeks lowered diastolic but not systolic blood pressure more than placebo. NCCIH finds too little evidence to say whether hawthorn helps heart disease generally.",
+    "sources": [
+     6,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Hawthorn",
+    "uses": "NCCIH records traditional use for heart disease, digestion, circulation and kidney and bladder problems, and on the skin for sores, itching and frostbite. Today UK herbal practitioners use the leaves, flowers and berries for high blood pressure alongside prescribed drugs."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Crataegus extract WS 1442",
+    "uses": "Standardised dry extract of leaves with flowers (45% ethanol, 17.3–20.1% oligomeric procyanidins), approved by the German Commission E for heart failure NYHA stage II and tested in the SPICE trial."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Cut dried leaf and flower steeped in boiling water.",
+    "amount": "EMA monograph (2016), nervous heart complaints: 1–2 g in 150 ml boiling water up to 4 times daily (maximum 6 g a day), adults only. WHO monograph: 1.0–1.5 g as an infusion 3–4 times daily.",
+    "for": [
+     "anxiety"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised hydro-alcoholic extracts of leaf and flower in tablets or capsules.",
+    "amount": "EMA monograph (2016): e.g. dry extract (ethanol 45–70%, DER 4–7:1) 80–450 mg per dose, 240–900 mg a day. WHO monograph: 160–900 mg a day of standardised extract; effects may need 4–6 weeks.",
+    "for": [
+     "heart",
+     "stress"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Leaf and flower macerated in 35% ethanol.",
+    "amount": "EMA monograph (2016): tincture (1:3.5–4.5) 1.68 g per dose, 5.1 g a day."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "oligomeric procyanidins",
+    "note": "condensed catechin units; the marker used to standardise extracts such as WS 1442"
+   },
+   {
+    "name": "hyperoside, vitexin-2''-rhamnoside, rutin",
+    "note": "flavonoids characteristic of the flowers and leaves"
+   },
+   {
+    "name": "ursolic, oleanolic and crataegolic acids",
+    "note": "pentacyclic triterpenes"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EU monograph adopted April 2016 (Crataegus spp., folium cum flore): traditional use only, for nervous heart complaints and for mild mental stress and sleep. Commission E approved leaf-with-flower extracts for heart failure NYHA stage II. WHO vol. 2 covers Folium cum Flore Crataegi from C. monogyna and C. laevigata. The FDA warned in 2024 that supplements sold as 'tejocote root' (Mexican hawthorn, C. mexicana) actually contained toxic yellow oleander."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 for heart complaints; not under 12 for stress and sleep (lack of data).",
+   "interactions": [
+    {
+     "with": "digoxin",
+     "effect": "In 8 healthy volunteers, WS 1442 (450 mg twice daily for 3 weeks) did not change digoxin blood levels; both act on the heart, so combined use belongs under medical supervision.",
+     "severity": "minor"
+    },
+    {
+     "with": "heart-failure medicines",
+     "effect": "NCCIH notes one trial in which a hawthorn preparation may have been linked to earlier worsening of heart failure, possibly through interaction with patients' drugs; the reason is unclear. EMA and WHO report no known interactions.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Hypersensitivity to hawthorn",
+    "Heart symptoms that have not been assessed by a doctor (EMA, WHO)"
+   ],
+   "sideEffects": [
+    "Dizziness, nausea, vomiting, diarrhoea, muscle pain (NCCIH)",
+    "Mild, transient nausea, dizziness, heart and gut complaints in trials (Cochrane)"
+   ],
+   "toxicity": "No overdose cases reported (EMA). Seek medical help at once for swollen ankles or legs, chest pain spreading to the arms, upper abdomen or neck, or breathlessness. Products labelled 'tejocote root' have been found to contain yellow oleander, a heart poison. Safety beyond 16 weeks has not been studied (NCCIH)."
+  },
+  "history": "NCCIH records traditional use for heart disease, digestion and circulation. In Germany the Commission E approved hawthorn leaf-with-flower extracts for mild heart failure, and the manufacturer of WS 1442 then funded SPICE, a 2,681-patient, two-year trial across Europe; it found no effect on cardiac events overall, though it hinted at fewer sudden deaths in a subgroup.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Crataegus spp., folium cum flore (EMA/HMPC/159075/2014, adopted 5 April 2016)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-crataegus-spp-folium-cum-flore_en.pdf"
+   },
+   {
+    "title": "NCCIH: Hawthorn (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/hawthorn"
+   },
+   {
+    "title": "Pittler MH, Guo R, Ernst E. Hawthorn extract for treating chronic heart failure. Cochrane Database Syst Rev 2008;(1):CD005312",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18254076/"
+   },
+   {
+    "title": "Holubarsch CJ et al. The efficacy and safety of Crataegus extract WS 1442 in patients with heart failure: the SPICE trial. Eur J Heart Fail 2008;10:1255–63",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19019730/"
+   },
+   {
+    "title": "Zick SM et al. Hawthorn Extract Randomized Blinded Chronic Heart Failure (HERB CHF) trial. Eur J Heart Fail 2009;11:990–9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19789403/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Folium cum Flore Crataegi",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Walker AF et al. Hypotensive effects of hawthorn for patients with diabetes taking prescription drugs: a randomised controlled trial. Br J Gen Pract 2006;56:437–43",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16762125/"
+   },
+   {
+    "title": "Tankanow R et al. Interaction study between digoxin and a preparation of hawthorn (Crataegus oxyacantha). J Clin Pharmacol 2003;43:637–42",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12817526/"
+   },
+   {
+    "title": "Holubarsch CJF, Colucci WS, Eha J. Benefit-risk assessment of Crataegus extract WS 1442: an evidence-based review. Am J Cardiovasc Drugs 2018;18:25–36",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29080984/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "hyoscyamus-niger",
+  "scientific": "Hyoscyamus niger",
+  "synonyms": [],
+  "common": "Henbane",
+  "otherNames": [
+   "Black henbane, stinking nightshade, insane root (English)",
+   "Bazrolbanj / banghdaneh (Persian)",
+   "Tianxianzi (Chinese)",
+   "Jusquiame (French)",
+   "Banotu, kara banotu (Turkish)",
+   "El binij el aswad (Arabic, Lebanon)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "seeds",
+   "root"
+  ],
+  "summary": "A foul-smelling, sticky-haired nightshade whose tropane alkaloids, hyoscyamine and scopolamine (hyoscine), block acetylcholine. Used since Dioscorides for pain and sleeplessness and by Persian, Indian, Chinese and Tibetan physicians, it is better known today as a cause of poisoning, often in children. Its alkaloids live on in medicine; the plant itself is not for home use.",
+  "actions": [
+   "antispasmodic",
+   "analgesic",
+   "mild sedative",
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "digestive",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "All parts are poisonous. Poisoning produces the anticholinergic syndrome: dilated pupils, fast heart, dry mouth, hot flushed skin, urinary retention, hallucinations, delirium, agitation, convulsions and coma. Treatment is supportive (gastric emptying, activated charcoal, benzodiazepines), with the antidote physostigmine for severe cases; deaths are rare but documented.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Dioscorides used it for pain and sleeplessness; Indian and Chinese medicine for stomach ache and nerve pain; Iranian physicians recommended it for neuropathic and abdominal pain and applied extracts for earache and toothache. Its alkaloids relax smooth-muscle spasm.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "A sleep-inducing herb from Dioscorides onwards and in Iranian traditional medicine; long abandoned because of its toxicity.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Anglo-Saxon healers used it against the 'worm' believed to cause toothache; Iranian physicians applied it topically for toothache.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "traditional",
+    "summary": "Iranian physicians used henbane in withdrawal treatment for people addicted to opium; untested and dangerous.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Hyoskyamos ('hog's bean')",
+    "uses": "Dioscorides applied it for sleeplessness and pain; some ancients took it for Homer's nepenthe.",
+    "text": "Dioscorides, De materia medica (1st century AD), as cited by Alizadeh et al. 2014"
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Bazrolbanj / banghdaneh (Iranian traditional medicine)",
+    "uses": "Iranian physicians used it for chronic bronchitis, tremor, insomnia, neuropathic and abdominal pain, convulsions and psychosomatic disorders, as drops for earache and toothache, and in opium-withdrawal treatment."
+   },
+   {
+    "tradition": "Tibetan",
+    "name": "Henbane seed",
+    "uses": "Seeds used to relieve stomach pain, against worms and fever, and as an anti-tumour remedy.",
+    "text": "Tsewang 1994, as cited by Alizadeh et al. 2014"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Henbane ('hen-killer')",
+    "uses": "Root necklaces ('anodyne necklaces') were hung on children against convulsions and for teething; Anglo-Saxons used it for toothache; in Norwegian tradition ointments containing henbane were rubbed on thin skin to bring on hallucinations. Baron Storch reintroduced the extract for epilepsy and other convulsive states."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Hyoscyamine, scopolamine (hyoscine)",
+    "uses": "L-hyoscine was isolated by Ladenburg in the 19th century. The tropane alkaloids relax smooth muscle, reduce bronchial secretions and relieve stomach cramps, and dilate the pupil by blocking muscarinic receptors."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "hyoscyamine, atropine",
+    "note": "tropane alkaloids; muscarinic antagonists"
+   },
+   {
+    "name": "scopolamine (hyoscine)",
+    "note": "tropane alkaloid; muscarinic antagonist"
+   },
+   {
+    "name": "apoatropine, cuscohygrine",
+    "note": "further alkaloids; about 34 alkaloids identified in all"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "drug": "Hyoscyamine and scopolamine (hyoscine), the tropane alkaloids also obtained from belladonna, Datura and Duboisia",
+   "notes": "Dropped from the British pharmacopoeia between 1746 and 1788 and reinstated in 1809. Alkaloid content varies widely with origin and growing conditions, so the same amount of plant can cause very different degrees of poisoning."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Children are the commonest victims; accidental ingestion of seeds, roots or leaves causes delirium, hallucinations and convulsions.",
+   "interactions": [],
+   "contraindications": [
+    "Any home use"
+   ],
+   "sideEffects": [
+    "Dry mouth, thirst, blurred vision, photophobia, fast heart rate, urinary retention, confusion, hallucinations"
+   ],
+   "toxicity": "Even small amounts of any part can poison. In one Iranian series of about 900 patients, mostly children, hallucinations and convulsions were the main signs; in Turkey many child poisonings came from deliberately eating it 'for a pleasant experience'. A Sudanese gardener recovered after physostigmine; a child developed hyperactivity and euphoria after eating unripe seeds. Deaths have been reported. Not for home use."
+  },
+  "history": "The English name comes from Anglo-Saxon hen + bana, 'hen-killer', because fowl eating the seeds collapse; the Greek hyoskyamos means 'hog's bean'. Dioscorides prescribed it for sleep and pain, the Anglo-Saxons for toothache, and Baron Storch revived it for epilepsy. It was used by soothsayers and in 'witches' ointments, and a 2014 review links it to the 1910 Crippen murder case. Ladenburg isolated L-hyoscine in the 19th century.",
+  "sources": [
+   {
+    "title": "Alizadeh A, Moshiri M, Alizadeh J, Balali-Mood M. Black henbane and its toxicity — a descriptive review. Avicenna J Phytomed 2014;4:297–311",
+    "url": "https://europepmc.org/article/PMC/PMC4224707"
+   },
+   {
+    "title": "Hassan IN. Hyoscyamus niger poisoning in Sudan: a case report. Trop Doct 2025;55:69–70",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39420840/"
+   },
+   {
+    "title": "Hyperactivity and euphoria without agitation due to Hyoscyamus niger (henbane) poisoning in a child. Cureus 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13198423"
+   },
+   {
+    "title": "Lebanese medicinal plants with ophthalmic properties. Pharmaceuticals (Basel) 2025",
+    "url": "https://europepmc.org/article/PMC/PMC11858532"
+   },
+   {
+    "title": "Sands JM, Sands R. Henbane chewing. Med J Aust 1976;2:55,58",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/979798/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "sinopodophyllum-hexandrum",
+  "scientific": "Sinopodophyllum hexandrum",
+  "synonyms": [
+   "Podophyllum hexandrum Royle",
+   "Podophyllum emodi Wall. ex Hook.f. & Thomson",
+   "Indian podophyllum (resin)"
+  ],
+  "common": "Himalayan mayapple",
+  "otherNames": [
+   "Papra (Unani)",
+   "Xiao ye lian (Chinese, the fruit)",
+   "Indian podophyllum"
+  ],
+  "family": "Berberidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome and roots (source of podophyllotoxin)",
+   "fruit (Tibetan medicine and local food)"
+  ],
+  "summary": "A shade-loving alpine herb of the Himalaya whose rhizome is rich in podophyllotoxin, the starting material for the cancer drugs etoposide and teniposide and the active ingredient of wart treatments. Its resin is a violent poison, and uprooting for the drug trade has driven the wild plant to Endangered status; it is listed on CITES Appendix II.",
+  "actions": [
+   "laxative"
+  ],
+  "systems": [
+   "whole-body",
+   "skin",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "strong",
+    "summary": "Not the plant but its drugs: etoposide (and its phosphate prodrug Etopophos) and teniposide, semi-synthetic podophyllotoxin derivatives that block DNA topoisomerase II, are established chemotherapy, e.g. etoposide with platinum for lung cancer.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "strong",
+    "summary": "Genital warts (caused by human papillomavirus): podophyllotoxin is the active ingredient of marketed creams and solutions such as Wartec and Condylox, sometimes combined with imiquimod to reduce recurrence.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "Listed among the traditional uses in Ayurveda, Unani, Siddha, Tibetan and Chinese medicine, with fever, jaundice, liver disorders, syphilis and lymph-gland disease. Podophyllin laxatives have caused severe poisoning.",
+    "sources": [
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Tibetan texts record the fruit for 'blood disease' and gynaecological and uterine disease; no clinical studies.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Tibetan",
+    "name": "Sinopodophyllum fruit",
+    "uses": "The fruit treats 'venous disease and uterine disease' and has a special effect on 'blood disease and gynaecological disease'; local people also pick and eat the ripe fruit and make health wines and teas from it.",
+    "text": "Jingzhu Bencao; Ruyi Baoshu (as cited by Tian et al. 2025)"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Papra",
+    "uses": "One of the South Asian systems (with Ayurveda and Siddha) in which the plant is used for constipation, fever, jaundice, liver disorders, syphilis and lymph-gland diseases.",
+    "text": "Kalam et al. 2021, Medicinal importance of Papra in the Unani system (as cited by Wani et al. 2025)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Podophyllotoxin → etoposide, teniposide",
+    "uses": "Podophyllotoxin, first isolated in 1880, binds β-tubulin at the colchicine site and stops cell division; its glucoside derivatives etoposide and teniposide instead poison topoisomerase II, causing DNA double-strand breaks."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "podophyllotoxin",
+    "note": "lignan concentrated in the rhizome; binds β-tubulin and stops cell division; active ingredient of wart treatments"
+   },
+   {
+    "name": "4'-demethylpodophyllotoxin",
+    "note": "related lignan studied for anticancer activity"
+   },
+   {
+    "name": "quercetin and kaempferol glycosides",
+    "note": "flavonoids of the fruit"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (fruit, as xiao ye lian)"
+   ],
+   "drug": "Etoposide, etoposide phosphate (Etopophos) and teniposide (anticancer); podophyllotoxin (podofilox) for genital warts",
+   "notes": "CITES Appendix II (since 13 September 2007, all parts and derivatives except seeds, pollen and packaged retail finished products). IUCN Red List: Endangered. Declared endangered in India in 1987 and its export banned, yet wild populations keep declining because rhizomes are uprooted in large quantities; the plant is slow-growing and has poor seedling survival. Climate change and land use add pressure. Cultivation and cell or microbial production are being developed to relieve wild stocks."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for any home use.",
+   "interactions": [],
+   "contraindications": [
+    "Any internal home use of rhizome, root or resin (podophyllin)"
+   ],
+   "sideEffects": [
+    "Coma, encephalopathy and peripheral neuropathy if the resin is swallowed (case reports)"
+   ],
+   "toxicity": "Podophyllin (the resin) taken by mouth causes coma, encephalopathy and long-lasting peripheral neuropathy: an Australian patient became comatose after an overdose of herbal laxative tablets containing it, and two people were poisoned by a broth of guijiu, a related Chinese podophyllin herb. Not for home use."
+  },
+  "history": "Podophyllotoxin was first isolated in 1880 (by Podwyssotzki). Twentieth-century chemistry turned it into etoposide and teniposide, and demand for the Himalayan rhizome led to large-scale uprooting. India declared the plant endangered in 1987 and banned its export, and CITES listed it in Appendix II in 2007, yet wild populations are still declining.",
+  "sources": [
+   {
+    "title": "Wani ZA et al. Predicting the potential distribution of Podophyllum hexandrum Royle in the Himalaya under CMIP6 climate projections. Sci Rep 2025;15:25374",
+    "url": "https://europepmc.org/article/PMC/PMC12259896"
+   },
+   {
+    "title": "CITES Species+: Podophyllum hexandrum (Appendix II, effective 13 September 2007)",
+    "url": "https://speciesplus.net/species#/taxon_concepts/17338/legal"
+   },
+   {
+    "title": "Xie Y et al. Multi-target biological activities of podophyllotoxin-derived natural products. Oncol Res 2025;33:2673–97",
+    "url": "https://europepmc.org/article/PMC/PMC12494104"
+   },
+   {
+    "title": "Tian XM et al. Exploring the transformation of chemical components and the discovery of anti-tumor active components in the fruit of Sinopodophyllum hexandrum. Front Nutr 2025;12:1555318",
+    "url": "https://europepmc.org/article/PMC/PMC11994434"
+   },
+   {
+    "title": "Dobb GJ, Edis RH. Coma and neuropathy after ingestion of herbal laxative containing podophyllin. Med J Aust 1984;140:495–6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6323937/"
+   },
+   {
+    "title": "Ng TH et al. Encephalopathy and neuropathy following ingestion of a Chinese herbal broth containing podophyllin. J Neurol Sci 1991;101:107–13",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2027023/"
+   },
+   {
+    "title": "Tu GH et al. Habitat suitability and driving factors of the endangered medicinal plant Sinopodophyllum hexandrum under climate and land use change. Front Plant Sci 2026;17:1809149",
+    "url": "https://europepmc.org/article/PMC/PMC13272479"
+   },
+   {
+    "title": "GBIF: Sinopodophyllum hexandrum — IUCN Red List category Endangered",
+    "url": "https://www.gbif.org/species/3981186"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "epimedium-brevicornu",
+  "scientific": "Epimedium brevicornu",
+  "synonyms": [
+   "Epimedium brevicornum (common spelling in literature)",
+   "Epimedii Folium (drug name; also from E. sagittatum, E. pubescens and E. koreanum)"
+  ],
+  "common": "Horny goat weed",
+  "otherNames": [
+   "Yin yang huo (淫羊藿, Chinese)",
+   "Epimedium"
+  ],
+  "family": "Berberidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves (aerial parts)"
+  ],
+  "summary": "A low-growing Chinese herb whose leaves, yin yang huo, are a Chinese kidney tonic for impotence, infertility, weak bones and joint pain, now sold worldwide as 'horny goat weed'. Its flavonoid icariin inhibits PDE5 in the lab, but there are no good trials for sexual function; a two-year trial of Epimedium flavonoids slowed bone loss after menopause.",
+  "actions": [
+   "tonic",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "reproductive",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "sexual-function",
+    "evidence": "traditional",
+    "summary": "Used in Chinese medicine for impotence and sold as an aphrodisiac. Icariin inhibits the enzyme PDE5 in lab studies, but we found no reliable human trials for sexual function.",
+    "sources": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "menopause",
+    "evidence": "limited",
+    "summary": "Bone health after menopause: in a 24-month double-blind trial in 100 late-postmenopausal women with low bone density, Epimedium-derived flavonoids (60 mg icariin with daidzein and genistein daily) maintained spinal and hip bone density while the placebo group lost about 2%, without thickening the womb lining.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "traditional",
+    "summary": "Used for infertility in Chinese medicine; not tested in good trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Used to 'dispel wind and cold' and strengthen tendons; LiverTox records traditional use as an anti-rheumatic.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Yin yang huo (淫羊藿)",
+    "uses": "Dispels wind and cold, tonifies the kidneys and strengthens tendons; used for impotence, infertility, osteoporosis, heart disease and forgetfulness, and as the main ingredient of patent medicines such as Xianlinggubao capsules.",
+    "text": "Chinese Pharmacopoeia 2020 (as cited by Li et al. 2022)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Icariin",
+    "uses": "Prenylflavonoid studied as a PDE5 inhibitor, SIRT6 activator and anti-atherosclerotic agent in lab models; Epimedium extracts are sold as sexual-health supplements."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised extracts (often labelled by icariin content) in capsules, or Chinese patent medicines.",
+    "for": [
+     "sexual-function",
+     "menopause"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "icariin",
+    "note": "prenylflavonoid glycoside; PDE5 inhibitor in vitro"
+   },
+   {
+    "name": "epimedins A, B, C; baohuoside I; icaritin",
+    "note": "related prenylflavonoids; epimedin C studied for liver toxicity in mice"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Epimedii Folium in the Chinese Pharmacopoeia covers four species; E. koreanum showed the strongest hepatotoxic tendency in animal work. Sold as a dietary supplement in the US. Not assessed on the IUCN Red List."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data.",
+   "interactions": [],
+   "contraindications": [
+    "Liver disease (Epimedium-based patent medicines have been linked to liver injury)"
+   ],
+   "sideEffects": [
+    "Liver injury reported in China with Epimedium-based medicines (Xianlinggubao, Zhuangguguanjie)"
+   ],
+   "toxicity": "LiverTox found no link between oral horny goat weed and liver injury in its review, but in China two registered Epimedium-based medicines, Zhuangguguanjie pills and Xianlinggubao capsules, have been associated with liver injury, and Epimedium extracts injure the liver in rats."
+  },
+  "history": "Yin yang huo has long been a Chinese tonic, and its Western name 'horny goat weed' reflects its reputation as an aphrodisiac. Since the 2000s icariin has been studied as a PDE5 inhibitor, and in 2007 a Hong Kong trial reported that Epimedium flavonoids prevented bone loss in postmenopausal women.",
+  "sources": [
+   {
+    "title": "Li P et al. Epimedium koreanum Nakai-induced liver injury — a mechanistic study using untargeted metabolomics. Front Pharmacol 2022;13:934057",
+    "url": "https://europepmc.org/article/PMC/PMC9326364"
+   },
+   {
+    "title": "Fang J, Zhang Y. Icariin, an anti-atherosclerotic drug from Chinese medicinal herb horny goat weed. Front Pharmacol 2017;8:734",
+    "url": "https://europepmc.org/article/PMC/PMC5644024"
+   },
+   {
+    "title": "Zhang G, Qin L, Shi Y. Epimedium-derived phytoestrogen flavonoids exert beneficial effect on preventing bone loss in late postmenopausal women: a 24-month randomized, double-blind and placebo-controlled trial. J Bone Miner Res 2007;22:1072–9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17419678/"
+   },
+   {
+    "title": "LiverTox: Horny Goat Weed (NIDDK, updated 2022)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35998248/"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "aesculus-hippocastanum",
+  "scientific": "Aesculus hippocastanum",
+  "synonyms": [
+   "Hippocastani semen (drug name)",
+   "Hippocastanum vulgare Gaertn.",
+   "Aesculus castanea Gilib."
+  ],
+  "common": "Horse chestnut",
+  "otherNames": [
+   "Conqueror tree (English)",
+   "Rosskastanie (German)",
+   "Marronnier d'Inde (French)",
+   "Castaño de Indias (Spanish)",
+   "Ippocastano / castagno d'India (Italian)",
+   "Shahbalout-e hendi (Persian)"
+  ],
+  "family": "Sapindaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed (as standardised extract)"
+  ],
+  "summary": "A park and street tree whose bitter seeds yield aescin. Standardised seed extracts are among the better-supported herbal medicines: EMA accepts them as well-established for chronic venous insufficiency, and a Cochrane review found less leg pain and swelling than with placebo. The raw seeds, bark, flowers and leaves are poisonous.",
+  "actions": [
+   "anti-inflammatory",
+   "astringent"
+  ],
+  "systems": [
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "circulation",
+    "evidence": "moderate",
+    "summary": "Chronic venous insufficiency (heavy, aching, swollen, itchy legs, varicose veins, calf cramps) is an EMA well-established use. The 2012 Cochrane review found that six of seven placebo-controlled trials reported less leg pain, and one trial suggested the extract may work as well as compression stockings; reviewers asked for larger trials.",
+    "sources": [
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "moderate",
+    "summary": "In the Cochrane meta-analysis of six trials (502 people with venous insufficiency), leg volume fell by about 32 ml more than with placebo.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "bruises",
+    "evidence": "traditional",
+    "summary": "EMA traditional use of creams and gels for the swelling and discolouration of bruises; WHO cites small trials of 2% aescin gels for sprains and bruises.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "NCCIH notes traditional use for haemorrhoids, arthritis, pain and swelling and menstrual cramps, with very little research on any of these.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "limited",
+    "summary": "NCCIH reports only small studies in male infertility linked to varicocele (swollen veins in the scrotum); not enough to draw conclusions.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Horse chestnut",
+    "uses": "NCCIH records traditional use of the seed extract for arthritis, pain and swelling, menstrual cramps and haemorrhoids."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Rosskastanie / marronnier d'Inde",
+    "uses": "Seed preparations rubbed on or taken for heavy legs and minor venous circulation problems; the EU registers these uses as traditional on the strength of at least 30 years' use in Europe."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Aescin (escin)",
+    "uses": "Standardised seed extracts are accepted by EMA as well-established for chronic venous insufficiency, on the basis of many randomised trials; aescin gels are used on the skin."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised, usually sustained-release tablets or capsules of a hydro-alcoholic seed extract, from which the toxic component of the raw seed is removed.",
+    "amount": "EMA monograph (2020, well-established use): extract containing 21 mg triterpene glycosides (as protoaescigenin) twice daily, adults; at least 4 weeks may be needed. WHO monograph: 250–312.5 mg extract (about 100 mg aescin a day) twice daily.",
+    "for": [
+     "circulation",
+     "oedema"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Gels or creams containing seed extract applied in a thin layer to unbroken skin.",
+    "amount": "EMA monograph (2020, traditional use): thin layer 1–3 times daily; WHO cites gels with 2% aescin.",
+    "for": [
+     "bruises",
+     "circulation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "aescin (escin)",
+    "note": "mixture of more than 30 triterpene saponins (up to 10% of the seed), considered the active principle"
+   },
+   {
+    "name": "protoaescigenin, barringtogenol C",
+    "note": "aglycones of aescin; extracts are now standardised as protoaescigenin"
+   },
+   {
+    "name": "quercetin and kaempferol glycosides",
+    "note": "flavonoids"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "well-established",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EU monograph Revision 1 (January 2020): well-established use for chronic venous insufficiency (oral standardised extract); traditional use for heavy legs from minor venous disturbances and for bruises (oral and cutaneous). Covered in WHO vol. 2 (Semen Hippocastani). Although planted in streets and parks worldwide, the wild species is listed as Vulnerable on the IUCN Red List."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 for venous complaints; bruise creams not under 12.",
+   "interactions": [
+    {
+     "with": "nephrotoxic drugs (e.g. gentamicin)",
+     "effect": "WHO advises against combining, after two suspected cases of kidney damage probably from very high doses of aescin.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Allergy to horse chestnut",
+    "Signs needing a doctor first (EMA): skin inflammation, thrombophlebitis, hardened tissue under the skin, severe pain, leg ulcers, sudden swelling of one or both legs, heart or kidney failure",
+    "Broken skin, eyes or mucous membranes (creams)"
+   ],
+   "sideEffects": [
+    "Stomach upset, nausea, headache, dizziness, itching (EMA, NCCIH)",
+    "Allergic reactions; skin redness and itching from gels"
+   ],
+   "toxicity": "NCCIH: the raw seeds, bark, flowers and leaves are unsafe to take by mouth because they contain a toxic component; only standardised seed extracts with it removed have been used safely in studies, for up to 12 weeks. The seeds look like edible sweet chestnuts but taste bitter.",
+   "lookalikes": "WHO: not to be confused with the edible chestnuts (Castanea species), whose seeds the horse chestnut resembles."
+  },
+  "history": "NCCIH describes the tree as native to parts of southeastern Europe (WHO says western Asia); it is now planted in parks and streets worldwide. Its seed extract became one of the most studied vein remedies: WHO in 2002 counted nine placebo-controlled trials for chronic venous insufficiency, and a 1996 trial in The Lancet compared it with compression stockings.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Aesculus hippocastanum L., semen, Final Revision 1 (EMA/HMPC/628242/2018, 15 January 2020)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/european-union-herbal-monograph-aesculus-hippocastanum-l-semen-final-revision-1_en.pdf"
+   },
+   {
+    "title": "NCCIH: Horse Chestnut (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/horse-chestnut"
+   },
+   {
+    "title": "Pittler MH, Ernst E. Horse chestnut seed extract for chronic venous insufficiency. Cochrane Database Syst Rev 2012;11:CD003230",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23152216/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Semen Hippocastani",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA: Hippocastani semen, herbal medicinal product page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/hippocastani-semen"
+   },
+   {
+    "title": "GBIF: Aesculus hippocastanum L. — IUCN Red List category Vulnerable",
+    "url": "https://www.gbif.org/species/3189815"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "magnolia-officinalis",
+  "scientific": "Magnolia officinalis",
+  "synonyms": [
+   "Cortex Magnoliae / Magnoliae officinalis cortex (drug name)",
+   "Magnolia officinalis var. biloba Rehder & E.H.Wilson",
+   "Magnolia hypoleuca Diels (misapplied name, per WHO)"
+  ],
+  "common": "Houpo magnolia",
+  "otherNames": [
+   "Hou po (Chinese)",
+   "Koboku (Japanese, Kampo)",
+   "Danghoobak, mubak (Korean names listed by WHO)",
+   "Magnolia bark (English)"
+  ],
+  "family": "Magnoliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem, branch and root bark"
+  ],
+  "summary": "A large Chinese magnolia whose thick, aromatic bark, hou po, is a standard Chinese and Japanese remedy for bloating, indigestion, cough and anxiety, notably in the Kampo formula hangekobokuto. Its lignans magnolol and honokiol are widely studied, but there are no clinical trials of the bark alone. The wild tree is listed as Endangered.",
+  "actions": [
+   "carminative",
+   "antispasmodic",
+   "anxiolytic",
+   "antioxidant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "digestive",
+   "respiratory",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "bloating",
+    "evidence": "limited",
+    "summary": "The Chinese Pharmacopoeia lists it for digestive disorders including constipation, dyspepsia, gastritis, nausea and vomiting (WHO). In a small Japanese study, two weeks of hangekobokuto (a formula containing magnolia bark) reduced bowel gas and bloating in people with functional dyspepsia. No trials of the bark alone exist.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "A pharmacopoeial use in China (WHO); WHO found no clinical studies of single-herb preparations.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "Listed in the Chinese Pharmacopoeia for anxiety, and traditionally for 'neurosis'; magnolia bark extracts are used for their sedative effects (Sarrica 2018), but not tested on their own in good trials.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "Pharmacopoeial use for cough and shortness of breath. In a 34-patient double-blind trial in Japan, hangekobokuto lowered the rate of aspiration pneumonia after heart surgery and improved swallowing in high-risk patients.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Hou po (厚朴)",
+    "uses": "Bark decocted for constipation, indigestion, gastritis, nausea and vomiting, and for anxiety, cough and breathlessness; traditionally also for nasal allergies, headache, poor appetite, chest congestion and fever, and as a uterine stimulant.",
+    "text": "Pharmacopoeia of the People's Republic of China (2005), as cited by WHO"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Koboku",
+    "uses": "A key ingredient of hangekobokuto (Chinese banxia houpo tang), a formula used for functional dyspepsia with bloating and for swallowing problems; bark of M. obovata is also official in Japan.",
+    "text": "Japanese Pharmacopoeia"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Magnolol and honokiol",
+    "uses": "Concentrated magnolia bark extracts, rich in these neolignans, are sold as food supplements; food-safety authorities have assessed them as safe at studied intakes."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Dried bark simmered in water, usually with other herbs in a formula.",
+    "amount": "WHO monograph (2009, citing the Chinese Pharmacopoeia): 3–9 g of bark a day for decoction, in divided doses.",
+    "for": [
+     "bloating",
+     "indigestion",
+     "cough"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Kampo extract granules of the whole formula (e.g. hangekobokuto) or concentrated bark extracts.",
+    "for": [
+     "bloating"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "magnolol",
+    "note": "neolignan, 0.01–16% of the bark depending on source"
+   },
+   {
+    "name": "honokiol",
+    "note": "neolignan isomer of magnolol, 0.005–9%; both are the main active substances in lab studies"
+   },
+   {
+    "name": "magnocurarine",
+    "note": "isoquinoline alkaloid, 0.15–0.23%"
+   },
+   {
+    "name": "β-eudesmol",
+    "note": "major component of the essential oil"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "who": true,
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia",
+    "Japanese Pharmacopoeia",
+    "Korean Pharmacopoeia"
+   ],
+   "notes": "WHO vol. 4 (2009) covers Cortex Magnoliae from M. officinalis, its var. biloba and M. obovata, and found no clinical data for single-herb preparations. IUCN Red List: Endangered in the wild, so bark from cultivated trees spares wild populations."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "WHO: not recommended under 12 (lack of safety data).",
+   "interactions": [
+    {
+     "with": "drugs cleared by glucuronidation",
+     "effect": "Magnolol and honokiol are glucuronidated; a review notes interactions with drugs or other herbs cannot be excluded. None reported in practice (WHO).",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to the plant",
+    "Pregnancy (traditional use as a uterine stimulant; no safety data)"
+   ],
+   "sideEffects": [
+    "No adverse reactions found by WHO; trials of concentrated extract for up to a year reported none (Sarrica 2018)"
+   ],
+   "toxicity": "Concentrated bark extract was not mutagenic or genotoxic; no-adverse-effect level in a subchronic animal study above 240 mg/kg a day (Sarrica 2018)."
+  },
+  "history": "Magnolia bark has been used for thousands of years in Chinese and Japanese medicine (Sarrica 2018), and remains official in the Chinese, Japanese and Korean pharmacopoeias. In Japan it is best known through the Kampo formula hangekobokuto, now made as standardised extract granules and tested in modern hospital trials.",
+  "sources": [
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Cortex Magnoliae",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Kawago K et al. A double-blind randomized controlled trial to determine the preventive effect of hangekobokuto on aspiration pneumonia in patients undergoing cardiovascular surgery. Ann Thorac Cardiovasc Surg 2019;25:318–25",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31316037/"
+   },
+   {
+    "title": "Oikawa T et al. Hangekobokuto (Banxia-houpo-tang), a Kampo medicine that treats functional dyspepsia. Evid Based Complement Alternat Med 2009;6:375–8",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18955239/"
+   },
+   {
+    "title": "Sarrica A et al. Safety and toxicology of magnolol and honokiol. Planta Med 2018;84:1151–64",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29925102/"
+   },
+   {
+    "title": "GBIF: Magnolia officinalis Rehder & E.H.Wilson — IUCN Red List category Endangered",
+    "url": "https://www.gbif.org/species/3153830"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "tabernanthe-iboga",
+  "scientific": "Tabernanthe iboga",
+  "synonyms": [],
+  "common": "Iboga",
+  "otherNames": [
+   "Iboga",
+   "Ibogaine (main alkaloid)"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root bark"
+  ],
+  "summary": "A Central African rainforest shrub whose root bark is the sacrament of the Bwiti spiritual tradition of Gabon and Cameroon. Its alkaloid ibogaine has drawn wide interest for interrupting opioid withdrawal and craving, but it blocks cardiac hERG channels, prolongs the QT interval and has been linked to at least 27 deaths. It is unlicensed as a medicine in the EU and is not for self-treatment.",
+  "actions": [
+   "psychoactive",
+   "stimulant"
+  ],
+  "systems": [
+   "nervous",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "A 2022 systematic review of 24 studies (705 people, only two randomised double-blind trials) found ibogaine reduced withdrawal symptoms and craving in substance use disorders, but also reported severe complications and deaths from its heart and nerve toxicity. A 2026 scoping review concludes rigorous trials in medical settings are needed.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "In an open-label study of 30 US special-operations veterans with mostly mild traumatic brain injury, magnesium plus ibogaine (given with other treatments) was followed by large improvements in disability, PTSD, depression and anxiety at 1 month, with no serious adverse events; there was no control group.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Same uncontrolled veterans study (anxiety scores improved); the 2022 review also notes possible benefit for depressive and trauma-related symptoms. Controlled trials are lacking.",
+    "sources": [
+     3,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Iboga (Bwiti)",
+    "uses": "The root bark is central to the Bwiti spiritual tradition of Gabon and Cameroon, with ceremonial, therapeutic and cosmological roles documented by ethnographers; researchers have been criticised for drawing on it without reciprocity to Bwiti communities.",
+    "text": "Fernandez 1982; Alper 2001 (as cited by the 2026 J Psychopharmacol commentary)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ibogaine, noribogaine",
+    "uses": "Ibogaine, isolated in 1901, is an indole alkaloid metabolised by CYP2D6 to noribogaine, which persists for days. Both act on NMDA, κ- and μ-opioid and sigma-2 receptors and on serotonin, dopamine and acetylcholine systems. Lotsof's reports in the 1980s of rapid relief of opioid withdrawal started the modern addiction research."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "ibogaine",
+    "note": "main indole alkaloid of the root bark; hERG potassium-channel blocker (QT prolongation)"
+   },
+   {
+    "name": "noribogaine (10-hydroxyibogamine)",
+    "note": "long-lived active metabolite; at least as harmful to heart rhythm as ibogaine"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "No authorised medicinal product containing ibogaine exists in the EU, and there is no EMA/HMPC monograph; legal status differs widely between countries. WHO has noted growing interest but a lack of robust safety and efficacy data. IUCN Red List: Least Concern. A 2026 commentary warns that legalising sacred plant medicines could drive over-harvesting and calls for Indigenous governance of iboga, for example under the Nagoya Protocol."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for use.",
+   "interactions": [
+    {
+     "with": "drugs metabolised by or inhibiting CYP2D6",
+     "effect": "Ibogaine is cleared mainly by CYP2D6; genetic variation and co-medication change ibogaine and noribogaine levels and toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "opioids, methadone, benzodiazepines, alcohol",
+     "effect": "Polysubstance use is a frequent factor in ibogaine-related deaths.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Heart disease or a personal or family history of long QT or arrhythmia",
+    "Electrolyte disturbances",
+    "Liver disease",
+    "Use outside a supervised medical research setting"
+   ],
+   "sideEffects": [
+    "QT prolongation, ventricular tachyarrhythmia, sudden cardiac arrest",
+    "Neurotoxicity to the cerebellum in rats at high doses"
+   ],
+   "toxicity": "Twenty-seven deaths after ibogaine were counted by 2016; eight case reports describe ventricular arrhythmias and QT prolongation in people with no known heart disease. Deaths have followed root scrapings, extracts and ibogaine hydrochloride, in clinics, ritual and unsupervised use. Not for home use."
+  },
+  "history": "Ritual use of iboga in Bwiti reached European science around 1900, when Haller and Heckel showed the root bark's active principle was an alkaloid; ibogaine was isolated in 1901. In the 1980s Lotsof described its effect on opioid withdrawal, and alternative therapists and drug users have since used iboga extract, root scrapings and ibogaine hydrochloride outside regulated medicine. A 2024 Stanford study of magnesium-ibogaine in veterans with brain injuries renewed medical interest, while deaths keep the cardiac risks in view.",
+  "sources": [
+   {
+    "title": "Litjens RP, Brunt TM. How toxic is ibogaine? Clin Toxicol (Phila) 2016;54:297–302",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26807959/"
+   },
+   {
+    "title": "Köck P et al. A systematic literature review of clinical trials and therapeutic applications of ibogaine. J Subst Abuse Treat 2022;138:108717",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35012793/"
+   },
+   {
+    "title": "Esperança MP, Gomes NGM, Campos MG. Ibogaine: therapeutic potential, cardiac safety, and translational perspectives in the treatment of substance use disorders — a scoping review. Molecules 2026;31:545",
+    "url": "https://europepmc.org/article/PMC/PMC12899015"
+   },
+   {
+    "title": "Cherian KN et al. Magnesium-ibogaine therapy in veterans with traumatic brain injuries. Nat Med 2024;30:373–81",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38182784/"
+   },
+   {
+    "title": "Magar V et al. Indigenous knowledge systems & psychedelic science: towards ethical and reciprocal collaboration. J Psychopharmacol 2026;40:179–88",
+    "url": "https://europepmc.org/article/PMC/PMC13198619"
+   },
+   {
+    "title": "GBIF: Tabernanthe iboga Baill. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/3621082"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "cetraria-islandica",
+  "scientific": "Cetraria islandica",
+  "synonyms": [
+   "Lichen islandicus (drug name)",
+   "Physcia islandica DC.",
+   "Lichen islandicus L."
+  ],
+  "common": "Iceland moss",
+  "otherNames": [
+   "Iceland lichen (English)",
+   "Isländisches Moos, Lungenmoos (German)",
+   "Lichen d'Islande (French)",
+   "Lichene islandico (Italian)",
+   "Líquen de Islandia (Spanish)",
+   "Brodmose, matmasa, svinmasa (Scandinavian names listed by WHO)"
+  ],
+  "family": "Parmeliaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "dried thallus (the whole lichen)"
+  ],
+  "summary": "Not a moss but a lichen of northern Europe, Siberia and North America, rich in slimy polysaccharides. Its main use is as a soothing demulcent for a dry, irritated throat and dry cough, usually as lozenges; its bitterness also made it a traditional appetite remedy. The evidence is a handful of small, older trials.",
+  "actions": [
+   "demulcent",
+   "bitter",
+   "antitussive",
+   "emollient"
+  ],
+  "systems": [
+   "mouth-throat",
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "sore-throat",
+    "evidence": "limited",
+    "summary": "EMA registers it as a traditional demulcent for irritation of the mouth and throat. WHO counts this as supported by clinical data: in a randomised trial in 61 patients forced to breathe through the mouth after nasal-septum surgery, Iceland moss pastilles reduced dryness and inflammation of the mouth and throat, with no difference between the three doses tested; an uncontrolled study of lozenges in 100 people with pharyngitis, laryngitis or bronchitis reported improvement in 86%.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication for dry cough associated with mouth or throat irritation.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for temporary loss of appetite; WHO also lists loss of appetite and nausea among uses described in pharmacopoeias.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "bronchitis",
+    "evidence": "traditional",
+    "summary": "WHO records traditional use for asthma, bronchitis and cough, without clinical testing beyond the open lozenge study.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Isländisches Moos / Lungenmoos ('lung moss')",
+    "uses": "Known in German as Lungenmoos, 'lung moss'. WHO lists traditional uses (not tied to one region) for asthma, bronchitis and cough, cramps, stomach upsets, exhaustion, migraine, nausea in pregnancy and wounds, and as an emollient, a galactagogue and an emergency food."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Iceland moss",
+    "uses": "Listed in the British Herbal Pharmacopoeia as a demulcent and for loss of appetite and nausea, given as an infusion or cold macerate."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Cut dried lichen steeped in boiling water, or soaked in cold water (a macerate, used at once), and drunk.",
+    "amount": "EMA monograph (2014), throat irritation and dry cough: 1.5 g in 150 ml, 3–4 times daily (4–6 g a day), from 12 years. For appetite: 1–2 g in 150 ml 3 times daily, adults.",
+    "for": [
+     "sore-throat",
+     "cough",
+     "appetite"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Lozenges or pastilles containing a soft aqueous extract, sucked slowly.",
+    "amount": "EMA monograph (2014): soft extract (DER 2–4:1) 100–200 mg several times daily, up to 2 g a day, from 12 years; children 6–12, 100 mg 4–6 times daily.",
+    "for": [
+     "sore-throat",
+     "cough"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic tincture taken by mouth.",
+    "amount": "EMA monograph (2014): 1–1.5 ml 3 times daily, adults only."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lichenin (lichenan) and isolichenin",
+    "note": "water-soluble glucan polysaccharides making up about half the dried lichen; form the soothing mucilage"
+   },
+   {
+    "name": "fumarprotocetraric and cetraric acids",
+    "note": "bitter lichen acids (depsidones)"
+   },
+   {
+    "name": "(+)-protolichesterinic acid",
+    "note": "aliphatic lactone; active against Helicobacter pylori and mycobacteria in lab tests"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur.",
+    "British Herbal Pharmacopoeia"
+   ],
+   "notes": "EU monograph adopted November 2014: traditional use as a demulcent for mouth and throat irritation with dry cough, and for loss of appetite. Covered in WHO vol. 4 (Lichen Islandicus)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: tea not under 12; lozenges not under 6 (choking risk with solid forms); tincture and appetite use not under 18. WHO: few mild, transient side effects in a study of 3,143 children aged 4–12 given lozenges for 1–2 weeks.",
+   "interactions": [
+    {
+     "with": "other oral medicines",
+     "effect": "The mucilage may delay their absorption; EMA advises taking Iceland moss ½–1 hour apart from other medicines.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Hypersensitivity to Iceland moss"
+   ],
+   "sideEffects": [
+    "Allergic reactions, abdominal pain and nausea (WHO)"
+   ],
+   "toxicity": "No overdose reported (EMA). See a doctor if breathlessness, fever or discoloured (purulent) sputum develop."
+  },
+  "history": "WHO records Iceland moss as an emergency food source as well as a medicine; its slimy polysaccharides make up about half of the dried lichen. It entered the European and British herbal pharmacopoeias as a demulcent and bitter, and EU-registered products today include lozenges for the throat; one safety study followed 3,143 children taking them.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Cetraria islandica (L.) Acharius s.l., thallus (EMA/HMPC/678891/2013, 24 November 2014)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-cetraria-islandica-l-acharius-sl-thallus-first-version_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Lichen Islandicus",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA: Lichen islandicus, herbal medicinal product page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/lichen-islandicus"
+   },
+   {
+    "title": "GBIF: Cetraria islandica (L.) Ach., Parmeliaceae",
+    "url": "https://www.gbif.org/species/2605272"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "berberis-aristata",
+  "scientific": "Berberis aristata",
+  "synonyms": [],
+  "common": "Indian barberry",
+  "otherNames": [
+   "Daruharidra, darvi (Sanskrit)",
+   "Daruhaldi",
+   "Maramanjal (trade name, shared with Coscinium fenestratum)",
+   "Chitra",
+   "Indian berberi"
+  ],
+  "family": "Berberidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem and root"
+  ],
+  "summary": "An Indian shrub, daruharidra, used in Ayurveda and Siddha for fevers, diarrhoea, eye and skin complaints and diabetes. It is a source of berberine, an alkaloid that lowers blood sugar in many trials but also inhibits several drug-metabolising enzymes, raising levels of drugs such as ciclosporin. Commercial daruharidra is often a different plant.",
+  "actions": [
+   "bitter",
+   "antibacterial",
+   "hypoglycaemic",
+   "anti-inflammatory",
+   "febrifuge"
+  ],
+  "systems": [
+   "digestive",
+   "endocrine",
+   "eyes-ears",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "moderate",
+    "summary": "Berberine (from various plant sources, not only this one) lowered fasting glucose by about 0.8 mmol/L and HbA1c by about 0.6% in a 2022 meta-analysis of 37 trials (3,048 people with type 2 diabetes), without raising hypoglycaemia. In a 52-week double-blind trial in 136 obese people with type 2 diabetes, a B. aristata berberine extract combined with silymarin improved glucose, insulin resistance, lipids and abdominal fat versus placebo.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Ayurvedic and Siddha use for acute diarrhoea, amoebiasis and cholera; berberine is antibacterial in the lab. No modern trials of the plant itself were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Used for eye diseases, eye sores and eye and ear infections; no clinical trials found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used as an antipyretic and for malarial fever in Ayurveda.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "Berberis species are used for bleeding piles, jaundice and an enlarged liver and spleen.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used for wound healing, ulcers and skin diseases.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Daruharidra (darvi)",
+    "uses": "Used since ancient times for fevers, diarrhoea, haemorrhoids, gynaecological disorders, diabetes, eye and ear infections, jaundice, skin diseases and wounds."
+   },
+   {
+    "tradition": "Siddha",
+    "name": "Maramanjal",
+    "uses": "One of the most popular drugs of Siddha and other Indian systems; the stem is used for diarrhoea, amoebiasis, cholera, metabolic disorders and eye disease. In trade the name also covers Coscinium fenestratum."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Berberine",
+    "uses": "Quaternary isoquinoline alkaloid studied for blood-sugar, cholesterol and insulin-sensitising effects; poorly absorbed, so sometimes combined with silymarin."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised berberine extracts in tablets or capsules.",
+    "amount": "In the CYP-interaction study (Guo et al. 2012): berberine 300 mg three times daily for 2 weeks; in the ciclosporin study 0.2 g three times daily.",
+    "for": [
+     "diabetes"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "berberine",
+    "note": "quaternary isoquinoline alkaloid; antibacterial, glucose- and lipid-lowering; inhibits CYP2D6, CYP2C9 and CYP3A4 in humans"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "IUCN Red List: Least Concern. Daruharidra in the Indian market (1,000–2,000 tonnes a year) comes from more than one species, mainly B. aristata and Coscinium fenestratum, with frequent misidentification and substitution; DNA barcoding and HPTLC are used to authenticate it."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data.",
+   "interactions": [
+    {
+     "with": "ciclosporin",
+     "effect": "In kidney-transplant patients, berberine 0.2 g three times daily raised ciclosporin blood levels by about 30% and its AUC by 35%, probably by inhibiting CYP3A4.",
+     "severity": "major"
+    },
+    {
+     "with": "CYP3A4, CYP2D6 and CYP2C9 substrates (e.g. midazolam, dextromethorphan, losartan)",
+     "effect": "Two weeks of berberine 300 mg three times daily raised midazolam exposure by about 40%, cut CYP2D6 activity sharply and halved CYP2C9 activity in healthy volunteers.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes medicines",
+     "effect": "Additive glucose-lowering; in the meta-analysis hypoglycaemia was not significantly increased, but monitoring is sensible.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Taking ciclosporin or other narrow-margin drugs metabolised by CYP3A4 without medical supervision"
+   ],
+   "sideEffects": [
+    "Adverse events in berberine trials were no more frequent than with control treatment"
+   ],
+   "toxicity": "No serious toxicity reported in the trials reviewed; the main risk is drug interactions and substitution by other plants."
+  },
+  "history": "Daruharidra is one of the classic drugs of Ayurveda and Siddha, used 'since ancient times'. Its alkaloid berberine has since become a much-studied compound for metabolic disease, and the large Indian trade in the drug (1,000–2,000 tonnes a year) has made authentication a recurring problem.",
+  "sources": [
+   {
+    "title": "Potdar D, Hirwani RR, Dhulap S. Phyto-chemical and pharmacological applications of Berberis aristata. Fitoterapia 2012;83:817–30",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22808523/"
+   },
+   {
+    "title": "Koppala Narayana SK et al. Integrating macro-microscopy, DNA barcoding and HPTLC for quality assessment of berberine containing botanicals traded as Maramanjal/Daruharidra. J Ayurveda Integr Med 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12540061"
+   },
+   {
+    "title": "Xie W et al. Glucose-lowering effect of berberine on type 2 diabetes: a systematic review and meta-analysis. Front Pharmacol 2022;13:1015045",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36467075/"
+   },
+   {
+    "title": "Guarino G et al. Bioimpedance analysis, metabolic effects and safety of the association Berberis aristata/Silybum marianum: a 52-week double-blind, placebo-controlled study in obese patients with type 2 diabetes. J Biol Regul Homeost Agents 2017;31:495–502",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28685558/"
+   },
+   {
+    "title": "Guo Y et al. Repeated administration of berberine inhibits cytochromes P450 in humans. Eur J Clin Pharmacol 2012;68:213–7",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21870106/"
+   },
+   {
+    "title": "Wu X et al. Effects of berberine on the blood concentration of cyclosporin A in renal transplanted recipients. Eur J Clin Pharmacol 2005;61:567–72",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16133554/"
+   },
+   {
+    "title": "GBIF: Berberis aristata DC. — IUCN Red List category Least Concern",
+    "url": "https://www.gbif.org/species/3982087"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "boswellia-serrata",
+  "scientific": "Boswellia serrata",
+  "synonyms": [
+   "Gummi Boswellii (drug name)",
+   "Olibanum indicum",
+   "Boswellia glabra Roxb.",
+   "Boswellia thurifera (Colebr.) Roxb."
+  ],
+  "common": "Indian frankincense",
+  "otherNames": [
+   "Shallaki / sallaki (Sanskrit)",
+   "Salai, salai guggal (Hindi)",
+   "Kundur, luban (names listed by WHO)",
+   "Indian olibanum (English)",
+   "Indischer Weihrauch (German)"
+  ],
+  "family": "Burseraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "gum resin (oleo-gum resin from the cut bark)"
+  ],
+  "summary": "A deciduous Indian tree whose aromatic gum resin, shallaki, is used in Ayurveda for joint pain and inflammation. Extracts enriched in boswellic acids are among the better-tested herbal remedies for knee osteoarthritis, with modest benefits in several small trials; evidence for asthma and inflammatory bowel disease is thinner.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "moderate",
+    "summary": "Knee osteoarthritis: a 2014 Cochrane review found high-quality evidence from two trials (85 people) that 100 mg of an enriched extract for 90 days cut pain by about 17 points on a 100-point scale versus placebo, with better function; a 2020 meta-analysis of 7 trials (545 patients) also found less pain and stiffness. NCCIH says larger, higher-quality studies are still needed. A pilot trial in rheumatoid arthritis found no benefit.",
+    "sources": [
+     1,
+     2,
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "WHO lists bronchial asthma among uses supported by clinical data, but NCCIH judges the few small studies too weak to say it helps.",
+    "sources": [
+     3,
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "For inflammatory bowel disease (ulcerative colitis, Crohn's disease, chronic colitis with diarrhoea), small trials cited by WHO found a resin preparation comparable to sulfasalazine in ulcerative colitis (82% vs 75% remission after 6 weeks) and to mesalazine in Crohn's disease. These trials were small and not placebo-controlled.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "In a small study of people with malignant glioma, oral boswellia reduced swelling of the brain around the tumour but not the tumour itself (NCCIH).",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Shallaki (sallaki)",
+    "uses": "Used for arthritis, inflammation and pain, and for some respiratory and cardiovascular disorders (NCCIH); listed in Indian pharmacopoeias for rheumatism and arthritis (WHO)."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Enriched boswellic-acid extracts",
+    "uses": "Extracts concentrated in boswellic acids, tested in randomised placebo-controlled trials for knee osteoarthritis."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised extracts of the gum resin in tablets or capsules.",
+    "amount": "WHO monograph (2009): extracts 300–350 mg three times daily; crude resin 1–3 g a day. Cochrane: enriched extract 100 mg a day in the best trials. NCCIH: up to 1,000 mg a day used safely in trials of up to 6 months.",
+    "for": [
+     "arthritis",
+     "asthma"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Frankincense preparations applied to the skin over joints; not shown to work (NCCIH).",
+    "for": [
+     "arthritis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "boswellic acids (β-boswellic acid, 11-keto-β-boswellic acid, AKBA)",
+    "note": "pentacyclic triterpene acids, more than 12 types; considered the anti-inflammatory principles"
+   },
+   {
+    "name": "α-thujene",
+    "note": "50–61% of the essential oil (5–9% of the resin)"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "who": true,
+   "notes": "WHO vol. 4 (2009) covers Gummi Boswellii from B. serrata. Sold as a dietary supplement in the US. NCCIH notes the resin of B. serrata or other Boswellia species is the source of frankincense."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "WHO: not recommended under 12 (lack of safety data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to the resin",
+    "Pregnancy and breastfeeding in medicinal doses (WHO: not recommended, no safety data)"
+   ],
+   "sideEffects": [
+    "Minor stomach and gut upsets in trials (WHO)"
+   ],
+   "toxicity": "No interactions reported by WHO. NCCIH: likely safe orally at up to 1,000 mg a day for 6 months and 2,400 mg a day for a month. Asthma and cancer patients should not replace prescribed treatment with it."
+  },
+  "history": "WHO describes the tree as native to India; when its thick bark is cut, a secretion oozes out and hardens into the gum resin. NCCIH notes that the resin of this and other Boswellia species is the source of frankincense, inhaled in aromatherapy or put on the skin. Of all the herbal products examined in the 2014 Cochrane review of oral herbs for osteoarthritis, Boswellia serrata was one of only two with enough trials to pool.",
+  "sources": [
+   {
+    "title": "NCCIH: Boswellia (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/boswellia"
+   },
+   {
+    "title": "Cameron M, Chrubasik S. Oral herbal therapies for treating osteoarthritis. Cochrane Database Syst Rev 2014;(5):CD002947",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24848732/"
+   },
+   {
+    "title": "Yu G et al. Effectiveness of Boswellia and Boswellia extract for osteoarthritis patients: a systematic review and meta-analysis. BMC Complement Med Ther 2020;20:225",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32680575/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Gummi Boswellii",
+    "url": "https://iris.who.int/handle/10665/42052"
+   }
+  ],
+  "checked": "2026-10-24"
+ }
+]
