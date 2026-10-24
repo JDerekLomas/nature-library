@@ -502,5 +502,71 @@
   "name": "Heavy periods",
   "system": "reproductive",
   "redFlags": "Soaking through a pad or tampon every hour, bleeding between periods or after sex, or feeling faint needs medical assessment."
+ },
+ {
+  "id": "osteoporosis",
+  "name": "Osteoporosis and bone health",
+  "system": "musculoskeletal",
+  "redFlags": "A fracture from a minor fall, sudden back pain or loss of height needs assessment."
+ },
+ {
+  "id": "overactive-bladder",
+  "name": "Overactive bladder and night-time urination",
+  "system": "urinary",
+  "redFlags": "Blood in the urine, pain, fever, or new symptoms in men over 50 need checking."
+ },
+ {
+  "id": "tuberculosis",
+  "name": "Tuberculosis",
+  "system": "respiratory",
+  "redFlags": "Tuberculosis is curable only with a full course of antibiotics. A cough over three weeks, night sweats or coughing blood needs testing."
+ },
+ {
+  "id": "leprosy",
+  "name": "Leprosy",
+  "system": "skin",
+  "redFlags": "Leprosy is cured with free multidrug therapy from the WHO. Numb skin patches need a clinician."
+ },
+ {
+  "id": "hiv",
+  "name": "HIV",
+  "system": "immune",
+  "redFlags": "HIV is controlled only by antiretroviral therapy. Some herbs (notably St John's wort) make antiretrovirals fail."
+ },
+ {
+  "id": "epilepsy",
+  "name": "Epilepsy and seizures",
+  "system": "nervous",
+  "redFlags": "A seizure lasting over five minutes, or a first seizure, is an emergency. Never stop anti-seizure medicine; some herbs lower the seizure threshold."
+ },
+ {
+  "id": "contraception",
+  "name": "Contraception",
+  "system": "reproductive",
+  "redFlags": "No herb is a reliable contraceptive. Some reduce the effect of hormonal contraceptives."
+ },
+ {
+  "id": "irregular-periods",
+  "name": "Irregular or absent periods",
+  "system": "reproductive",
+  "redFlags": "Missed periods may mean pregnancy; absent periods for three months, or bleeding after menopause, need assessment."
+ },
+ {
+  "id": "pregnancy",
+  "name": "Pregnancy and after birth",
+  "system": "reproductive",
+  "redFlags": "Bleeding, severe pain, headache with vision changes, or reduced baby movements need urgent care. Many herbs are unsafe in pregnancy."
+ },
+ {
+  "id": "dizziness",
+  "name": "Dizziness and vertigo",
+  "system": "nervous",
+  "redFlags": "Dizziness with chest pain, fainting, slurred speech, weakness or a sudden severe headache is an emergency."
+ },
+ {
+  "id": "pcos",
+  "name": "Polycystic ovary syndrome",
+  "system": "endocrine",
+  "redFlags": ""
  }
 ]

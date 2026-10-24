@@ -141,6 +141,7 @@ export default async function RemedyPage({ params }: { params: Promise<{ lang: s
             )}
           </header>
 
+          {uses.length > 0 && (
           <Sec title={R.usedFor}>
             <ul className="border-t rule">
               {uses.map((u, i) => (
@@ -161,6 +162,7 @@ export default async function RemedyPage({ params }: { params: Promise<{ lang: s
               ))}
             </ul>
           </Sec>
+          )}
 
           {r.preparations && r.preparations.length > 0 && (
             <Sec title={R.preparations}>
