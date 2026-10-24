@@ -32,7 +32,7 @@ The Apothecary is the library's materia medica: which plants (and fungi) people 
   // the same plant in each healing tradition, under its own name
   "traditions": [
     {
-      "tradition": "Unani",                 // Ayurveda | Unani | Traditional Chinese Medicine | Kampo | Western herbalism | European folk medicine | Siddha | Tibetan | African traditional medicine | Indigenous North American | Andean / Amazonian | Mesoamerican | Middle Eastern | Pacific / Polynesian | Aboriginal Australian | Modern pharmacology
+      "tradition": "Unani",                 // Ayurveda | Unani | Traditional Chinese Medicine | Kampo | Western herbalism | European folk medicine | Siddha | Tibetan | African traditional medicine | Indigenous North American | Andean / Amazonian | Mesoamerican | Middle Eastern | Southeast Asian (Jamu, Thai, Philippine…) | Pacific / Polynesian | Aboriginal Australian | Modern pharmacology
       "name": "Babunah",
       "uses": "What the tradition uses it for, in its own terms (e.g. temperament 'hot and dry in the first degree').",
       "text": "Named classical source if known (Ibn Sina, Canon of Medicine; Charaka Samhita; Shennong Bencao Jing)."

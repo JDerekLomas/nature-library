@@ -1,0 +1,3825 @@
+[
+ {
+  "slug": "prunus-avium",
+  "scientific": "Prunus avium",
+  "synonyms": [
+   "Cerasus avium"
+  ],
+  "common": "Sweet cherry",
+  "otherNames": [
+   "Wild cherry / gean / mazzard (English)",
+   "Merisier, cerise (French)",
+   "Süßkirsche (German)",
+   "Cereza (Spanish)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "ripe fruit",
+   "fruit stalks"
+  ],
+  "summary": "Sweet cherries are a food first and a medicine only in a modest sense. Small feeding studies with Bing sweet cherries lowered blood urate and some inflammation markers in healthy adults, and an observational study linked eating cherries with fewer gout flares. The stones, leaves and bark contain cyanide-releasing amygdalin.",
+  "actions": [
+   "antioxidant",
+   "anti-inflammatory",
+   "diuretic"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "gout",
+    "evidence": "limited",
+    "summary": "In 633 people with gout followed online for a year, eating cherries in the previous two days was linked to a 35% lower risk of a flare (odds ratio 0.65). This was an observational case-crossover study, and the type of cherry was not specified. In 10 healthy women, 280 g of Bing sweet cherries lowered plasma urate about 15% five hours later.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "A 2018 review counted 29 small, mostly short human studies of sweet and tart cherries (only 7 with sweet cherries). Most reported lower markers of oxidative stress or inflammation, but trials were brief and many used tart cherry (Prunus cerasus), not sweet cherry.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "The same review found four small studies reporting better sleep with cherry products, almost all with tart cherry; sweet cherry itself is barely tested.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Queues de cerise (cherry stalks)",
+    "uses": "Dried fruit stalks brewed as a tea, described as astringent, cough-easing and diuretic; not tested in clinical trials."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Sweet cherry (Bing and other cultivars)",
+    "uses": "Studied as a whole food for blood urate and inflammation markers; no medicine is derived from it."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh ripe cherries eaten whole, stones discarded.",
+    "amount": "Jacob et al. 2003 (study amount, not a recommendation): 280 g (two servings) of Bing sweet cherries.",
+    "for": [
+     "gout"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "anthocyanins",
+    "note": "red-purple pigments; the main polyphenols measured in cherry studies"
+   },
+   {
+    "name": "vitamin C",
+    "note": "present as dehydroascorbic acid, which the body converts to vitamin C"
+   },
+   {
+    "name": "amygdalin",
+    "note": "cyanogenic glycoside in the kernel (inside the stone); releases cyanide when crushed and digested"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA, Commission E or WHO monograph. Sold as food and as juice or extract supplements."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "Ripe fruit is an ordinary food; whole stones are a choking hazard for young children.",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to cherries or other Rosaceae fruits"
+   ],
+   "sideEffects": [
+    "Loose stools or wind after large amounts of fruit"
+   ],
+   "toxicity": "The kernels inside the stones, the leaves and the bark contain amygdalin, which releases hydrogen cyanide when crushed and eaten. Swallowing whole stones is not a cyanide risk; crushing and eating many kernels is."
+  },
+  "history": "The stalks of the fruit have long been kept in European country medicine for a tea described as astringent, cough-easing and diuretic. Modern interest began with the reputation of cherries against gout, which a 2003 urate study in healthy women and a 2012 study of people with gout set out to test.",
+  "sources": [
+   {
+    "title": "Zhang Y et al. Cherry consumption and decreased risk of recurrent gout attacks. Arthritis Rheum 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23023818/"
+   },
+   {
+    "title": "Jacob RA et al. Consumption of cherries lowers plasma urate in healthy women. J Nutr 2003",
+    "url": "https://doi.org/10.1093/jn/133.6.1826"
+   },
+   {
+    "title": "Kelley DS et al. A review of the health benefits of cherries. Nutrients 2018",
+    "url": "https://doi.org/10.3390/nu10030368"
+   },
+   {
+    "title": "NCI PDQ: Laetrile/Amygdalin (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/laetrile-pdq"
+   },
+   {
+    "title": "Wikipedia: Prunus avium (uses; cyanogenic glycosides in plant parts)",
+    "url": "https://en.wikipedia.org/wiki/Prunus_avium"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "prunus-persica",
+  "scientific": "Prunus persica",
+  "synonyms": [
+   "Amygdalus persica",
+   "Persica vulgaris"
+  ],
+  "common": "Peach",
+  "otherNames": [
+   "Táo rén, peach kernel (Chinese, as medicine)",
+   "Persicae Semen (pharmacopoeial Latin)",
+   "Pêche (French)",
+   "Melocotón (Spanish)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed kernel",
+   "fruit"
+  ],
+  "summary": "The fruit is food; the medicine is the kernel inside the stone, which Chinese medicine uses as táo rén. The kernel is rich in amygdalin, the cyanide-releasing compound behind the discredited cancer remedy laetrile, so the part that is prescribed is also the part that poisons. Peach is also a common cause of fruit allergy, sometimes severe.",
+  "actions": [
+   "laxative",
+   "emmenagogue"
+  ],
+  "systems": [
+   "digestive",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "Táo rén is used in Chinese medicine for dry-type constipation and in digestive formulas; a 2024 review lists digestive use among its clinical applications but cites no controlled trials of the kernel alone.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Chinese medicine classes the kernel as a herb that moves blood, used in gynaecological formulas for painful or absent periods; modern evidence is laboratory and animal work.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "Laetrile and amygdalin, made from Prunus kernels, were promoted as cancer cures. A Cochrane review found no randomised trials showing any benefit, and cyanide poisoning makes them dangerous.",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Táo rén (桃仁)",
+    "uses": "Seed of the mature peach, used to 'invigorate the blood and dispel stasis' in gynaecological, cardiovascular and injury formulas, and to moisten the intestines."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Amygdalin / laetrile",
+    "uses": "Kernel extracts sold as a cancer treatment; no benefit shown in clinical review, and a risk of cyanide poisoning."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In Chinese medicine the processed kernel is crushed and boiled as one ingredient in a multi-herb formula, prescribed by a practitioner; it is not taken raw."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "amygdalin",
+    "note": "cyanogenic glycoside; gut enzymes release hydrogen cyanide from it"
+   },
+   {
+    "name": "prunasin",
+    "note": "related cyanogenic glycoside"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "EFSA (2016) set an acute reference dose for cyanide from raw apricot kernels and warned that eating raw kernels can exceed it; the same chemistry applies to peach kernels."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "Children are most at risk from cyanide in kernels because of their low body weight.",
+   "interactions": [],
+   "contraindications": [
+    "Peach or other Rosaceae fruit allergy (for the fruit)",
+    "Raw or unprocessed kernels in any amount as self-treatment"
+   ],
+   "sideEffects": [
+    "Oral allergy syndrome, hives, and in some people anaphylaxis from the fruit or peel"
+   ],
+   "toxicity": "Kernels release cyanide when chewed and digested, and poisoning can be fatal. In a Spanish series of 70 peach-allergic patients, most had oral allergy symptoms and 26% had systemic reactions."
+  },
+  "history": "Peaches were domesticated in China, where the kernel entered the materia medica as táo rén. In the 20th century amygdalin from apricot and other Prunus kernels was marketed as laetrile, a cancer cure; a Cochrane review found no trial evidence of benefit and a real risk of cyanide poisoning.",
+  "sources": [
+   {
+    "title": "Traditional use, phytochemistry, pharmacology, toxicology and clinical applications of Persicae Semen: a review. Chin J Integr Med 2024",
+    "url": "https://doi.org/10.1007/s11655-024-3815-4"
+   },
+   {
+    "title": "Milazzo S, Horneber M. Laetrile treatment for cancer. Cochrane Database Syst Rev 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25918920/"
+   },
+   {
+    "title": "NCI PDQ: Laetrile/Amygdalin (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/laetrile-pdq"
+   },
+   {
+    "title": "EFSA CONTAM Panel. Acute health risks related to the presence of cyanogenic glycosides in raw apricot kernels. EFSA Journal 2016",
+    "url": "https://doi.org/10.2903/j.efsa.2016.4424"
+   },
+   {
+    "title": "Cuesta-Herranz J et al. Peach allergy pattern: experience in 70 patients. Allergy 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9491233/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cinchona-officinalis",
+  "scientific": "Cinchona officinalis",
+  "synonyms": [],
+  "common": "Quinine tree",
+  "otherNames": [
+   "Cinchona / Peruvian bark / Jesuits' bark (English)",
+   "Quina, cascarilla (Spanish)",
+   "Quinquina (French)",
+   "Chinarinde (German)"
+  ],
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "Cinchona bark gave the world quinine, the first effective drug against malaria and for three centuries the only one. Quinine is still used, but intravenous artesunate has replaced it as first choice for severe malaria because it saves more lives. The bark's alkaloids are potent and can cause serious blood, heart and hearing reactions.",
+  "actions": [
+   "antimalarial",
+   "febrifuge",
+   "bitter"
+  ],
+  "systems": [
+   "immune",
+   "digestive",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "strong",
+    "summary": "Quinine is an approved antimalarial. A Cochrane review of 8 trials (7,429 patients) found intravenous artesunate cut deaths from severe malaria compared with quinine (risk ratio 0.61 in adults, 0.76 in children), so quinine is now the alternative where artesunate is unavailable; it remains important in the first trimester of pregnancy.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "limited",
+    "summary": "For leg cramps, a Cochrane review of 23 trials found quinine reduced cramp number by 28% over two weeks, but the US FDA label warns that serious, life-threatening blood reactions mean the risk outweighs any benefit for night-time leg cramps.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "Commission E approved cinchona bark as a bitter for loss of appetite and dyspeptic complaints such as bloating; this rests on long use rather than trials.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Part of the same Commission E indication for dyspepsia, flatulence and bloating.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Quina, cascarilla",
+    "uses": "Bark used for fevers and chills in the Andes of Peru, Ecuador and Bolivia; whether it was used before Spanish contact is debated by historians."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Jesuits' bark, Peruvian bark",
+    "uses": "Powdered bark for 'intermittent fevers' (malaria) from the 1630s; later a bitter tonic for poor appetite."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Quinine; quinidine",
+    "uses": "Quinine sulfate for malaria; quinidine was used for heart rhythm disorders and for severe malaria."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried, powdered bark, as listed by Commission E for appetite loss and dyspepsia.",
+    "amount": "Commission E (as summarised by Altmeyers): 1–3 g bark daily.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "quinine",
+    "note": "antimalarial alkaloid, isolated in 1820"
+   },
+   {
+    "name": "quinidine",
+    "note": "stereoisomer of quinine; antiarrhythmic and antimalarial"
+   },
+   {
+    "name": "cinchonine and cinchonidine",
+    "note": "related alkaloids"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": false,
+   "drug": "Quinine sulfate (Qualaquin, US) and quinine injections for malaria",
+   "notes": "Not assessed by the EMA HMPC. The FDA requires a boxed warning against using quinine for night-time leg cramps."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "Commission E summary: bark not recommended under 12 (lack of data). Quinine for malaria in children is given only under medical care.",
+   "interactions": [
+    {
+     "with": "drugs that prolong the QT interval",
+     "effect": "Quinine prolongs the QT interval; combined use raises the risk of dangerous arrhythmia.",
+     "severity": "major"
+    },
+    {
+     "with": "digoxin",
+     "effect": "Quinine can raise digoxin levels; the FDA label advises monitoring.",
+     "severity": "major"
+    },
+    {
+     "with": "warfarin and oral anticoagulants",
+     "effect": "Cinchona alkaloids may enhance anticoagulant effect.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Prolonged QT interval",
+    "G6PD deficiency",
+    "Previous quinine reaction, including low platelets, TTP or HUS",
+    "Pregnancy (for the bark as a bitter, per Commission E summary)",
+    "Stomach or duodenal ulcers (bark)"
+   ],
+   "sideEffects": [
+    "Cinchonism: ringing in the ears, hearing loss, headache, nausea, dizziness, blurred vision",
+    "Immune-mediated low platelets and thrombotic microangiopathy",
+    "Low blood sugar",
+    "Haemolysis in G6PD deficiency"
+   ],
+   "toxicity": "Quinine is a common cause of drug-induced low platelets and the most common cause of drug-induced thrombotic microangiopathy. Cinchonism at high doses can progress to deafness, blindness and disturbances of heart rhythm. Not for home use."
+  },
+  "history": "Cinchona bark reached Europe from Peru in the 1630s, associated with the Jesuits, and became the standard remedy for intermittent fevers. In 1820 the French pharmacists Pelletier and Caventou isolated quinine. Almost 400 years after its effect was first documented it is still in use, though trials comparing it with artesunate have moved it to second place for severe malaria.",
+  "sources": [
+   {
+    "title": "Achan J et al. Quinine, an old anti-malarial drug in a modern world: role in the treatment of malaria. Malar J 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21609473/"
+   },
+   {
+    "title": "Sinclair D et al. Artesunate versus quinine for treating severe malaria. Cochrane Database Syst Rev 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22696354/"
+   },
+   {
+    "title": "WHO guidelines for malaria",
+    "url": "https://www.who.int/publications/i/item/guidelines-for-malaria"
+   },
+   {
+    "title": "El-Tawil S et al. Quinine for muscle cramps. Cochrane Database Syst Rev 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25842375/"
+   },
+   {
+    "title": "US FDA label: Qualaquin (quinine sulfate) capsules, 2013",
+    "url": "https://www.accessdata.fda.gov/drugsatfda_docs/label/2013/021799s023lbl.pdf"
+   },
+   {
+    "title": "Altmeyers Encyclopedia: Cinchonae cortex (Commission E monograph summary)",
+    "url": "https://www.altmeyers.org/en/naturopathy/cinchonae-cortex-143547"
+   },
+   {
+    "title": "Liles NW et al. Diversity and severity of adverse reactions to quinine: a systematic review. Am J Hematol 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26822544/"
+   },
+   {
+    "title": "Wikipedia: Quinine (history; isolation 1820)",
+    "url": "https://en.wikipedia.org/wiki/Quinine"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "coffea-arabica",
+  "scientific": "Coffea arabica",
+  "synonyms": [],
+  "common": "Arabica coffee",
+  "otherNames": [
+   "Qahwa (Arabic)",
+   "Buna (Amharic)",
+   "Café (French, Spanish)",
+   "Kaffee (German)"
+  ],
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "roasted seeds (beans)"
+  ],
+  "summary": "Coffee is the world's main source of caffeine, which is also an approved medicine: added to painkillers, and given to premature babies to prevent pauses in breathing (apnoea of prematurity). Large reviews of observational studies link moderate coffee drinking with lower death rates, but associations cannot prove cause, and high intake in pregnancy is linked to low birth weight and pregnancy loss.",
+  "actions": [
+   "stimulant",
+   "diuretic",
+   "analgesic"
+  ],
+  "systems": [
+   "nervous",
+   "mind",
+   "respiratory",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "headache",
+    "evidence": "strong",
+    "summary": "A Cochrane review of 20 studies found that adding 100 mg or more of caffeine to paracetamol or ibuprofen gave about 5–10% more people good pain relief (number needed to treat about 14), including for headache.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "strong",
+    "summary": "The same review covered dental, postpartum and other acute pain; the small benefit did not depend on the type of pain or painkiller.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "fatigue",
+    "evidence": "strong",
+    "summary": "Caffeine's alerting effect is well established; the EMA green tea monograph notes caffeine-containing preparations counteract sedatives, which reflects the same stimulant action.",
+    "sources": [
+     6
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "An umbrella review of meta-analyses found coffee drinking associated with lower risk of several liver conditions; these are observational associations.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Middle Eastern",
+    "name": "Qahwa",
+    "uses": "Drunk by Sufis in Yemen in the 15th century to stay awake for night devotions, then spread through the Ottoman world as a social drink."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Buna",
+    "uses": "In Ethiopia, where Coffea arabica grows wild, coffee is central to daily ceremony."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Caffeine",
+    "uses": "Caffeine citrate for apnoea of prematurity; caffeine as an adjuvant in combination analgesics."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Roasted ground beans brewed with hot water; paper-filtered coffee retains less of the cholesterol-raising oils than boiled or unfiltered coffee.",
+    "for": [
+     "fatigue"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "caffeine",
+    "note": "adenosine-receptor antagonist; the stimulant and drug"
+   },
+   {
+    "name": "cafestol and kahweol",
+    "note": "diterpene oils of unfiltered coffee; raise LDL cholesterol"
+   },
+   {
+    "name": "chlorogenic acids",
+    "note": "main polyphenols of coffee"
+   },
+   {
+    "name": "trigonelline",
+    "note": "alkaloid that breaks down to niacin on roasting"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "drug": "Caffeine citrate (apnoea of prematurity); caffeine in combination analgesics",
+   "notes": "Coffee itself is a food. EFSA published a scientific opinion on the safety of caffeine in 2015."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "likely safe",
+   "children": "Caffeine is given as a drug to premature babies with apnoea only under neonatal care.",
+   "interactions": [
+    {
+     "with": "sedatives",
+     "effect": "Caffeine reduces the effect of sedative medicines.",
+     "severity": "moderate"
+    },
+    {
+     "with": "sympathomimetic drugs (e.g. decongestants, stimulants)",
+     "effect": "Caffeine increases their side effects such as racing heart and jitteriness.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "High intake in pregnancy (associated with low birth weight, preterm birth and pregnancy loss)"
+   ],
+   "sideEffects": [
+    "Insomnia, jitteriness and anxiety at high intake",
+    "Palpitations",
+    "Raised total and LDL cholesterol, dose-related and larger with boiled or unfiltered coffee (meta-analysis of 14 trials)"
+   ]
+  },
+  "history": "Coffee drinking is first documented among Sufis in Yemen in the 15th century, from a shrub native to Ethiopia. In 2006 the international CAP trial showed that caffeine given to very premature babies for apnoea reduced chronic lung disease, and a Cochrane review now names caffeine the preferred drug for that use.",
+  "sources": [
+   {
+    "title": "Poole R et al. Coffee consumption and health: umbrella review of meta-analyses of multiple health outcomes. BMJ 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29167102/"
+   },
+   {
+    "title": "Derry CJ et al. Caffeine as an analgesic adjuvant for acute pain in adults. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25502052/"
+   },
+   {
+    "title": "Henderson-Smart DJ, De Paoli AG. Methylxanthine treatment for apnoea in preterm infants. Cochrane Database Syst Rev 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21154343/"
+   },
+   {
+    "title": "Schmidt B et al. Caffeine therapy for apnea of prematurity. N Engl J Med 2006",
+    "url": "https://doi.org/10.1056/NEJMoa054065"
+   },
+   {
+    "title": "Jee SH et al. Coffee consumption and serum lipids: a meta-analysis of randomized controlled clinical trials. Am J Epidemiol 2001",
+    "url": "https://doi.org/10.1093/aje/153.4.353"
+   },
+   {
+    "title": "EFSA NDA Panel. Scientific opinion on the safety of caffeine. EFSA Journal 2015",
+    "url": "https://doi.org/10.2903/j.efsa.2015.4102"
+   },
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Camellia sinensis, non fermentatum folium (caffeine interactions, section 4.5)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/camelliae-sinensis-non-fermentatum-folium"
+   },
+   {
+    "title": "Wikipedia: Coffee (history in Yemen and Ethiopia)",
+    "url": "https://en.wikipedia.org/wiki/Coffee"
+   },
+   {
+    "title": "NCCIH: Green Tea (caffeine in pregnancy and breastfeeding)",
+    "url": "https://www.nccih.nih.gov/health/green-tea"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "citrus-x-aurantium",
+  "scientific": "Citrus x aurantium",
+  "synonyms": [
+   "Citrus × aurantium",
+   "Citrus aurantium",
+   "Citrus sinensis (sweet orange, now often treated within C. × aurantium)"
+  ],
+  "common": "Sweet orange",
+  "otherNames": [
+   "Bitter orange, Seville orange (sour forms)",
+   "Naranja (Spanish)",
+   "Pomeranze (German, bitter orange)"
+  ],
+  "family": "Rutaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit and juice",
+   "peel",
+   "flowers (neroli, orange-flower water)",
+   "unripe fruit (bitter orange extracts)"
+  ],
+  "summary": "This name covers both the sweet orange and the bitter or Seville orange. Oranges and lemons were the sailors' cure for scurvy long before vitamin C was known. Bitter orange peel is a classic European bitter for poor appetite, while bitter-orange extracts sold for weight loss contain synephrine, which raises blood pressure and has not been shown to help.",
+  "actions": [
+   "bitter",
+   "carminative",
+   "antioxidant",
+   "stimulant"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "cardiovascular",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "mouth",
+    "evidence": "strong",
+    "summary": "Scurvy, whose signs include bleeding gums, easy bruising and weakness, is caused by lack of vitamin C. Citrus fruit cures and prevents it: James Lind compared six treatments in a controlled trial in 1747, and adequate vitamin C completely prevents and cures the disease.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "Commission E approved bitter orange peel for loss of appetite and dyspeptic complaints, on the basis of long use; it has not been assessed by the EMA.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Part of the same Commission E indication for dyspepsia.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "against",
+    "summary": "A 2022 meta-analysis of 18 trials found synephrine (the main bitter-orange stimulant) did not produce significant weight loss and raised systolic blood pressure by about 6 mmHg and diastolic by about 4 mmHg with prolonged use. NCCIH: bitter orange has not been clearly shown to help any health purpose.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "This is about vitamin C, not oranges as such. A Cochrane review found regular vitamin C did not prevent colds in the general population and shortened them only slightly (about 8% in adults); taking it once a cold had started showed no consistent effect.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Aurantii amari pericarpium (bitter orange peel)",
+    "uses": "Dried peel as a bitter and aromatic before meals for poor appetite and indigestion."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Oranges and lemons (sailors' remedy)",
+    "uses": "For centuries sailors and some ships' surgeons used oranges and lemons to prevent and cure scurvy, before physicians accepted it."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "p-Synephrine, bitter orange extract",
+    "uses": "Sold in weight-loss and sports supplements; banned by the NCAA as a stimulant; FDA testing found some products adulterated with synthetic amines."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried bitter orange peel steeped in hot water and drunk before meals.",
+    "amount": "Commission E (as summarised by Altmeyers): 4–6 g dried peel daily; tincture 2–3 g daily.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Fresh sweet oranges or juice as a source of vitamin C.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "vitamin C (ascorbic acid)",
+    "note": "the antiscorbutic factor"
+   },
+   {
+    "name": "p-synephrine",
+    "note": "stimulant amine in bitter orange; resembles ephedrine in structure but acts differently"
+   },
+   {
+    "name": "bergapten, bergamottin and 6',7'-dihydroxybergamottin",
+    "note": "furanocoumarins in Seville orange; inhibit gut CYP3A4 like grapefruit"
+   },
+   {
+    "name": "hesperidin and naringin",
+    "note": "citrus flavonoids"
+   },
+   {
+    "name": "limonene",
+    "note": "main compound of the peel oil"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": false,
+   "notes": "Commission E approved bitter orange peel for dyspepsia and loss of appetite; the EMA HMPC has not assessed it. Germany's Federal Institute for Risk Assessment has warned about high-synephrine supplements."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Sweet oranges are an ordinary food. Bitter orange or synephrine supplements are not for children.",
+   "interactions": [
+    {
+     "with": "CYP3A4 substrates (e.g. felodipine and other calcium-channel blockers)",
+     "effect": "Seville orange juice raised felodipine exposure by 76%, similar to grapefruit juice, by inactivating gut CYP3A4. Sweet orange juice does not do this.",
+     "severity": "major"
+    },
+    {
+     "with": "ciclosporin",
+     "effect": "Altmeyers' summary of the monograph reports significantly reduced ciclosporin absorption with bitter orange peel above about 6 g a day.",
+     "severity": "major"
+    },
+    {
+     "with": "stimulants and blood-pressure medicines",
+     "effect": "Synephrine raises blood pressure and heart rate in trials; combining with other stimulants such as caffeine adds to this.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "High blood pressure, heart rhythm disorders or heart disease (for synephrine-containing bitter orange extracts)",
+    "Pregnancy and breastfeeding (bitter orange supplements; NCCIH)"
+   ],
+   "sideEffects": [
+    "Photosensitivity on skin from furanocoumarins in the peel, especially in fair-skinned people",
+    "Raised blood pressure and heart rate with synephrine extracts",
+    "Heart attacks, strokes and arrhythmias reported with multi-ingredient products containing bitter orange"
+   ]
+  },
+  "history": "In the last five centuries sailors used oranges and lemons against scurvy while university physicians argued over the cause. In 1747 the naval surgeon James Lind compared six proposed cures in a prospective controlled trial, half a century before the British Navy adopted citrus. In the 20th century the active factor was identified as vitamin C.",
+  "sources": [
+   {
+    "title": "James Lind Library: Lind J (1753) A treatise of the scurvy",
+    "url": "https://www.jameslindlibrary.org/lind-j-1753/"
+   },
+   {
+    "title": "Baron JH. Sailors' scurvy before and after James Lind – a reassessment. Nutr Rev 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19519673/"
+   },
+   {
+    "title": "Altmeyers Encyclopedia: Aurantii amari epicarpium et mesocarpium (Commission E summary)",
+    "url": "https://altmeyers.org/en/naturopathy/aurantii-amari-epicarpium-et-mesocarpium-143865"
+   },
+   {
+    "title": "Koncz D et al. The safety and efficacy of Citrus aurantium (bitter orange) extracts and p-synephrine: a systematic review and meta-analysis. Nutrients 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36235672/"
+   },
+   {
+    "title": "NCCIH: Bitter Orange",
+    "url": "https://www.nccih.nih.gov/health/bitter-orange"
+   },
+   {
+    "title": "Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23440782/"
+   },
+   {
+    "title": "Malhotra S et al. Seville orange juice–felodipine interaction: comparison with dilute grapefruit juice and involvement of furocoumarins. Clin Pharmacol Ther 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11180034/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "citrus-x-limon",
+  "scientific": "Citrus x limon",
+  "synonyms": [
+   "Citrus × limon",
+   "Citrus limon"
+  ],
+  "common": "Lemon",
+  "otherNames": [
+   "Limón (Spanish)",
+   "Citron (French)",
+   "Zitrone (German)"
+  ],
+  "family": "Rutaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "juice",
+   "fruit",
+   "peel"
+  ],
+  "summary": "Lemon juice was the antiscorbutic of the Royal Navy, and scurvy is the one condition citrus truly cures, through vitamin C. Today lemon juice is studied as a cheap source of citrate for people who form calcium kidney stones. For colds, the evidence is about vitamin C, and it is modest.",
+  "actions": [
+   "antioxidant",
+   "diuretic"
+  ],
+  "systems": [
+   "urinary",
+   "immune",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "mouth",
+    "evidence": "strong",
+    "summary": "Scurvy, whose signs include bleeding gums, bruising and weakness, is vitamin C deficiency; citrus juice prevents and cures it. Sailors used oranges and lemons for centuries, and the British Navy adopted citrus about half a century after Lind's 1747 trial.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "limited",
+    "summary": "Lemon juice is the richest common juice in citric acid (about 1.44 g per fluid ounce). In a small retrospective study of 11 people with low urinary citrate, lemonade therapy for about 44 months raised urinary citrate and stone formation fell from 1.00 to 0.13 stones per patient per year; the authors call for a randomised trial.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "Evidence concerns vitamin C, not lemon itself: regular vitamin C slightly shortens colds (about 8% in adults) but does not prevent them in the general population, and taking it after a cold starts showed no consistent benefit.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Lemon juice (sailors' antiscorbutic)",
+    "uses": "Carried and drunk at sea against scurvy by sailors and ships' surgeons for centuries before physicians accepted it."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Citrate (as in potassium citrate)",
+    "uses": "Lemonade therapy studied as an alternative for people with low urinary citrate who cannot tolerate potassium citrate."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "juice",
+    "how": "Lemon juice diluted in water as lemonade, as used in the study of people with low urinary citrate.",
+    "for": [
+     "kidney-stones"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Lemon juice or fruit as a source of vitamin C.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "citric acid / citrate",
+    "note": "inhibits calcium crystal formation in urine"
+   },
+   {
+    "name": "vitamin C (ascorbic acid)",
+    "note": "the antiscorbutic factor"
+   },
+   {
+    "name": "limonene and citral",
+    "note": "main compounds of the peel oil"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Food; no herbal monograph."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "An ordinary food.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": []
+  },
+  "history": "Through the 17th and 18th centuries naval surgeons argued over the cause of scurvy while sailors carried citrus. After James Lind's 1747 trial the British Navy eventually issued lemon juice and scurvy declined; when lime juice was substituted for lemon juice around 1860 the disease returned, especially on polar expeditions.",
+  "sources": [
+   {
+    "title": "Baron JH. Sailors' scurvy before and after James Lind – a reassessment. Nutr Rev 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19519673/"
+   },
+   {
+    "title": "Kang DE et al. Long-term lemonade based dietary manipulation in patients with hypocitraturic nephrolithiasis. J Urol 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17382731/"
+   },
+   {
+    "title": "Penniston KL et al. Quantitative assessment of citric acid in lemon juice, lime juice, and commercially-available fruit juice products. J Endourol 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18290732/"
+   },
+   {
+    "title": "Hemilä H, Chalker E. Vitamin C for preventing and treating the common cold. Cochrane Database Syst Rev 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23440782/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "populus-tremuloides",
+  "scientific": "Populus tremuloides",
+  "synonyms": [],
+  "common": "Quaking aspen",
+  "otherNames": [
+   "Trembling aspen",
+   "Popple (North American English)"
+  ],
+  "family": "Salicaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark",
+   "leaves",
+   "buds"
+  ],
+  "summary": "A North American relative of the willows whose bark, like willow bark, contains salicylate glycosides. Indigenous nations used it for joint pain, coughs, colds, wounds and stomach complaints, and settlers used the bark as a substitute for quinine. It has not been tested in clinical trials.",
+  "actions": [
+   "analgesic",
+   "febrifuge",
+   "anti-inflammatory",
+   "astringent"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "respiratory",
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Recorded among Native American uses of quaking aspen for joint pain (Moerman's Native American ethnobotany).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Recorded Native American uses include coughs and colds.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "reflux",
+    "evidence": "traditional",
+    "summary": "Recorded Native American uses include heartburn and stomach pain.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used as a wound dressing in recorded Native American practice.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Indigenous North Americans and settlers in the western US extracted a substance from the bark as a substitute for quinine.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Quaking aspen",
+    "uses": "Joint pain, heartburn and stomach pain, wound dressing, colds, coughs, bed-wetting and other uses recorded across many nations.",
+    "text": "Moerman DE, Native American Ethnobotany (1998)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Aspen bark",
+    "uses": "Bark used by settlers of the western United States as a quinine substitute for fevers."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "salicin and related salicylate glycosides",
+    "note": "the same family of compounds as in willow bark, converted in the body to salicylic acid"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No monograph. The EMA monograph for willow bark (Salix), which shares the salicylate chemistry, is the nearest regulatory guide to cautions."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "By analogy with willow bark, the EMA contraindicates salicylate-containing bark preparations under 18 because of the risk of Reye's syndrome.",
+   "interactions": [
+    {
+     "with": "anticoagulants (e.g. warfarin)",
+     "effect": "By analogy with willow bark, salicylates may increase the effect of coumarin anticoagulants.",
+     "severity": "moderate"
+    },
+    {
+     "with": "aspirin and other NSAIDs",
+     "effect": "Additive salicylate and stomach-irritant effects; the EMA advises against combining willow bark with them without medical advice.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Allergy or asthma triggered by aspirin or other salicylates (by analogy with willow bark)",
+    "Active stomach ulcer",
+    "Bleeding disorders",
+    "G6PD deficiency"
+   ],
+   "sideEffects": [
+    "Not studied; by analogy with willow bark, stomach upset and allergic skin reactions"
+   ]
+  },
+  "history": "Native American uses of quaking aspen were gathered in Daniel Moerman's 1998 survey of Native American ethnobotany, ranging from joint pain and coughs to wound dressings. Its bark was also used by settlers in the western United States as a substitute for quinine.",
+  "sources": [
+   {
+    "title": "Brooklyn Botanic Garden, New York Metropolitan Flora: Populus tremuloides (medicinal uses citing Moerman 1998)",
+    "url": "https://nymf.bbg.org/species/576"
+   },
+   {
+    "title": "Wikipedia: Populus tremuloides (bark as quinine substitute)",
+    "url": "https://en.wikipedia.org/wiki/Populus_tremuloides"
+   },
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Salix, cortex (willow bark), Rev. 1 (2017)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "salix-alba",
+  "scientific": "Salix alba",
+  "synonyms": [],
+  "common": "White willow",
+  "otherNames": [
+   "Willow bark, Salicis cortex (pharmacy)",
+   "Weidenrinde (German)",
+   "Saule blanc (French)",
+   "Sauce blanco (Spanish)"
+  ],
+  "family": "Salicaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "Willow bark is the herbal ancestor of aspirin: its salicin is turned into salicylic acid in the body. Standardised extracts have a European well-established-use monograph for short-term low back pain, backed by moderate-quality trials, and traditional use for minor joint pain, feverish colds and headache. It carries the same cautions as other salicylates.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "febrifuge"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "nervous",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "back-pain",
+    "evidence": "moderate",
+    "summary": "EMA well-established use for short-term low back pain. A Cochrane review found extracts standardised to 120 or 240 mg salicin daily probably better than placebo for short-term pain (2 trials, 261 people, moderate-quality evidence); in the largest trial 39% on the higher dose were pain-free in the last week versus 6% on placebo.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for relief of minor joint pain, not to be used for more than 4 weeks; acute arthritis needs medical advice.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for fever associated with the common cold; see a doctor if fever exceeds 39 °C or lasts more than 3 days.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for headache; see a doctor if it lasts more than a day.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "White willow bark",
+    "uses": "Dried powdered bark for 'agues and intermittent fevers', reported by Edward Stone in 1763 after seven years' use in about fifty people; later for rheumatic pain."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Salicin → salicylic acid → acetylsalicylic acid (aspirin)",
+    "uses": "Salicin from willow led to salicylic acid and then to aspirin; willow extract itself gives salicylate blood levels comparable to only a low dose of aspirin, and other constituents may add to its effect."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised ethanolic dry extract (8–14:1, about 15% total salicin) in tablets or capsules.",
+    "amount": "EMA monograph (well-established use): 393–786 mg extract up to twice daily (daily 393–1,572 mg), adults only, no more than 4 weeks.",
+    "for": [
+     "back-pain"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Comminuted bark steeped in boiling water.",
+    "amount": "EMA monograph (traditional use): 1–3 g in 150 ml boiling water, 3 times daily.",
+    "for": [
+     "arthritis",
+     "fever",
+     "headache"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "4 g bark in 200 ml water, boiled covered for 15 minutes, left 15 minutes and strained; drunk warm after meals.",
+    "amount": "EMA monograph (traditional use): one cup 3 times daily.",
+    "for": [
+     "arthritis",
+     "fever",
+     "headache"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "salicin and salicortin",
+    "note": "salicylate glycosides; hydrolysed to saligenin and oxidised to salicylic acid"
+   },
+   {
+    "name": "polyphenols and flavonoids",
+    "note": "may contribute to the analgesic effect beyond salicin (EMA)"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "well-established",
+   "who": false,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph (2017) covers Salix species including S. purpurea, S. daphnoides and S. fragilis: well-established use for low back pain, traditional use for minor joint pain, feverish colds and headache. Pharmacopoeial quality per Ph. Eur. monograph 1583."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "EMA: contraindicated under 18 because of the risk of Reye's syndrome.",
+   "interactions": [
+    {
+     "with": "anticoagulants (coumarins such as warfarin)",
+     "effect": "EMA: willow bark may increase their effect.",
+     "severity": "moderate"
+    },
+    {
+     "with": "aspirin, other salicylates and NSAIDs",
+     "effect": "EMA: combined use not recommended without medical advice; willow extract reduced platelet aggregation in patients.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Allergy to salicylates or other NSAIDs (angioedema, bronchospasm, urticaria)",
+    "Asthma due to salicylate sensitivity",
+    "Active peptic ulcer",
+    "Third trimester of pregnancy (first two trimesters and breastfeeding not recommended)",
+    "G6PD deficiency",
+    "Severe liver or kidney disease",
+    "Coagulation disorders",
+    "Under 18 years"
+   ],
+   "sideEffects": [
+    "Allergic reactions: rash, itching, hives, asthma",
+    "Stomach upset: nausea, vomiting, abdominal pain, diarrhoea, heartburn"
+   ]
+  },
+  "history": "In 1763 the Reverend Edward Stone of Chipping Norton reported to the Royal Society that powdered white willow bark eased 'agues' in about fifty people; he had found no earlier record of willow for fevers, and popular stories of ancient willow use are disputed. Salicin was isolated in crystalline form in 1828 by Henri Leroux, and salicylic acid from it led to aspirin, which does not occur in nature. EMA data show a 240 mg salicin dose of extract gives salicylate exposure equal to only about 87 mg of aspirin.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Salix [various species], cortex, Rev. 1 (2017)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-salix-various-species-including-s-purpurea-l-s-daphnoides-vill-s-fragilis-l-cortex_en.pdf"
+   },
+   {
+    "title": "Oltean H et al. Herbal medicine for low-back pain. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25536022/"
+   },
+   {
+    "title": "Chrubasik S et al. Treatment of low back pain exacerbations with willow bark extract: a randomized double-blind study. Am J Med 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10936472/"
+   },
+   {
+    "title": "EMA: Salicis cortex – herbal medicinal product (summary page)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/salicis-cortex"
+   },
+   {
+    "title": "Wikipedia: Salix alba (Edward Stone 1763; isolation of salicin 1828)",
+    "url": "https://en.wikipedia.org/wiki/Salix_alba"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "blighia-sapida",
+  "scientific": "Blighia sapida",
+  "synonyms": [],
+  "common": "Ackee",
+  "otherNames": [
+   "Akee (Jamaica)",
+   "Iṣin (Yoruba)"
+  ],
+  "family": "Sapindaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark",
+   "leaves",
+   "seeds",
+   "ripe arils (as food)"
+  ],
+  "summary": "A West African tree whose ripe arils are Jamaica's national dish and whose unripe fruit causes 'Jamaican vomiting sickness', a toxic hypoglycaemia that can kill. The bark and leaves have many uses in West African folk medicine, but clinical testing is absent, and the plant's real medical significance is as a poison to recognise.",
+  "actions": [
+   "antibacterial",
+   "astringent"
+  ],
+  "systems": [
+   "digestive",
+   "eyes-ears",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "A 2019 review records bark, leaf, capsule and root preparations used in West Africa for diarrhoea and dysentery; extracts showed antidiarrhoeal activity only in laboratory and animal work.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Leaf preparations are recorded as a folk treatment for conjunctivitis; untested in people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Recorded West African use for fevers; no clinical studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "traditional",
+    "summary": "Used for skin and bacterial infections in folk medicine; some extracts were antimicrobial in vitro.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Iṣin (Yoruba), ackee",
+    "uses": "Bark, leaves, capsules, roots and seeds used for diarrhoea, conjunctivitis, fever, internal bleeding, dysentery and skin infections; seeds and leaves also as insect repellents."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Hypoglycin A",
+    "uses": "Studied as a toxin: it blocks gluconeogenesis and fatty-acid metabolism, causing severe hypoglycaemia; no medical use."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "hypoglycin A",
+    "note": "water-soluble amino acid toxin, highest in unripe arils and seeds; causes hypoglycaemia by inhibiting gluconeogenesis"
+   },
+   {
+    "name": "hypoglycin B",
+    "note": "less toxic related compound"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "A food in Jamaica and West Africa; no herbal monograph."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Not established as safe; the 1989–1991 Jamaican investigation found poisoning across ages. Never give unripe fruit or seeds.",
+   "interactions": [],
+   "contraindications": [
+    "Unripe or forcibly opened fruit",
+    "Seeds",
+    "Water in which unripe ackee was cooked"
+   ],
+   "sideEffects": [
+    "Vomiting, drowsiness, seizures and coma from hypoglycin poisoning"
+   ],
+   "toxicity": "Unripe ackee contains hypoglycin A. In a Jamaican investigation of 38 cases of toxic hypoglycaemic syndrome (1989–1991), 28 were attributed to ackee and 6 of those patients died; symptoms included vomiting (77%), coma (26%) and seizures (24%), with blood glucose as low as 3 mg/dL. Risk factors were cooking unripe or forcibly opened fruit and reusing the cooking water. Not for home medicinal use."
+  },
+  "history": "Ackee is native to West Africa and is now Jamaica's national fruit. Its scientific name honours Captain William Bligh, who took the fruit from Jamaica to Kew in 1793. Outbreaks of toxic hypoglycaemia traced to unripe ackee were investigated in Jamaica with the US CDC in 1989–1991.",
+  "sources": [
+   {
+    "title": "Sinmisola A et al. Blighia sapida K.D. Koenig: a review on its phytochemistry, pharmacological and nutritional properties. J Ethnopharmacol 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30685434/"
+   },
+   {
+    "title": "CDC MMWR: Toxic hypoglycemic syndrome – Jamaica, 1989–1991",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00015987.htm"
+   },
+   {
+    "title": "Wikipedia: Ackee (history, naming after William Bligh)",
+    "url": "https://en.wikipedia.org/wiki/Ackee"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "litchi-chinensis",
+  "scientific": "Litchi chinensis",
+  "synonyms": [],
+  "common": "Lychee",
+  "otherNames": [
+   "Lìzhī (Chinese)",
+   "Litchi"
+  ],
+  "family": "Sapindaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (aril)",
+   "seed",
+   "peel"
+  ],
+  "summary": "A prized fruit of southern China whose seed and peel are studied in the laboratory for blood-sugar and antioxidant effects. Its most important medical story is a warning: lychee contains hypoglycin A and MCPG, and in undernourished children who eat many lychees and skip the evening meal it can cause a deadly hypoglycaemic encephalopathy.",
+  "actions": [
+   "hypoglycaemic",
+   "antioxidant"
+  ],
+  "systems": [
+   "endocrine",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Lychee seed and peel extracts showed antidiabetic, antioxidant and anti-inflammatory effects in laboratory and animal studies, reviewed in 2021; there are no reliable human trials, and the seed's MCPG is itself a hypoglycaemic toxin.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Not a treatment but a cause: in the 2014 Muzaffarpur outbreak, 390 children were admitted with acute encephalopathy and 122 (31%) died. Eating lychees (odds ratio 9.6) and missing the evening meal were linked to illness; hypoglycin A or MCPG metabolites were found in 66% of patients' urine and none of the controls'. Investigators recommended limiting lychee eating, ensuring an evening meal, and rapid glucose correction in sick children.",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "MCPG (methylenecyclopropylglycine)",
+    "uses": "Identified in lychee seeds in 1962; a homologue of hypoglycin A that causes hypoglycaemia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh ripe fruit eaten after a proper meal; public-health advice in Muzaffarpur was to limit lychee eating by children and make sure they eat an evening meal."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hypoglycin A",
+    "note": "found in lychee arils from Muzaffarpur at 12–152 µg/g; blocks fatty-acid oxidation and gluconeogenesis"
+   },
+   {
+    "name": "methylenecyclopropylglycine (MCPG)",
+    "note": "in arils (45–220 µg/g in Muzaffarpur fruit) and seeds; hypoglycaemic toxin"
+   },
+   {
+    "name": "polyphenols (in peel and seed)",
+    "note": "antioxidant in laboratory studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "A food; no herbal monograph."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Undernourished children who eat many lychees, particularly unripe ones, on an empty stomach are at risk of severe hypoglycaemia and encephalopathy (outbreaks in India and northern Vietnam).",
+   "interactions": [],
+   "contraindications": [
+    "Seeds as food or home remedy",
+    "Large amounts on an empty stomach, especially in malnourished children"
+   ],
+   "sideEffects": [
+    "Hypoglycaemia in susceptible children"
+   ],
+   "toxicity": "Hypoglycin A and MCPG cause hypoglycaemia and severe disruption of fatty-acid metabolism, leading to seizures, coma and death. Lychee-associated acute encephalitis in children was also reported in northern Vietnam (2004–2009)."
+  },
+  "history": "The lychee was a delicacy at the Chinese imperial court and the favourite fruit of Yang Guifei, consort of the Tang emperor Xuanzong. In Muzaffarpur, India, outbreaks of unexplained brain illness in children during the lychee season were investigated by Indian and US CDC teams in 2014 and tied to lychee toxins combined with missed evening meals.",
+  "sources": [
+   {
+    "title": "Chukwuma CI et al. A review on the medicinal potential, toxicology, and phytochemistry of litchi fruit peel and seed. J Food Biochem 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34750843/"
+   },
+   {
+    "title": "Shrivastava A et al. Association of acute toxic encephalopathy with litchi consumption in an outbreak in Muzaffarpur, India, 2014: a case-control study. Lancet Glob Health 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28153514/"
+   },
+   {
+    "title": "Spencer PS, Palmer VS. The enigma of litchi toxicity: an emerging health concern in southern Asia. Lancet Glob Health 2017",
+    "url": "https://doi.org/10.1016/S2214-109X(17)30046-3"
+   },
+   {
+    "title": "Paireau J et al. Litchi-associated acute encephalitis in children, northern Vietnam, 2004–2009. Emerg Infect Dis 2012",
+    "url": "https://doi.org/10.3201/eid1811.111761"
+   },
+   {
+    "title": "Wikipedia: Lychee (history; MCPG in seeds, 1962)",
+    "url": "https://en.wikipedia.org/wiki/Lychee"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "verbascum-thapsus",
+  "scientific": "Verbascum thapsus",
+  "synonyms": [],
+  "common": "Great mullein",
+  "otherNames": [
+   "Verbasci flos (mullein flower, pharmacy)",
+   "Aaron's rod, lamb's ear, woolly mullein, candlewick (English folk names)"
+  ],
+  "family": "Scrophulariaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowers",
+   "leaves",
+   "root"
+  ],
+  "summary": "A tall, woolly roadside plant whose flowers make one of Europe's standard teas for dry coughs and sore throats, recognised by the EMA on traditional-use grounds. Mullein-flower oil was a folk remedy for earache. Clinical evidence is thin: one ear-drop trial used a mixture of several herbs.",
+  "actions": [
+   "demulcent",
+   "expectorant",
+   "antitussive",
+   "emollient"
+  ],
+  "systems": [
+   "respiratory",
+   "mouth-throat",
+   "eyes-ears",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "EMA traditional use: mullein flower tea to relieve sore throat associated with dry cough and cold, for adults and adolescents over 12; see a doctor if symptoms last more than a week.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Part of the same EMA indication for dry cough with a cold; Dioscorides already recommended mullein for lung complaints. No modern clinical trials of the flower alone.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "ears",
+    "evidence": "limited",
+    "summary": "Flower oil was a folk remedy for earache. In a trial in children with acute otitis media, Otikon, a naturopathic herbal ear-drop formulation, eased ear pain as well as anaesthetic drops; mullein was one ingredient of a mixture, so its own effect is unknown.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "traditional",
+    "summary": "The Zuni of New Mexico used a root infusion for athlete's foot and powdered-root poultices on sores, rashes and skin infections.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Mullein, Verbasci flos",
+    "uses": "Flower tea for dry coughs, catarrh and sore throat; flower oil for earache, chilblains and haemorrhoids.",
+    "text": "Dioscorides, De materia medica (lung complaints)"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Mullein (introduced from Europe)",
+    "uses": "Leaf-smoking for lung ailments spread quickly to Native American peoples after the plant's introduction; the Zuni use root poultices for sores and rashes and a root infusion for athlete's foot."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Mullein",
+    "uses": "Teas for colds and croup; preparations on warts, boils, sunburn and skin irritation."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried flowers steeped in boiling water, then strained through fine cloth or paper to remove the irritating hairs.",
+    "amount": "EMA monograph: 1.5–2 g flowers in 150 ml boiling water, 3–4 times daily (4.5–8 g a day), adults and adolescents over 12.",
+    "for": [
+     "sore-throat",
+     "cough"
+    ]
+   },
+   {
+    "form": "infused oil",
+    "how": "Flowers steeped in oil, traditionally dropped into the ear; never into an ear with a possibly perforated eardrum or discharge without medical assessment.",
+    "for": [
+     "ears"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mucilage and polysaccharides",
+    "note": "soothing film on irritated throat lining"
+   },
+   {
+    "name": "saponins",
+    "note": "may aid expectoration; also toxic to fish"
+   },
+   {
+    "name": "iridoid and lignan glycosides, flavonoids, tannins",
+    "note": "present in flowers and leaves"
+   },
+   {
+    "name": "rotenone",
+    "note": "reported in leaves and seeds; piscicide"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph covers flowers of V. thapsus, V. densiflorum and V. phlomoides (Ph. Eur. monograph 1853). Commission E described uses for respiratory complaints. No approved drug is made from the plant."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12 (no adequate data).",
+   "interactions": [],
+   "contraindications": [
+    "Known hypersensitivity to mullein"
+   ],
+   "sideEffects": [
+    "Throat irritation from leaf and flower hairs if tea is not finely filtered"
+   ],
+   "toxicity": "Seeds contain saponins, coumarin and rotenone and have been used as fish poison; not for internal use."
+  },
+  "history": "Dioscorides recommended mullein for lung diseases about 2,000 years ago. Brought to North America in the early 18th century for its medicinal and fish-poison uses, it quickly entered Native American medicine. It was official in the US and UK National Formularies, and is now in the European Pharmacopoeia.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Verbascum thapsus L., V. densiflorum Bertol., V. phlomoides L., flos",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-verbascum-thapsus-l-v-densiflorum-bertol-v-thapsiforme-schrad-and-v-phlomoides-l-flos_en.pdf"
+   },
+   {
+    "title": "EMA: Verbasci flos – herbal medicinal product (summary for the public)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/verbasci-flos"
+   },
+   {
+    "title": "Sarrell EM et al. Efficacy of naturopathic extracts in the management of ear pain associated with acute otitis media. Arch Pediatr Adolesc Med 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11434846/"
+   },
+   {
+    "title": "Wikipedia: Verbascum thapsus (traditional medicine; history)",
+    "url": "https://en.wikipedia.org/wiki/Verbascum_thapsus"
+   },
+   {
+    "title": "Camazine S, Bye RA. A study of the medical ethnobotany of the Zuni Indians of New Mexico. J Ethnopharmacol 1980",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6893476/"
+   },
+   {
+    "title": "Turker AU, Gurel E. Common mullein (Verbascum thapsus L.): recent advances in research. Phytother Res 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16222647/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "selaginella-lepidophylla",
+  "scientific": "Selaginella lepidophylla",
+  "synonyms": [],
+  "common": "Resurrection plant (False rose of Jericho)",
+  "otherNames": [
+   "Doradilla (Mexican Spanish)",
+   "Siempre viva",
+   "Flower of stone, stone flower",
+   "Rose of Jericho, false rose of Jericho"
+  ],
+  "family": "Selaginellaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (whole dried plant)"
+  ],
+  "summary": "A Chihuahuan Desert spikemoss that curls into a dry ball and unfurls green when watered. In Mexican folk medicine it is drunk as doradilla tea for kidney stones and as a diuretic. Rat studies support some anti-stone and diuretic activity, but there are no human trials and almost no safety data.",
+  "actions": [
+   "diuretic"
+  ],
+  "systems": [
+   "urinary",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "kidney-stones",
+    "evidence": "limited",
+    "summary": "Used in Mexican traditional medicine for urinary stones; a 2022 review summarises only preclinical (rat and laboratory) evidence of anti-stone and diuretic effects. No human studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "limited",
+    "summary": "Empirically used in Mexico as a diuretic; diuretic activity was shown in rats, not people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "A tea of the dried plant (about a tablespoon steeped in hot water) is used for colds and sore throat; untested.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Doradilla",
+    "uses": "Infusion of the aerial parts for kidney disease, urinary stones and as a diuretic."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried plant steeped in hot water, as used in Mexican folk practice. No reliable dose has been established.",
+    "for": [
+     "kidney-stones"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "polyphenols and flavonoids",
+    "note": "proposed to act against crystal formation in laboratory work"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No monograph."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No data.",
+   "interactions": [],
+   "contraindications": [
+    "Kidney stones with blockage, fever or blood in the urine need medical care"
+   ],
+   "sideEffects": [
+    "Not documented; human safety has not been studied"
+   ]
+  },
+  "history": "Native to the Chihuahuan Desert, the plant can survive almost complete drying and revive with water, which earned it names such as siempre viva ('always alive'). Its folk use as doradilla tea for the kidneys is the reason it was studied for urolithiasis.",
+  "sources": [
+   {
+    "title": "Sansores-España LD et al. Plants used in Mexican traditional medicine for the management of urolithiasis: a review of preclinical evidence, bioactive compounds, and molecular mechanisms. Molecules 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35335370/"
+   },
+   {
+    "title": "Wikipedia: Selaginella lepidophylla (common names; herbal use)",
+    "url": "https://en.wikipedia.org/wiki/Selaginella_lepidophylla"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "atropa-bella-donna",
+  "scientific": "Atropa bella-donna",
+  "synonyms": [
+   "Atropa belladonna"
+  ],
+  "common": "Deadly nightshade",
+  "otherNames": [
+   "Belladonna",
+   "Dwale (old English)",
+   "Tollkirsche (German)",
+   "Belladone (French)",
+   "Solanum lethale (Gerard)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "root"
+  ],
+  "summary": "One of Europe's most poisonous plants and the source of atropine, an essential medicine for slow heart rate, nerve-agent and pesticide poisoning, and drying secretions in surgery. Its name records Renaissance women's use of the juice to widen their pupils. The plant itself is not for home use: the dose that treats and the dose that kills are close and unpredictable.",
+  "actions": [
+   "antispasmodic",
+   "psychoactive"
+  ],
+  "systems": [
+   "digestive",
+   "cardiovascular",
+   "eyes-ears",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Atropine, the alkaloid first isolated from belladonna in 1833, is the antidote for organophosphate pesticide and nerve-agent poisoning, blocking acetylcholine at muscarinic receptors. It is on the WHO Model List of Essential Medicines.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "strong",
+    "summary": "Atropine injection treats some types of dangerously slow heart rate and reduces saliva during surgery; hospital use only.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "motion-sickness",
+    "evidence": "strong",
+    "summary": "Scopolamine (hyoscine), a related alkaloid of the nightshade family, reduced motion-sickness nausea compared with placebo in a 2024 meta-analysis of 20 studies (risk ratio 0.35).",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "traditional",
+    "summary": "Commission E approved standardised belladonna leaf preparations for spasms and colicky pain of the gut and bile ducts; in Germany these are prescription-only and the leaf may not be sold as a traditional herbal product.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "strong",
+    "summary": "Atropine eye drops dilate the pupil and relax focusing, used in eye examinations and treatment; prescription only.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Dwale, belladonna",
+    "uses": "Used as a medicine, cosmetic (to dilate the pupils) and poison; believed to be an ingredient of witches' 'flying ointments' with opium poppy, monkshood and hemlock."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Sleeping nightshade, Solanum lethale",
+    "uses": "Gerard (1597) describes Dwale or sleeping Nightshade, Solanum lethale or deadly Nightshade, which the Venetians and Italians call Bella dona.",
+    "text": "Gerard, Herball (1597), Book II ch. 51"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Atropine; hyoscyamine; scopolamine",
+    "uses": "Atropine for poisoning, bradycardia and anaesthesia, and as eye drops; scopolamine for motion sickness."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "(–)-hyoscyamine / atropine",
+    "note": "atropine is the racemic form of hyoscyamine; blocks muscarinic acetylcholine receptors"
+   },
+   {
+    "name": "scopolamine (hyoscine)",
+    "note": "related tropane alkaloid; more sedating; used for motion sickness"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": false,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "drug": "Atropine (WHO Model List of Essential Medicines); hyoscine (scopolamine)",
+   "notes": "Commission E approved belladonna leaf for gastrointestinal and biliary spasm; in Germany belladonna preparations are prescription-only and may not be classed as traditional herbal products because of their potent alkaloids."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "The berries are the greatest danger to children because they look attractive and taste somewhat sweet. Never give belladonna-containing products to infants.",
+   "interactions": [
+    {
+     "with": "tricyclic antidepressants, amantadine and quinidine",
+     "effect": "Increase anticholinergic effects (Commission E summary).",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Narrow-angle glaucoma",
+    "Fast heart rhythms",
+    "Enlarged prostate with urinary retention",
+    "Mechanical narrowing of the gut, megacolon",
+    "Acute pulmonary oedema"
+   ],
+   "sideEffects": [
+    "Dry mouth, large pupils and blurred vision",
+    "Urinary retention and constipation",
+    "Fast heart rate, flushing, overheating",
+    "Confusion, hallucinations and convulsions at higher doses"
+   ],
+   "toxicity": "All parts, especially berries and leaves, contain tropane alkaloids. Poisoning causes the anticholinergic syndrome: dry flushed skin, fever, dilated pupils, racing heart, agitation and frightening hallucinations, progressing to coma and death. Recreational use carries a high risk of fatal overdose. Treat any ingestion as an emergency; physostigmine is used in hospital for severe cases. Not for home use.",
+   "lookalikes": "The berries are confused with blueberries and bilberries; they can be told from black nightshade (Solanum nigrum) by the larger berry and the large star-shaped calyx."
+  },
+  "history": "Linnaeus named the genus after Atropos, the Fate who cuts the thread of life, and the species for the Italian 'beautiful lady', after its use to dilate the pupils. Medieval poisoners and witches were associated with it. Atropine was isolated in 1833, and its study helped identify acetylcholine as a neurotransmitter; once the pure alkaloid was available it also caused many deaths by accident, suicide and murder.",
+  "gerard": "2-51-sleeping-nightshade",
+  "sources": [
+   {
+    "title": "Wikipedia: Atropine (uses; isolation 1833; WHO Essential Medicines)",
+    "url": "https://en.wikipedia.org/wiki/Atropine"
+   },
+   {
+    "title": "WHO Model List of Essential Medicines – 23rd list, 2023",
+    "url": "https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02"
+   },
+   {
+    "title": "Scopolamine for patients with motion sickness: a systematic review and meta-analysis with trial sequential analysis. Acta Otolaryngol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39225593/"
+   },
+   {
+    "title": "Altmeyers Encyclopedia: Belladonnae folium (Commission E summary)",
+    "url": "https://www.altmeyers.org/en/naturopathy/belladonnae-folium-143992"
+   },
+   {
+    "title": "Lee MR. Solanaceae IV: Atropa belladonna, deadly nightshade. J R Coll Physicians Edinb 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17575737/"
+   },
+   {
+    "title": "Fatur K, Kreft S. Common anticholinergic solanaceous plants of temperate Europe – a review of intoxications from the literature (1966–2018). Toxicon 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32217234/"
+   },
+   {
+    "title": "Wikipedia: Atropa bella-donna (toxicity, berries, lookalikes, history)",
+    "url": "https://en.wikipedia.org/wiki/Atropa_bella-donna"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "capsicum-annuum",
+  "scientific": "Capsicum annuum",
+  "synonyms": [],
+  "common": "Chilli pepper",
+  "otherNames": [
+   "Capsici fructus (pharmacy)",
+   "Paprika",
+   "Ginnie or Indian pepper (Gerard)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit"
+  ],
+  "summary": "Capsaicin, the burning compound of chillies, is a licensed pain medicine: an 8% patch for nerve pain applied in clinics, and lower-strength plasters and creams with an EMA well-established-use monograph for muscle and low back pain. It works by first activating and then exhausting the heat-pain nerve endings in skin. Low-strength creams for nerve pain have not been shown to beat placebo.",
+  "actions": [
+   "rubefacient",
+   "analgesic",
+   "stimulant"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "nervous",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "back-pain",
+    "evidence": "moderate",
+    "summary": "EMA well-established use: capsicum plasters and creams for muscle pain such as low back pain, adults only. A Cochrane review found capsicum cream or plaster probably better than placebo for chronic low back pain (3 trials, 755 people, moderate-quality evidence).",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "moderate",
+    "summary": "Part of the same EMA well-established-use indication.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "nerve-pain",
+    "evidence": "strong",
+    "summary": "The 8% capsaicin patch (Qutenza) is authorised in the EU for peripheral neuropathic pain and applied by health professionals. In post-herpetic neuralgia about 10% more people were much improved than with a low-dose 'active placebo' (number needed to treat about 9; moderate-quality evidence).",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "nerve-pain",
+    "evidence": "against",
+    "summary": "Low-concentration (0.075%) capsaicin cream: a Cochrane review of 6 small studies found too little data and concluded it is unlikely to have meaningful effect beyond placebo cream; skin reactions were common.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Chīlli",
+    "uses": "Domesticated in Mexico about 6,000 years ago; Maya and Aztec peoples used capsicums to treat many illnesses, and decoctions were still drunk in the Caribbean in the 20th century."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Ginnie or Indian pepper; cayenne",
+    "uses": "Gerard (1597) describes Capsicum brought from Guinea, India and those parts into Spain and Italy, and grown in England from seed.",
+    "text": "Gerard, Herball (1597), Book II ch. 66"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Capsaicin (TRPV1 agonist)",
+    "uses": "8% patch for peripheral neuropathic pain; standardised plasters and creams for muscle pain."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "compress",
+    "how": "Medicated plaster containing capsicum soft extract, applied to the painful area for 4–12 hours; wash hands after handling and avoid extra heat.",
+    "amount": "EMA monograph: one plaster (4.8 or 11 mg capsaicinoids) a day, at least 12 hours apart at the same site; up to 3 weeks, then a break of at least 2 weeks. Adults only.",
+    "for": [
+     "back-pain",
+     "muscle-pain"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Cream or ointment applied in a thin layer.",
+    "amount": "EMA monograph: preparations with 40–53 mg capsaicinoids per 100 g, 2–4 times daily, up to 3 weeks.",
+    "for": [
+     "back-pain",
+     "muscle-pain"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "capsaicin and dihydrocapsaicin",
+    "note": "capsaicinoids; activate the TRPV1 heat-pain receptor, then desensitise the nerve endings"
+   },
+   {
+    "name": "carotenoids (capsanthin)",
+    "note": "red pigments"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "well-established",
+   "who": false,
+   "drug": "Capsaicin 8% cutaneous patch (Qutenza), EU-authorised for peripheral neuropathic pain",
+   "notes": "EMA monograph (2015) covers C. annuum var. minimum and small-fruited C. frutescens."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 18 for medicinal plasters and creams.",
+   "interactions": [
+    {
+     "with": "other topical products on the same skin (rubefacients, pain gels)",
+     "effect": "EMA: not to be applied together; interactions can occur up to 12 hours after the plaster is removed.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to capsaicin sources such as chilli or paprika",
+    "Broken skin, wounds or eczema",
+    "Near the eyes or on mucous membranes"
+   ],
+   "sideEffects": [
+    "Burning, redness and warmth at the application site (expected)",
+    "Rarely blistering or allergic skin reactions — stop at once",
+    "Burning of eyes and mucous membranes after handling"
+   ]
+  },
+  "history": "Capsicum annuum was domesticated in Mexico around 6,000 years ago and reached the Old World after Columbus. Gerard grew 'Ginnie or Indian pepper' from imported seed. In 1997 the capsaicin receptor was identified as a heat-activated pain channel, explaining how the same molecule burns and then numbs.",
+  "gerard": "2-66-ginnie-or-indian-pepper",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Capsicum annuum L. var. minimum and small-fruited C. frutescens, fructus (2015)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-capsicum-annuum-l-var-minimum-miller-heiser-and-small-fruited-varieties-capsicum-frutescens-l-fructus_en.pdf"
+   },
+   {
+    "title": "Oltean H et al. Herbal medicine for low-back pain. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25536022/"
+   },
+   {
+    "title": "EMA: Qutenza (capsaicin) EPAR",
+    "url": "https://www.ema.europa.eu/en/medicines/human/EPAR/qutenza"
+   },
+   {
+    "title": "Derry S et al. Topical capsaicin (high concentration) for chronic neuropathic pain in adults. Cochrane Database Syst Rev 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28085183/"
+   },
+   {
+    "title": "Derry S, Moore RA. Topical capsaicin (low concentration) for chronic neuropathic pain in adults. Cochrane Database Syst Rev 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22972149/"
+   },
+   {
+    "title": "Wikipedia: Capsicum annuum (domestication; Maya and Aztec use)",
+    "url": "https://en.wikipedia.org/wiki/Capsicum_annuum"
+   },
+   {
+    "title": "Caterina MJ et al. The capsaicin receptor: a heat-activated ion channel in the pain pathway. Nature 1997",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9349813/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "datura-stramonium",
+  "scientific": "Datura stramonium",
+  "synonyms": [],
+  "common": "Jimsonweed (Thorn apple)",
+  "otherNames": [
+   "Thorn apple, Stramonia (Gerard)",
+   "Jamestown weed"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "seeds"
+  ],
+  "summary": "A common weed packed with the same tropane alkaloids as deadly nightshade: atropine, hyoscyamine and scopolamine. Its leaves were smoked in 'asthma cigarettes' in the 19th and early 20th centuries and are used in Ayurveda, but the alkaloid content varies so much between plants and seeds that poisonings, including deaths of teenagers, keep occurring. The purified alkaloids are medicines; the plant is not.",
+  "actions": [
+   "antispasmodic",
+   "psychoactive"
+  ],
+  "systems": [
+   "respiratory",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "From the early 19th century stramonium leaves were smoked in pipes and cigarettes to relax the airways; the practice rose and fell as safer bronchodilators arrived. It is not used now.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "In Ayurvedic medicine the plant is applied as a paste for local pain, rheumatism, swellings and wounds; oral use risks severe anticholinergic poisoning.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Not a treatment but a frequent cause of poisoning: in 1994 clusters in Texas, New York and California, two teenagers died after drinking root tea; symptoms last 24–48 hours. Care is supportive, with physostigmine reserved for severe cases.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Datura",
+    "uses": "Used for ulcers, wounds, inflammation, rheumatism and gout, sciatica, bruises and swellings, fever, asthma and bronchitis, and toothache."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Thorn apple, Stramonia",
+    "uses": "Gerard (1597) grew it from seed as a rare plant in England; it later became an official drug for asthma, smoked as 'divine stramonium'.",
+    "text": "Gerard, Herball (1597), Book II ch. 57"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Atropine, hyoscyamine, scopolamine",
+    "uses": "The purified alkaloids are used in medicine; the crude plant has no accepted medical use."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "atropine and hyoscyamine",
+    "note": "anticholinergic tropane alkaloids"
+   },
+   {
+    "name": "scopolamine (hyoscine)",
+    "note": "anticholinergic tropane alkaloid; causes delirium and amnesia in poisoning"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No herbal monograph. Datura is a recurring cause of poisoning through recreational use and contamination of food."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Children and teenagers are frequent victims; all parts are poisonous.",
+   "interactions": [
+    {
+     "with": "other anticholinergic medicines",
+     "effect": "Additive anticholinergic toxicity.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any home or recreational use"
+   ],
+   "sideEffects": [
+    "Dry mouth, thirst, difficulty swallowing and speaking",
+    "Blurred vision and light sensitivity",
+    "Fever, confusion, agitation, hallucinations, urinary retention, seizures and coma"
+   ],
+   "toxicity": "All parts are poisonous, and toxicity varies by year, between plants and between leaves of the same plant; the seeds are richest, about 0.1 mg atropine each. Effects begin 30–60 minutes after ingestion and last 24–48 hours. The estimated adult lethal dose is 10 mg or more of atropine or more than 2–4 mg of scopolamine. A 2008 Maryland outbreak followed a stew unknowingly made with jimsonweed. Treat any ingestion as an emergency. Not for home use."
+  },
+  "history": "In the United States the plant is commonly known as jimsonweed, a contraction of 'Jamestown weed'. Gerard described the thorn apple in 1597 as rare and strange in England. In the 19th century stramonium was recommended for asthma, smoked in pipes and cigarettes, a practice that rose and then fell in the 20th century.",
+  "gerard": "2-57-thorne-apples",
+  "sources": [
+   {
+    "title": "Jackson M. 'Divine stramonium': the rise and fall of smoking for asthma. Med Hist 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20357985/"
+   },
+   {
+    "title": "A review on the pharmacological and toxicological aspects of Datura stramonium L. J Integr Med 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23506688/"
+   },
+   {
+    "title": "CDC MMWR: Jimson weed poisoning – Texas, New York, and California, 1994",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00035694.htm"
+   },
+   {
+    "title": "CDC MMWR: Jimsonweed poisoning associated with a homemade stew – Maryland, 2008",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/mm5904a3.htm"
+   },
+   {
+    "title": "Fatur K, Kreft S. Common anticholinergic solanaceous plants of temperate Europe – a review of intoxications from the literature (1966–2018). Toxicon 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32217234/"
+   },
+   {
+    "title": "Wikipedia: Datura stramonium (name, history)",
+    "url": "https://en.wikipedia.org/wiki/Datura_stramonium"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "solanum-lycopersicum",
+  "scientific": "Solanum lycopersicum",
+  "synonyms": [
+   "Lycopersicon esculentum"
+  ],
+  "common": "Tomato",
+  "otherNames": [
+   "Apples of love, golden apples (Gerard)",
+   "Pomum aureum, Poma amoris, Lycopersium (Gerard's Latin)",
+   "Pommes d'amours (French, per Gerard)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit"
+  ],
+  "summary": "A food rather than a medicine, studied mainly for lycopene, its red carotenoid. Trials of tomato products show small improvements in LDL cholesterol and blood vessel function, but claims that tomatoes or lycopene prevent prostate cancer have not held up: the US FDA found 'very limited' evidence and a Cochrane review found too little to decide.",
+  "actions": [
+   "antioxidant"
+  ],
+  "systems": [
+   "cardiovascular",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A 2017 meta-analysis of 21 trials found tomato supplementation lowered LDL cholesterol by about 0.22 mmol/L and improved flow-mediated dilation; lycopene supplements lowered systolic blood pressure by about 5.7 mmHg.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "In the same meta-analysis lycopene supplements reduced systolic blood pressure; trials were small and varied.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "prostate",
+    "evidence": "against",
+    "summary": "For prostate cancer prevention, the FDA found no credible evidence for lycopene and only 'very limited' evidence for tomatoes (2007); a Cochrane review of three small trials (154 men) found insufficient evidence to support or refute lycopene.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "The FDA found no credible evidence that lycopene reduces risk of lung, colorectal, gastric, breast, ovarian, endometrial or pancreatic cancer.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Apples of love, Poma amoris, Lycopersium",
+    "uses": "Gerard (1597) grew 'apples of love' in his garden from seed received from Spain, Italy and other hot countries.",
+    "text": "Gerard, Herball (1597), Book II ch. 55"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Lycopene",
+    "uses": "Studied as a dietary antioxidant; sold as a supplement without an approved health claim for cancer."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Tomatoes or tomato products eaten as food, as in the trials.",
+    "for": [
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lycopene",
+    "note": "red carotenoid, the main subject of research"
+   },
+   {
+    "name": "α-tomatine",
+    "note": "glycoalkaloid of the tomato plant"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "The US FDA reviewed petitions for qualified health claims on tomatoes, lycopene and cancer in 2004–2007 and found no or very limited credible evidence."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "An ordinary food.",
+   "interactions": [],
+   "contraindications": [
+    "Tomato allergy"
+   ],
+   "sideEffects": [],
+   "toxicity": "The tomato plant contains glycoalkaloids; EFSA's 2020 risk assessment of glycoalkaloids covers tomato as well as potato. Ripe fruit is an everyday food."
+  },
+  "history": "The tomato came to Europe from the Americas. Gerard (1597) grew it under the names 'apples of love' and 'golden apples'. Later, lycopene became a popular candidate for preventing prostate cancer, until the FDA's 2007 review and a 2011 Cochrane review found the evidence too weak.",
+  "gerard": "2-55-apples-of-loue",
+  "sources": [
+   {
+    "title": "Cheng HM et al. Tomato and lycopene supplementation and cardiovascular risk factors: a systematic review and meta-analysis. Atherosclerosis 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28129549/"
+   },
+   {
+    "title": "Kavanaugh CJ et al. The U.S. Food and Drug Administration's evidence-based review for qualified health claims: tomatoes, lycopene, and cancer. J Natl Cancer Inst 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17623802/"
+   },
+   {
+    "title": "Ilic D et al. Lycopene for the prevention of prostate cancer. Cochrane Database Syst Rev 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22071840/"
+   },
+   {
+    "title": "EFSA CONTAM Panel. Risk assessment of glycoalkaloids in feed and food, in particular in potatoes and potato-derived products. EFSA Journal 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32788943/"
+   },
+   {
+    "title": "Barceloux DG. Potatoes, tomatoes, and solanine toxicity. Dis Mon 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19446683/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "solanum-tuberosum",
+  "scientific": "Solanum tuberosum",
+  "synonyms": [],
+  "common": "Potato",
+  "otherNames": [
+   "Solani tuberosi tuberes (pharmacy Latin)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "tuber",
+   "fresh tuber juice"
+  ],
+  "summary": "The potato is a staple food first, but fresh potato juice is a European folk remedy for stomach complaints, and a small uncontrolled study found it eased dyspepsia in about two-thirds of patients. Its real medical caution is solanine: green or sprouted tubers and all above-ground parts contain glycoalkaloids that cause vomiting and diarrhoea.",
+  "actions": [
+   "demulcent"
+  ],
+  "systems": [
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "limited",
+    "summary": "In an open pilot study, 44 people with dyspepsia drank at least 100 ml of fresh potato juice twice daily for a week; symptom and quality-of-life scores improved by around 40–50%, but there was no placebo group and the authors called for controlled trials.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Potato juice",
+    "uses": "Freshly pressed raw potato juice drunk for stomach complaints."
+   },
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Potato",
+    "uses": "The potato was domesticated in the Andes some 7,000–10,000 years ago, where many varieties are still grown."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "juice",
+    "how": "Freshly pressed potato juice, as used in the pilot study.",
+    "amount": "Chrubasik et al. 2006 pilot study (not a recommendation): 100 ml or more twice daily for one week.",
+    "for": [
+     "indigestion"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "α-solanine and α-chaconine",
+    "note": "glycoalkaloids; the main potato toxins"
+   },
+   {
+    "name": "starch",
+    "note": "main constituent of the tuber"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "EFSA (2020) set a lowest-observed-adverse-effect level of 1 mg total potato glycoalkaloids per kg body weight per day for acute effects, and found a health concern for high consumers among young age groups."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "Ordinary food; children are more exposed to glycoalkaloids per kilogram of body weight (EFSA).",
+   "interactions": [],
+   "contraindications": [
+    "Green, sprouted or light-exposed tubers, and any above-ground parts"
+   ],
+   "sideEffects": [
+    "Nausea, vomiting and diarrhoea from glycoalkaloids in green or sprouted potatoes"
+   ],
+   "toxicity": "Properly grown and stored tubers contain negligible glycoalkaloids, but tubers exposed to light (green skin, sprouts) become toxic, and the leaves, stems and fruits contain solanine. Acute effects are gastrointestinal: nausea, vomiting and diarrhoea, from about 1 mg/kg body weight."
+  },
+  "history": "Domesticated in the Andes of South America about 7,000–10,000 years ago, the potato became a world staple. In Europe, potato was a traditional remedy for stomach complaints, which prompted small modern studies of the juice.",
+  "sources": [
+   {
+    "title": "Chrubasik S et al. Efficacy and tolerability of potato juice in dyspeptic patients: a pilot study. Phytomedicine 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16360927/"
+   },
+   {
+    "title": "Chrubasik S et al. Further evidence on the effectiveness of potato juice in dyspeptic complaints. Phytomedicine 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16920516/"
+   },
+   {
+    "title": "EFSA CONTAM Panel. Risk assessment of glycoalkaloids in feed and food, in particular in potatoes and potato-derived products. EFSA Journal 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32788943/"
+   },
+   {
+    "title": "Barceloux DG. Potatoes, tomatoes, and solanine toxicity. Dis Mon 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19446683/"
+   },
+   {
+    "title": "Wikipedia: Potato (domestication; glycoalkaloids)",
+    "url": "https://en.wikipedia.org/wiki/Potato"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "withania-somnifera",
+  "scientific": "Withania somnifera",
+  "synonyms": [
+   "Physalis somnifera"
+  ],
+  "common": "Ashwagandha",
+  "otherNames": [
+   "Ashwagandha (Sanskrit)",
+   "Indian ginseng",
+   "Winter-cherry root (EMA)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "An Ayurvedic rasayana (rejuvenating tonic) now widely sold as a supplement for stress and sleep. Small trials suggest root extracts modestly reduce perceived stress and improve sleep. Rare but real liver injury, effects on thyroid hormones and the absence of long-term safety data have led Denmark to ban it in food supplements and other European authorities to review it.",
+  "actions": [
+   "adaptogen",
+   "anxiolytic",
+   "mild sedative",
+   "tonic"
+  ],
+  "systems": [
+   "whole-body",
+   "nervous",
+   "reproductive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "stress",
+    "evidence": "moderate",
+    "summary": "A 2024 meta-analysis of 9 trials (558 people) found ashwagandha lowered Perceived Stress Scale scores (by about 4.7 points), anxiety scores and serum cortisol compared with placebo. NCCIH: some preparations may help with stress; trials are small.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "moderate",
+    "summary": "A 2021 meta-analysis of 5 trials (400 people) found a small but significant improvement in overall sleep, larger in people with insomnia, at 600 mg/day or more and for 8 weeks or longer.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Anxiety scores fell in the 2024 meta-analysis, but NCCIH describes the evidence on anxiety as unclear.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "limited",
+    "summary": "In men with low sperm counts, small studies (mostly uncontrolled) reported higher sperm concentration and motility after 90 days; NCCIH notes limited evidence for raised testosterone and sperm quality.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "thyroid",
+    "evidence": "limited",
+    "summary": "In a trial of 50 people with subclinical hypothyroidism, 8 weeks of root extract raised T3 and T4 and lowered TSH versus placebo. This is also why it can disturb treated thyroid disease.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Ashwagandha",
+    "uses": "A rasayana of Ayurveda, an ancient category of rejuvenating tonics."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Withanolides (withaferin A and others)",
+    "uses": "Standardised root extracts sold as supplements for stress and sleep; no approved medicine."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised root extract in capsules, as tested in trials.",
+    "amount": "Cheah et al. 2021 meta-analysis: sleep effects were larger at 600 mg/day or more of extract for at least 8 weeks (trial doses, not a recommendation).",
+    "for": [
+     "insomnia",
+     "stress"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "withanolides (withaferin A, withanolide A, withanosides)",
+    "note": "steroidal lactones, the main studied constituents"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "The EMA's HMPC declined to write a monograph in 2013 because extract specifications and 30 years of traditional use (15 in the EU) could not be shown. Denmark banned ashwagandha in food supplements after a negative risk assessment by the Technical University of Denmark, which flagged possible effects on thyroid and sex hormones; the assessment is disputed by industry."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "No adequate data.",
+   "interactions": [
+    {
+     "with": "thyroid hormone medicines (e.g. levothyroxine)",
+     "effect": "May raise thyroid hormone levels; NCCIH lists thyroid medicines among possible interactions.",
+     "severity": "moderate"
+    },
+    {
+     "with": "sedatives and anticonvulsants",
+     "effect": "Possible additive sedation (NCCIH).",
+     "severity": "moderate"
+    },
+    {
+     "with": "immunosuppressants",
+     "effect": "Possible interaction (NCCIH); not advised in autoimmune disease.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes and blood-pressure medicines",
+     "effect": "Possible additive lowering of blood sugar or blood pressure (NCCIH).",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy",
+    "Breastfeeding",
+    "Thyroid and autoimmune disorders (NCCIH: not recommended)",
+    "Hormone-sensitive prostate cancer (may raise testosterone)",
+    "Planned surgery"
+   ],
+   "sideEffects": [
+    "Drowsiness, stomach upset, diarrhoea and vomiting",
+    "Rare cholestatic liver injury with jaundice and itching, starting 2–12 weeks after use"
+   ],
+   "toxicity": "LiverTox: not linked to enzyme rises in trials, but implicated in cases of clinically apparent liver injury. In a case series from Iceland and the US DILIN network, five people developed jaundice after 2–12 weeks; injury was cholestatic or mixed with prolonged itching, and resolved within 1–5 months without liver failure. NCCIH: may be safe up to about 3 months; long-term safety is not established."
+  },
+  "history": "Ashwagandha root is a classical rasayana of Ayurveda. As it became a popular supplement in Europe and North America, liver-injury case reports appeared, and in 2023 Denmark banned it in food supplements after a Technical University of Denmark assessment, prompting reviews in other Nordic and EU countries.",
+  "sources": [
+   {
+    "title": "Arumugam V et al. Effects of ashwagandha (Withania somnifera) on stress and anxiety: a systematic review and meta-analysis. Explore 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39348746/"
+   },
+   {
+    "title": "NCCIH: Ashwagandha – Usefulness and Safety",
+    "url": "https://www.nccih.nih.gov/health/ashwagandha"
+   },
+   {
+    "title": "Cheah KL et al. Effect of ashwagandha (Withania somnifera) extract on sleep: a systematic review and meta-analysis. PLoS One 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34559859/"
+   },
+   {
+    "title": "Durg S et al. Withania somnifera (Indian ginseng) in male infertility: an evidence-based systematic review and meta-analysis. Phytomedicine 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30466985/"
+   },
+   {
+    "title": "Sharma AK et al. Efficacy and safety of ashwagandha root extract in subclinical hypothyroid patients: a double-blind, randomized placebo-controlled trial. J Altern Complement Med 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28829155/"
+   },
+   {
+    "title": "LiverTox: Ashwagandha",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548536/"
+   },
+   {
+    "title": "Björnsson HK et al. Ashwagandha-induced liver injury: a case series from Iceland and the US Drug-Induced Liver Injury Network. Liver Int 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31991029/"
+   },
+   {
+    "title": "EMA: Withaniae somniferae radix – public statement (2013)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/withaniae-somniferae-radix"
+   },
+   {
+    "title": "NutraIngredients (May 2023): Experts defend ashwagandha amid safety concerns (Danish ban after DTU assessment)",
+    "url": "https://www.nutraingredients.com/Article/2023/05/30/Regulators-floating-along-on-hearsay-and-misinformation-Experts-defend-ashwagandha-amid-safety-concerns"
+   },
+   {
+    "title": "Mukherjee PK et al. Withania somnifera (L.) Dunal – modern perspectives of an ancient Rasayana from Ayurveda. J Ethnopharmacol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32783987/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "sphagnum-palustre",
+  "scientific": "Sphagnum palustre",
+  "synonyms": [],
+  "common": "Blunt-leaved bog moss (Peat moss)",
+  "otherNames": [
+   "Sphagnum moss",
+   "Bog moss"
+  ],
+  "family": "Sphagnaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole dried moss"
+  ],
+  "summary": "Sphagnum mosses hold many times their dry weight in water, and for centuries, and on a large scale in the First World War, dried sphagnum was used as an absorbent wound dressing in place of cotton. It is not taken internally. The main health caution today is that sphagnum can carry Sporothrix, a fungus that infects cuts.",
+  "actions": [
+   "vulnerary"
+  ],
+  "systems": [
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used as a wound dressing for centuries and through World War I; John Hotson's 1918 paper in Science helped its acceptance as a surgical dressing in place of cotton. Modern clinical trials are lacking.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "traditional",
+    "summary": "Sphagnum preparations such as Sphagnol soap were used for acne, ringworm and eczema, and by the British Red Cross in both World Wars for facial wounds and trench sores.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Sphagnum, bog moss",
+    "uses": "Dried moss packed onto wounds as an absorbent dressing."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Sphagnum surgical dressings",
+    "uses": "Mass-produced dressings in World War I, for example at the University of Toronto around 1914."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "compress",
+    "how": "Historically, dried moss used as an absorbent pad on wounds. Modern sterile dressings are safer; untreated moss can carry fungal spores.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "phenolic compounds in the cell walls",
+    "note": "slow decay of the moss and of peat"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No monograph; not a licensed medicine."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Not for use on children's wounds outside medical care.",
+   "interactions": [],
+   "contraindications": [
+    "Open wounds (risk of fungal infection from untreated moss)"
+   ],
+   "sideEffects": [
+    "Sporotrichosis, a fungal skin infection from Sporothrix entering cuts"
+   ],
+   "toxicity": "Sporothrix schenckii lives in soil, hay, sphagnum moss and plants; gardeners and farm workers handling moss are most often infected. Gloves and long sleeves are the recommended prevention."
+  },
+  "history": "Sphagnum moss dressings were made at the University of Toronto around 1914 and used through the First World War; Hotson's 1918 article in Science was instrumental in the acceptance of sphagnum in place of cotton. Sphagnol soap was used by the British Red Cross in both World Wars.",
+  "sources": [
+   {
+    "title": "Hotson JW. Sphagnum as a surgical dressing. Science 1918",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17779474/"
+   },
+   {
+    "title": "Wikipedia: Sphagnum (medical uses)",
+    "url": "https://en.wikipedia.org/wiki/Sphagnum"
+   },
+   {
+    "title": "Barros MB et al. Sporothrix schenckii and sporotrichosis. Clin Microbiol Rev 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21976602/"
+   },
+   {
+    "title": "Wikipedia: Sporotrichosis (sources include sphagnum moss; prevention)",
+    "url": "https://en.wikipedia.org/wiki/Sporotrichosis"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "taxus-baccata",
+  "scientific": "Taxus baccata",
+  "synonyms": [],
+  "common": "English yew (European yew)",
+  "otherNames": [
+   "Common yew"
+  ],
+  "family": "Taxaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "needles (as industrial source of taxane precursors)"
+  ],
+  "summary": "Every part of the yew except the red flesh around the seed is poisonous, through heart-stopping taxine alkaloids. Yet its needles yield 10-deacetylbaccatin III, the starting material from which chemists make paclitaxel and docetaxel, two of the most important cancer drugs. The tree is a pharmaceutical raw material, never a home remedy.",
+  "actions": [],
+  "systems": [
+   "whole-body",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "strong",
+    "summary": "Docetaxel, developed in France from European yew needle chemistry, is approved chemotherapy. In advanced prostate cancer, docetaxel every three weeks with prednisone improved survival over mitoxantrone (hazard ratio for death 0.76; median 18.9 vs 16.5 months). Hospital use only.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Not a treatment but a cause: taxine alkaloids block cardiac sodium and calcium channels, causing heart failure and death in people and animals. A 2022 forensic report describes a woman who died after drinking a foraged yew-leaf preparation.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Yew",
+    "uses": "Known as a poison rather than a medicine; the wood was prized for longbows, and yew populations were once destroyed to protect livestock from poisoning."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "10-deacetylbaccatin III → docetaxel / paclitaxel",
+    "uses": "Pierre Potier's group at the CNRS showed that 10-deacetylbaccatin could be isolated in quantity from the needles of European yews growing on the CNRS campus, and by 1988 published a semisynthesis of paclitaxel; docetaxel came from the same work."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "taxine A and taxine B",
+    "note": "cardiotoxic alkaloids; the poisonous principle"
+   },
+   {
+    "name": "10-deacetylbaccatin III",
+    "note": "taxane in the needles; semisynthetic precursor of paclitaxel and docetaxel"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "drug": "Docetaxel (Taxotere) and semisynthetic paclitaxel, chemotherapy given only by specialists",
+   "notes": "The precursor comes from the needles, a renewable source, unlike the bark of the Pacific yew used for the first taxol."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "The sweet red arils attract children; the seed inside and all other parts are poisonous. Any ingestion of leaves or seeds needs urgent medical attention and at least six hours' observation.",
+   "interactions": [],
+   "contraindications": [
+    "Any home preparation of yew leaves, bark or seeds"
+   ],
+   "sideEffects": [],
+   "toxicity": "All parts except the fleshy red aril contain taxine alkaloids, which are cardiotoxic through calcium and sodium channel blockade, causing slow and irregular heart rhythm, collapse and death; there is no antidote. Poisonings of livestock are common. Not for home use."
+  },
+  "history": "Yew poisonings of people and livestock have been recorded for centuries. In the 1980s, when the first taxol came from scarce Pacific yew bark, Pierre Potier's team at the CNRS in Gif-sur-Yvette found a way to make it from 10-deacetylbaccatin in European yew needles, leading to semisynthetic paclitaxel and to docetaxel.",
+  "sources": [
+   {
+    "title": "Wikipedia: Docetaxel (development from European yew; Pierre Potier, CNRS)",
+    "url": "https://en.wikipedia.org/wiki/Docetaxel"
+   },
+   {
+    "title": "Tannock IF et al. Docetaxel plus prednisone or mitoxantrone plus prednisone for advanced prostate cancer. N Engl J Med 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15470213/"
+   },
+   {
+    "title": "Wilson CR et al. Taxines: a review of the mechanism and toxicity of yew (Taxus spp.) alkaloids. Toxicon 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10978734/"
+   },
+   {
+    "title": "Brooks-Lim EWL et al. Fatal ingestion of Taxus baccata: English yew. J Forensic Sci 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34779510/"
+   },
+   {
+    "title": "Denis JN et al. Highly efficient, practical approach to natural taxol. J Am Chem Soc 1988",
+    "url": "https://doi.org/10.1021/ja00225a063"
+   },
+   {
+    "title": "Wikipedia: Taxus baccata (toxicity; aril; uses)",
+    "url": "https://en.wikipedia.org/wiki/Taxus_baccata"
+   },
+   {
+    "title": "Wikipedia: Paclitaxel (semisynthesis from European yew needles, Potier 1988)",
+    "url": "https://en.wikipedia.org/wiki/Paclitaxel"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "taxus-brevifolia",
+  "scientific": "Taxus brevifolia",
+  "synonyms": [],
+  "common": "Pacific yew",
+  "otherNames": [
+   "Western yew"
+  ],
+  "family": "Taxaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark (historically, as source of paclitaxel)"
+  ],
+  "summary": "A slow-growing understorey tree of the Pacific Northwest whose bark gave the world paclitaxel (Taxol), one of the most important cancer drugs. The bark was so scarce that treating everyone who needed it would have meant felling hundreds of thousands of trees a year; today paclitaxel is made by semisynthesis and plant-cell fermentation instead. The tree itself is deadly poisonous.",
+  "actions": [],
+  "systems": [
+   "whole-body",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "strong",
+    "summary": "Paclitaxel, isolated from Pacific yew bark in 1971 and approved in 1993, is standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma; in an early NCI study 13 of 20 patients with AIDS-associated Kaposi sarcoma had partial responses. Hospital use only.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "strong",
+    "summary": "Paclitaxel coatings on coronary and peripheral stents limit regrowth of scar tissue and re-narrowing of the artery.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "strong",
+    "summary": "Not a treatment but a cause: the leaves, bark and seeds contain cardiotoxic taxine alkaloids, and a fatal ingestion of Pacific yew was reported in 2023.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Pacific yew",
+    "uses": "The resilient, rot-resistant wood was made into tools, sinew-backed bows, arrows and canoe paddles; foliage and bark were used medicinally."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Paclitaxel (Taxol)",
+    "uses": "A microtubule-stabilising cytotoxic drug that blocks cell division."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "paclitaxel (taxol)",
+    "note": "binds tubulin and stabilises microtubules, stopping cell division"
+   },
+   {
+    "name": "taxine alkaloids",
+    "note": "cardiotoxic; block sodium and calcium channels"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "drug": "Paclitaxel (Taxol and generics), intravenous chemotherapy; paclitaxel-coated stents and balloons",
+   "notes": "Over-harvest: the tree was already becoming scarce when paclitaxel's value was realised; an NCI estimate put the need at 360,000 trees a year for US ovarian cancer and melanoma alone. Production moved to semisynthesis from needles of cultivated yews of other species and to plant-cell fermentation."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "The red aril is sweet, but the seed, leaves and bark are extremely poisonous.",
+   "interactions": [],
+   "contraindications": [
+    "Any home preparation of yew"
+   ],
+   "sideEffects": [
+    "Paclitaxel (as a drug): neutropenia is the main dose-limiting effect; also fevers, rash and other reactions, many linked to the Cremophor EL solvent"
+   ],
+   "toxicity": "Leaves, bark and seeds contain taxines, which cause heart failure and death. Not for home use."
+  },
+  "history": "In 1962, as part of an NCI-funded screening programme, the botanist Arthur Barclay collected bark from a single Pacific yew in Washington State. Monroe Wall and Mansukh Wani isolated and named taxol and published its structure in 1971; it was approved for medical use in 1993, after a scramble for bark that led to semisynthetic and cell-culture production.",
+  "sources": [
+   {
+    "title": "Wikipedia: Paclitaxel (history, uses, production)",
+    "url": "https://en.wikipedia.org/wiki/Paclitaxel"
+   },
+   {
+    "title": "Wani MC et al. Plant antitumor agents. VI. The isolation and structure of taxol, a novel antileukemic and antitumor agent from Taxus brevifolia. J Am Chem Soc 1971",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5553076/"
+   },
+   {
+    "title": "Saville MW et al. Treatment of HIV-associated Kaposi's sarcoma with paclitaxel. Lancet 1995",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7603142/"
+   },
+   {
+    "title": "Temple C et al. Fatal ingestion of Taxus brevifolia (Pacific yew): a case report. Toxicology Communications 2023",
+    "url": "https://doi.org/10.1080/24734306.2023.2220532"
+   },
+   {
+    "title": "Wilson CR et al. Taxines: a review of the mechanism and toxicity of yew (Taxus spp.) alkaloids. Toxicon 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10978734/"
+   },
+   {
+    "title": "Wall ME, Wani MC. Camptothecin and taxol: discovery to clinic. Cancer Res 1995",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/7850785/"
+   },
+   {
+    "title": "Wikipedia: Taxus brevifolia (Indigenous uses; scarcity)",
+    "url": "https://en.wikipedia.org/wiki/Taxus_brevifolia"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "camellia-sinensis",
+  "scientific": "Camellia sinensis",
+  "synonyms": [
+   "Thea sinensis"
+  ],
+  "common": "Tea plant",
+  "otherNames": [
+   "Chá (Chinese)",
+   "Camelliae sinensis non fermentatum folium (green tea leaf, EMA)"
+  ],
+  "family": "Theaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves (green tea unfermented; black tea fermented)"
+  ],
+  "summary": "The leaf behind green and black tea. A green-tea catechin ointment, sinecatechins, is an FDA-approved prescription drug for genital warts, and the EMA recognises green tea traditionally for fatigue. Drinking tea is safe for most adults, but concentrated green-tea extract supplements have caused liver injury, and green tea sharply lowers blood levels of the heart drug nadolol.",
+  "actions": [
+   "stimulant",
+   "antioxidant",
+   "antiviral"
+  ],
+  "systems": [
+   "whole-body",
+   "mind",
+   "skin",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "viral",
+    "evidence": "strong",
+    "summary": "Sinecatechins (Veregen, Polyphenon E), a defined green tea extract ointment approved by the FDA in 2006, cleared all anogenital warts in about 53–57% of patients on the 15% ointment versus 34–37% on vehicle in two randomised trials.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "fatigue",
+    "evidence": "traditional",
+    "summary": "EMA traditional use: green tea for relief of fatigue and sensation of weakness, adults only; see a doctor if symptoms last more than a week.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "NCCIH: green tea, mostly as extract supplements, lowered total and LDL cholesterol to a small extent, with no effect on HDL or triglycerides.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "NCCIH: catechins with caffeine may have a modest effect on body weight, depending on product and activity level.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "A 2020 Cochrane review of 142 studies found inconsistent results; in 11 trials of green tea extract (1,795 people) there was no clear reduction in prostate, gynaecological or skin cancers (low-certainty evidence).",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Chá",
+    "uses": "Tea boiling is recorded in China from 59 BC; Lu Yu's 8th-century Classic of Tea codified its preparation.",
+    "text": "Lu Yu, Chájīng (The Classic of Tea)"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Cha",
+    "uses": "The Zen priest Eisai's Kissa Yōjōki (1211), 'Drinking tea for nourishing life', discusses tea drinking in relation to health and the five viscera.",
+    "text": "Eisai, Kissa Yōjōki (1211)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Sinecatechins",
+    "uses": "Botanical prescription drug ointment for external genital and perianal warts."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Green tea leaves steeped in just-boiled water.",
+    "amount": "EMA monograph: 1.8–2.2 g leaf in 100–150 ml boiling water, 3–5 times daily (adults).",
+    "for": [
+     "fatigue"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Sinecatechins 15% ointment applied to external warts, as prescribed.",
+    "for": [
+     "viral"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "epigallocatechin gallate (EGCG)",
+    "note": "main green tea catechin; linked to liver injury at high supplement doses"
+   },
+   {
+    "name": "caffeine",
+    "note": "stimulant"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "drug": "Sinecatechins 15% ointment (Veregen), FDA-approved 2006 for genital warts",
+   "notes": "EFSA (2018): tea infusions are generally safe, but supplements supplying 800 mg EGCG a day or more raised liver enzymes in trials."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "likely safe",
+   "children": "EMA: not recommended under 18 (lack of data).",
+   "interactions": [
+    {
+     "with": "nadolol",
+     "effect": "In healthy volunteers, 700 ml a day of green tea cut nadolol blood levels by about 85% and reduced its blood-pressure effect.",
+     "severity": "major"
+    },
+    {
+     "with": "bortezomib (and other boronic-acid proteasome inhibitors)",
+     "effect": "Green tea polyphenols, especially EGCG, blocked bortezomib's anticancer effect in laboratory and animal studies.",
+     "severity": "major"
+    },
+    {
+     "with": "atorvastatin",
+     "effect": "Green tea extract can reduce atorvastatin blood levels (NCCIH).",
+     "severity": "moderate"
+    },
+    {
+     "with": "raloxifene",
+     "effect": "Co-consumed green tea reduced raloxifene exposure in an NCCIH-funded study.",
+     "severity": "moderate"
+    },
+    {
+     "with": "sedatives and sympathomimetics",
+     "effect": "EMA: caffeine reduces the action of sedatives and increases side effects of sympathomimetic drugs.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Stomach or duodenal ulcers (EMA)",
+    "High blood pressure or heart rhythm disorders (EMA)",
+    "Overactive thyroid (EMA)"
+   ],
+   "sideEffects": [
+    "Sleep disturbance if drunk at bedtime (EMA)",
+    "Extract supplements: nausea, constipation, abdominal discomfort, raised blood pressure",
+    "Rare liver injury, mainly from extract tablets or capsules; people with HLA-B*35:01 appear more susceptible"
+   ],
+   "toxicity": "Green tea extract supplements are a recognised cause of hepatitis (LiverTox). Moderate caffeine intake is advised in pregnancy (NCCIH)."
+  },
+  "history": "The first known reference to boiling tea is in a Chinese text of 59 BC, and Lu Yu wrote The Classic of Tea in the 8th century. In Japan, Eisai's 1211 treatise linked tea drinking to health. In 2006 sinecatechins became the first botanical drug approved by the US FDA.",
+  "sources": [
+   {
+    "title": "Wikipedia: Sinecatechins (FDA approval 2006)",
+    "url": "https://en.wikipedia.org/wiki/Sinecatechins"
+   },
+   {
+    "title": "Tatti S et al. Sinecatechins, a defined green tea extract, in the treatment of external anogenital warts: a randomized controlled trial. Obstet Gynecol 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18515521/"
+   },
+   {
+    "title": "Stockfleth E et al. Topical Polyphenon E in the treatment of external genital and perianal warts: a randomized controlled trial. Br J Dermatol 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18363746/"
+   },
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Camellia sinensis (L.) Kuntze, non fermentatum folium",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-camellia-sinensis-l-kuntze-non-fermentatum-folium_en.pdf"
+   },
+   {
+    "title": "NCCIH: Green Tea",
+    "url": "https://www.nccih.nih.gov/health/green-tea"
+   },
+   {
+    "title": "Filippini T et al. Green tea (Camellia sinensis) for the prevention of cancer. Cochrane Database Syst Rev 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32118296/"
+   },
+   {
+    "title": "Misaka S et al. Green tea ingestion greatly reduces plasma concentrations of nadolol in healthy subjects. Clin Pharmacol Ther 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24419562/"
+   },
+   {
+    "title": "Golden EB et al. Green tea polyphenols block the anticancer effects of bortezomib and other boronic acid-based proteasome inhibitors. Blood 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19190249/"
+   },
+   {
+    "title": "EFSA ANS Panel. Scientific opinion on the safety of green tea catechins. EFSA Journal 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32625874/"
+   },
+   {
+    "title": "LiverTox: Green Tea",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK547925/"
+   },
+   {
+    "title": "Wikipedia: Green tea (Lu Yu; Eisai's Kissa Yōjōki)",
+    "url": "https://en.wikipedia.org/wiki/Green_tea"
+   },
+   {
+    "title": "Wikipedia: Tea (history)",
+    "url": "https://en.wikipedia.org/wiki/Tea"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "urtica-dioica",
+  "scientific": "Urtica dioica",
+  "synonyms": [],
+  "common": "Stinging nettle",
+  "otherNames": [
+   "Urticae folium / herba / radix (pharmacy)",
+   "Common nettle"
+  ],
+  "family": "Urticaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "aerial parts (herb)",
+   "root"
+  ],
+  "summary": "Nettle has three EMA monographs: the leaf and herb as traditional remedies to flush the urinary tract and ease minor joint pain, and the root for urinary symptoms of an enlarged prostate. Some trials of root extract in prostate enlargement are positive but most of the clinical record comes from open studies. Deliberately stinging aching joints with fresh nettles ('urtication') has one small positive trial.",
+  "actions": [
+   "diuretic",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "urinary",
+   "reproductive",
+   "musculoskeletal",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "prostate",
+    "evidence": "limited",
+    "summary": "EMA traditional use of nettle root for lower urinary tract symptoms of benign prostatic hyperplasia after a doctor has excluded serious disease. In one 6-month randomised trial (620 men) symptom scores fell from 19.8 to 11.8 with nettle versus 19.2 to 17.7 with placebo; a review notes most other evidence comes from open studies.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "EMA traditional use of nettle leaf and herb to increase urine and flush the urinary tract as an adjunct in minor urinary complaints, with plenty of fluid. Not a treatment for infection.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "EMA traditional use of leaf and herb for minor joint pain. In a small crossover trial (27 people) applying fresh stinging nettle leaf daily to painful thumb or finger joints reduced pain and disability more than white deadnettle placebo after one week.",
+    "sources": [
+     3,
+     4,
+     5
+    ]
+   },
+   {
+    "condition": "allergy",
+    "evidence": "limited",
+    "summary": "In a 1990 randomised trial of freeze-dried nettle in 98 people with hay fever (69 completed), nettle was rated better than placebo on global assessment but only slightly better in symptom diaries.",
+    "sources": [
+     6
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "traditional",
+    "summary": "EMA traditional use of powdered nettle herb in seborrhoeic (oily) skin conditions.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Nettle",
+    "uses": "Nettle soup as food in northern and eastern Europe; urtication, deliberately applying stinging nettles to the skin as a rubefacient for joint and muscle pain."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Urtica",
+    "uses": "Leaf and herb for urinary flushing and joint pain; root for prostate complaints."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried nettle leaf steeped in boiling water.",
+    "amount": "EMA leaf monograph: 2–4 g as a single dose, 3–6 times daily (8–12 g a day), adolescents and adults, for 2–4 weeks.",
+    "for": [
+     "uti",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Comminuted nettle root steeped in water.",
+    "amount": "EMA root monograph: 2 g in 150 ml water, 2–3 times daily, adult men; long-term use possible.",
+    "for": [
+     "prostate"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised root extracts in capsules.",
+    "amount": "EMA root monograph, e.g. dry extract (5.4–8.3:1, ethanol 20%): 240 mg three times daily.",
+    "for": [
+     "prostate"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "histamine, acetylcholine and serotonin",
+    "note": "in the stinging hairs; cause the sting"
+   },
+   {
+    "name": "lectins (Urtica dioica agglutinin) and polysaccharides",
+    "note": "root constituents with anti-inflammatory and immunomodulatory activity in vitro"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "Three EMA traditional-use monographs: nettle leaf (2010), nettle herb (Rev. 1, 2024) and nettle root (Rev. 1, 2025)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: leaf not recommended under 12; herb tea for urinary use and joint pain not under 18; root only for adult men.",
+   "interactions": [],
+   "contraindications": [
+    "Conditions where reduced fluid intake is advised, such as severe heart or kidney disease (leaf and herb)",
+    "Known hypersensitivity"
+   ],
+   "sideEffects": [
+    "Mild stomach upset: nausea, heartburn, diarrhoea, fullness",
+    "Allergic skin reactions: itching, rash, hives",
+    "Painful skin reaction from the fresh sting"
+   ]
+  },
+  "history": "Nettle textiles from the Bronze Age have been found in Denmark, and nettle stems were retted for fibre like linen. The hollow stinging hairs act like hypodermic needles, injecting histamine and other chemicals. Modern medical interest has focused on the root for prostate symptoms and the leaf and herb as urinary and joint remedies, with EMA monographs revised in 2024–2025.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Urtica dioica L.; Urtica urens L., radix, Rev. 1",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-urtica-dioica-l-urtica-urens-l-radix-revision-1_en.pdf"
+   },
+   {
+    "title": "Safarinejad MR. Urtica dioica for treatment of benign prostatic hyperplasia: a prospective, randomized, double-blind, placebo-controlled, crossover study. J Herb Pharmacother 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16635963/"
+   },
+   {
+    "title": "Chrubasik JE et al. A comprehensive review on the stinging nettle effect and efficacy profiles. Part II: urticae radix. Phytomedicine 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17509841/"
+   },
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Urtica dioica L.; Urtica urens L., folium (2010)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-urtica-dioica-l-urtica-urens-l-folium_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Urtica dioica L.; Urtica urens L., herba, Rev. 1",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-urtica-dioica-l-urtica-urens-l-herba-revision-1_en.pdf"
+   },
+   {
+    "title": "Randall C et al. Randomized controlled trial of nettle sting for treatment of base-of-thumb pain. J R Soc Med 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10911825/"
+   },
+   {
+    "title": "Mittman P. Randomized, double-blind study of freeze-dried Urtica dioica in the treatment of allergic rhinitis. Planta Med 1990",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2192379/"
+   },
+   {
+    "title": "Wikipedia: Urtica dioica (history, urtication, stinging hairs)",
+    "url": "https://en.wikipedia.org/wiki/Urtica_dioica"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "sambucus-nigra",
+  "scientific": "Sambucus nigra",
+  "synonyms": [],
+  "common": "Elder",
+  "otherNames": [
+   "Black elder, European elder",
+   "Sambuci flos (elderflower) / Sambuci fructus (elderberry)"
+  ],
+  "family": "Adoxaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowers",
+   "cooked ripe berries"
+  ],
+  "summary": "Elderflower tea is an EMA-recognised traditional remedy for the first symptoms of a cold, and elderberry syrups are popular for flu. A few small trials of berry extracts were positive, but the largest well-designed trial in influenza found no benefit. Raw berries, leaves, bark and stems can cause vomiting and diarrhoea; berries must be ripe and cooked.",
+  "actions": [
+   "diaphoretic",
+   "antiviral",
+   "antioxidant"
+  ],
+  "systems": [
+   "respiratory",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "EMA traditional use: elderflower for relief of early symptoms of the common cold, adults and adolescents over 12; the EMA notes that clinical studies with elderflower are lacking.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "against",
+    "summary": "The trial results conflict. In 60 Norwegian adults with flu, elderberry syrup relieved symptoms about 4 days sooner than placebo (2004), but a better-powered 2020 trial in 87 emergency-room patients found no difference in time to recovery (8.6 vs 8.7 days), and elderberry alone did slightly worse than placebo alone.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "In 312 air travellers, elderberry extract did not significantly reduce the number of colds (12 vs 17) but colds were shorter (57 vs 117 cold-days in total). A 2019 meta-analysis of 180 participants reported reduced upper-respiratory symptoms; NCCIH calls the evidence preliminary.",
+    "sources": [
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Elder",
+    "uses": "Hot elderflower tea drunk at the start of colds and fevers; berries cooked into syrups, jams and pies."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Sambucus, elderflower and elderberry",
+    "uses": "Flowers for colds and catarrh; berry preparations for influenza."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried elderflowers steeped in boiling water.",
+    "amount": "EMA monograph: 2–5 g dried flower in 150 ml boiling water, 3 times daily, adults and adolescents over 12.",
+    "for": [
+     "cold"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "Ripe berries cooked into syrup; never made from raw berries crushed with leaves or stems.",
+    "amount": "Zakay-Rones 2004 trial (study dose, not a recommendation): 15 ml elderberry syrup four times daily for 5 days.",
+    "for": [
+     "flu"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "anthocyanins",
+    "note": "purple pigments of the berry"
+   },
+   {
+    "name": "cyanogenic glycosides",
+    "note": "in leaves, stems, bark, roots and raw or unripe berries; cooking removes the toxin (NCCIH)"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "notes": "EMA traditional-use monograph for elderflower (Rev. 1, 2018). For elderberry the HMPC issued a public statement (2014) that no monograph could be written because posology and strength for traditional use were not documented."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: elderflower not recommended under 12 (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Raw or unripe berries, leaves, stems, bark and roots",
+    "Known hypersensitivity"
+   ],
+   "sideEffects": [
+    "No adverse effects known for elderflower in the EMA assessment",
+    "Nausea, vomiting and diarrhoea from raw berries or green parts"
+   ],
+   "toxicity": "Raw or unripe berries and other parts of the plant contain cyanide-producing substances that can cause nausea, vomiting and severe diarrhoea; cooking removes this. In California in 1983, eight people fell ill after drinking juice made from wild elderberries crushed with their leaves and branches; serum cyanide was normal and all recovered."
+  },
+  "history": "Elder flowers and berries have long been used in European households, the flowers as tea for colds and the cooked berries in pies and jams. Small trials of berry extracts from 2004 onwards reported benefits in flu and colds; a larger negative trial in 2020 reopened the question.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Sambucus nigra L., flos, Rev. 1 (2018)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-sambucus-nigra-l-flos-revision-1_en.pdf"
+   },
+   {
+    "title": "EMA: Sambuci flos – herbal medicinal product (summary)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/sambuci-flos"
+   },
+   {
+    "title": "Zakay-Rones Z et al. Randomized study of the efficacy and safety of oral elderberry extract in the treatment of influenza A and B virus infections. J Int Med Res 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15080016/"
+   },
+   {
+    "title": "Macknin M et al. Elderberry extract outpatient influenza treatment for emergency room patients ages 5 and above: a randomized, double-blind, placebo-controlled trial. J Gen Intern Med 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32929634/"
+   },
+   {
+    "title": "Tiralongo E et al. Elderberry supplementation reduces cold duration and symptoms in air-travellers: a randomized, double-blind placebo-controlled clinical trial. Nutrients 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27023596/"
+   },
+   {
+    "title": "Hawkins J et al. Black elderberry (Sambucus nigra) supplementation effectively treats upper respiratory symptoms: a meta-analysis of randomized, controlled clinical trials. Complement Ther Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30670267/"
+   },
+   {
+    "title": "NCCIH: Elderberry",
+    "url": "https://www.nccih.nih.gov/health/elderberry"
+   },
+   {
+    "title": "EMA: Sambuci fructus – public statement (2014)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/sambuci-fructus"
+   },
+   {
+    "title": "CDC MMWR: Poisoning from elderberry juice – California",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00000311.htm"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "vitis-vinifera",
+  "scientific": "Vitis vinifera",
+  "synonyms": [],
+  "common": "Grape vine",
+  "otherNames": [
+   "Red vine leaf, Vitis viniferae folium (pharmacy)",
+   "Grapevine"
+  ],
+  "family": "Vitaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves (of red-fleshed varieties)",
+   "seeds (grape seed extract)",
+   "fruit"
+  ],
+  "summary": "Leaves of red-fleshed grape varieties are a European medicine for chronic venous insufficiency, with an EMA well-established-use monograph: an extract reduced leg swelling slightly in a 12-week trial. Grape seed extract is sold for cholesterol and blood pressure with small, mixed results. The fruit itself is food.",
+  "actions": [
+   "astringent",
+   "antioxidant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "circulation",
+    "evidence": "moderate",
+    "summary": "EMA well-established use: red vine leaf dry extract for chronic venous insufficiency (swollen legs, varicose veins, heavy, tired, painful or cramping calves). In a 12-week trial in 248 patients the extract AS 195 reduced lower-leg volume by about 20 ml more than placebo and eased leg pain slightly; a 2020 review of 5 trials found benefit on some signs and symptoms in only some trials.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "moderate",
+    "summary": "Leg-volume reduction in venous insufficiency is the measured outcome of the main trials; the EMA warns that swelling not improving within 2 weeks may have other causes and needs a doctor.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for itching and burning of haemorrhoids after a doctor has excluded serious conditions.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Grape seed extract: a 2020 review of 11 small studies (536 people) found possible lowering of LDL cholesterol and triglycerides, not total or HDL cholesterol (NCCIH).",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "Grape seed extract: a 2022 review of 19 studies (1,080 people) found lower diastolic but not systolic blood pressure, with inconsistent results (NCCIH).",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Red vine leaf",
+    "uses": "Leaf tea and extracts for heavy, tired legs, minor vein problems and fragile skin capillaries."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "AS 195 (red vine leaf dry extract)",
+    "uses": "Standardised flavonoid-rich red vine leaf extract (marketed as Antistax) studied in randomised trials for chronic venous insufficiency."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised aqueous dry extract (4–6:1) in tablets or capsules.",
+    "amount": "EMA monograph (well-established use): 360–720 mg daily, adults only, for 12 weeks; benefit may take 2–3 weeks to appear.",
+    "for": [
+     "circulation",
+     "oedema"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried red vine leaves steeped in boiling water.",
+    "amount": "EMA monograph (traditional use): 5–10 g dried leaves in 250 ml boiling water, twice daily, adults only.",
+    "for": [
+     "circulation",
+     "haemorrhoids"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Cream containing red vine leaf soft extract, applied thinly to the legs 1–3 times daily; not on broken skin, around the eyes or on mucous membranes.",
+    "amount": "EMA monograph (traditional use): 10 g cream contains 282 mg soft extract.",
+    "for": [
+     "circulation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids",
+    "note": "the standardised constituents of red vine leaf extract"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "well-established",
+   "who": false,
+   "notes": "EMA monograph Rev. 1: well-established use for chronic venous insufficiency (dry extract), traditional use for minor venous discomfort, haemorrhoids and skin capillary fragility."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 18 (insufficient safety data).",
+   "interactions": [],
+   "contraindications": [
+    "Known hypersensitivity",
+    "Leg swelling with skin inflammation, thrombophlebitis, hardening under the skin, ulcers, severe pain or sudden swelling of one or both legs, or heart or kidney failure — these need a doctor first"
+   ],
+   "sideEffects": [
+    "Allergic skin reactions (itching, redness, hives)",
+    "Nausea, stomach complaints and headache"
+   ]
+  },
+  "history": "The EMA documents at least 30 years of traditional use of red vine leaf for heavy legs and minor vein complaints, including 15 in the EU. Randomised trials of the standardised extract AS 195 supported a well-established-use monograph for chronic venous insufficiency.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Vitis vinifera L., folium, Rev. 1",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-vitis-vinifera-l-folium-revision-1_en.pdf"
+   },
+   {
+    "title": "Rabe E et al. Efficacy and tolerability of a red-vine-leaf extract in patients suffering from chronic venous insufficiency – results of a double-blind placebo-controlled study. Eur J Vasc Endovasc Surg 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21239190/"
+   },
+   {
+    "title": "Red vine leaf extract (AS 195) can improve some signs and symptoms of chronic venous insufficiency, a systematic review. Phytother Res 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32314844/"
+   },
+   {
+    "title": "NCCIH: Grape Seed Extract",
+    "url": "https://www.nccih.nih.gov/health/grape-seed-extract"
+   },
+   {
+    "title": "EMA: Vitis viniferae folium – herbal medicinal product (summary)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/vitis-viniferae-folium"
+   },
+   {
+    "title": "Therapeutic approach to chronic venous insufficiency – clinical benefits of red-vine-leaf-extract AS 195 (Antistax). Pharmazie 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30940301/"
+   }
+  ],
+  "checked": "2026-10-23"
+ }
+]

@@ -1,0 +1,3419 @@
+[
+ {
+  "slug": "actinidia-chinensis-var-deliciosa",
+  "scientific": "Actinidia chinensis var. deliciosa",
+  "synonyms": [
+   "Actinidia deliciosa"
+  ],
+  "common": "Kiwifruit",
+  "otherNames": [
+   "Green kiwifruit",
+   "Chinese gooseberry (former name)"
+  ],
+  "family": "Actinidiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit"
+  ],
+  "summary": "A food rather than a herbal medicine, but one with unusually good trial evidence: eating two green kiwifruit a day increases bowel movements in people with chronic constipation. It is also a common food allergen.",
+  "actions": [
+   "laxative"
+  ],
+  "systems": [
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "constipation",
+    "evidence": "moderate",
+    "summary": "The European Food Safety Authority (2021) judged that six intervention studies consistently showed two to four green Hayward kiwifruit a day increase stool frequency, and concluded a cause-and-effect relationship for about 200 g of flesh daily. A multicentre crossover RCT found two kiwifruit a day added about 1.5 complete bowel movements per week.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "limited",
+    "summary": "In the same RCT, people with constipation-predominant irritable bowel syndrome gained about 1.7 complete bowel movements per week and reported better abdominal comfort.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "limited",
+    "summary": "A small US comparative trial found kiwifruit, prunes and psyllium all eased constipation; only the kiwifruit group reported less bloating, and it had the fewest side effects.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Green kiwifruit (Hayward)",
+    "uses": "Studied as a whole-fruit dietary treatment for chronic constipation; EFSA accepted the wording 'consumption of kiwifruit contributes to the maintenance of normal defecation'."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh ripe green kiwifruit eaten whole (peeled), usually two fruits a day in the trials.",
+    "amount": "EFSA (2021): two large green kiwifruit, about 200 g of flesh, daily.",
+    "for": [
+     "constipation"
+    ]
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "EFSA (2021) gave a positive scientific opinion on a health claim for green kiwifruit and normal defecation, at about 200 g of flesh a day."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [
+    "Known kiwifruit allergy"
+   ],
+   "sideEffects": [
+    "Oral allergy syndrome (itching and swelling of the mouth)",
+    "Rarely severe allergic reactions, including anaphylaxis",
+    "Cross-reactions with latex and some pollens"
+   ]
+  },
+  "history": "In 1959 the New Zealand exporter Turners & Growers began selling the fruit as 'kiwifruit' instead of 'Chinese gooseberry'. Kiwi allergy was first described in 1981. The constipation research behind the EFSA opinion was submitted by the exporter Zespri.",
+  "sources": [
+   {
+    "title": "EFSA Panel on Nutrition, Novel Foods and Food Allergens (NDA) et al. Green kiwifruit (lat. Actinidia deliciosa var. Hayward) and maintenance of normal defecation: evaluation of a health claim pursuant to Article 13(5) of Regulation (EC) No 1924/2006. EFSA J 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34136006/"
+   },
+   {
+    "title": "Gearry R et al. Consumption of 2 Green Kiwifruits Daily Improves Constipation and Abdominal Comfort-Results of an International Multicenter Randomized Controlled Trial. Am J Gastroenterol 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36537785/"
+   },
+   {
+    "title": "Chey SW et al. Exploratory Comparative Effectiveness Trial of Green Kiwifruit, Psyllium, or Prunes in US Patients With Chronic Constipation. Am J Gastroenterol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34074830/"
+   },
+   {
+    "title": "Lucas JS et al. Kiwi fruit allergy: a review. Pediatr Allergy Immunol 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14675467/"
+   },
+   {
+    "title": "Wikipedia: Kiwifruit",
+    "url": "https://en.wikipedia.org/wiki/Kiwifruit"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "chenopodium-quinoa",
+  "scientific": "Chenopodium quinoa",
+  "common": "Quinoa",
+  "otherNames": [
+   "Kinwa / kinuwa (Quechua)"
+  ],
+  "family": "Amaranthaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed",
+   "seed coat saponins",
+   "leaves"
+  ],
+  "summary": "An Andean seed crop eaten as a grain, valued for its protein and minerals and naturally gluten-free. Its medicinal record is thin: the bitter saponins washed from the seed coat were used in South America as a soap and folk antiseptic, but there are no clinical trials of quinoa as a medicine.",
+  "actions": [
+   "tonic"
+  ],
+  "systems": [
+   "whole-body",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "The saponin-rich wash water from the seed coat has been used in South American folk medicine as an antiseptic for skin injuries; this has not been tested in people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Valued as a food: the seed has higher nutritive value than traditional cereals and an unusual balance of protein, oil and fat. This is a nutritional property, not a treatment effect.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Kinwa",
+    "uses": "Grown for its seed; saponins rinsed from the seed coat used in South America as a detergent and as a folk antiseptic for skin injuries."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Seeds rinsed or scrubbed to remove the bitter saponin coat (most commercial quinoa is already de-saponified), then boiled like rice."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "triterpenoid saponins",
+    "note": "bitter, soapy compounds in the seed coat that deter birds; removed before eating"
+   },
+   {
+    "name": "protein",
+    "note": "the seed is high in protein"
+   },
+   {
+    "name": "oxalic acid",
+    "note": "high in the leaves and stems, as in other Chenopodium species"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "A food; no medicinal monographs."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Bitterness and stomach upset if saponins are not rinsed off",
+    "Leaves are high in oxalate, relevant for people prone to oxalate kidney stones"
+   ]
+  },
+  "history": "Quinoa is an Andean crop grown almost entirely by small farms in its home region; its cultivation has spread to more than 70 countries, including Kenya, India and the United States.",
+  "sources": [
+   {
+    "title": "Wikipedia: Quinoa (chemistry and uses sections, citing primary sources on saponins and oxalate)",
+    "url": "https://en.wikipedia.org/wiki/Quinoa"
+   },
+   {
+    "title": "Vega-Gálvez A et al. Nutrition facts and functional potential of quinoa (Chenopodium quinoa willd.), an ancient Andean grain: a review. J Sci Food Agric 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20814881/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "allium-sativum",
+  "scientific": "Allium sativum",
+  "common": "Garlic",
+  "otherNames": [
+   "Lasuna",
+   "Lahsun",
+   "Rasonam",
+   "Dasuan",
+   "Seer",
+   "Ninniku",
+   "Knoblauch",
+   "Ajo",
+   "Stinking rose"
+  ],
+  "family": "Amaryllidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bulb (cloves)"
+  ],
+  "summary": "One of the most studied herbal remedies. Trials suggest garlic supplements lower blood pressure and cholesterol modestly; evidence for preventing colds rests on a single trial. Its main safety issue is bleeding, especially with anticoagulants and before surgery.",
+  "actions": [
+   "hypotensive",
+   "antibacterial",
+   "antifungal",
+   "carminative"
+  ],
+  "systems": [
+   "cardiovascular",
+   "respiratory",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "moderate",
+    "summary": "A 2015 meta-analysis of nine double-blind trials (482 people with hypertension) found garlic lowered systolic pressure by about 9 mmHg, but heterogeneity was high and higher-quality trials showed smaller effects. A Cochrane review found too little data to say whether garlic prevents heart attacks or deaths.",
+    "sources": [
+     2,
+     3,
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "moderate",
+    "summary": "A meta-analysis of 39 trials found garlic lowered total cholesterol by about 17 mg/dL and LDL by about 9 mg/dL in people with raised cholesterol when taken for more than two months. NCCIH describes the effect as small.",
+    "sources": [
+     4,
+     1
+    ]
+   },
+   {
+    "condition": "circulation",
+    "evidence": "traditional",
+    "summary": "EMA recognises traditional use of garlic powder as an adjuvant for the prevention of atherosclerosis, based on long-standing use.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "A Cochrane review found only one eligible trial (146 people): an allicin-containing supplement for 12 weeks was associated with fewer colds, but not faster recovery. EMA lists traditional use for relief of cold symptoms.",
+    "sources": [
+     5,
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "NCCIH notes garlic supplements may lower blood sugar slightly in people with diabetes.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "Eating garlic does not seem to lower the risk of stomach cancer, and a meta-analysis of prospective studies found no lower risk of colorectal cancer with garlic supplements.",
+    "sources": [
+     1,
+     7
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Egyptian, Greek and Indian medicine",
+    "name": "Garlic",
+    "uses": "Ancient writings from Egypt, Greece and India describe garlic for headache, pneumonia, throat conditions and digestive disorders."
+   },
+   {
+    "tradition": "Traditional medicine (WHO monograph)",
+    "name": "Bulbus Allii Sativi",
+    "uses": "Pharmacopoeias and traditional systems record it for respiratory and urinary tract infections, ringworm and rheumatic conditions, and as a carminative for dyspepsia; folk uses include aphrodisiac, fever, asthma and bronchitis, which WHO notes are unsupported."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Garlic powder tablets or extracts standardised to their alliin or allicin content.",
+    "amount": "EMA monograph (atherosclerosis indication): powdered garlic 300–750 mg per dose, 900–1380 mg daily in 3–5 doses, adults only.",
+    "for": [
+     "circulation",
+     "cholesterol"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Dry extract taken for cold symptoms.",
+    "amount": "EMA monograph (cold indication): dry extract 100–200 mg once or twice daily, 100–400 mg daily, not under 12 years; see a doctor if symptoms last over a week.",
+    "for": [
+     "cold"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Fresh cloves crushed or chopped and eaten raw or in food; crushing lets the enzyme alliinase turn alliin into allicin.",
+    "amount": "WHO monograph: average daily dose 2–5 g fresh garlic, or 0.4–1.2 g dried powder.",
+    "for": [
+     "hypertension",
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "alliin",
+    "note": "odourless precursor stored in intact cloves"
+   },
+   {
+    "name": "allicin",
+    "note": "formed from alliin when the clove is crushed; WHO attributes much of garlic's antimicrobial activity to it"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph: traditional use as an adjuvant in preventing atherosclerosis and for relief of cold symptoms."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 18 for the atherosclerosis indication, or under 12 for colds (lack of data). EMA also advises against medicinal garlic in pregnancy and breastfeeding for lack of data, while the WHO monograph sees no objection; normal food amounts are not a concern.",
+   "interactions": [
+    {
+     "with": "warfarin and other anticoagulants",
+     "effect": "May increase bleeding time; WHO reports clotting times doubling in patients on warfarin who took garlic supplements.",
+     "severity": "major"
+    },
+    {
+     "with": "antiplatelet drugs (aspirin, clopidogrel)",
+     "effect": "Additive effect on bleeding.",
+     "severity": "moderate"
+    },
+    {
+     "with": "saquinavir/ritonavir (HIV protease inhibitors)",
+     "effect": "Lowers blood levels of saquinavir, risking loss of viral control and resistance; EMA lists this as a contraindication.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Use with saquinavir/ritonavir",
+    "Stop supplements 7 days before surgery (EMA) because of bleeding risk",
+    "Garlic allergy"
+   ],
+   "sideEffects": [
+    "Breath and body odour",
+    "Heartburn, abdominal pain, bloating, flatulence, nausea",
+    "Allergic reactions: contact dermatitis, rhinitis, asthma",
+    "Bleeding",
+    "Raw garlic held on the skin can cause chemical burns"
+   ]
+  },
+  "history": "Ancient Egyptian, Greek and Indian writings describe garlic for headache, pneumonia, throat conditions and digestive disorders. Today it is among the most researched herbal supplements, particularly for blood lipids and blood pressure.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Allium sativum L., bulbus",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/allii-sativi-bulbus"
+   },
+   {
+    "title": "NCCIH: Garlic (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/garlic"
+   },
+   {
+    "title": "Rohner A et al. A systematic review and metaanalysis on the effects of garlic preparations on blood pressure in individuals with hypertension. Am J Hypertens 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25239480/"
+   },
+   {
+    "title": "Stabler SN et al. Garlic for the prevention of cardiovascular morbidity and mortality in hypertensive patients. Cochrane Database Syst Rev 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22895963/"
+   },
+   {
+    "title": "Ried K et al. Effect of garlic on serum lipids: an updated meta-analysis. Nutr Rev 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23590705/"
+   },
+   {
+    "title": "Lissiman E et al. Garlic for the common cold. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25386977/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Zhu B et al. Allium vegetables and garlic supplements do not reduce risk of colorectal cancer, based on meta-analysis of prospective studies. Clin Gastroenterol Hepatol 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24681077/"
+   },
+   {
+    "title": "Borrelli F et al. Garlic (Allium sativum L.): adverse effects and drug interactions in humans. Mol Nutr Food Res 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17918162/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "anacardium-occidentale",
+  "scientific": "Anacardium occidentale",
+  "common": "Cashew",
+  "family": "Anacardiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "nut (seed)",
+   "cashew apple (swollen stalk)",
+   "shell oil (cashew nut shell liquid)",
+   "bark"
+  ],
+  "summary": "Cashew is a food first; its medicinal interest lies mostly in the caustic shell oil, whose anacardic acids are antibacterial in the laboratory. The shell oil is related to the irritant in poison ivy, and cashew is a common, often lasting tree-nut allergy.",
+  "actions": [
+   "antibacterial",
+   "astringent"
+  ],
+  "systems": [
+   "skin",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Anacardic acids, about 65% of cashew nut shell liquid, show antibacterial, antitumour and antioxidant activity in laboratory studies and are explored as lead compounds; there are no clinical trials.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cashew nut shell liquid (CNSL)",
+    "uses": "Anacardic acids extracted from shell waste studied as starting materials for antibacterial and anticancer compounds."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Eaten as properly processed nuts; improperly prepared products can carry skin-irritating urushiols."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "anacardic acids",
+    "note": "phenolic lipids that make up most of the shell liquid; antibacterial in vitro"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false
+  },
+  "safety": {
+   "rating": "caution",
+   "interactions": [],
+   "contraindications": [
+    "Tree-nut allergy",
+    "Improperly processed cashew products"
+   ],
+   "sideEffects": [
+    "Allergic reactions to the nut, including anaphylaxis; tree-nut allergy resolves in only about 10% of people",
+    "Allergic contact dermatitis from cashew urushiols, including perianal dermatitis after eating improperly processed cashew products"
+   ],
+   "toxicity": "Improperly prepared cashew products have caused dermatitis severe enough to need three weeks of systemic steroids."
+  },
+  "history": "A 1994 US case report of severe dermatitis after eating cashew nut butter showed that the irritant urushiols of the cashew shell can survive poor processing. Anacardic acids from shell waste are now studied as possible lead compounds for medicines.",
+  "sources": [
+   {
+    "title": "Rosen T et al. Cashew nut dermatitis. South Med J 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8153790/"
+   },
+   {
+    "title": "Weinberger T et al. Current perspectives on tree nut allergy: a review. J Asthma Allergy 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29618933/"
+   },
+   {
+    "title": "Hamad FB et al. Potential biological applications of bio-based anacardic acids and their derivatives. Int J Mol Sci 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25894225/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "mangifera-indica",
+  "scientific": "Mangifera indica",
+  "common": "Mango",
+  "family": "Anacardiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit",
+   "bark",
+   "leaves",
+   "seed kernel",
+   "peel"
+  ],
+  "summary": "The mango tree is a source of the xanthone mangiferin, studied in the laboratory for blood-sugar and antioxidant effects and sold in supplements; there are no good human trials. The sap and peel cause allergic dermatitis, especially in people sensitised to poison ivy.",
+  "actions": [
+   "antioxidant"
+  ],
+  "systems": [
+   "endocrine",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Mangiferin (in this study isolated from another plant, Anemarrhena) lowered blood glucose in diabetic mice by reducing insulin resistance; mangiferin-based supplements are sold, but human evidence is lacking.",
+    "sources": [
+     3,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Mangiferin",
+    "uses": "A C-glucosyl xanthone used as a scaffold for more than 500 semi-synthetic derivatives and sold in food supplements."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Ripe fruit eaten fresh; people sensitive to the peel can have it peeled for them."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mangiferin",
+    "note": "glucosyl xanthone in bark, leaves, peel and kernel; antioxidant; lowers glucose in animal studies"
+   },
+   {
+    "name": "urushiol-like allergens",
+    "note": "in sap and peel; cross-react with poison ivy and poison oak"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [
+    "Mango allergy",
+    "People sensitised to poison ivy or poison oak should avoid handling sap and peel"
+   ],
+   "sideEffects": [
+    "Allergic contact dermatitis from sap and peel; can occur on first contact in people sensitised to poison ivy/oak",
+    "Immediate allergy, oral allergy syndrome, rarely anaphylaxis"
+   ]
+  },
+  "history": "A 2005 report described 17 American camp workers picking mangoes in Israel who developed rashes; all had past exposure to poison ivy or oak, while their Israeli companions did not. More than 500 semi-synthetic derivatives of mangiferin have since been made in the search for drugs.",
+  "sources": [
+   {
+    "title": "Sareen R et al. Hypersensitivity manifestations to the fruit mango. Asia Pac Allergy 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22053296/"
+   },
+   {
+    "title": "Hershko K et al. Exploring the mango-poison ivy connection: the riddle of discriminative plant dermatitis. Contact Dermatitis 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15701120/"
+   },
+   {
+    "title": "Jyotshna et al. Mangiferin: A review of sources and interventions for biological activities. Biofactors 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27658353/"
+   },
+   {
+    "title": "Miura T et al. Antidiabetic activity of a xanthone compound, mangiferin. Phytomedicine 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11315760/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "pistacia-vera",
+  "scientific": "Pistacia vera",
+  "common": "Pistachio",
+  "family": "Anacardiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "nut (seed)"
+  ],
+  "summary": "A food with a modest body of trial evidence: pistachios improve blood lipids and, in a meta-analysis, lowered blood pressure slightly more than other nuts. Like cashew, it is a tree-nut allergen.",
+  "actions": [
+   "antioxidant"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "moderate",
+    "summary": "Randomised cardiovascular trials reviewed in 2012 and 2015 show pistachios produce a more favourable blood-lipid profile when eaten in place of other foods.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 21 RCTs of nuts found pistachios lowered systolic pressure by about 1.8 mmHg and diastolic by about 0.8 mmHg, the largest effect among nuts; small in absolute terms.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A systematic review in type 2 diabetes found pistachios for three months or less lowered triglycerides; effects on blood glucose were seen with other nuts and were not clinically significant.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Pistachio",
+    "uses": "Studied as a dietary food for blood lipids, blood pressure and blood-sugar control."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Eaten roasted or raw as a snack or in place of other fats in the diet."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lutein and zeaxanthin",
+    "note": "xanthophyll carotenoids; highest levels among nuts"
+   },
+   {
+    "name": "γ-tocopherol",
+    "note": "form of vitamin E abundant in pistachios"
+   },
+   {
+    "name": "phytosterols",
+    "note": "plant sterols that compete with cholesterol absorption"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "who": false
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [
+    "Tree-nut allergy"
+   ],
+   "sideEffects": [
+    "Allergic reactions, including anaphylaxis"
+   ]
+  },
+  "history": "Nutrition trials since the 2000s have focused on pistachios' effects on blood lipids. Among nuts they have lower fat and energy content and the highest levels of potassium, γ-tocopherol, vitamin K, phytosterols and xanthophyll carotenoids.",
+  "sources": [
+   {
+    "title": "Dreher ML. Pistachio nuts: composition and potential health benefits. Nutr Rev 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22458696/"
+   },
+   {
+    "title": "Bulló M et al. Nutrition attributes and health effects of pistachio nuts. Br J Nutr 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26148925/"
+   },
+   {
+    "title": "Mohammadifard N et al. The effect of tree nut, peanut, and soy nut consumption on blood pressure: a systematic review and meta-analysis of randomized controlled clinical trials. Am J Clin Nutr 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25809855/"
+   },
+   {
+    "title": "Muley A et al. Effect of tree nuts on glycemic outcomes in adults with type 2 diabetes mellitus: a systematic review. JBI Evid Synth 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33141798/"
+   },
+   {
+    "title": "Weinberger T et al. Current perspectives on tree nut allergy: a review. J Asthma Allergy 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29618933/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "asimina-triloba",
+  "scientific": "Asimina triloba",
+  "common": "Pawpaw",
+  "otherNames": [
+   "Common pawpaw"
+  ],
+  "family": "Annonaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit",
+   "twigs and bark (extracts)",
+   "seeds"
+  ],
+  "summary": "North America's largest native fruit. Its twigs and seeds contain annonaceous acetogenins, extremely cytotoxic compounds that have been studied as pesticides and anticancer agents in the laboratory and sold in supplements. The same compounds, notably annonacin, are neurotoxic, and the fruit pulp itself contains annonacin.",
+  "actions": [],
+  "systems": [
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "Acetogenins from pawpaw bark inhibit mitochondrial complex I and are highly cytotoxic to tumour cell lines in the laboratory. There are no controlled human trials, and the same mechanism underlies their neurotoxicity.",
+    "sources": [
+     2,
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Pawpaw",
+    "uses": "Recorded Cherokee and Iroquois uses are as food (fresh and dried fruit cakes) and fibre (inner bark for rope); no medicinal uses are listed in the Native American Ethnobotany database."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Ripe fruit pulp eaten fresh; seeds and skin are not eaten."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "annonacin",
+    "note": "acetogenin and mitochondrial complex I inhibitor, toxic to neurons; about 0.07 mg per gram of fruit pulp"
+   },
+   {
+    "name": "asimicin and isomers (asimin, asiminacin, asiminecin)",
+    "note": "acetogenins from bark with extreme cytotoxicity to cancer cell lines"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Pawpaw products are available online; none is an approved medicine."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Concentrated pawpaw or acetogenin supplements",
+    "Seeds and skin"
+   ],
+   "sideEffects": [
+    "Bark extract is a skin sensitiser in animal tests (contact dermatitis)"
+   ],
+   "toxicity": "Annonacin is a lipophilic complex I inhibitor reported to be more toxic to neurons than rotenone. In Guadeloupe, heavy consumption of the related soursop (Annona muricata) has been linked to an atypical parkinsonism; whether eating pawpaw carries a similar risk is not known."
+  },
+  "history": "The Iroquois dried the fruit into small cakes stored for later use, and the Cherokee made rope from the inner bark. In 1994 laboratory work isolated acetogenins from the bark with cytotoxicity at concentrations below 10⁻¹² µg/ml against a colon cancer cell line.",
+  "sources": [
+   {
+    "title": "Potts LF et al. Annonacin in Asimina triloba fruit: implication for neurotoxicity. Neurotoxicology 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22130466/"
+   },
+   {
+    "title": "Champy P et al. Quantification of acetogenins in Annona muricata linked to atypical parkinsonism in guadeloupe. Mov Disord 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16078200/"
+   },
+   {
+    "title": "Zhao GX et al. Asimin, asiminacin, and asiminecin: novel highly cytotoxic asimicin isomers from Asimina triloba. J Med Chem 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8027979/"
+   },
+   {
+    "title": "Avalos J et al. Guinea pig maximization test of the bark extract from pawpaw, Asimina triloba (Annonaceae). Contact Dermatitis 1993",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8365150/"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Asimina triloba",
+    "url": "http://naeb.brit.org/uses/search/?string=Asimina+triloba"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "centella-asiatica",
+  "scientific": "Centella asiatica",
+  "synonyms": [
+   "Hydrocotyle asiatica"
+  ],
+  "common": "Gotu kola (Indian pennywort)",
+  "otherNames": [
+   "Mandukaparni",
+   "Brahmi",
+   "Gotukola",
+   "Indian pennywort",
+   "Asiatic pennywort",
+   "Chi-hsueh-ts'ao",
+   "Rau má"
+  ],
+  "family": "Apiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (herb)"
+  ],
+  "summary": "A creeping herb of Asian wetlands used for wounds, skin disease and as a 'brain tonic'. Its triterpenes (asiaticoside, madecassoside) are studied for wound and scar healing, and EMA recognises traditional use for minor wounds. Rare cases of liver injury have been reported with oral use.",
+  "actions": [
+   "vulnerary",
+   "anti-inflammatory",
+   "tonic"
+  ],
+  "systems": [
+   "skin",
+   "cardiovascular",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "The WHO monograph lists treatment of wounds, ulcerous skin conditions and prevention of keloid and hypertrophic scars as uses supported by clinical data, mostly older uncontrolled studies. EMA recognises traditional use to aid healing of minor wounds.",
+    "sources": [
+     1,
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "burns",
+    "evidence": "limited",
+    "summary": "WHO cites studies in which extracts were used on second- and third-degree burns; the trials are small and dated.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "circulation",
+    "evidence": "traditional",
+    "summary": "The WHO monograph records use for venous disorders in pharmacopoeias and traditional systems, rather than among clinically supported uses.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "traditional",
+    "summary": "WHO lists use as a 'brain tonic' among folk uses not supported by experimental or clinical data.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "limited",
+    "summary": "WHO notes extracts have been given orally for stress-induced stomach and duodenal ulcers; evidence is limited to early studies.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional medicine (WHO monograph)",
+    "name": "Herba Centellae",
+    "uses": "Pharmacopoeias and traditional systems record it for leprous ulcers and venous disorders; folk uses listed by WHO, without supporting evidence, run from asthma and epilepsy to use as a 'brain tonic'. Poultices used for bruises, closed fractures, sprains and boils."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "compress",
+    "how": "A small amount of dried herb is infused in boiling water and the still-warm infusion is used to soak a dressing laid on the wound.",
+    "amount": "EMA monograph: 0.6 g herb per dressing, 3 times daily (1.8 g daily), adults only, for no more than 1 week.",
+    "for": [
+     "wounds"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Powdered herb dusted onto a minor wound.",
+    "amount": "EMA monograph: 0.6 g powder applied 3 times daily, adults only, up to 1 week.",
+    "for": [
+     "wounds"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried herb taken by mouth as an infusion or powder.",
+    "amount": "WHO monograph (citing the Indian Pharmaceutical Codex and British Herbal Pharmacopoeia): 0.33–0.68 g, or an infusion of a similar amount, three times daily.",
+    "for": [
+     "circulation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "asiaticoside",
+    "note": "pentacyclic triterpene; one of the main active compounds"
+   },
+   {
+    "name": "madecassoside",
+    "note": "pentacyclic triterpene; one of the main active compounds"
+   },
+   {
+    "name": "asiatic acid and madecassic acid",
+    "note": "pentacyclic triterpene; one of the main active compounds"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA monograph (revision 1): traditional use, cutaneous only, to aid healing of minor wounds."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 18 (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to plants of the carrot family (Apiaceae)",
+    "Liver disease (case reports of hepatitis with oral use)"
+   ],
+   "sideEffects": [
+    "Allergic contact dermatitis from topical products (possibly due to other ingredients)",
+    "Rare hepatitis with oral use: three Argentinian women developed jaundice after 20–60 days, one with recurrence on rechallenge"
+   ]
+  },
+  "history": "Centella has been called a 'panacea' used for some 3000 years. The WHO monograph's list of folk uses runs to dozens of conditions, while the uses it treats as clinically supported are wounds, burns, ulcerous skin conditions and scar prevention.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Centella asiatica (L.) Urb., herba (revision 1)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/centellae-asiaticae-herba"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Jorge OA et al. Hepatotoxicity associated with the ingestion of Centella asiatica. Rev Esp Enferm Dig 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15801887/"
+   },
+   {
+    "title": "NIH LiverTox: Centella asiatica",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK603561/"
+   },
+   {
+    "title": "Bylka W et al. Centella asiatica in dermatology: an overview. Phytother Res 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24399761/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "conium-maculatum",
+  "scientific": "Conium maculatum",
+  "common": "Poison hemlock",
+  "otherNames": [
+   "Hemlock"
+  ],
+  "family": "Apiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole plant (historical)",
+   "seeds and leaves"
+  ],
+  "summary": "One of the most poisonous higher plants, famous as the poison that killed Socrates in 399 BC. Its alkaloid coniine paralyses the nerve-muscle junction and kills by respiratory failure. It has no safe medicinal use and is not for home use in any form.",
+  "actions": [],
+  "systems": [
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "A 2017 review notes renewed research interest in coniine as a pain reliever without addictive effects; this is laboratory work only, with no human treatment. The plant itself is lethal and must not be used.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Athens",
+    "name": "Poison hemlock",
+    "uses": "The poison chalice given to Socrates in 399 BC contained poison hemlock."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "coniine",
+    "note": "piperidine alkaloid; nicotinic acetylcholine receptor antagonist; the first alkaloid whose structure was established (1881) and the first synthesised (1886)"
+   },
+   {
+    "name": "γ-coniceine",
+    "note": "biosynthetic precursor of the other hemlock alkaloids"
+   },
+   {
+    "name": "N-methylconiine, conhydrine, pseudoconhydrine",
+    "note": "related piperidine alkaloids"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Not used in any approved medicine. Not for home use."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Never; all parts are poisonous.",
+   "interactions": [],
+   "contraindications": [
+    "Any internal or external use"
+   ],
+   "sideEffects": [
+    "Vomiting, salivation, trembling, convulsions, ascending paralysis, coma and death"
+   ],
+   "toxicity": "All parts, including flowers and fruits, contain the alkaloids. Poisoning causes nervous stimulation followed by paralysis of motor nerve endings, slow then rapid pulse, convulsions, coma and death from respiratory failure, a curare-like effect. In a series of accidental poisonings, coniine caused rhabdomyolysis in 17 people and acute kidney failure in five. Alkaloids pass into milk and cause congenital malformations (arthrogryposis, cleft palate) in livestock that graze it in pregnancy.",
+   "lookalikes": "A common weed of the carrot family; accidental human poisonings are recorded, and the alkaloids have a characteristic mousy smell."
+  },
+  "history": "Coniine's most famous victim was Socrates, sentenced to death by a chalice of poison hemlock in 399 BC. In chemistry coniine holds two records: the first alkaloid to have its structure established (1881) and the first to be synthesised (1886).",
+  "sources": [
+   {
+    "title": "Vetter J. Poison hemlock (Conium maculatum L.). Food Chem Toxicol 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15234067/"
+   },
+   {
+    "title": "Hotti H et al. The killer of Socrates: Coniine and Related Alkaloids in the Plant Kingdom. Molecules 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29135964/"
+   },
+   {
+    "title": "Reynolds T. Hemlock alkaloids from Socrates to poison aloes. Phytochemistry 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15955542/"
+   },
+   {
+    "title": "Rizzi D et al. Clinical spectrum of accidental hemlock poisoning: neurotoxic manifestations, rhabdomyolysis and acute tubular necrosis. Nephrol Dial Transplant 1991",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1798593/"
+   },
+   {
+    "title": "López TA et al. Biochemistry of hemlock (Conium maculatum L.) alkaloids and their acute and chronic toxicity in livestock. A review. Toxicon 1999",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10340826/"
+   },
+   {
+    "title": "Green BT et al. Piperidine alkaloids: human and food animal teratogens. Food Chem Toxicol 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22449544/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "catharanthus-roseus",
+  "scientific": "Catharanthus roseus",
+  "synonyms": [
+   "Vinca rosea"
+  ],
+  "common": "Madagascar periwinkle",
+  "otherNames": [
+   "Rosy periwinkle",
+   "Pink periwinkle"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "whole plant (source of alkaloids)"
+  ],
+  "summary": "The source of vinblastine and vincristine, two of the most important cancer drugs of the 20th century. They were found by chance in the 1950s while the plant was being screened for anti-diabetic activity. The plant itself is poisonous and has no proven use for diabetes; its drugs are hospital chemotherapy only, and not for home use.",
+  "actions": [],
+  "systems": [
+   "immune",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "strong",
+    "summary": "Vinblastine, vincristine and the semi-synthetic vinorelbine are approved cancer drugs; vinblastine is indicated for Hodgkin lymphoma, other lymphomas, advanced testicular cancer and Kaposi's sarcoma. In a prospective study, six cycles of ABVD chemotherapy (which includes vinblastine) gave 96% seven-year survival in early Hodgkin lymphoma.",
+    "sources": [
+     0,
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "traditional",
+    "summary": "Folk use for diabetes prompted the research that found the anticancer alkaloids. The leaf alkaloid vindoline stimulated insulin secretion in diabetic rodents, but there is no clinical evidence, and the plant is toxic.",
+    "sources": [
+     1,
+     0,
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Madagascar periwinkle",
+    "uses": "Root and shoot extracts, though poisonous, are used against several diseases (as summarised by Wikipedia)."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Madagascar periwinkle",
+    "uses": "Extracts used against diabetes, malaria and Hodgkin's lymphoma."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Vinca alkaloids",
+    "uses": "Vinblastine, vincristine, vinorelbine and vindesine stop cell division by blocking microtubule formation; they are the second most used class of cancer drugs."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "vinblastine",
+    "note": "dimeric alkaloid; inhibits mitotic-spindle microtubules; intravenous chemotherapy"
+   },
+   {
+    "name": "vincristine",
+    "note": "dimeric alkaloid; approved in the US for cancer chemotherapy"
+   },
+   {
+    "name": "vindoline",
+    "note": "monomeric alkaloid; stimulated insulin secretion in rodents"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "drug": "Vinblastine, vincristine and vinorelbine: approved intravenous cancer chemotherapy (US FDA and elsewhere)",
+   "notes": "The drugs are given only by specialists. The plant is poisonous and should not be used to treat diabetes or cancer."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not for home use; the drugs are given only by cancer specialists.",
+   "interactions": [
+    {
+     "with": "CYP3A4 inhibitors (e.g. erythromycin)",
+     "effect": "Vinblastine is metabolised by CYP3A; inhibitors can bring on earlier and more severe toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "phenytoin",
+     "effect": "Chemotherapy combinations including vinblastine have lowered phenytoin levels and increased seizures.",
+     "severity": "moderate"
+    },
+    {
+     "with": "mitomycin-C",
+     "effect": "Acute breathlessness and severe bronchospasm reported, mostly with this combination.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Home use of the plant",
+    "Vinblastine: significant granulocytopenia, uncontrolled bacterial infection"
+   ],
+   "sideEffects": [
+    "Leukopenia (expected with vinblastine)",
+    "Neurologic toxicity, which can be disabling",
+    "Stomatitis"
+   ],
+   "toxicity": "Vinblastine and vincristine are for intravenous use only: given into the spine (intrathecally) by mistake they are usually fatal. Vinblastine causes fetal harm (pregnancy category D)."
+  },
+  "history": "In the 1950s vinblastine and vincristine were isolated while the plant was being screened for anti-diabetic drugs, a chance discovery described by Noble and colleagues in 1958. In 1963 Johnson and colleagues reported the vinca alkaloids as a new class of cancer drugs.",
+  "sources": [
+   {
+    "title": "Moudi M et al. Vinca alkaloids. Int J Prev Med 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24404355/"
+   },
+   {
+    "title": "NOBLE RL et al. Role of chance observations in chemotherapy: Vinca rosea. Ann N Y Acad Sci 1958",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/13627916/"
+   },
+   {
+    "title": "JOHNSON IS et al. THE VINCA ALKALOIDS: A NEW CLASS OF ONCOLYTIC AGENTS. Cancer Res 1963",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14070392/"
+   },
+   {
+    "title": "DailyMed: Vinblastine sulfate injection, prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f073b58e-56d6-4c8d-a2ce-b37719402d77"
+   },
+   {
+    "title": "Rueda Domínguez A et al. Treatment of stage I and II Hodgkin's lymphoma with ABVD chemotherapy: results after 7 years of a prospective study. Ann Oncol 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15550585/"
+   },
+   {
+    "title": "Yao XG et al. Natural product vindoline stimulates insulin secretion and efficiently ameliorates glucose homeostasis in diabetic murine models. J Ethnopharmacol 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24012527/"
+   },
+   {
+    "title": "Wikipedia: Catharanthus roseus",
+    "url": "https://en.wikipedia.org/wiki/Catharanthus_roseus"
+   },
+   {
+    "title": "Gilbar PJ. Inadvertent intrathecal administration of vincristine: Time to finally abolish the syringe. J Oncol Pharm Pract 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31707923/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "nerium-oleander",
+  "scientific": "Nerium oleander",
+  "common": "Oleander",
+  "otherNames": [
+   "Common oleander"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves (historical and experimental extracts)"
+  ],
+  "summary": "A widely planted ornamental shrub in which every part is poisonous. Its cardiac glycosides, chiefly oleandrin, act like a digoxin overdose. Oleander tea has killed people, and oleander extracts promoted for cancer are unproven. It is not for home use in any form.",
+  "actions": [],
+  "systems": [
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "A patented hot-water leaf extract (Anvirzel) containing oleandrin has been injected in people and analysed in plasma, and cardiac glycosides as a class are being studied as cancer drugs in the laboratory. No trial has shown benefit, and the plant is lethal.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "oleandrin",
+    "note": "cardiac glycoside that inhibits the Na+/K+-ATPase pump; cross-reacts with digoxin blood tests"
+   },
+   {
+    "name": "neriifolin and other cardiac glycosides",
+    "note": "contribute to toxicity"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No approved oleander medicine. Not for home use."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Never; all parts are poisonous.",
+   "interactions": [
+    {
+     "with": "digoxin",
+     "effect": "Oleander glycosides act on the same target and show up in digoxin assays; combined toxicity would be expected.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any internal use, including teas and extracts"
+   ],
+   "sideEffects": [
+    "Nausea, vomiting, abdominal pain, diarrhoea",
+    "Dangerous heart rhythm disturbances and high blood potassium"
+   ],
+   "toxicity": "All parts contain cardiac glycosides. Ingestion causes vomiting, abdominal pain, diarrhoea, arrhythmias and hyperkalaemia; a woman died after drinking tea made from the leaves. Treatment is activated charcoal and supportive care; digoxin-specific Fab antibody fragments are effective but often unaffordable where poisoning is common. Emergency care is needed for any ingestion.",
+   "lookalikes": "Oleander leaves have been mistaken for bay laurel in cooking."
+  },
+  "history": "Oleander poisoning is a common toxicological emergency in tropical and subtropical countries. A 1985 report of a death from oleander tea first suggested that digoxin antibody fragments might save lives in such cases; a later review found them effective.",
+  "sources": [
+   {
+    "title": "Bandara V et al. A review of the natural history, toxinology, diagnosis and clinical management of Nerium oleander (common oleander) and Thevetia peruviana (yellow oleander) poisoning. Toxicon 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20438743/"
+   },
+   {
+    "title": "Haynes BE et al. Oleander tea: herbal draught of death. Ann Emerg Med 1985",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4039113/"
+   },
+   {
+    "title": "Wasfi IA et al. A fatal case of oleandrin poisoning. Forensic Sci Int 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18602779/"
+   },
+   {
+    "title": "Wang X et al. LC/MS/MS analyses of an oleander extract for cancer treatment. Anal Chem 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10952541/"
+   },
+   {
+    "title": "Newman RA et al. Cardiac glycosides as novel cancer therapeutic agents. Mol Interv 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18332483/"
+   },
+   {
+    "title": "Mantelli G et al. Laurel but Hardy: unintended poisoning, a case report of oleander misidentification as bay laurel. Toxicol Rep 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37885923/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "rauvolfia-serpentina",
+  "scientific": "Rauvolfia serpentina",
+  "synonyms": [
+   "Rauwolfia serpentina"
+  ],
+  "common": "Indian snakeroot",
+  "otherNames": [
+   "Sarpagandha",
+   "Chandrika",
+   "Arsol",
+   "Rauwolfia",
+   "Serpentina"
+  ],
+  "family": "Apocynaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "The root that gave medicine reserpine, one of the first effective drugs for high blood pressure and an early antipsychotic. Reserpine lowers blood pressure about as much as other first-line drugs, but its side effects, including depression, mean it is now little used. Root preparations are potent drugs and should only be used under medical supervision.",
+  "actions": [
+   "hypotensive",
+   "mild sedative"
+  ],
+  "systems": [
+   "cardiovascular",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "strong",
+    "summary": "A Cochrane review of four RCTs (237 people) found reserpine lowered systolic pressure by about 8 mmHg versus placebo, roughly as much as other first-line drugs; the WHO monograph lists mild essential hypertension as the main clinically supported use, usually with a diuretic.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "Pharmacopoeias and traditional systems record the root as a tranquilliser for nervous and mental disorders. In 1950s trials against chlorpromazine for schizophrenia, reserpine had some effect but chlorpromazine did better; reserpine is now almost obsolete in psychiatry.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "A folk use listed by WHO as unsupported by experimental or clinical data.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "traditional",
+    "summary": "Folk use against snake and insect bites, listed by WHO as unsupported.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "moderate",
+    "summary": "The root alkaloid ajmaline is used as a drug challenge to unmask Brugada syndrome, an inherited arrhythmia; a 2003 study found the fractionated protocol safe under continuous monitoring.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indian folk medicine",
+    "name": "Sarpagandha",
+    "uses": "Used for centuries for snake and insect bites, fevers, malaria, abdominal pain, dysentery and insanity, and as a uterine stimulant."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Reserpine",
+    "uses": "Depletes catecholamine stores to lower blood pressure; the source of reserpine (isolated 1952) and ajmaline."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Standardised root powder, a prescription-strength drug.",
+    "amount": "WHO monograph: 200 mg daily in divided doses for 1–3 weeks, then 50–300 mg daily, adjusted by a physician in small steps at least 10 days apart.",
+    "for": [
+     "hypertension"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "reserpine",
+    "note": "indole alkaloid that depletes stores of noradrenaline and other monoamines; antihypertensive"
+   },
+   {
+    "name": "rescinnamine",
+    "note": "related alkaloid of the reserpine group"
+   },
+   {
+    "name": "ajmaline",
+    "note": "alkaloid used as the drug challenge that unmasks Brugada syndrome"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": true,
+   "drug": "Reserpine (antihypertensive); ajmaline (diagnostic drug challenge for Brugada syndrome)",
+   "notes": "Listed in CITES Appendix II (international trade regulated because wild populations are threatened); buy only from legal, cultivated sources."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "contraindicated",
+   "children": "WHO: safety and effectiveness in children not established.",
+   "interactions": [
+    {
+     "with": "MAO inhibitors",
+     "effect": "Contraindicated during or shortly after MAOI therapy.",
+     "severity": "major"
+    },
+    {
+     "with": "digoxin and quinidine",
+     "effect": "Bradycardia and arrhythmias reported, particularly with these drugs.",
+     "severity": "major"
+    },
+    {
+     "with": "anaesthetics",
+     "effect": "May provoke a fall in blood pressure; the anaesthetist must be told even if the drug was stopped.",
+     "severity": "major"
+    },
+    {
+     "with": "other antihypertensives and diuretics",
+     "effect": "Potentiated blood-pressure lowering.",
+     "severity": "moderate"
+    },
+    {
+     "with": "alcohol and other CNS depressants",
+     "effect": "Potentiated sedation.",
+     "severity": "moderate"
+    },
+    {
+     "with": "levodopa, tricyclic antidepressants, direct-acting sympathomimetics",
+     "effect": "WHO lists these as interacting drugs.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "History of depression, especially with suicidal tendencies",
+    "Active peptic ulcer or ulcerative colitis",
+    "Sinus node disorders",
+    "Epilepsy",
+    "Reduced kidney function",
+    "Electroconvulsive therapy",
+    "Breastfeeding (alkaloids pass into milk)"
+   ],
+   "sideEffects": [
+    "Depression, which may be severe, persist for months and lead to suicide; stop at the first signs",
+    "Nasal congestion, flushing",
+    "Slow heart rate and arrhythmias",
+    "Drowsiness, nightmares, parkinsonism at large doses",
+    "Increased gut secretion and motility, diarrhoea, rarely gastrointestinal bleeding",
+    "Weight gain, breast engorgement, impotence"
+   ],
+   "toxicity": "Reserpine was teratogenic in rats; there are no adequate studies in pregnant women. Large doses have produced parkinsonism and convulsions."
+  },
+  "history": "In 1949 R. J. Vakil published a clinical trial of Rauwolfia in essential hypertension in the British Heart Journal. In 1952 Müller and colleagues isolated reserpine as the root's sedative principle, and its depletion of brain monoamines helped shape the monoamine theory of depression, though whether reserpine truly causes depression has since been questioned.",
+  "sources": [
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Shamon SD et al. Blood pressure-lowering efficacy of reserpine for primary hypertension. Cochrane Database Syst Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27997978/"
+   },
+   {
+    "title": "Nur S et al. Chlorpromazine versus reserpine for schizophrenia. Cochrane Database Syst Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27124109/"
+   },
+   {
+    "title": "VAKIL RJ. A clinical trial of Rauwolfia serpentina in essential hypertension. Br Heart J 1949",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18140347/"
+   },
+   {
+    "title": "Rolf S et al. The ajmaline challenge in Brugada syndrome: diagnostic impact, safety, and recommended protocol. Eur Heart J 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12804924/"
+   },
+   {
+    "title": "MULLER JM et al. [Reserpin, the sedative principle from Rauwolfia serpentina B]. Experientia 1952",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12998611/"
+   },
+   {
+    "title": "Baumeister AA et al. The myth of reserpine-induced depression: role in the historical development of the monoamine hypothesis. J Hist Neurosci 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12953623/"
+   },
+   {
+    "title": "CITES Appendices",
+    "url": "https://cites.org/eng/app/appendices.php"
+   },
+   {
+    "title": "Wikipedia: Rauvolfia serpentina",
+    "url": "https://en.wikipedia.org/wiki/Rauvolfia_serpentina"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "panax-ginseng",
+  "scientific": "Panax ginseng",
+  "common": "Asian ginseng",
+  "otherNames": [
+   "Renshen",
+   "Korean ginseng",
+   "Oriental ginseng",
+   "Hongshen",
+   "Ninjin",
+   "Nhan sam"
+  ],
+  "family": "Araliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root"
+  ],
+  "summary": "The root at the heart of East Asian tonic medicine, sold as white (dried) or red (steamed) ginseng. EMA accepts traditional use for fatigue and weakness. Trials are mostly small and short: there are hints of benefit for general fatigue and erectile dysfunction, and no convincing effect on memory. Insomnia is the commonest side effect.",
+  "actions": [
+   "adaptogen",
+   "tonic",
+   "stimulant",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "whole-body",
+   "mind",
+   "reproductive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "fatigue",
+    "evidence": "limited",
+    "summary": "A 2023 review of 19 studies (2,413 people) suggested a small benefit for general fatigue, though not all research agrees. EMA recognises traditional use for symptoms of asthenia such as fatigue and weakness; WHO lists weakness, exhaustion and convalescence among clinically supported uses.",
+    "sources": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "A Cochrane review found a lack of convincing evidence that ginseng improves cognition in healthy people, and no high-quality evidence in dementia. NCCIH notes small studies suggesting effects on attention and reaction time in middle-aged adults.",
+    "sources": [
+     3,
+     1
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "limited",
+    "summary": "Some research shows oral Asian ginseng improves sexual function in erectile dysfunction.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2022 review of 20 studies found improvements in fasting glucose and cholesterol in prediabetes and diabetes, but NCCIH describes the evidence on blood-sugar control as inconclusive and conflicting.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "flu",
+    "evidence": "limited",
+    "summary": "Very preliminary research suggests a lower risk of catching flu, with no effect on severity or duration.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Renshen",
+    "uses": "Used as a calming agent and adaptogen; WHO notes use in traditional systems for impotence, diabetes and gastrointestinal disorders such as gastritis."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ginseng root extract",
+    "uses": "Standardised extracts (e.g. 4% ginsenosides) covered by the EMA monograph for traditional use in fatigue and weakness."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Cut dried root simmered in water.",
+    "amount": "EMA monograph: 1–2 g white ginseng in 150 ml water as a decoction, 2–3 times daily, adults, up to 3 months. WHO monograph: 0.5–2 g dried root daily, taken in the morning.",
+    "for": [
+     "fatigue"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised ethanolic dry extracts.",
+    "amount": "EMA monograph: e.g. dry extract (3–7:1, 40% ethanol, 4% ginsenosides) 40–200 mg daily in 1–2 doses.",
+    "for": [
+     "fatigue"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ginsenosides (panaxosides)",
+    "note": "triterpene saponins thought to be the main active compounds; one has caused birth defects in animals"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "notes": "EMA monograph (revision 1): traditional use for symptoms of asthenia; adults only; up to 3 months."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not established under 18. NCCIH notes some experts recommend against use in infants and children.",
+   "interactions": [
+    {
+     "with": "MAO inhibitors (phenelzine)",
+     "effect": "Two case reports of an interaction; clinical significance not evaluated (WHO).",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes medicines",
+     "effect": "Ginseng may lower blood sugar slightly; WHO and NCCIH advise people with diabetes to consult a doctor.",
+     "severity": "moderate"
+    },
+    {
+     "with": "anticoagulants and antiplatelet drugs",
+     "effect": "NCCIH notes ginseng may interfere with blood clotting.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (an ingredient caused birth defects in animals)",
+    "Autoimmune disorders (may worsen them, NCCIH)"
+   ],
+   "sideEffects": [
+    "Insomnia (most common)",
+    "Stomach discomfort, nausea, vomiting, diarrhoea, constipation",
+    "Allergic reactions (urticaria, itching); rarely severe rash, liver damage or severe allergy",
+    "Breast tenderness and vaginal bleeding reported with unspecified products",
+    "High doses (up to 15 g/day) linked to raised blood pressure, nervousness and insomnia ('ginseng abuse syndrome')"
+   ]
+  },
+  "history": "Asian ginseng is native to Korea, north-eastern China and far-eastern Siberia, and 'red' and 'white' ginseng are the same root prepared two ways. Siegel described a 'ginseng abuse syndrome' among 133 heavy users; WHO later concluded only that excessive, uncontrolled intake should be avoided.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Panax ginseng C.A. Meyer, radix (revision 1)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/ginseng-radix"
+   },
+   {
+    "title": "NCCIH: Asian ginseng (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/asian-ginseng"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Geng J et al. Ginseng for cognition. Cochrane Database Syst Rev 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21154383/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cocos-nucifera",
+  "scientific": "Cocos nucifera",
+  "common": "Coconut palm",
+  "otherNames": [
+   "Buko (young coconut, Philippines)"
+  ],
+  "family": "Arecaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "coconut water (liquid endosperm)",
+   "oil (from the flesh)",
+   "flesh"
+  ],
+  "summary": "Coconut gives two products with medicinal claims. Virgin coconut oil applied to the skin outperformed mineral oil in a trial in children with eczema, but eating coconut oil raises LDL cholesterol compared with other vegetable oils. Coconut water has been used as an emergency intravenous fluid where nothing else was available.",
+  "actions": [
+   "emollient"
+  ],
+  "systems": [
+   "skin",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "eczema",
+    "evidence": "limited",
+    "summary": "In a double-blind RCT of 117 children with mild to moderate atopic dermatitis, eight weeks of topical virgin coconut oil reduced the SCORAD severity score by 68%, versus 38% with mineral oil, and improved skin barrier measures.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "against",
+    "summary": "A meta-analysis of 16 trials found coconut oil raised LDL cholesterol by about 10 mg/dL compared with non-tropical vegetable oils (with a smaller rise in HDL); replacing it with unsaturated oils improves lipid profiles.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "against",
+    "summary": "The same meta-analysis found no effect of coconut oil on body weight, body fat, waist size, blood sugar or inflammation compared with other oils.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Improvised field medicine",
+    "name": "Intravenous coconut water",
+    "uses": "Used as a short-term intravenous hydration fluid for a Solomon Islands patient when standard fluids were unavailable; earlier intravenous uses are reviewed in the same report."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infused oil",
+    "how": "Virgin coconut oil applied to the skin.",
+    "for": [
+     "eczema"
+    ]
+   },
+   {
+    "form": "juice",
+    "how": "Water from young green coconuts drunk fresh; packaged 'raw' coconut water carries a risk of bacterial contamination."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "saturated fat",
+    "note": "coconut oil is high in saturated fat, which explains its effect on LDL cholesterol"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Intravenous coconut water is an improvised measure for remote settings, not a recommended treatment."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [
+    "Raised LDL cholesterol or heart disease (as a regular cooking fat)"
+   ],
+   "sideEffects": [
+    "Raw coconut water can be contaminated with bacteria"
+   ]
+  },
+  "history": "In remote regions physicians have improvised with coconut water as an intravenous fluid; a 2000 report described its successful short-term use in a Solomon Islands patient, with a laboratory analysis of the local coconuts. Coconut oil generally raises total and LDL cholesterol more than unsaturated plant oils, though less than butter.",
+  "sources": [
+   {
+    "title": "Neelakantan N et al. The Effect of Coconut Oil Consumption on Cardiovascular Risk Factors: A Systematic Review and Meta-Analysis of Clinical Trials. Circulation 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31928080/"
+   },
+   {
+    "title": "Evangelista MT et al. The effect of topical virgin coconut oil on SCORAD index, transepidermal water loss, and skin capacitance in mild to moderate pediatric atopic dermatitis: a randomized, double-blind, clinical trial. Int J Dermatol 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24320105/"
+   },
+   {
+    "title": "Eyres L et al. Coconut oil consumption and cardiovascular risk factors in humans. Nutr Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26946252/"
+   },
+   {
+    "title": "Campbell-Falck D et al. The intravenous use of coconut water. Am J Emerg Med 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10674546/"
+   },
+   {
+    "title": "Wikipedia: Coconut water",
+    "url": "https://en.wikipedia.org/wiki/Coconut_water"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "phoenix-dactylifera",
+  "scientific": "Phoenix dactylifera",
+  "common": "Date palm",
+  "otherNames": [
+   "Date"
+  ],
+  "family": "Arecaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit"
+  ],
+  "summary": "Dates are an ancient fruit crop. Their main medicinal claim, that eating dates late in pregnancy eases labour, rests on a small non-randomised study. Despite their sweetness, several varieties have a low glycaemic index.",
+  "actions": [
+   "uterotonic"
+  ],
+  "systems": [
+   "reproductive",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "labour",
+    "evidence": "limited",
+    "summary": "In a prospective, non-randomised study, women who ate dates in the last four weeks of pregnancy arrived in hospital more dilated (3.5 vs 2.0 cm), more often went into labour spontaneously (96% vs 79%) and needed less prostaglandin or oxytocin (28% vs 47%) than women who ate none. The authors called for a randomised trial.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Five varieties of dates had low glycaemic indices (about 44–55) in both healthy people and people with type 2 diabetes, and did not cause significant glucose spikes; they remain high in sugar.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Whole dates eaten as fruit.",
+    "for": [
+     "labour"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "glucose, fructose and sucrose",
+    "note": "the main carbohydrates, each roughly a fifth to a quarter of the fruit"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "High sugar content: people with diabetes should count them in their carbohydrate intake"
+   ]
+  },
+  "history": "Ancient date seeds found in Judea have been germinated and their genomes analysed, showing the long history of the crop. A draft genome of the Khalas variety was published in 2011.",
+  "sources": [
+   {
+    "title": "Al-Kuran O et al. The effect of late pregnancy consumption of date fruit on labour and delivery. J Obstet Gynaecol 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21280989/"
+   },
+   {
+    "title": "Alkaabi JM et al. Glycemic indices of five varieties of dates in healthy and diabetic subjects. Nutr J 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21619670/"
+   },
+   {
+    "title": "Sallon S et al. Origins and insights into the historic Judean date palm based on genetic analysis of germinated ancient seeds and morphometric studies. Sci Adv 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32076636/"
+   },
+   {
+    "title": "Wikipedia: Date palm",
+    "url": "https://en.wikipedia.org/wiki/Date_palm"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "dracaena-cinnabari",
+  "scientific": "Dracaena cinnabari",
+  "common": "Socotra dragon tree",
+  "otherNames": [
+   "Dragon blood tree"
+  ],
+  "family": "Asparagaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "resin (dragon's blood)",
+   "root",
+   "leaves"
+  ],
+  "summary": "An umbrella-shaped tree found only on the Yemeni island of Socotra, named for its dark red resin, one of the sources of 'dragon's blood'. The resin has a long record of use as a dye and medicine, but almost no clinical research. The species is listed as Vulnerable, and commercial 'dragon's blood' often comes from unrelated plants.",
+  "actions": [
+   "astringent",
+   "vulnerary",
+   "styptic"
+  ],
+  "systems": [
+   "skin",
+   "digestive",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Dragon's blood resins from several plants are used traditionally to stop bleeding and heal wounds; little research has examined their clinical use.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Antidiarrhoeal use is among the traditional uses of dragon's blood resins; not clinically tested for this species.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "On Socotra a gum-resin from the root is used in gargle water as an astringent and in toothpaste, and the resin as a breath freshener.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Middle Eastern",
+    "name": "Dragon's blood",
+    "uses": "Highly prized in the ancient world; around the Mediterranean used as a dye and a medicine. Socotrans use it to dye wool, glue pottery, freshen breath and as lipstick; the root for rheumatism and the leaves as a carminative."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "gargle / mouthwash",
+    "how": "Root gum-resin added to gargle water (Socotri use).",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "resin constituents",
+    "note": "the chemistry of dragon's blood differs between its many source plants, which complicates quality control"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "IUCN Red List: Vulnerable. Natural regeneration is poor, and the largest stand is expected to decline over coming decades; prefer documented, sustainable sources. 'Dragon's blood' sold commercially may come from other genera; the antidiarrhoeal drug crofelemer comes from a different 'dragon's blood', the sap of Croton lechleri."
+  },
+  "safety": {
+   "rating": "caution",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "In rats, a methanol extract of the resin caused no deaths or toxic signs at 2000 mg/kg, and no organ changes when given daily for 28 days at up to 1500 mg/kg. No human safety data were found."
+  },
+  "history": "Dragon's blood was traded across the ancient world as a dye, varnish and medicine. In 1883 the Scottish botanist Isaac Bayley Balfour identified three grades of the resin on Socotra.",
+  "sources": [
+   {
+    "title": "Wikipedia: Dracaena cinnabari",
+    "url": "https://en.wikipedia.org/wiki/Dracaena_cinnabari"
+   },
+   {
+    "title": "Gupta D et al. Dragon's blood: botany, chemistry and therapeutic uses. J Ethnopharmacol 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18060708/"
+   },
+   {
+    "title": "Al-Afifi NA et al. Acute and sub-acute oral toxicity of Dracaena cinnabari resin methanol extract in rats. BMC Complement Altern Med 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29402248/"
+   },
+   {
+    "title": "Miller A. Dracaena cinnabari. IUCN Red List of Threatened Species 2004",
+    "url": "https://doi.org/10.2305/IUCN.UK.2004.RLTS.T30428A9548491.en"
+   },
+   {
+    "title": "Cottreau J et al. Crofelemer for the treatment of secretory diarrhea. Expert Rev Gastroenterol Hepatol 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22149578/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "aloe-vera",
+  "scientific": "Aloe vera",
+  "synonyms": [
+   "Aloe barbadensis"
+  ],
+  "common": "Aloe vera",
+  "otherNames": [
+   "Ghritakumari",
+   "Kumari",
+   "Ghikumar",
+   "Sabr",
+   "Musabar",
+   "Lu wei",
+   "Sábila",
+   "Barbados aloe",
+   "Curacao aloe"
+  ],
+  "family": "Asphodelaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "inner-leaf gel",
+   "leaf latex (dried juice)",
+   "whole leaf"
+  ],
+  "summary": "Two very different medicines come from the aloe leaf. The clear inner gel is applied to burns and skin, with some clinical support. The bitter yellow latex under the skin is a strong stimulant laxative, recognised by EMA for short-term use but removed from US over-the-counter laxatives in 2002. Whole-leaf extract is a possible human carcinogen.",
+  "actions": [
+   "laxative",
+   "vulnerary",
+   "emollient"
+  ],
+  "systems": [
+   "skin",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "burns",
+    "evidence": "limited",
+    "summary": "Clinical research suggests topical aloe gel may speed burn healing and reduce burn pain; WHO notes faster healing of first- and second-degree thermal and radiation burns in studies of gel preparations.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "moderate",
+    "summary": "EMA recognises well-established use of the dried leaf juice (latex) for short-term occasional constipation, and WHO lists this among clinically supported uses; it acts like senna, through anthranoid glycosides.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "acne",
+    "evidence": "limited",
+    "summary": "Two small studies suggest topical aloe gel, combined with other treatments, may improve acne.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "psoriasis",
+    "evidence": "limited",
+    "summary": "A small amount of research suggests topical aloe may help psoriasis, lichen planus and genital herpes.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A small amount of research suggests oral aloe may lower blood sugar and HbA1c; WHO notes internal use of the gel has not been shown to have a consistent effect.",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Mediterranean and Chinese medicine",
+    "name": "Aloe",
+    "uses": "Used in ancient Greece, Rome, Babylonia and China for skin conditions, wound healing and, it was thought, to prevent premature greying of hair."
+   },
+   {
+    "tradition": "Traditional medicine (WHO monograph)",
+    "name": "Aloe Vera Gel",
+    "uses": "Widely used externally for minor wounds, burns, bruises, abrasions and inflammatory skin disorders; folk uses for acne, haemorrhoids, psoriasis and other conditions are listed by WHO as unsupported."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "Clear gel from the inner leaf applied to minor burns and skin irritation; fresh gel degrades quickly.",
+    "amount": "WHO monograph: fresh gel or preparations containing 10–70% fresh gel.",
+    "for": [
+     "burns",
+     "wounds"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised dried leaf juice (latex) taken at night as a laxative.",
+    "amount": "EMA monograph: amount equivalent to 10–30 mg hydroxyanthracene derivatives (as aloin) once daily at night, over 12 years only, for no more than 1 week.",
+    "for": [
+     "constipation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "aloin A and B (barbaloin)",
+    "note": "anthrone glycosides of the latex; converted by gut bacteria into the active laxative"
+   },
+   {
+    "name": "aloe-emodin",
+    "note": "anthranoid with genotoxic potential in experiments, the reason EMA contraindicates the latex in pregnancy"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "well-established",
+   "who": true,
+   "notes": "EMA: well-established use of dried leaf juice for short-term occasional constipation. US FDA (2002) required aloe latex to be removed from over-the-counter laxatives for lack of safety data. IARC classifies non-decolorised whole-leaf aloe vera extract as possibly carcinogenic to humans (Group 2B)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "EMA: oral latex contraindicated under 12. Topical gel is generally well tolerated.",
+   "interactions": [
+    {
+     "with": "digoxin and other cardiac glycosides",
+     "effect": "Potassium loss from laxative overuse potentiates their effect.",
+     "severity": "major"
+    },
+    {
+     "with": "antiarrhythmics and QT-prolonging drugs",
+     "effect": "Low potassium increases arrhythmia risk; EMA advises a doctor's advice first.",
+     "severity": "major"
+    },
+    {
+     "with": "diuretics, corticosteroids, liquorice root",
+     "effect": "May add to potassium loss.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Latex: intestinal obstruction or stenosis, appendicitis, inflammatory bowel disease (Crohn's, ulcerative colitis), abdominal pain of unknown cause, severe dehydration",
+    "Latex: pregnancy, breastfeeding, children under 12",
+    "Long-term laxative use"
+   ],
+   "sideEffects": [
+    "Gel: occasional burning, itching, rash or eczema",
+    "Latex: abdominal pain, cramps, diarrhoea",
+    "Long-term latex use: low potassium, electrolyte disturbance, pseudomelanosis coli, kidney injury",
+    "Acute hepatitis reported with oral leaf extracts"
+   ],
+   "toxicity": "Non-decolorised whole-leaf extract caused intestinal cancers in rats and mice."
+  },
+  "history": "Aloe was used in ancient Greece, Rome, Babylonia and China, mainly for skin and wounds. In 2002 the US FDA required manufacturers to remove aloe latex from over-the-counter laxatives because safety data were lacking.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Aloe barbadensis Mill. and Aloe (various species, mainly Aloe ferox Mill.), folii succus siccatus",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/aloes-folii-succus-siccatus"
+   },
+   {
+    "title": "NCCIH: Aloe vera (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/aloe-vera"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Guo X et al. Aloe vera: A review of toxicity and adverse clinical effects. J Environ Sci Health C Environ Carcinog Ecotoxicol Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26986231/"
+   },
+   {
+    "title": "Bottenberg MM et al. Oral aloe vera-induced hepatitis. Ann Pharmacother 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17726067/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "achillea-millefolium",
+  "scientific": "Achillea millefolium",
+  "common": "Yarrow",
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts (herb)"
+  ],
+  "summary": "A common meadow herb used across Europe and by many Indigenous North American nations for wounds, colds, fevers and stomach complaints. EMA recognises traditional use for appetite loss, mild digestive upsets, period cramps and small wounds, but there are essentially no modern clinical trials. It is a notable cause of daisy-family contact allergy.",
+  "actions": [
+   "bitter",
+   "carminative",
+   "antispasmodic",
+   "vulnerary"
+  ],
+  "systems": [
+   "digestive",
+   "reproductive",
+   "skin",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for temporary loss of appetite, based on long-standing use rather than trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for mild digestive complaints such as bloating and flatulence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for minor spasm-related abdominal cramps during menstrual periods.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for small superficial wounds; many Indigenous North American nations applied leaf poultices to wounds, burns and sores.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Infusions were given for colds and fevers by the Abnaki, Algonquin and other nations; untested in trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "Algonquin people used crushed leaves as a snuff, or a leaf and flower decoction, for headaches.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Yarrow",
+    "uses": "Recorded uses include Abnaki infusions for children's colds and fevers, Algonquin snuff for headaches, Bella Coola leaf poultices for burns, boils and bronchitis, and Blackfoot infusions for sore throats, swellings, liver trouble and to ease childbirth."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Millefolii herba",
+    "uses": "Herbal tea and tinctures for appetite loss, digestive upsets and period cramps; infusion dressings for small wounds (EMA traditional use)."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Pour boiling water over the dried herb and steep; for appetite, liquid preparations are taken 30 minutes before meals.",
+    "amount": "EMA monograph: 1.5–4 g in 150–250 ml boiling water, 3–4 times daily between meals (appetite, digestion); 1–2 g in 250 ml, 2–3 times daily (period cramps); over 12 years only.",
+    "for": [
+     "appetite",
+     "indigestion",
+     "menstrual-pain"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic tincture of the herb.",
+    "amount": "EMA monograph: tincture (45% ethanol) 2–4 ml 3 times daily.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "compress",
+    "how": "An infusion applied to the skin as a soaked dressing.",
+    "amount": "EMA monograph: 3–4 g in 250 ml boiling water, 2–3 times daily, for no more than a week.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "α-peroxyachifolid and other guaianolide sesquiterpene lactones",
+    "note": "strong contact sensitisers responsible for yarrow allergy"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "notes": "EMA monograph (revision 1): traditional use for appetite loss, mild dyspepsia, menstrual cramps and small wounds; a periodic review was under way in 2026."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12 (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to yarrow or other daisy-family (Asteraceae) plants"
+   ],
+   "sideEffects": [
+    "Allergic skin reactions; in a five-year study more than half of daisy-family-sensitive patients reacted to a yarrow extract on patch testing"
+   ]
+  },
+  "history": "Yarrow appears in the records of many North American nations, from the Abnaki of the north-east to the Blackfoot of the plains, for colds, fevers, wounds, burns and childbirth. In 1991 chemists identified α-peroxyachifolid as the main allergen behind yarrow dermatitis.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Achillea millefolium L., herba (revision 1)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/millefolii-herba"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Achillea millefolium",
+    "url": "http://naeb.brit.org/uses/search/?string=Achillea+millefolium"
+   },
+   {
+    "title": "Hausen BM et al. alpha-Peroxyachifolid and other new sensitizing sesquiterpene lactones from yarrow (Achillea millefolium L., Compositae). Contact Dermatitis 1991",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1868717/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ageratina-altissima",
+  "scientific": "Ageratina altissima",
+  "synonyms": [
+   "Eupatorium rugosum"
+  ],
+  "common": "White snakeroot",
+  "otherNames": [],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root (historical Cherokee use)"
+  ],
+  "summary": "A woodland plant of eastern North America that caused 'milk sickness', which killed thousands of settlers in the Ohio River valley in the early 19th century, reportedly including Abraham Lincoln's mother. Cattle that graze it pass its toxins into their milk and meat. The Cherokee recorded uses of the root, but the plant is poisonous and not for home use.",
+  "actions": [],
+  "systems": [
+   "digestive",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Recorded Cherokee use: taken for diarrhoea. Never tested, and the plant is toxic.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "Recorded Cherokee use: taken for 'gravel' and urinary diseases, and the root as a diuretic.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Recorded Cherokee use: taken for fever and ague.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "White snakeroot",
+    "uses": "Cherokee uses recorded in 1975: for diarrhoea, gravel and urinary diseases, fever and ague, and the root as a diuretic, stimulant and tonic.",
+    "text": "Hamel PB, Chiltoskey MU. Cherokee Plants and Their Uses: A 400 Year History (1975)"
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "tremetone",
+    "note": "long regarded as the toxin (the older name tremetol is used for the poison); toxicity persists even after most tremetone has degraded, so other toxins are involved"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No medicinal use. Not for home use."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Never.",
+   "interactions": [],
+   "contraindications": [
+    "Any internal use"
+   ],
+   "sideEffects": [
+    "Trembling, vomiting and severe intestinal pain (milk sickness)"
+   ],
+   "toxicity": "People are poisoned indirectly, by drinking milk or eating dairy products or meat from animals that grazed the plant; animals show trembling ('trembles'), muscle weakness and raised creatine kinase. In goats, ground plant stored for five years remained toxic."
+  },
+  "history": "Milk sickness claimed thousands of lives among settlers of the Midwestern United States in the early 1800s, especially along the Ohio River; Nancy Hanks Lincoln, Abraham Lincoln's mother, is said to have been a victim. Anna Pierce Hobbs Bixby is credited with identifying white snakeroot as the cause, reportedly after learning of it from a Shawnee woman.",
+  "sources": [
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Ageratina altissima (citing Hamel & Chiltoskey 1975)",
+    "url": "http://naeb.brit.org/uses/search/?string=Ageratina+altissima"
+   },
+   {
+    "title": "Wikipedia: Milk sickness",
+    "url": "https://en.wikipedia.org/wiki/Milk_sickness"
+   },
+   {
+    "title": "Davis TZ et al. Effect of grinding and long-term storage on the toxicity of white snakeroot (Ageratina altissima) in goats. Res Vet Sci 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29702438/"
+   },
+   {
+    "title": "Furbee L et al. Milk sickness, 1811-1966: a bibliography. J Hist Med Allied Sci 1968",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/4875594/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "artemisia-absinthium",
+  "scientific": "Artemisia absinthium",
+  "common": "Wormwood",
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts (herb)"
+  ],
+  "summary": "An intensely bitter herb, the flavouring of absinthe and vermouth, used as a stomach bitter. EMA recognises traditional use for loss of appetite and mild indigestion in adults. One small trial suggested benefit in Crohn's disease. Its thujone is a convulsant: the essential oil is dangerous and should never be taken.",
+  "actions": [
+   "bitter",
+   "cholagogue",
+   "anthelmintic"
+  ],
+  "systems": [
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for temporary loss of appetite in adults, taken 30 minutes before meals.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for mild dyspepsia and gastrointestinal disorders, taken after meals.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "limited",
+    "summary": "In a double-blind trial in 40 people with Crohn's disease tapering steroids, 65% of those given wormwood were in near-complete remission after 8 weeks, versus none on placebo. One small trial; not confirmed. (Crohn's disease is an inflammatory bowel disease, mapped here to the nearest bowel condition.)",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Wormwood",
+    "uses": "Used as a folk medicine against poor appetite, and as the flavouring of absinthe, bitters, vermouth and other spirits and wines."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Absinthii herba",
+    "uses": "Bitter tea or tincture before meals for appetite, after meals for indigestion (EMA traditional use)."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Pour 150 ml boiling water over the dried herb and steep.",
+    "amount": "EMA monograph: 1–1.5 g per cup, 2–3 g daily, adults only; for appetite 30 minutes before meals, for dyspepsia after meals; see a doctor if symptoms last over 2 weeks.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic tincture of the herb.",
+    "amount": "EMA monograph: 1 g per dose, 3 g daily, adults only.",
+    "for": [
+     "appetite",
+     "indigestion"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "α- and β-thujone",
+    "note": "monoterpene ketones of the essential oil; α-thujone blocks GABA-A receptors and is a convulsant; EMA limits daily exposure to under 6 mg"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "notes": "EMA monograph (revision 1): traditional use for appetite loss and mild dyspepsia; low-thujone chemotypes preferred and thujone exposure kept below 6 mg/day."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18.",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to wormwood or other daisy-family plants",
+    "Bile-duct obstruction, cholangitis or liver disease",
+    "Gallstones or other biliary disorders (see a doctor first)",
+    "Pregnancy (thujone stimulates the uterus) and breastfeeding",
+    "Epilepsy (thujone is a convulsant)"
+   ],
+   "sideEffects": [
+    "None known at monograph doses (EMA)"
+   ],
+   "toxicity": "The essential oil is toxic: a man who drank wormwood oil bought online developed seizures and acute kidney failure. Long-term use of the oil can cause convulsions, sleeplessness and hallucinations. Thujone is uterus-stimulating and reduced implantation in rats."
+  },
+  "history": "By 1915 absinthe had been banned in the United States and much of Europe, with thujone blamed for 'absinthism'. Later analyses concluded that pre-ban and modern absinthes probably contained too little thujone to cause harm beyond that of ordinary alcohol, and that 'absinthism' was largely a 19th-century myth; concentrated wormwood oil, however, is genuinely dangerous.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Artemisia absinthium L., herba (revision 1)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/absinthii-herba"
+   },
+   {
+    "title": "Omer B et al. Steroid-sparing effect of wormwood (Artemisia absinthium) in Crohn's disease: a double-blind placebo-controlled study. Phytomedicine 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17240130/"
+   },
+   {
+    "title": "Krebs S et al. Wormwood (Artemisia absinthium) for poorly responsive early-stage IgA nephropathy: a pilot uncontrolled trial. Am J Kidney Dis 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20843592/"
+   },
+   {
+    "title": "Weisbord SD et al. Poison on line--acute renal failure caused by oil of wormwood purchased through the Internet. N Engl J Med 1997",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9297113/"
+   },
+   {
+    "title": "Höld KM et al. Alpha-thujone (the active component of absinthe): gamma-aminobutyric acid type A receptor modulation and metabolic detoxification. Proc Natl Acad Sci U S A 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10725394/"
+   },
+   {
+    "title": "Padosch SA et al. Absinthism: a fictitious 19th century syndrome with present impact. Subst Abuse Treat Prev Policy 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16722551/"
+   },
+   {
+    "title": "Batiha GE et al. Bioactive Compounds, Pharmacological Actions, and Pharmacokinetics of Wormwood (Artemisia absinthium). Antibiotics (Basel) 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32585887/"
+   },
+   {
+    "title": "Wikipedia: Artemisia absinthium",
+    "url": "https://en.wikipedia.org/wiki/Artemisia_absinthium"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "artemisia-annua",
+  "scientific": "Artemisia annua",
+  "common": "Sweet wormwood",
+  "otherNames": [
+   "Qinghao",
+   "Annual wormwood"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves and aerial parts (source of artemisinin)"
+  ],
+  "summary": "The plant that gave the world artemisinin, the backbone of modern malaria treatment, discovered by Tu Youyou, who searched ancient Chinese herbal literature and won the 2015 Nobel Prize. The purified drugs are life-saving, but WHO does not support using the plant itself, as tea or in any other form, to prevent or treat malaria.",
+  "actions": [
+   "antimalarial",
+   "febrifuge"
+  ],
+  "systems": [
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "malaria",
+    "evidence": "strong",
+    "summary": "Artemisinin derivatives, used in combination therapies, are used throughout malaria-endemic regions and are estimated to cut malaria deaths by more than 20% overall and more than 30% in children. These are purified, standardised drugs.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "against",
+    "summary": "The plant itself is not a safe substitute: in an open randomised pilot trial, Artemisia tea cleared parasites quickly, but cure rates after 7 days were 74% versus 91% for quinine and recrudescence was high. WHO does not support the promotion or use of Artemisia plant material in any form for preventing or treating malaria.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Used in traditional Chinese medicine for intermittent fevers, which are now related to malaria.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Qinghao",
+    "uses": "Long used for intermittent fevers; Tu Youyou revisited the ancient literature on it to find how to extract the active compound."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Artemisinin (qinghaosu)",
+    "uses": "An endoperoxide antimalarial, used in combination therapy throughout malaria-endemic regions."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "artemisinin (qinghaosu)",
+    "note": "sesquiterpene lactone endoperoxide; kills malaria parasites rapidly at an early stage; the dried leaf contains roughly 0–1.5%"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "drug": "Artemisinin and its derivatives, used in combination therapies for malaria",
+   "notes": "WHO (2019) position: Artemisia plant material in any form, including tea, should not be promoted or used for prevention or treatment of malaria. Malaria is a medical emergency."
+  },
+  "safety": {
+   "rating": "caution",
+   "interactions": [],
+   "contraindications": [
+    "Using the plant or tea instead of proper antimalarial treatment",
+    "Allergy to daisy-family plants"
+   ],
+   "sideEffects": [],
+   "toxicity": "The chief danger of the herb is that it fails: untreated or under-treated malaria can be fatal. Leaf preparations deliver low and variable amounts of artemisinin with low bioavailability, and recrudescence after treatment is common."
+  },
+  "history": "By the late 1960s malaria was resurgent and chloroquine and quinine were failing. In China, Tu Youyou screened herbal remedies, found an inconsistent effect from Artemisia annua, and went back to the ancient literature for clues on how to extract its active component, artemisinin. She received the 2015 Nobel Prize in Physiology or Medicine.",
+  "sources": [
+   {
+    "title": "WHO: The use of non-pharmaceutical forms of Artemisia (2019)",
+    "url": "https://www.who.int/publications/i/item/WHO-CDS-GMP-2019.14"
+   },
+   {
+    "title": "Nobel Prize in Physiology or Medicine 2015: press release",
+    "url": "https://www.nobelprize.org/prizes/medicine/2015/press-release/"
+   },
+   {
+    "title": "Mueller MS et al. Randomized controlled trial of a traditional preparation of Artemisia annua L. (Annual Wormwood) in the treatment of malaria. Trans R Soc Trop Med Hyg 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15109558/"
+   },
+   {
+    "title": "van der Kooy F et al. The complexity of medicinal plants: the traditional Artemisia annua formulation, current status and future perspectives. J Ethnopharmacol 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23973523/"
+   },
+   {
+    "title": "Tu Y. The discovery of artemisinin (qinghaosu) and gifts from Chinese medicine. Nat Med 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21989013/"
+   },
+   {
+    "title": "Wikipedia: Artemisia annua",
+    "url": "https://en.wikipedia.org/wiki/Artemisia_annua"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "artemisia-vulgaris",
+  "scientific": "Artemisia vulgaris",
+  "common": "Mugwort",
+  "otherNames": [
+   "Common mugwort",
+   "Mater herbarum (medieval Latin)",
+   "Nagadamani (Ayurvedic)",
+   "Beifußkraut (German)",
+   "Armoise (French)",
+   "Altamisa (Spanish)",
+   "Beiai (Chinese)"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "aerial parts (herb)",
+   "dried leaves (moxa)",
+   "root"
+  ],
+  "summary": "A common roadside herb used since antiquity for women's complaints and digestion, and dried as 'moxa' for moxibustion. Moxibustion probably reduces breech presentation at birth. The herb itself has no modern clinical evidence, is a major cause of hay fever and food cross-allergy, and in large doses may cause miscarriage.",
+  "actions": [
+   "bitter",
+   "emmenagogue",
+   "antispasmodic"
+  ],
+  "systems": [
+   "reproductive",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "labour",
+    "evidence": "moderate",
+    "summary": "A 2023 Cochrane review found moderate-certainty evidence that moxibustion plus usual care probably reduces the chance of a baby not being head-down at birth, and probably reduces oxytocin use, with little or no difference in caesarean rates. Moxa is burned near the skin; this is not taking the herb.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Used since Dioscorides, Pliny and Galen for menstrual and pregnancy-related complaints; untested in modern trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Popular in Europe for stomach pain, diarrhoea and intestinal colic 'resulting from cold'; Asian medicine uses it for gastrointestinal discomfort.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "against",
+    "summary": "Not recommended for malaria prevention: travellers to East Africa who used it as a prophylactic still developed malaria, and lab studies showed no antiprotozoal activity.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Artemisia",
+    "uses": "Named for the goddess Artemis, patron of pregnant women; recommended for menstrual and pregnancy-related ailments and, as warming and drying, for dysuria and kidney stones.",
+    "text": "Dioscorides, De materia medica; Pliny, Natural History; Galen, De simplicium medicamentorum facultatibus"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Mater herbarum",
+    "uses": "In medieval medicine used externally for wounds, gout and tired legs; later for spleen and liver complaints, and in the 19th century for epilepsy and neurosis."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Moxa / Ai Hao",
+    "uses": "Dried, powdered leaves burned on or near acupuncture points (moxibustion); the essential oil ('Ai Hao') for ulcers and diarrhoea; also used for bleeding conditions."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "moxibustion",
+    "how": "Dried, powdered leaves (moxa) burned on or close to the skin over acupuncture points by a trained practitioner; nothing is swallowed.",
+    "for": [
+     "labour"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "1,8-cineole, camphor, sabinene",
+    "note": "main essential-oil constituents, varying by origin"
+   },
+   {
+    "name": "α- and β-thujone",
+    "note": "neurotoxic ketones present in some oils; EFSA flags them as potentially harmful in foods and supplements"
+   },
+   {
+    "name": "sesquiterpene lactones, flavonoids, coumarins",
+    "note": "other constituent groups"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Listed in the European Pharmacopoeia as a homeopathic raw material."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "diabetes medicines",
+     "effect": "A review cautions that mugwort may raise blood glucose.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (large doses may cause miscarriage); moxibustion for breech is a separate, external practice",
+    "Allergy to mugwort or other daisy-family plants",
+    "Known pollen-food cross-allergy (e.g. celery, carrot, spices, mango, kiwi, peach)"
+   ],
+   "sideEffects": [
+    "Hay fever, allergic asthma, conjunctivitis and skin reactions from the pollen; anaphylaxis reported after swallowing pollen",
+    "Nausea, vomiting and nervous-system damage in large doses",
+    "Raised blood pressure reported"
+   ]
+  },
+  "history": "Mugwort, 'mother of herbs' in the Middle Ages, was long a mainstay of European women's medicine. In the 20th century its high allergic potential led to the verdict that its place was the kitchen, not the medicine cabinet.",
+  "sources": [
+   {
+    "title": "Ekiert H et al. Significance of Artemisia Vulgaris L. (Common Mugwort) in the History of Medicine and Its Possible Contemporary Applications Substantiated by Phytochemical and Pharmacological Studies. Molecules 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32992959/"
+   },
+   {
+    "title": "Coyle ME et al. Cephalic version by moxibustion for breech presentation. Cochrane Database Syst Rev 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37158339/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "calendula-officinalis",
+  "scientific": "Calendula officinalis",
+  "common": "Pot marigold",
+  "otherNames": [
+   "Calendula"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowers"
+  ],
+  "summary": "Orange garden flowers made into creams, infused oils and rinses for sore skin and mouths. EMA recognises traditional use for minor skin inflammation, sunburn, small wounds and mouth or throat inflammation. One large French trial found calendula cream reduced radiation dermatitis during breast-cancer radiotherapy compared with another cream.",
+  "actions": [
+   "anti-inflammatory",
+   "vulnerary",
+   "emollient"
+  ],
+  "systems": [
+   "skin",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "burns",
+    "evidence": "limited",
+    "summary": "In a randomised trial of 254 women having radiotherapy after breast-cancer surgery, calendula ointment reduced grade 2 or worse radiation dermatitis (41% vs 63%) and radiation pain compared with trolamine cream. EMA also lists traditional use for sunburn.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "EMA traditional use as an aid in healing minor wounds, in people over 6 years.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for minor skin inflammation.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for minor inflammation of the mouth or throat, as a rinse or gargle, over 12 years.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "Part of the same EMA mouth-and-throat indication.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Calendulae flos",
+    "uses": "Infusion dressings, ointments and creams for skin inflammation and small wounds; warm infusions as mouthwash and gargle (EMA traditional use)."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "compress",
+    "how": "Pour 150 ml water over the dried flowers; the still-warm infusion is used to soak a dressing, removed after 30–60 minutes.",
+    "amount": "EMA monograph: 1–2 g flowers in 150 ml water, 2–4 times daily; over 6 years.",
+    "for": [
+     "wounds",
+     "eczema",
+     "burns"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Semi-solid preparations applied thinly to the affected skin.",
+    "amount": "EMA monograph: preparations equivalent to 2–10% (some forms up to 20%) herbal substance, 2–4 times daily; over 6 years.",
+    "for": [
+     "wounds",
+     "eczema",
+     "burns"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "A warm infusion used for rinsing and gargling.",
+    "amount": "EMA monograph: 1–2 g in 150 ml water, 2–4 times daily; over 12 years; see a doctor if symptoms last over a week.",
+    "for": [
+     "mouth",
+     "sore-throat"
+    ]
+   }
+  ],
+  "compounds": [],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "notes": "EMA monograph (revision 1, 2018): traditional use for minor skin inflammation and wounds and for minor mouth/throat inflammation; a periodic review began in 2024."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: skin use not recommended under 6, mouth/throat use not under 12 (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to calendula or other daisy-family (Asteraceae) plants",
+    "Signs of skin infection (see a doctor)"
+   ],
+   "sideEffects": [
+    "Skin sensitisation (allergic contact reactions)"
+   ]
+  },
+  "history": "A 2004 French phase III trial at the Centre Léon Bérard in Lyon found less radiation dermatitis with calendula than with the reference cream, trolamine; patients found calendula harder to apply but were more satisfied with it.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Calendula officinalis L., flos (revision 1)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/calendulae-flos"
+   },
+   {
+    "title": "Pommier P et al. Phase III randomized trial of Calendula officinalis compared with trolamine for the prevention of acute dermatitis during irradiation for breast cancer. J Clin Oncol 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15084618/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "echinacea-purpurea",
+  "scientific": "Echinacea purpurea",
+  "common": "Purple coneflower",
+  "otherNames": [
+   "Echinacea",
+   "Roter Sonnenhut",
+   "Red sunflower"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fresh flowering aerial parts (pressed juice)",
+   "root"
+  ],
+  "summary": "One of the best-selling herbal remedies for colds. EMA accepts well-established use of the pressed juice for short-term prevention and treatment of colds, but a Cochrane review of 24 trials found no clear benefit for treating colds and at most a small, uncertain preventive effect. Allergic reactions, occasionally severe, are the main risk.",
+  "actions": [
+   "immunomodulant",
+   "vulnerary"
+  ],
+  "systems": [
+   "immune",
+   "respiratory",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "A Cochrane review (24 trials, 4,631 people) found no individual prevention trial with a significant result, though pooled results suggested a 10–20% relative risk reduction; only one of seven treatment trials showed shorter colds. EMA nonetheless grants well-established use of E. purpurea pressed juice for short-term prevention and treatment of colds.",
+    "sources": [
+     1,
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "EMA traditional use of ointments made from the pressed juice for small superficial wounds, for up to one week.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Native Americans used echinacea for tooth pain, respiratory infections and snakebite.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "The Choctaw chewed the root, or used a tincture of it, for coughs and dyspepsia.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Purple coneflower",
+    "uses": "Used for respiratory tract infections, toothache and snakebite; Choctaw root preparations for cough and dyspepsia; Delaware root infusions for venereal disease."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Meyer's Blood Purifier",
+    "uses": "An echinacea preparation sold from about 1880 for rheumatism, neuralgia and rattlesnake bite; by the early 20th century echinacea was the most used plant preparation in the USA."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "juice",
+    "how": "Pressed juice of the fresh flowering herb , started at the first signs of a cold.",
+    "amount": "EMA monograph: 1.5–4.5 ml per dose, 6–9 ml daily, over 12 years only, for no more than 10 days.",
+    "for": [
+     "cold"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Ointment containing the pressed juice applied to small wounds.",
+    "amount": "EMA monograph: 10–20 g pressed juice per 100 g, applied 2–3 times daily, no more than 1 week.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "alkamides",
+    "note": "believed to be among the biologically active constituents"
+   },
+   {
+    "name": "cichoric acid and other caffeic acid derivatives",
+    "note": "caffeic acid derivatives; measured with alkamides in HPLC analysis of products"
+   },
+   {
+    "name": "polysaccharides and glycoproteins",
+    "note": "studied for immune effects"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "well-established",
+   "who": true,
+   "notes": "EMA: well-established use (oral pressed juice) for short-term prevention and treatment of colds; traditional use for small wounds. WHO monograph (vol. 1) on Herba Echinaceae Purpureae."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12. NCCIH notes rashes in children in a trial and concern that reactions could be severe.",
+   "interactions": [
+    {
+     "with": "immunosuppressants",
+     "effect": "Theoretical reasons to suspect an interaction (NCCIH); EMA advises against use with immunosuppression.",
+     "severity": "moderate"
+    },
+    {
+     "with": "drugs metabolised by the liver (CYP enzymes), caffeine",
+     "effect": "Conflicting evidence of an interaction (NCCIH).",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to daisy-family (Asteraceae) plants",
+    "Autoimmune disease, immunodeficiency or immunosuppression, progressive systemic disorders and white-blood-cell diseases (EMA)",
+    "Atopic people should consult a doctor first (risk of severe allergy)"
+   ],
+   "sideEffects": [
+    "Digestive upset: abdominal pain, nausea",
+    "Rash, itching, facial swelling",
+    "Rarely severe reactions: anaphylaxis, angioedema, bronchospasm, Stevens–Johnson syndrome",
+    "Possible association with autoimmune disease cannot be excluded (EMA)"
+   ]
+  },
+  "history": "Meyer's Blood Purifier, an echinacea preparation, came on the market around 1880, and echinacea became the most used plant preparation in the USA in the early 20th century. Commercial cultivation began in Germany around 1939, and A. Vogel introduced it in Switzerland around 1950.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Echinacea purpurea (L.) Moench, herba recens",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/echinaceae-purpureae-herba"
+   },
+   {
+    "title": "Karsch-Völk M et al. Echinacea for preventing and treating the common cold. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24554461/"
+   },
+   {
+    "title": "NCCIH: Echinacea (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/echinacea"
+   },
+   {
+    "title": "Hostettmann K. [History of a plant: the example of Echinacea]. Forsch Komplementarmed Klass Naturheilkd 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12808356/"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Echinacea purpurea",
+    "url": "http://naeb.brit.org/uses/search/?string=Echinacea+purpurea"
+   },
+   {
+    "title": "Mullins RJ. Echinacea-associated anaphylaxis. Med J Aust 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9507713/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999)",
+    "url": "https://www.who.int/publications/i/item/9241545178"
+   },
+   {
+    "title": "Manayi A et al. Echinacea purpurea: Pharmacology, phytochemistry and analysis methods. Pharmacogn Rev 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26009695/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "matricaria-chamomilla",
+  "scientific": "Matricaria chamomilla",
+  "synonyms": [
+   "Matricaria recutita",
+   "Chamomilla recutita"
+  ],
+  "common": "German chamomile",
+  "otherNames": [
+   "Babunah",
+   "Babuna",
+   "Manzanilla",
+   "Kamille",
+   "Kamitsure",
+   "Hungarian chamomile"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flower heads"
+  ],
+  "summary": "One of the most widely drunk herbal teas in the world, used for upset stomachs, sleeplessness and irritated skin from Roman times to the present. The modern evidence is thinner than its fame: a few small trials for anxiety and mouth inflammation, little for sleep.",
+  "actions": [
+   "carminative",
+   "anti-inflammatory",
+   "antispasmodic",
+   "mild sedative",
+   "vulnerary"
+  ],
+  "systems": [
+   "digestive",
+   "nervous",
+   "skin",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA recognises traditional use for minor gastrointestinal complaints such as bloating and minor spasms, on the strength of long use rather than trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Part of the same EMA traditional-use indication; mixed-herb products containing chamomile have been tested for infant colic, but chamomile alone has not been shown to help.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Small randomised trials of chamomile extract in generalised anxiety disorder found modest reductions in symptoms; larger trials are lacking.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "A 2019 review found only one trial in people with insomnia, and it showed no benefit.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "Small studies suggest chamomile mouthwashes may ease mouth inflammation caused by radiation or chemotherapy. EMA lists traditional use for minor mouth ulcers.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for minor skin inflammation and sunburn; WHO cites trials in which chamomile cream was compared with 0.25% hydrocortisone in eczema, without statistical analysis.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Inhaling the steam of a chamomile infusion is an EMA traditional-use indication for relief of cold symptoms.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Chinese, Egyptian, Greek and Roman medicine",
+    "name": "Chamomile",
+    "uses": "Described in ancient medical writings and an important medicinal herb in ancient China, Egypt, Greece and Rome."
+   },
+   {
+    "tradition": "Traditional medicine (WHO monograph)",
+    "name": "Flos Chamomillae",
+    "uses": "Pharmacopoeias and traditional systems use it as an adjuvant for minor inflammation of the gut; folk uses listed by WHO as unsupported include antibacterial and antiviral use, as an emetic and emmenagogue, for eye strain, urinary infections and diarrhoea."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Matricariae flos",
+    "uses": "Tea for minor digestive complaints, rinses for mouth ulcers, compresses for minor skin inflammation and steam inhalation for colds (EMA traditional use)."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Pour about 150 ml of boiling water over the dried flower heads, cover to keep the volatile oil in, and steep 5–10 minutes before straining.",
+    "amount": "EMA monograph: 1.5–4 g dried flower in 150 ml water, 3–4 times daily (adults).",
+    "for": [
+     "indigestion",
+     "bloating"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "A cooled infusion used as a rinse or gargle.",
+    "amount": "EMA monograph: 3–10 g in 100 ml as a rinse, several times daily.",
+    "for": [
+     "mouth",
+     "sore-throat"
+    ]
+   },
+   {
+    "form": "inhalation",
+    "how": "Breathing the steam of a hot infusion, with care to avoid scalds.",
+    "for": [
+     "cold"
+    ]
+   },
+   {
+    "form": "compress",
+    "how": "A cloth soaked in a cooled infusion and laid on inflamed skin.",
+    "for": [
+     "eczema",
+     "burns"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "α-bisabolol",
+    "note": "terpene alcohol of the essential oil; antipeptic activity in experiments"
+   },
+   {
+    "name": "apigenin",
+    "note": "flavone constituent of the flowers"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "commissionE": "approved",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "Commission E approved internal use for gastrointestinal spasms and inflammation and external use for skin and mucous-membrane inflammation."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: oral use not recommended under 12 without medical advice; cutaneous use not under 6.",
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Interactions with warfarin have been reported (NCCIH).",
+     "severity": "moderate"
+    },
+    {
+     "with": "oral contraceptives",
+     "effect": "Preliminary studies suggest it may reduce their effect.",
+     "severity": "minor"
+    },
+    {
+     "with": "sedatives",
+     "effect": "Theoretical reasons to suspect an interaction (NCCIH).",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to plants of the daisy family (ragweed, chrysanthemum, marigold, daisy)"
+   ],
+   "sideEffects": [
+    "Allergic reactions, rarely anaphylaxis",
+    "Nausea or dizziness (uncommon)",
+    "Eye irritation if used near the eyes",
+    "May have oestrogen-like effects; might worsen oestrogen-sensitive conditions (NCCIH)"
+   ]
+  },
+  "history": "Chamomile was described in ancient medical writings and was an important medicinal herb in ancient China, Egypt, Greece and Rome. Today it is promoted for colds, indigestion, anxiety, insomnia and infant colic, but NCCIH notes that studies have not produced enough reliable evidence to rate its usefulness for most of these.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Matricaria recutita L., flos (2015)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/matricariae-flos"
+   },
+   {
+    "title": "NCCIH: Chamomile (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/chamomile"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999): Flos Chamomillae",
+    "url": "https://apps.who.int/iris/handle/10665/42052"
+   },
+   {
+    "title": "Mao JJ et al. Long-term chamomile (Matricaria chamomilla L.) treatment for generalized anxiety disorder: A randomized clinical trial. Phytomedicine 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27912875/"
+   }
+  ],
+  "checked": "2026-10-23"
+ }
+]

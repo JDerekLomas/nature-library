@@ -1,0 +1,3646 @@
+[
+ {
+  "slug": "curcuma-longa",
+  "scientific": "Curcuma longa",
+  "synonyms": [
+   "Curcuma domestica"
+  ],
+  "common": "Turmeric",
+  "otherNames": [
+   "Haridra (Sanskrit)",
+   "Haldi (Hindi/Urdu)",
+   "Zard chob (Persian/Urdu)",
+   "Jiang huang (Chinese)",
+   "Kunyit (Malay/Indonesian)",
+   "Kurkuma (German)"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "The yellow rhizome of the Indian kitchen and of Ayurveda, now one of the best-selling supplements in the world. Trials of turmeric and curcumin extracts show modest relief of knee osteoarthritis pain, and a topical use in mouth sores, but curcumin is poorly absorbed and the high-absorption products sold to fix this have been linked to liver injury.",
+  "actions": [
+   "anti-inflammatory",
+   "antioxidant",
+   "carminative",
+   "cholagogue",
+   "vulnerary"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "digestive",
+   "liver",
+   "mouth-throat",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "moderate",
+    "summary": "A 2016 meta-analysis of 8 small randomised trials found turmeric extracts or curcumin (typically about 1 g curcumin daily) reduced knee osteoarthritis pain compared with placebo, and performed similarly to painkillers such as ibuprofen; NCCIH and MSK both describe the evidence as promising but in need of larger, better trials.",
+    "sources": [
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA recognises traditional use of turmeric root for relief of digestive disturbances such as fullness, slow digestion and flatulence, based on long use rather than trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "A 2019 systematic review of five small trials found turmeric or curcumin gels and mouthwashes reduced the severity and pain of oral mucositis in people having chemotherapy or radiotherapy.",
+    "sources": [
+     5,
+     2
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "Early trials in non-alcoholic fatty liver disease suggest some measures improve, but NCCIH notes it is unclear which ones improve consistently. Paradoxically, concentrated products can injure the liver.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "MSK lists major depressive disorder among possible benefits from small trials; NCCIH judges the evidence insufficient to draw conclusions.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "memory",
+    "evidence": "against",
+    "summary": "MSK summarises trials of curcumin in Alzheimer's disease as showing no benefit.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Haridra",
+    "uses": "Used as a 'blood purifier' and for wounds, skin disease, cough and prameha (urinary disorders including diabetes); applied as a paste to the skin."
+   },
+   {
+    "tradition": "Unani",
+    "name": "Zard chob",
+    "uses": "Applied externally to swellings and wounds and taken for jaundice and liver complaints."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Jiang huang",
+    "uses": "Said to move blood and qi, for pain in the chest, abdomen and shoulders."
+   },
+   {
+    "tradition": "Southeast Asian folk medicine",
+    "name": "Kunyit",
+    "uses": "Indonesian jamu drinks such as kunyit asam (turmeric with tamarind) for menstrual discomfort and general wellbeing."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Pour about 150 ml of boiling water over the cut or powdered dried rhizome and steep before drinking.",
+    "amount": "EMA monograph (2018): 0.5–1 g comminuted root in 150 ml boiling water, 2–3 times daily (adults).",
+    "for": [
+     "indigestion",
+     "bloating"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Dried, ground rhizome taken in water or food.",
+    "amount": "EMA monograph (2018): 0.5–1 g powder, 2–3 times daily (adults); see a doctor if symptoms last more than 2 weeks.",
+    "for": [
+     "indigestion"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic extract of the dried root.",
+    "amount": "EMA monograph (2018): tincture 1:10, 0.5–1 ml three times daily; tincture 1:5, 10 ml once daily or 5 ml in 60 ml water three times daily.",
+    "for": [
+     "indigestion"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "Turmeric or curcumin gels and mouthwashes have been tested in trials for mouth sores during cancer treatment; preparations varied between studies.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "curcumin",
+    "note": "the main yellow curcuminoid; poorly absorbed from the gut and rapidly metabolised"
+   },
+   {
+    "name": "demethoxycurcumin and bisdemethoxycurcumin",
+    "note": "the other main curcuminoids"
+   },
+   {
+    "name": "ar-turmerone",
+    "note": "sesquiterpene of the essential oil"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA traditional use for mild digestive complaints, adults only. The EMA monograph advises against use with bile-duct obstruction, cholangitis, liver disease, gallstones or other biliary disease. Turmeric has been adulterated with lead chromate to brighten its colour, notably in Bangladesh; buy from tested sources."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 18 (lack of data). Normal food use is not a concern.",
+   "interactions": [
+    {
+     "with": "warfarin and other anticoagulants",
+     "effect": "May increase bleeding risk.",
+     "severity": "moderate"
+    },
+    {
+     "with": "tacrolimus",
+     "effect": "Reported to raise tacrolimus levels; one case of acute kidney toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "CYP3A4, CYP2D6 and P-glycoprotein substrates (e.g. midazolam, verapamil)",
+     "effect": "Curcumin affects these enzymes and transporters in studies; clinical relevance is unclear.",
+     "severity": "minor"
+    },
+    {
+     "with": "chemotherapy",
+     "effect": "Lab and animal data suggest possible interference with some agents (e.g. doxorubicin, cyclophosphamide); tell the oncology team.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Bile-duct obstruction, gallstones or other biliary disease (EMA)",
+    "Liver disease (EMA)",
+    "History of kidney stones: discuss with a doctor (oxalate content) (MSK)"
+   ],
+   "sideEffects": [
+    "Nausea, reflux, stomach upset, diarrhoea or constipation",
+    "Dry mouth and flatulence (EMA)",
+    "Skin rash or contact dermatitis",
+    "Liver injury, sometimes with an autoimmune pattern, mostly with concentrated or high-absorption supplements"
+   ],
+   "toxicity": "LiverTox records over a dozen cases of clinically apparent acute liver injury linked to turmeric or curcumin supplements, many involving products formulated for higher absorption (for example with black-pepper piperine). Symptoms are fatigue, nausea, dark urine and jaundice; most resolve on stopping."
+  },
+  "history": "Turmeric has been used in South Asian food, dyeing and ritual for millennia, and as haridra in Ayurvedic medicine. Its commercial bright colour has also invited fraud: a 2019 study traced lead poisoning in Bangladesh to lead chromate pigment added to turmeric roots.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Curcuma longa L., rhizoma, Revision 1 (2018)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-curcuma-longa-l-rhizoma-revision-1_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999): Rhizoma Curcumae Longae",
+    "url": "https://apps.who.int/iris/handle/10665/42052"
+   },
+   {
+    "title": "NCCIH: Turmeric (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/turmeric"
+   },
+   {
+    "title": "Memorial Sloan Kettering Cancer Center: Turmeric (About Herbs)",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/turmeric"
+   },
+   {
+    "title": "Daily JW et al. Efficacy of turmeric extracts and curcumin for alleviating the symptoms of joint arthritis: a systematic review and meta-analysis. J Med Food 2016",
+    "url": "https://doi.org/10.1089/jmf.2016.3705"
+   },
+   {
+    "title": "Normando AGC et al. Effects of turmeric and curcumin on oral mucositis: a systematic review. Phytother Res 2019",
+    "url": "https://doi.org/10.1002/ptr.6326"
+   },
+   {
+    "title": "LiverTox (NIDDK): Turmeric",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548561/"
+   },
+   {
+    "title": "Forsyth JE et al. Turmeric means 'yellow' in Bengali: lead chromate pigments added to turmeric threaten public health across Bangladesh. Environ Res 2019",
+    "url": "https://doi.org/10.1016/j.envres.2019.108722"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "elettaria-cardamomum",
+  "scientific": "Elettaria cardamomum",
+  "common": "Green cardamom",
+  "otherNames": [
+   "Ela (Sanskrit)",
+   "Elaichi / ilaichi (Hindi/Urdu)",
+   "Heel (Arabic)",
+   "Kardamom (German)"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds",
+   "fruit (capsule)"
+  ],
+  "summary": "The aromatic seed pods of a South Indian forest ginger, used as a digestive spice from Sanskrit medicine to Arabian coffee. Commission E approved it for indigestion on traditional grounds; a handful of small Iranian trials have looked at blood sugar and fatty liver, with modest results.",
+  "actions": [
+   "carminative",
+   "antiemetic",
+   "antispasmodic"
+  ],
+  "systems": [
+   "digestive",
+   "endocrine",
+   "liver",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Commission E approved cardamom fruit for dyspeptic complaints, on the basis of long use rather than clinical trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "The Commission E indication singles out flatulence; no controlled trials of cardamom alone were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "In one randomised trial of 83 overweight people with type 2 diabetes, 3 g of green cardamom daily for 10 weeks lowered HbA1c by about 0.4% and reduced insulin resistance and triglycerides compared with placebo. Larger trials are lacking.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "limited",
+    "summary": "A small randomised trial in overweight people with non-alcoholic fatty liver disease found cardamom (up to 3 g daily) reduced inflammatory markers, ALT and the grade of fatty liver compared with placebo; weight did not change.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Ela (sukshmaila, small cardamom)",
+    "uses": "For indigestion, nausea, bad breath and cough, and added to formulas to make heavy foods and medicines easier to digest.",
+    "text": "Named as ela in ancient Sanskrit texts"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Heel khurd / ilaichi khurd",
+    "uses": "A carminative and stomach and heart tonic, used to stop vomiting."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Heel",
+    "uses": "Brewed with coffee and chewed after meals for digestion and to freshen the breath."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Seeds removed from the pods and ground, taken in food or drink.",
+    "amount": "Commission E (as reported by Altmeyers Encyclopedia): average daily dose 1.5 g of the fruit.",
+    "for": [
+     "indigestion",
+     "bloating"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic extract of the seeds.",
+    "amount": "Commission E (as reported by Altmeyers Encyclopedia): 1–2 g tincture daily.",
+    "for": [
+     "indigestion"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Whole or crushed pods simmered in tea, coffee, rice and sweets."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "1,8-cineole",
+    "note": "a major constituent of the essential oil"
+   },
+   {
+    "name": "α-terpinyl acetate",
+    "note": "the other major essential-oil ester, responsible for much of the aroma"
+   },
+   {
+    "name": "linalool and limonene",
+    "note": "minor monoterpenes"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": false,
+   "notes": "Approved by Commission E for dyspepsia. No EMA or WHO monograph. Commission E records no known side effects or interactions."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Food amounts are a normal part of many cuisines; no data on medicinal doses in children.",
+   "interactions": [],
+   "contraindications": [
+    "Gallstones: medicinal amounts may trigger gallstone colic (keep to food amounts)"
+   ],
+   "sideEffects": [
+    "None known at the amounts recorded by Commission E",
+    "Allergy is possible, as with any spice"
+   ]
+  },
+  "history": "Cardamom grows wild in the monsoon forests of the Western Ghats. It is named as ela in ancient Sanskrit texts; Greek physicians including Dioscorides wrote of it as a digestive.",
+  "sources": [
+   {
+    "title": "Altmeyers Encyclopedia: Cardamomi fructus (Commission E monograph summary)",
+    "url": "https://altmeyers.org/en/naturopathy/cardamomi-fructus-143703"
+   },
+   {
+    "title": "RxList: Cardamom (uses, side effects and warnings)",
+    "url": "https://www.rxlist.com/cardamom/supplements.htm"
+   },
+   {
+    "title": "Aghasi M et al. Beneficial effects of green cardamom on serum SIRT1, glycemic indices and triglyceride levels in patients with type 2 diabetes: a randomized double-blind placebo controlled trial. J Sci Food Agric 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30701554/"
+   },
+   {
+    "title": "Daneshi-Maskooni M et al. Green cardamom increases Sirtuin-1 and reduces inflammation in overweight or obese patients with non-alcoholic fatty liver disease: a randomized placebo-controlled trial. Nutr Metab 2018",
+    "url": "https://doi.org/10.1186/s12986-018-0297-4"
+   },
+   {
+    "title": "Cumo C. Encyclopedia of Cultivated Plants (ABC-CLIO, 2013): Cardamom",
+    "url": "https://books.google.com/books?id=Ja7WAQAAQBAJ&pg=PA216"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "zingiber-officinale",
+  "scientific": "Zingiber officinale",
+  "common": "Ginger",
+  "otherNames": [
+   "Shunthi (Sanskrit, dried) / Ardraka (fresh)",
+   "Adrak (Hindi/Urdu)",
+   "Zanjabil (Arabic/Urdu)",
+   "Sheng jiang (fresh) / Gan jiang (dried) (Chinese)",
+   "Ingwer (German)"
+  ],
+  "family": "Zingiberaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "A tropical rhizome used as food and medicine across Asia for thousands of years, and one of the few herbs with a European 'well-established use' monograph, for motion sickness. The best trial evidence is for nausea in pregnancy; for other kinds of nausea and for joint pain it is weaker or mixed.",
+  "actions": [
+   "antiemetic",
+   "carminative",
+   "anti-inflammatory",
+   "diaphoretic",
+   "stimulant"
+  ],
+  "systems": [
+   "digestive",
+   "reproductive",
+   "musculoskeletal",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "morning-sickness",
+    "evidence": "moderate",
+    "summary": "A 2014 meta-analysis of 12 randomised trials (1,278 pregnant women) found ginger improved nausea compared with placebo, with a smaller, non-significant reduction in vomiting and no increase in adverse effects. NCCIH also says ginger may help.",
+    "sources": [
+     3,
+     2
+    ]
+   },
+   {
+    "condition": "motion-sickness",
+    "evidence": "limited",
+    "summary": "EMA grants well-established use for preventing nausea and vomiting of motion sickness, based on published studies; NCCIH, reviewing the same field, says most studies have not shown ginger to be helpful. The trials are small and mixed.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "nausea",
+    "evidence": "limited",
+    "summary": "For nausea after surgery or with chemotherapy, NCCIH says it is uncertain whether ginger helps or adds anything to standard anti-sickness drugs.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "limited",
+    "summary": "NCCIH notes research suggesting ginger supplements may reduce the severity of period pain.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Oral ginger may help knee osteoarthritis symptoms, but much of the research is poor quality (NCCIH); topical ginger has not been shown to help. EMA lists traditional use for minor joint pain.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for mild, spasmodic gastrointestinal complaints including bloating and flatulence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for temporary loss of appetite.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for relief of common cold symptoms; Traditional Chinese Medicine uses fresh ginger to induce sweating at the start of a cold.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Shunthi (dried) / Ardraka (fresh)",
+    "uses": "Called vishwabheshaj, 'the universal medicine'; used to kindle digestive fire (agni), for nausea, colds and joint pain, and as a carrier in many formulas."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Sheng jiang (fresh) / Gan jiang (dried)",
+    "uses": "Fresh ginger is warm and pungent, used to release the exterior (induce sweating) in colds and to stop vomiting; dried ginger is hot and used to warm the interior.",
+    "text": "Gan jiang is listed in the Shennong Bencao Jing"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Zanjabil",
+    "uses": "Hot and dry; a digestive and carminative, for phlegm, and as an aphrodisiac."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Zanjabil",
+    "uses": "Named in the Qur'an (76:17) as a flavouring of the drink of paradise; used in folk medicine for digestion and colds."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried, powdered rhizome in capsules or water, taken before travel.",
+    "amount": "EMA monograph (Revision 1, 2024): well-established use 1–2 g one hour before travel (adults); traditional use 500–750 mg half an hour before travel (adolescents and adults), 250–500 mg for children 6–12, repeated every 4 hours if needed, to a daily maximum of 2.5 g (1.5 g for children).",
+    "for": [
+     "motion-sickness"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Dried, powdered rhizome taken with water.",
+    "amount": "EMA monograph (2024): 0.18–1 g three times daily for mild digestive complaints; 0.25–1 g three times daily for loss of appetite, minor joint pain or cold symptoms (adults).",
+    "for": [
+     "bloating",
+     "appetite",
+     "arthritis",
+     "cold"
+    ]
+   },
+   {
+    "form": "tincture",
+    "how": "Alcoholic extract of the rhizome.",
+    "amount": "EMA monograph (2024): tincture 1:10, 1.5–3 ml three times daily, or tincture 1:2, 0.25–0.5 ml three times daily (adults).",
+    "for": [
+     "bloating",
+     "appetite",
+     "cold"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Slices of fresh rhizome simmered in water for 10–15 minutes, often with honey or lemon.",
+    "for": [
+     "cold",
+     "nausea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "[6]-gingerol",
+    "note": "the main pungent compound of fresh ginger"
+   },
+   {
+    "name": "[6]-shogaol",
+    "note": "formed from gingerols when ginger is dried or heated; more pungent"
+   },
+   {
+    "name": "zingiberene",
+    "note": "sesquiterpene of the essential oil"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "well-established",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA well-established use (powder) for prevention of nausea and vomiting in motion sickness, plus traditional use for motion sickness, mild spasmodic digestive complaints, loss of appetite, minor joint pain and cold symptoms. The EMA monograph lists no known interactions. On pregnancy, EMA notes 300–1000 pregnancy outcomes without signs of harm but still advises avoiding use as a precaution; NCCIH says supplement use in pregnancy may be safe, with a provider's advice."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: motion-sickness use not recommended under 6; other uses not recommended under 18 (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to ginger (EMA)"
+   ],
+   "sideEffects": [
+    "Stomach upset, belching, indigestion, heartburn and nausea (EMA: common)",
+    "Diarrhoea and mouth or throat irritation (NCCIH)",
+    "Allergic reactions (frequency unknown)"
+   ]
+  },
+  "history": "Ginger was among the first spices traded from Asia to the Mediterranean; Dioscorides described it as warming and good for the stomach. It is named in the Qur'an.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Zingiber officinale Roscoe, rhizoma, Revision 1 (2024)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-zingiber-officinale-roscoe-rhizoma-revision-1_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999): Rhizoma Zingiberis",
+    "url": "https://apps.who.int/iris/handle/10665/42052"
+   },
+   {
+    "title": "NCCIH: Ginger (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/ginger"
+   },
+   {
+    "title": "Viljoen E et al. A systematic review and meta-analysis of the effect and safety of ginger in the treatment of pregnancy-associated nausea and vomiting. Nutr J 2014",
+    "url": "https://doi.org/10.1186/1475-2891-13-20"
+   },
+   {
+    "title": "EMA: Zingiberis rhizoma (herbal medicine overview page)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/zingiberis-rhizoma"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "penicillium-rubens",
+  "scientific": "Penicillium rubens",
+  "synonyms": [
+   "Penicillium chrysogenum (as often applied to Fleming's and industrial strains)",
+   "Penicillium notatum"
+  ],
+  "common": "Fleming's penicillin mould",
+  "otherNames": [
+   "Penicillin mould",
+   "Green mould"
+  ],
+  "family": "Aspergillaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "culture broth (source of penicillin)"
+  ],
+  "summary": "The blue-green mould that contaminated Alexander Fleming's culture plate in 1928 and gave the world penicillin, the first widely used antibiotic. Genetic work in 2011 showed both Fleming's strain and the industrial production strains belong to Penicillium rubens. The medicine is the purified drug; the mould itself is an allergen, not a remedy.",
+  "actions": [
+   "antibacterial"
+  ],
+  "systems": [
+   "immune",
+   "mouth-throat",
+   "respiratory",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "infection",
+    "evidence": "strong",
+    "summary": "Penicillins remain first-line prescription treatment for many bacterial infections, including chest, skin and throat infections, and are used to prevent infection in people with sickle cell disease or without a spleen. Benzylpenicillin and phenoxymethylpenicillin are WHO essential medicines.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "strong",
+    "summary": "Phenoxymethylpenicillin (penicillin V) is a standard prescription treatment for bacterial (streptococcal) throat infections. Most sore throats are viral and do not need antibiotics.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "ears",
+    "evidence": "strong",
+    "summary": "The NHS lists ear infections among the bacterial infections treated with penicillin V on prescription.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Penicillin (benzylpenicillin, penicillin G; phenoxymethylpenicillin, penicillin V)",
+    "uses": "Kills bacteria by blocking the enzymes (penicillin-binding proteins) that cross-link the bacterial cell wall.",
+    "text": "Fleming A. On the antibacterial action of cultures of a Penicillium. Br J Exp Pathol 1929"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Penicillin is a prescription medicine, given as tablets or liquid (penicillin V) or by injection (benzylpenicillin). The mould is never used directly."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "benzylpenicillin (penicillin G)",
+    "note": "the original natural penicillin; given by injection"
+   },
+   {
+    "name": "phenoxymethylpenicillin (penicillin V)",
+    "note": "acid-stable form taken by mouth"
+   },
+   {
+    "name": "β-lactam ring",
+    "note": "the reactive core shared by penicillins and cephalosporins; mimics the D-Ala-D-Ala end of cell-wall precursors"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Penicillin G and penicillin V (WHO Model List of Essential Medicines)",
+   "notes": "Prescription-only medicines. Overuse of antibiotics drives bacterial resistance."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "Widely prescribed for children at weight-based doses; only on a prescriber's advice.",
+   "interactions": [
+    {
+     "with": "methotrexate",
+     "effect": "Penicillins can reduce methotrexate clearance and raise its toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "warfarin",
+     "effect": "Can alter INR; monitoring may be needed.",
+     "severity": "moderate"
+    },
+    {
+     "with": "probenecid",
+     "effect": "Raises penicillin blood levels (sometimes used deliberately).",
+     "severity": "minor"
+    },
+    {
+     "with": "tetracyclines, erythromycin, neomycin",
+     "effect": "Listed by the NHS as possible interactions that may reduce effectiveness.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Previous allergic reaction to penicillin or another penicillin-class antibiotic"
+   ],
+   "sideEffects": [
+    "Nausea, vomiting, diarrhoea, stomach cramps (common)",
+    "Rash (1–10% of people exposed)",
+    "Rarely anaphylaxis, angioedema or Stevens–Johnson syndrome",
+    "Severe diarrhoea with blood or mucus (rare)"
+   ],
+   "toxicity": "About 10% of US patients report a penicillin allergy, but fewer than 1% are truly allergic when tested (CDC); a mislabelled allergy leads to broader, less suitable antibiotics, so allergy testing is worthwhile."
+  },
+  "history": "On 3 September 1928 Alexander Fleming noticed that a mould contaminating a Staphylococcus plate at St Mary's Hospital, London, had killed the bacteria around it. Howard Florey, Ernst Chain and Norman Heatley's Oxford team purified penicillin in 1940; the policeman Albert Alexander improved in 1941 before supplies ran out. A mouldy cantaloupe from a Peoria market yielded a high-yield strain, and US deep-tank fermentation supplied millions of doses by D-Day. Fleming, Florey and Chain shared the 1945 Nobel Prize.",
+  "sources": [
+   {
+    "title": "Houbraken J, Frisvad JC, Samson RA. Fleming's penicillin producing strain is not Penicillium chrysogenum but P. rubens. IMA Fungus 2011",
+    "url": "https://link.springer.com/article/10.5598/imafungus.2011.02.01.12"
+   },
+   {
+    "title": "American Chemical Society: Discovery and Development of Penicillin (National Historic Chemical Landmark)",
+    "url": "https://www.acs.org/education/whatischemistry/landmarks/flemingpenicillin.html"
+   },
+   {
+    "title": "NHS: Phenoxymethylpenicillin",
+    "url": "https://www.nhs.uk/medicines/phenoxymethylpenicillin/"
+   },
+   {
+    "title": "WHO Model List of Essential Medicines, 21st list (2019)",
+    "url": "https://hdl.handle.net/10665/325771"
+   },
+   {
+    "title": "CDC: Is it really a penicillin allergy?",
+    "url": "https://www.cdc.gov/antibiotic-use/communication-resources/is-it-really-penicillin-allergy.html"
+   },
+   {
+    "title": "The Nobel Prize in Physiology or Medicine 1945",
+    "url": "https://www.nobelprize.org/prizes/medicine/1945/summary/"
+   },
+   {
+    "title": "Wikipedia: Penicillin (history, allergy and mechanism, with primary references)",
+    "url": "https://en.wikipedia.org/wiki/Penicillin"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "auricularia-auricula-judae",
+  "scientific": "Auricularia auricula-judae",
+  "synonyms": [
+   "Hirneola auricula-judae"
+  ],
+  "common": "Jelly ear (wood ear)",
+  "otherNames": [
+   "Jew's ear (historical)",
+   "Judasohr (German)",
+   "Mu'er / hei mu'er (Chinese, mainly for the Asian species A. heimuer)"
+  ],
+  "family": "Auriculariaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body"
+  ],
+  "summary": "A rubbery, ear-shaped fungus of elder wood that early modern European herbalists boiled in milk for sore throats. The 'wood ear' of Chinese cooking and medicine is now known to be mostly a separate Asian species, A. heimuer. Its one well-documented pharmacological effect is unwelcome: eating large amounts was linked to bleeding from reduced platelet clumping.",
+  "actions": [
+   "astringent",
+   "demulcent"
+  ],
+  "systems": [
+   "mouth-throat",
+   "eyes-ears",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "John Gerard (1597) recommended boiling the fungus in milk or steeping it in beer and sipping slowly for sore throats; Clusius and later Scottish records describe gargling with it. There are no clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eyes",
+    "evidence": "traditional",
+    "summary": "Used as a poultice for inflamed eyes, and John Pechey (1694) wrote that a water infusion was 'good in Diseases of the Eyes'. Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Irish folk records describe boiling it in milk to treat jaundice.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "In Chinese food medicine, soups made with the Asian wood ear (A. heimuer) are taken for colds and fevers in the belief that they 'reduce heat'. Untested.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Jew's ear / Judas's ear",
+    "uses": "Boiled in milk or steeped in beer or vinegar for sore throats and quinsy; infused for sore eyes; used as an astringent. Still sold at Covent Garden until at least 1860.",
+    "text": "Gerard, The Herball (1597); Parkinson, Theatrum Botanicum (1640)"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Mu'er / hei mu'er (A. heimuer)",
+    "uses": "An Auricularia, probably A. heimuer, is recorded as both food and medicine; soups for colds and fevers.",
+    "text": "Shennong Bencao Jing (as interpreted by Wu et al. 2015)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Historically, the dried fungus was boiled in milk, and the milk sipped slowly for a sore throat (Gerard).",
+    "for": [
+     "sore-throat"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Dried fungus soaked and cooked in soups and stir-fries; soak only briefly in clean water and cook promptly."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "β-glucans and other polysaccharides",
+    "note": "the fungus is very high in dietary fibre (about 70 g per 100 g dried, for A. heimuer)"
+   },
+   {
+    "name": "antiplatelet factor (uncharacterised)",
+    "note": "identified after 'Szechwan purpura' cases in 1980; reduces platelet aggregation"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "A food mushroom with no medicinal monograph. Most 'wood ear' sold in Asian groceries is A. heimuer or A. cornea, not A. auricula-judae."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelet drugs (warfarin, aspirin, clopidogrel)",
+     "effect": "Large amounts of wood ear reduced platelet aggregation and caused bruising and bleeding ('Szechwan purpura'); additive bleeding risk is plausible.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Bleeding disorders, or in the days before surgery, when eaten in large amounts"
+   ],
+   "sideEffects": [
+    "Easy bruising or bleeding after very large or regular meals (case reports)"
+   ]
+  },
+  "history": "The old English name 'Jew's ear' is a corruption of 'Judas's ear', from the legend that Judas hanged himself from an elder tree, the fungus's usual host. In 1980 the haematologist Dale Hammerschmidt described 'Szechwan purpura', bleeding in a man who ate large amounts of mapo tofu with wood ear, and showed the fungus inhibits platelets.",
+  "sources": [
+   {
+    "title": "Wikipedia: Auricularia auricula-judae (folk medicine, citing Gerard, Clusius, Parkinson, Pechey and Harding 2008)",
+    "url": "https://en.wikipedia.org/wiki/Auricularia_auricula-judae"
+   },
+   {
+    "title": "Allen DE, Hatfield G. Medicinal Plants in Folk Tradition: An Ethnobotany of Britain & Ireland (2004), p. 50",
+    "url": "https://archive.org/details/medicinalplantsi00davi/page/50"
+   },
+   {
+    "title": "Wikipedia: Auricularia heimuer (Chinese food and medicine use)",
+    "url": "https://en.wikipedia.org/wiki/Auricularia_heimuer"
+   },
+   {
+    "title": "Hammerschmidt DE. Szechwan purpura. N Engl J Med 1980;302:1191–1193",
+    "url": "https://doi.org/10.1056/NEJM198005223022108"
+   },
+   {
+    "title": "Gründemann C et al. European medicinal mushrooms: do they have potential for modern medicine? An update. Phytomedicine 2020",
+    "url": "https://doi.org/10.1016/j.phymed.2019.153131"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cladonia-rangiferina",
+  "scientific": "Cladonia rangiferina",
+  "common": "Reindeer lichen",
+  "otherNames": [
+   "Reindeer moss",
+   "Caribou moss",
+   "Renlav (Swedish)"
+  ],
+  "family": "Cladoniaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "whole thallus"
+  ],
+  "summary": "The pale, branching lichen that carpets northern forests and tundra and feeds reindeer and caribou through the winter. People have eaten it in hard times and used it in a few local remedies, but there is no clinical research on it, only laboratory tests of its compounds.",
+  "actions": [
+   "antibacterial"
+  ],
+  "systems": [
+   "urinary",
+   "immune",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "The Monpa people of West Kameng in the Eastern Himalaya use it as a remedy for kidney stones (recorded in a 2005 ethnobotanical report). Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Compounds isolated from the lichen (abietane diterpenoids and others) showed mild activity against MRSA and vancomycin-resistant enterococci in the test tube; there are no studies in people.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Himalayan folk medicine",
+    "name": "Reindeer lichen (Monpa use)",
+    "uses": "Monpa healers in Arunachal Pradesh use it for kidney stones.",
+    "text": "Rout, Kar & Upreti, Ethnobotany 17 (2005)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Renlav / reindeer moss",
+    "uses": "Northern peoples soaked it in wood-ash water to remove bitterness and ate it as famine food; it is also used to flavour aquavit."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Traditionally soaked in wood-ash lye or boiled to remove bitter lichen acids before eating; raw lichen can upset the stomach."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "atranorin",
+    "note": "depside; main cortical compound"
+   },
+   {
+    "name": "fumarprotocetraric acid",
+    "note": "bitter depsidone"
+   },
+   {
+    "name": "abietane diterpenoids",
+    "note": "showed weak antibacterial activity in vitro"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "No medicinal monograph. Slow-growing; lichen grounds are critical winter grazing for reindeer and caribou."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Stomach upset from lichen acids, especially if eaten raw or poorly cooked"
+   ],
+   "toxicity": "Lichens absorb what falls on them from the air, so collections from polluted areas can carry heavy metals and other contaminants."
+  },
+  "history": "Linnaeus described it in 1753, and it was long called a 'moss' though it is a fungus living with algae. Across the Arctic its main human value has been indirect: it is the winter food of the reindeer and caribou that northern peoples depend on.",
+  "sources": [
+   {
+    "title": "Wikipedia: Cladonia rangiferina (human uses, citing Rout et al. 2005 and others)",
+    "url": "https://en.wikipedia.org/wiki/Cladonia_rangiferina"
+   },
+   {
+    "title": "Yoshikawa K et al. Novel abietane diterpenoids and aromatic compounds from Cladonia rangiferina and their antimicrobial activity against antibiotics resistant bacteria. Chem Pharm Bull 2008",
+    "url": "https://doi.org/10.1248/cpb.56.89"
+   },
+   {
+    "title": "Crawford SD. Lichens used in traditional medicine. In: Ranković B (ed.), Lichen Secondary Metabolites, 2nd ed. Springer 2019",
+    "url": "https://doi.org/10.1007/978-3-030-16814-8_2"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "claviceps-purpurea",
+  "scientific": "Claviceps purpurea",
+  "common": "Ergot",
+  "otherNames": [
+   "Mutterkorn (German, 'mother grain')",
+   "Seigle ergoté (French)",
+   "Secale cornutum (pharmacy name)",
+   "St Anthony's fire (the disease)"
+  ],
+  "family": "Clavicipitaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "sclerotium (the dark 'ergot' that replaces the grain of rye and other grasses)"
+  ],
+  "summary": "A fungus of rye whose black sclerotia poisoned whole villages in medieval Europe and were also used by midwives to hasten labour. Its alkaloids gave modern medicine ergometrine and methylergometrine for bleeding after childbirth, and ergotamine for migraine. The raw fungus is deadly and is not for any home use.",
+  "actions": [
+   "uterotonic",
+   "styptic"
+  ],
+  "systems": [
+   "reproductive",
+   "nervous",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "blood-loss",
+    "evidence": "strong",
+    "summary": "A 2018 Cochrane review (8 trials, about 4,000 women) found that giving ergot alkaloids in the third stage of labour reduced average blood loss by about 80 ml and halved postpartum haemorrhage of 500 ml or more, at the cost of more high blood pressure and pain. Ergometrine is a WHO essential medicine.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "strong",
+    "summary": "Ergometrine (often combined with oxytocin as syntometrine) is used by injection to help deliver the placenta and contract the womb after birth. It must never be used to start or speed labour, because it causes sustained contractions dangerous to the baby.",
+    "sources": [
+     3,
+     5
+    ]
+   },
+   {
+    "condition": "migraine",
+    "evidence": "moderate",
+    "summary": "Ergotamine is an approved prescription treatment to abort or prevent vascular headache (migraine), now largely replaced by triptans because of its side effects and dangerous interactions.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Mutterkorn / pulvis parturiens",
+    "uses": "Midwives gave powdered ergot from at least the 16th century to hasten childbirth; dosing was unpredictable and stillbirths followed. American physician John Stearns publicised it as 'pulvis parturiens' in 1808.",
+    "text": "van Dongen & de Groot 1995 (history)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ergometrine, methylergometrine, ergotamine, dihydroergotamine",
+    "uses": "Ergometrine and methylergometrine contract the uterus to prevent and treat postpartum haemorrhage; ergotamine and dihydroergotamine constrict blood vessels and act on serotonin receptors to abort migraine.",
+    "text": "Stoll isolated ergotamine (Sandoz, 1918); Dudley and Moir described ergometrine (BMJ 1935)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Only standardised pharmaceutical alkaloids are used: ergometrine or methylergometrine by injection or tablet in obstetric units, ergotamine tablets on prescription for migraine. Crude ergot is never prepared at home."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ergometrine (ergonovine)",
+    "note": "water-soluble alkaloid that produces strong, sustained uterine contraction; onset within minutes by injection"
+   },
+   {
+    "name": "ergotamine",
+    "note": "vasoconstrictor and serotonin-receptor agonist; first isolated by Arthur Stoll in 1918 and marketed as Gynergen"
+   },
+   {
+    "name": "lysergic acid",
+    "note": "the common core of the ergot alkaloids"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Ergometrine (WHO Model List of Essential Medicines); methylergometrine; ergotamine (e.g. Ergomar) and dihydroergotamine for migraine",
+   "notes": "All ergot medicines are prescription-only. The US ergotamine label carries a boxed warning about life-threatening limb ischaemia with potent CYP3A4 inhibitors."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "Not for children.",
+   "interactions": [
+    {
+     "with": "potent CYP3A4 inhibitors: HIV protease inhibitors (ritonavir, nelfinavir, indinavir), macrolide antibiotics (erythromycin, clarithromycin), azole antifungals (ketoconazole, itraconazole)",
+     "effect": "Serious and sometimes fatal peripheral ischaemia (ergotism) with ergotamine; combination is contraindicated.",
+     "severity": "major"
+    },
+    {
+     "with": "triptans (sumatriptan and other 5-HT1 agonists)",
+     "effect": "Additive constriction of blood vessels; should not be combined.",
+     "severity": "major"
+    },
+    {
+     "with": "efavirenz and delavirdine",
+     "effect": "Listed as contraindicated with ergotamine.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (except the specific obstetric use after delivery)",
+    "Coronary heart disease, peripheral vascular disease, high blood pressure",
+    "Liver or kidney impairment",
+    "Sepsis",
+    "Psychosis (ergometrine)"
+   ],
+   "sideEffects": [
+    "Nausea and vomiting",
+    "Raised blood pressure, coronary spasm, cold, numb or painful fingers and toes",
+    "With long-term ergotamine use: fibrosis of the lungs, retroperitoneum or heart valves",
+    "Ergotamine passes into breast milk and can cause vomiting, diarrhoea and unstable blood pressure in the baby"
+   ],
+   "toxicity": "Eating ergot-contaminated grain causes ergotism: the gangrenous form (burning pain, then dry gangrene of fingers, toes and limbs, 'St Anthony's fire') and the convulsive form (seizures, spasms, hallucinations, psychosis). Crude ergot cannot be dosed safely and is not for home use in any form.",
+   "lookalikes": "Ergot sclerotia are dark, horn-like bodies replacing grains on rye and other grasses; contaminated grain must be cleaned or discarded."
+  },
+  "history": "Ergotism epidemics swept medieval Europe, and the monks of the Order of St Anthony cared for the victims, giving the disease its name. Midwives used the same fungus to hurry labour, and in 1935 Dudley and Moir isolated ergometrine, which helped bring down deaths from bleeding after childbirth in the 20th century. Albert Hofmann's work on ergot alkaloids at Sandoz later produced LSD.",
+  "sources": [
+   {
+    "title": "van Dongen PWJ, de Groot ANJA. History of ergot alkaloids from ergotism to ergometrine. Eur J Obstet Gynecol Reprod Biol 1995",
+    "url": "https://doi.org/10.1016/0028-2243(95)02104-z"
+   },
+   {
+    "title": "De Costa C. St Anthony's fire and living ligatures: a short history of ergometrine. Lancet 2002",
+    "url": "https://doi.org/10.1016/S0140-6736(02)08658-0"
+   },
+   {
+    "title": "DailyMed: Ergomar (ergotamine tartrate) sublingual tablets, prescribing information",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=1bfd4827-5123-4dbb-8f94-7b097f5bfd5c"
+   },
+   {
+    "title": "Liabsuetrakul T et al. Prophylactic use of ergot alkaloids in the third stage of labour. Cochrane Database Syst Rev 2018",
+    "url": "https://doi.org/10.1002/14651858.CD005456.pub3"
+   },
+   {
+    "title": "WHO Model List of Essential Medicines, 21st list (2019)",
+    "url": "https://hdl.handle.net/10665/325771"
+   },
+   {
+    "title": "Wikipedia: Ergometrine (uses, contraindications, history, citing Dudley & Moir 1935)",
+    "url": "https://en.wikipedia.org/wiki/Ergometrine"
+   },
+   {
+    "title": "Wikipedia: Ergotism (history and clinical forms)",
+    "url": "https://en.wikipedia.org/wiki/Ergotism"
+   },
+   {
+    "title": "Wikipedia: Ergotamine (contraindications, history)",
+    "url": "https://en.wikipedia.org/wiki/Ergotamine"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cordyceps-militaris",
+  "scientific": "Cordyceps militaris",
+  "common": "Scarlet caterpillar club",
+  "otherNames": [
+   "Chong cao hua (Chinese, 'cordyceps flower')",
+   "Dong chung ha cho (Korean)",
+   "Sanagitake (Japanese)",
+   "Puppen-Kernkeule (German)"
+  ],
+  "family": "Cordycipitaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body (now mostly cultivated on grain)"
+  ],
+  "summary": "An orange club fungus that grows from buried moth pupae, now cultivated on grain as a cheaper stand-in for the Himalayan caterpillar fungus (Ophiocordyceps sinensis). It produces cordycepin, an adenosine analogue of research interest, but human evidence is limited to a few small exercise studies.",
+  "actions": [
+   "tonic",
+   "adaptogen"
+  ],
+  "systems": [
+   "whole-body",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "fatigue",
+    "evidence": "limited",
+    "summary": "In a randomised trial of 28 young adults, a mushroom blend containing C. militaris (4 g a day) did not change exercise capacity after 1 week; after 3 weeks a subgroup of 10 showed improved VO2max and time to exhaustion. The product was a blend, and the study was small.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Used in Chinese and Korean practice as a lung and kidney tonic in place of Ophiocordyceps sinensis; health claims rest largely on that resemblance, and the effects of O. sinensis are themselves unproven.",
+    "sources": [
+     0,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Chong cao hua / bei chong cao",
+    "uses": "A substitute for dong chong xia cao (Ophiocordyceps sinensis), as a tonic for lung and kidney; also cooked as food in soups and hot pots."
+   },
+   {
+    "tradition": "Korean traditional medicine",
+    "name": "Dong chung ha cho",
+    "uses": "Teas for fatigue and stamina."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Dried cultivated fruiting bodies are cooked in soups and hot pots in China, where they are approved as a novel food."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Sold as powders and extracts; strength and authenticity vary widely between products."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "cordycepin (3′-deoxyadenosine)",
+    "note": "adenosine analogue; the fungus also makes pentostatin, which protects cordycepin from breakdown"
+   },
+   {
+    "name": "pentostatin",
+    "note": "a related compound used as a chemotherapy drug for hairy-cell leukaemia"
+   },
+   {
+    "name": "carotenoids and polysaccharides",
+    "note": "give the orange colour; studied in the lab"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold as a dietary supplement; no medicinal approval. Cultivated C. militaris relieves pressure on wild Himalayan Ophiocordyceps sinensis, which is heavily over-collected."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Safety of supplements is unproven; product quality varies"
+   ],
+   "toxicity": "A protein in the fruiting body (CMP18) is toxic to cells in the lab; it is destroyed by cooking."
+  },
+  "history": "Linnaeus described it in 1753 as Clavaria militaris. Large-scale cultivation on grain in China since the late 20th century turned it from a curiosity into a common supplement and soup ingredient.",
+  "sources": [
+   {
+    "title": "Wikipedia: Cordyceps militaris (uses, chemistry, safety, with primary references)",
+    "url": "https://en.wikipedia.org/wiki/Cordyceps_militaris"
+   },
+   {
+    "title": "Hirsch KR et al. Cordyceps militaris improves tolerance to high-intensity exercise after acute and chronic supplementation. J Diet Suppl 2017",
+    "url": "https://doi.org/10.1080/19390211.2016.1203386"
+   },
+   {
+    "title": "Jędrejko KJ et al. Cordyceps militaris: an overview of its chemical constituents in relation to biological activity. Foods 2021",
+    "url": "https://doi.org/10.3390/foods10112634"
+   },
+   {
+    "title": "Operation Supplement Safety: Mushrooms in dietary supplements",
+    "url": "https://www.opss.org/article/mushrooms-dietary-supplements"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "grifola-frondosa",
+  "scientific": "Grifola frondosa",
+  "common": "Maitake (hen-of-the-woods)",
+  "otherNames": [
+   "Maitake (Japanese, 'dancing mushroom')",
+   "Hui shu hua (Chinese)",
+   "Hen of the woods",
+   "Klapperschwamm (German)"
+  ],
+  "family": "Meripilaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body"
+  ],
+  "summary": "A large, frilly edible polypore of oak bases, prized in Japanese cooking. Polysaccharide extracts (the 'D-fraction') have been studied for effects on the immune system in cancer patients, but there are no completed large trials, and the one careful phase I/II study found both stimulating and suppressing effects.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "immune",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "A phase I/II trial in 34 postmenopausal women after breast cancer treatment found a maitake polysaccharide extract raised some immune measures and lowered others, with intermediate doses sometimes suppressing immunity. No trial has shown effects on cancer outcomes.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "Laboratory and early clinical work only; there were no completed phase III studies as of 2019.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Japanese folk medicine",
+    "name": "Maitake",
+    "uses": "Eaten as a prized food mushroom and tonic; the name is said to come from foragers dancing for joy on finding it."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Maitake D-fraction / MD-fraction",
+    "uses": "Standardised β-glucan extracts tested as immune modulators in cancer patients."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh fruiting bodies cooked as a vegetable."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Polysaccharide (D-fraction) extracts as sold in supplements and used in trials; composition differs between products."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "β-glucans (D-fraction, MD-fraction)",
+    "note": "branched polysaccharides studied for effects on immune cells"
+   },
+   {
+    "name": "ergosterol",
+    "note": "provitamin D2"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold as food and as a dietary supplement; not approved as a medicine."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "In the phase I/II trial: nausea, joint swelling, rash and itching in single participants",
+    "Extracts may suppress as well as stimulate immune measures"
+   ]
+  },
+  "history": "Long eaten in Japan, maitake became the subject of Japanese research on its polysaccharides, which led to their sale as supplements in the West and to US trials in cancer patients.",
+  "sources": [
+   {
+    "title": "Deng G et al. A phase I/II trial of a polysaccharide extract from Grifola frondosa (maitake mushroom) in breast cancer patients: immunological effects. J Cancer Res Clin Oncol 2009",
+    "url": "https://doi.org/10.1007/s00432-009-0562-z"
+   },
+   {
+    "title": "Wikipedia: Grifola frondosa (research status, citing MSK and Drugs.com)",
+    "url": "https://en.wikipedia.org/wiki/Grifola_frondosa"
+   },
+   {
+    "title": "Operation Supplement Safety: Mushrooms in dietary supplements",
+    "url": "https://www.opss.org/article/mushrooms-dietary-supplements"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "hericium-erinaceus",
+  "scientific": "Hericium erinaceus",
+  "common": "Lion's mane",
+  "otherNames": [
+   "Yamabushitake (Japanese)",
+   "Hou tou gu (Chinese, 'monkey-head mushroom')",
+   "Bearded tooth fungus",
+   "Igelstachelbart (German)"
+  ],
+  "family": "Hericiaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body",
+   "mycelium"
+  ],
+  "summary": "A white, icicle-like edible fungus whose compounds (hericenones and erinacines) stimulate nerve growth factor in laboratory studies. A few small trials in older adults with mild memory problems, and in young adults, report modest improvements, but the evidence is too thin to show it works.",
+  "actions": [
+   "nervine",
+   "tonic"
+  ],
+  "systems": [
+   "mind",
+   "nervous",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "In a Japanese trial of 30 adults aged 50–80 with mild cognitive impairment, 3 g a day of dried fruiting body for 16 weeks improved cognitive scores over placebo, but the gains faded within 4 weeks of stopping. A 49-week pilot in 49 people with early Alzheimer's using an erinacine-rich mycelium product reported better MMSE scores. A 2023 review of memory supplements found the evidence insufficient.",
+    "sources": [
+     0,
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "focus",
+    "evidence": "limited",
+    "summary": "In a small trial in healthy young adults, a single dose sped up performance on one task (Stroop) at 60 minutes, while most other measures did not change.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "A 4-week trial in 30 women (cookies containing the mushroom) found lower depression and 'indefinite complaint' scores than before treatment; differences from placebo were small.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Hou tou gu",
+    "uses": "Eaten as a delicacy and food-medicine, particularly for the stomach."
+   },
+   {
+    "tradition": "Japanese folk medicine",
+    "name": "Yamabushitake",
+    "uses": "Named after the yamabushi mountain ascetics of Shugendō, whose robes the fruiting body was said to resemble."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried, powdered fruiting body in tablets.",
+    "amount": "Mori et al. 2009 trial: four 250 mg tablets (96% dried mushroom) three times daily, about 3 g a day, for 16 weeks.",
+    "for": [
+     "memory"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Fresh fruiting bodies sliced and cooked; texture often compared to crab or lobster."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hericenones",
+    "note": "aromatic compounds from the fruiting body; stimulate nerve growth factor synthesis in cell studies"
+   },
+   {
+    "name": "erinacines",
+    "note": "diterpenoids from the mycelium; cross into the brain in animal studies"
+   },
+   {
+    "name": "β-glucans",
+    "note": "polysaccharides"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold as food and as a dietary supplement. Supplement quality and labelling vary."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Mushroom allergy"
+   ],
+   "sideEffects": [
+    "Abdominal discomfort, nausea and skin rash led some participants to drop out of trials",
+    "Allergic reactions have been reported"
+   ]
+  },
+  "history": "Lion's mane has been eaten in China and Japan for centuries. Japanese chemists identified hericenones in the fruiting body in the early 1990s, and the nerve-growth-factor research that followed made it one of the best-known 'nootropic' supplements.",
+  "sources": [
+   {
+    "title": "Mori K et al. Improving effects of the mushroom Yamabushitake (Hericium erinaceus) on mild cognitive impairment: a double-blind placebo-controlled clinical trial. Phytother Res 2009",
+    "url": "https://doi.org/10.1002/ptr.2634"
+   },
+   {
+    "title": "Li IC et al. Prevention of early Alzheimer's disease by erinacine A-enriched Hericium erinaceus mycelia: pilot double-blind placebo-controlled study. Front Aging Neurosci 2020",
+    "url": "https://doi.org/10.3389/fnagi.2020.00155"
+   },
+   {
+    "title": "Docherty S et al. The acute and chronic effects of lion's mane mushroom supplementation on cognitive function, stress and mood in young adults. Nutrients 2023",
+    "url": "https://doi.org/10.3390/nu15224842"
+   },
+   {
+    "title": "Nagano M et al. Reduction of depression and anxiety by 4 weeks Hericium erinaceus intake. Biomed Res 2010",
+    "url": "https://doi.org/10.2220/biomedres.31.231"
+   },
+   {
+    "title": "Hersant H et al. Over the counter supplements for memory: a review of available evidence. CNS Drugs 2023",
+    "url": "https://doi.org/10.1007/s40263-023-01031-6"
+   },
+   {
+    "title": "LiverTox (NIDDK): Lion's mane (Hericium erinaceus)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK599740/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "inonotus-obliquus",
+  "scientific": "Inonotus obliquus",
+  "common": "Chaga",
+  "otherNames": [
+   "Chaga (Russian, from Komi tšak 'mushroom')",
+   "Clinker polypore",
+   "Cinder conk",
+   "Shkitagen (Potawatomi)",
+   "Pakuri (Finnish)"
+  ],
+  "family": "Hymenochaetaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "sterile conk (sclerotium) on birch"
+  ],
+  "summary": "A black, charcoal-like growth on birch trunks, grated and brewed as a tea in Russia and Finland and now sold widely as a supplement. There are no valid clinical trials. It contains extremely high levels of oxalate, and long-term use has caused kidney failure.",
+  "actions": [
+   "antioxidant",
+   "tonic"
+  ],
+  "systems": [
+   "digestive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "ulcer",
+    "evidence": "traditional",
+    "summary": "Used in folk medicine for gastritis and ulcers; a chaga extract was used in the Soviet Union for gastric complaints. No controlled trials exist.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "traditional",
+    "summary": "Taken in folk medicine as a remedy for cancer; laboratory studies only. A 2020 review of European medicinal mushrooms found no valid clinical studies. One of the reported kidney-failure cases was a woman drinking chaga powder for liver cancer.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Brewed as a general health drink and coffee substitute in Russia and Finland.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Chaga (Russia) / pakuri (Finland)",
+    "uses": "Grated and brewed as a tea for stomach complaints, tuberculosis, cancer and as a general tonic; used as a coffee substitute in wartime Finland."
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Shkitagen (Potawatomi)",
+    "uses": "Used as tinder for carrying fire, rather than as medicine."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Grated or chunked conk simmered in water to make a dark, bitter tea."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "oxalate",
+    "note": "2,800–11,200 mg per 100 g of conk; the cause of the reported kidney damage"
+   },
+   {
+    "name": "betulin and betulinic acid",
+    "note": "triterpenes drawn from the birch host"
+   },
+   {
+    "name": "inotodiol and lanosterol",
+    "note": "triterpenoids"
+   },
+   {
+    "name": "melanin",
+    "note": "gives the black outer crust"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold as a dietary supplement; not an approved medicine in the EU or US. Wild harvest is rising with demand; the conk takes years to form and the tree is usually dying."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Kidney disease or a history of kidney stones",
+    "Regular long-term use"
+   ],
+   "sideEffects": [
+    "Oxalate nephropathy and kidney failure with regular use"
+   ],
+   "toxicity": "Case reports from Japan and Korea describe oxalate crystal damage to the kidneys leading to dialysis or end-stage kidney disease after months of regular chaga (e.g. 4–5 teaspoons of powder a day for 6 months)."
+  },
+  "history": "Chaga tea has a long folk history in Russia and was made famous in the West by Aleksandr Solzhenitsyn's novel Cancer Ward (1968), where a doctor speculates that birch-fungus tea protects peasants from cancer.",
+  "sources": [
+   {
+    "title": "Gründemann C et al. European medicinal mushrooms: do they have potential for modern medicine? An update. Phytomedicine 2020",
+    "url": "https://doi.org/10.1016/j.phymed.2019.153131"
+   },
+   {
+    "title": "Wikipedia: Chaga mushroom (names, uses, oxalate content)",
+    "url": "https://en.wikipedia.org/wiki/Chaga_mushroom"
+   },
+   {
+    "title": "Kikuchi Y et al. Chaga mushroom-induced oxalate nephropathy. Clin Nephrol 2014",
+    "url": "https://doi.org/10.5414/CN107655"
+   },
+   {
+    "title": "Lee S et al. Development of end stage renal disease after long-term ingestion of chaga mushroom: case report and review of literature. J Korean Med Sci 2020",
+    "url": "https://doi.org/10.3346/jkms.2020.35.e122"
+   },
+   {
+    "title": "Operation Supplement Safety: Mushrooms in dietary supplements",
+    "url": "https://www.opss.org/article/mushrooms-dietary-supplements"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "psilocybe-cubensis",
+  "scientific": "Psilocybe cubensis",
+  "synonyms": [
+   "Stropharia cubensis"
+  ],
+  "common": "Golden cap (magic mushroom)",
+  "otherNames": [
+   "Magic mushroom",
+   "San Isidro / San Ysidro (Mexico, US)",
+   "Gold top (Australia)",
+   "Cogumelo azul (Brazil)"
+  ],
+  "family": "Hymenogastraceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body (source of psilocybin)"
+  ],
+  "summary": "A pasture mushroom containing psilocybin, a psychedelic now being tested, as a measured synthetic drug with psychological support, for treatment-resistant depression, cancer-related distress and addiction. Results in controlled trials are striking but early, and adverse events including suicidal thoughts occur. The mushroom is illegal in most countries, unpredictable in strength and not for home use.",
+  "actions": [
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "depression",
+    "evidence": "moderate",
+    "summary": "In a phase 2 trial of 233 people with treatment-resistant depression, a single 25 mg dose of synthetic psilocybin with psychological support cut depression scores 6.6 points more than a 1 mg dose at 3 weeks, but the effect was not sustained at 12 weeks and suicidal ideation or self-harm occurred in all groups. A smaller trial in major depression (24 participants) found large effects at 4 weeks.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "In a crossover trial in 51 people with life-threatening cancer, a high dose of psilocybin produced large decreases in depression and anxiety, sustained in about 80% at 6 months.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "In 95 people with alcohol use disorder, psilocybin plus psychotherapy reduced heavy-drinking days to 9.7% versus 23.6% with an active placebo over 32 weeks. An open pilot in 15 smokers reported 80% abstinence at 6 months.",
+    "sources": [
+     4,
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Teonanácatl / 'niños santos' (Mazatec)",
+    "uses": "Mazatec healers in Oaxaca, such as María Sabina, used Psilocybe mushrooms (mainly native species such as P. mexicana and P. caerulescens) in all-night healing vigils (veladas)."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Psilocybin (synthetic)",
+    "uses": "Given in measured doses (typically 25 mg) under clinical supervision with preparation and integration therapy; psilocin, its active form, acts on serotonin 5-HT2A receptors.",
+    "text": "Hofmann A et al. Experientia 1958: isolation of psilocybin from Psilocybe mexicana"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "In trials and in Australia's authorised-prescriber scheme, only pharmaceutical-grade synthetic psilocybin is used, in a clinic with trained therapists present throughout. Mushroom potency varies several-fold and no home dosing is given here."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "psilocybin",
+    "note": "prodrug; about 0.4–1.3% of dried P. cubensis in one forensic analysis"
+   },
+   {
+    "name": "psilocin",
+    "note": "the active form; 5-HT2A receptor agonist"
+   },
+   {
+    "name": "baeocystin and norbaeocystin",
+    "note": "related tryptamines in smaller amounts"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Synthetic psilocybin: FDA breakthrough-therapy designations (2018–19) for depression; prescribable by authorised psychiatrists in Australia since 2023 for treatment-resistant depression",
+   "notes": "Psilocybin and psilocin are Schedule I under the UN 1971 Convention on Psychotropic Substances; possession is illegal in most countries. Oregon (2020) and some other jurisdictions allow supervised use under licence."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Not for children or adolescents.",
+   "interactions": [
+    {
+     "with": "lithium",
+     "effect": "In 62 reports of psychedelics taken with lithium, 47% involved seizures and 39% needed medical attention.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Personal or family history of psychosis or bipolar disorder",
+    "Heart disease or uncontrolled high blood pressure (raises heart rate and blood pressure)",
+    "Current suicidal thoughts outside a supervised clinical setting"
+   ],
+   "sideEffects": [
+    "Headache, nausea and dizziness (common in trials)",
+    "Raised heart rate and blood pressure",
+    "Fear, panic and paranoia ('bad trip')",
+    "Suicidal ideation or self-harm reported in trials",
+    "Dangerous behaviour while intoxicated"
+   ],
+   "toxicity": "Physiological toxicity is low, but unsupervised use carries risks of accidents, panic and psychosis. A teenager developed temporary kidney failure after eating P. cubensis from a grow kit.",
+   "lookalikes": "Deadly Galerina and Pholiotina species, and Chlorophyllum molybdites, grow in the same pasture habitats; poison-centre exposures from misidentified mushrooms and adulterated 'psilocybin' products are rising."
+  },
+  "history": "Mazatec mushroom ceremonies became known to the outside world in the 1950s, and in 1958 Albert Hofmann at Sandoz isolated and named psilocybin. After research halted with prohibition around 1970, trials resumed in the 2000s at Johns Hopkins, Imperial College and elsewhere.",
+  "sources": [
+   {
+    "title": "Hofmann A et al. Psilocybin, ein psychotroper Wirkstoff aus dem mexikanischen Rauschpilz Psilocybe mexicana Heim. Experientia 1958",
+    "url": "https://doi.org/10.1007/BF02159243"
+   },
+   {
+    "title": "Goodwin GM et al. Single-dose psilocybin for a treatment-resistant episode of major depression. N Engl J Med 2022",
+    "url": "https://doi.org/10.1056/NEJMoa2206443"
+   },
+   {
+    "title": "Davis AK et al. Effects of psilocybin-assisted therapy on major depressive disorder: a randomized clinical trial. JAMA Psychiatry 2021",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2020.3285"
+   },
+   {
+    "title": "Griffiths RR et al. Psilocybin produces substantial and sustained decreases in depression and anxiety in patients with life-threatening cancer. J Psychopharmacol 2016",
+    "url": "https://doi.org/10.1177/0269881116675513"
+   },
+   {
+    "title": "Bogenschutz MP et al. Percentage of heavy drinking days following psilocybin-assisted psychotherapy vs placebo in alcohol use disorder. JAMA Psychiatry 2022",
+    "url": "https://doi.org/10.1001/jamapsychiatry.2022.2096"
+   },
+   {
+    "title": "Johnson MW et al. Pilot study of the 5-HT2AR agonist psilocybin in the treatment of tobacco addiction. J Psychopharmacol 2014",
+    "url": "https://doi.org/10.1177/0269881114548296"
+   },
+   {
+    "title": "Nayak SM et al. Classic psychedelic coadministration with lithium, but not lamotrigine, is associated with seizures. Pharmacopsychiatry 2021",
+    "url": "https://doi.org/10.1055/a-1524-2794"
+   },
+   {
+    "title": "NIDA: Psilocybin (magic mushrooms)",
+    "url": "https://nida.nih.gov/research-topics/psilocybin-magic-mushrooms"
+   },
+   {
+    "title": "Wikipedia: Psilocybe cubensis (content, lookalikes, legal status, with primary references)",
+    "url": "https://en.wikipedia.org/wiki/Psilocybe_cubensis"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "calvatia-gigantea",
+  "scientific": "Calvatia gigantea",
+  "synonyms": [
+   "Langermannia gigantea",
+   "Lycoperdon giganteum"
+  ],
+  "common": "Giant puffball",
+  "otherNames": [
+   "Riesenbovist (German)",
+   "Vesse-de-loup géante (French)"
+  ],
+  "family": "Lycoperdaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body (young flesh; dried spore mass)"
+  ],
+  "summary": "A white, football-sized fungus of fields and hedgerows, eaten young and, once ripe and dry, pressed onto wounds to stop bleeding in several folk traditions. That styptic use is untested; inhaling large amounts of puffball spores can cause a serious lung reaction.",
+  "actions": [
+   "styptic",
+   "vulnerary"
+  ],
+  "systems": [
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "blood-loss",
+    "evidence": "traditional",
+    "summary": "Puffballs are a long-known styptic, applied as powdered spore mass or slices to cuts and nosebleeds; Native American, Nigerian and German folk use is recorded. No clinical studies exist.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Used as a wound dressing in folk medicine; a 2023 review of fungal wound-healing agents lists it but found no clinical data.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "burns",
+    "evidence": "traditional",
+    "summary": "The Māori of New Zealand used puffballs to stem bleeding and treat burns, as well as eating them.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Riesenbovist / puffball",
+    "uses": "Dried spore masses kept as a styptic for cuts; slices laid on wounds."
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Puffball",
+    "uses": "Applied to wounds to stop bleeding."
+   },
+   {
+    "tradition": "Pacific / Polynesian",
+    "name": "Puffball (Māori use)",
+    "uses": "Used to stop bleeding and on burns."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Only young specimens with pure white, firm flesh throughout are eaten, sliced and fried. Yellowing or olive flesh means spores are forming and the fungus can cause stomach upset."
+   }
+  ],
+  "compounds": [],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "No medicinal monograph."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Do not inhale spores, including to stop a nosebleed"
+   ],
+   "sideEffects": [
+    "Digestive upset or a laxative effect, especially from older specimens"
+   ],
+   "toxicity": "Lycoperdonosis: inhaling large amounts of puffball spores causes a hypersensitivity pneumonitis with cough, fever, breathlessness and lung nodules, sometimes needing intensive care. Reported cases include a Norwegian child who inhaled spores to stop a nosebleed and Wisconsin teenagers who inhaled them at a party.",
+   "lookalikes": "Deadly Amanita species (such as the destroying angel) look like puffballs while still enclosed in their 'egg'; cut every specimen top to bottom and reject any with the outline of gills or a cap. Earthballs (Scleroderma) have a firm, dark purple-black interior and are poisonous."
+  },
+  "history": "Puffballs were carried by country people in Europe and North America as field dressings for cuts for centuries. The lung disease from their spores was first described in the New England Journal of Medicine in 1967.",
+  "sources": [
+   {
+    "title": "Wikipedia: Calvatia gigantea (uses, edibility, lookalikes, with references)",
+    "url": "https://en.wikipedia.org/wiki/Calvatia_gigantea"
+   },
+   {
+    "title": "Yap HYY et al. The wound healing potential of Lignosus rhinocerus and other ethno-myco wound healing agents. Mycobiology 2023",
+    "url": "https://doi.org/10.1080/12298093.2022.2164641"
+   },
+   {
+    "title": "Strand RD et al. Lycoperdonosis. N Engl J Med 1967",
+    "url": "https://doi.org/10.1056/NEJM196707132770209"
+   },
+   {
+    "title": "Henriksen NT. Lycoperdonosis. Acta Paediatr Scand 1976",
+    "url": "https://doi.org/10.1111/j.1651-2227.1976.tb04945.x"
+   },
+   {
+    "title": "CDC MMWR: Respiratory illness associated with inhalation of mushroom spores, Wisconsin, 1994",
+    "url": "https://www.cdc.gov/mmwr/preview/mmwrhtml/00032029.htm"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "lentinula-edodes",
+  "scientific": "Lentinula edodes",
+  "synonyms": [
+   "Lentinus edodes"
+  ],
+  "common": "Shiitake",
+  "otherNames": [
+   "Shiitake (Japanese)",
+   "Xiang gu (Chinese, 'fragrant mushroom')",
+   "Pyogo (Korean)",
+   "Nấm hương (Vietnamese)"
+  ],
+  "family": "Omphalotaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body",
+   "mycelium"
+  ],
+  "summary": "The world's second most popular cultivated mushroom, grown on logs in China since at least the 13th century. Its purified β-glucan, lentinan, has been used by injection with chemotherapy in Japan; eating shiitake is a different thing, and raw or undercooked shiitake can cause a striking whip-like rash.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "immune",
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "Lentinan, a purified polysaccharide given by injection, has been used in Japan as an adjunct to chemotherapy, mainly for gastric cancer; this is a prescribed drug, not equivalent to eating shiitake or taking supplements.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Eritadenine, a compound in shiitake, lowers cholesterol in animal studies; good human trials are lacking.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "Shiitake extracts are promoted for immune support; the evidence is laboratory work and small studies.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Xiang gu",
+    "uses": "A food that strengthens qi; the earliest written record of its cultivation is the Records of Longquan County (1209); Japanese log cultivation was described by Satō Chūryō in 1796."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Lentinan",
+    "uses": "Purified β-1,3-glucan given intravenously alongside chemotherapy in Japan."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh or dried mushrooms cooked thoroughly; cooking removes the risk of shiitake dermatitis."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lentinan",
+    "note": "β-1,3-glucan with β-1,6 branches; studied as an immune modulator; thought to cause shiitake dermatitis"
+   },
+   {
+    "name": "eritadenine",
+    "note": "adenine derivative that lowers cholesterol in animals"
+   },
+   {
+    "name": "lenthionine",
+    "note": "cyclic sulphur compound responsible for the aroma"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Lentinan (injectable; used in Japan as an adjunct to chemotherapy)",
+   "notes": "Shiitake supplements are not approved medicines."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "Safe as a cooked food.",
+   "interactions": [],
+   "contraindications": [
+    "Mushroom allergy"
+   ],
+   "sideEffects": [
+    "Shiitake dermatitis: itchy, linear, whip-like weals on the trunk and limbs appearing 12 hours to 5 days after eating raw or undercooked shiitake and lasting 3–21 days; sometimes worsened by sun",
+    "Allergic lung reactions in mushroom growers who inhale spores"
+   ]
+  },
+  "history": "Shiitake was first cultivated on cut logs in Song-dynasty China. Japanese researchers isolated lentinan in 1969, and French poison centres have recorded a rise in shiitake dermatitis as raw shiitake became fashionable in Europe.",
+  "sources": [
+   {
+    "title": "Bisen PS et al. Lentinus edodes: a macrofungus with pharmacological activities. Curr Med Chem 2010",
+    "url": "https://doi.org/10.2174/092986710791698495"
+   },
+   {
+    "title": "NCI PDQ: Medicinal Mushrooms (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+   },
+   {
+    "title": "Boels D et al. Shiitake dermatitis recorded by French Poison Control Centers: new case series with clinical observations. Clin Toxicol 2014",
+    "url": "https://doi.org/10.3109/15563650.2014.923905"
+   },
+   {
+    "title": "Wikipedia: Shiitake (names, cultivation history)",
+    "url": "https://en.wikipedia.org/wiki/Shiitake"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ganoderma-lingzhi",
+  "scientific": "Ganoderma lingzhi",
+  "synonyms": [
+   "Ganoderma sichuanense (accepted name per Du et al. 2023)",
+   "Ganoderma lucidum (name widely misapplied to Asian lingzhi)"
+  ],
+  "common": "Lingzhi (reishi)",
+  "otherNames": [
+   "Lingzhi (Chinese, 'spirit mushroom')",
+   "Reishi (Japanese)",
+   "Yeongji (Korean)",
+   "Linh chi (Vietnamese)",
+   "Chizhi / danzhi (classical Chinese, 'red / cinnabar zhi')"
+  ],
+  "family": "Ganodermataceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body",
+   "spores",
+   "mycelium"
+  ],
+  "summary": "The glossy red bracket fungus that symbolises longevity in Chinese art and was ranked a 'superior' tonic in the oldest Chinese materia medica. A Cochrane review found no evidence it treats cancer on its own; added to chemotherapy it may modestly improve response and immune counts, but the trials are of poor quality.",
+  "actions": [
+   "immunomodulant",
+   "tonic",
+   "adaptogen",
+   "mild sedative"
+  ],
+  "systems": [
+   "immune",
+   "whole-body",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "A 2016 Cochrane review (5 trials, 373 participants) found people given G. lucidum alongside chemotherapy or radiotherapy were more likely to respond (RR 1.50), and reported better quality of life in four studies, but the trials were poorly conducted. It found no evidence to justify it as first-line treatment, and it is unknown whether it prolongs survival.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "The same review found small rises in CD3, CD4 and CD8 lymphocyte percentages (2–4 percentage points) in cancer patients; the clinical meaning is uncertain.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "In Chinese tradition lingzhi 'calms the spirit'; no adequate trials for sleep were found.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Ranked among the superior (upper-grade) medicines of the Shennong Bencao Jing, taken long-term for vitality and longevity.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Lingzhi / chizhi",
+    "uses": "An upper-grade tonic said to nourish qi, calm the spirit and prolong life; the classical text lists six coloured zhi, each linked to an organ, with the red chizhi linked to the heart.",
+    "text": "Shennong Bencao Jing (c. 200–250 CE)"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Reishi",
+    "uses": "Hot-water extracts for fatigue, sleep and general resilience."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ganopoly and other extracts",
+    "uses": "Standardised extracts studied as adjuncts in cancer care, with no measured effect on cancer outcomes so far."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Thin slices of the woody fruiting body simmered for a long time in water; the extract is very bitter."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Hot-water extract powders and spore products; NCI notes trial doses such as 1.8 g of Ganopoly three times daily, but products differ widely."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ganoderic acids",
+    "note": "bitter lanostane triterpenoids, structurally like steroid hormones"
+   },
+   {
+    "name": "β-D-glucans",
+    "note": "polysaccharides studied for immune effects"
+   },
+   {
+    "name": "ganodermanontriol",
+    "note": "triterpene studied in the lab"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "pharmacopoeia": [
+    "Pharmacopoeia of the People's Republic of China"
+   ],
+   "notes": "Approved as an adjunct to cancer treatment in China (NCI); a supplement elsewhere. The taxonomy is unsettled: Asian lingzhi is not the European G. lucidum, and its accepted name is now G. sichuanense."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Nausea and insomnia reported in one trial",
+    "Generally well tolerated in cancer-patient trials, with no significant blood or liver toxicity reported in the Cochrane review"
+   ]
+  },
+  "history": "Lingzhi appears in Chinese art and Daoist texts as the mushroom of immortality, and archaeologists have reported Ganoderma at Neolithic sites in China.",
+  "sources": [
+   {
+    "title": "Jin X et al. Ganoderma lucidum (Reishi mushroom) for cancer treatment. Cochrane Database Syst Rev 2016",
+    "url": "https://doi.org/10.1002/14651858.CD007731.pub3"
+   },
+   {
+    "title": "NCI PDQ: Medicinal Mushrooms (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+   },
+   {
+    "title": "Wikipedia: Lingzhi (mushroom) (Shennong Bencao Jing, taxonomy)",
+    "url": "https://en.wikipedia.org/wiki/Lingzhi_(mushroom)"
+   },
+   {
+    "title": "Du Z et al. Re-examination of the holotype of Ganoderma sichuanense. J Fungi 2023",
+    "url": "https://doi.org/10.3390/jof9030323"
+   },
+   {
+    "title": "Cao Y, Wu SH, Dai YC. Species clarification of the prize medicinal Ganoderma mushroom 'Lingzhi'. Fungal Divers 2012",
+    "url": "https://doi.org/10.1007/s13225-012-0178-5"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "trametes-versicolor",
+  "scientific": "Trametes versicolor",
+  "synonyms": [
+   "Coriolus versicolor",
+   "Polyporus versicolor"
+  ],
+  "common": "Turkey tail",
+  "otherNames": [
+   "Yun zhi (Chinese, 'cloud mushroom')",
+   "Kawaratake (Japanese)",
+   "Schmetterlingstramete (German)"
+  ],
+  "family": "Polyporaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "fruiting body",
+   "mycelium (source of PSK and PSP)"
+  ],
+  "summary": "A common, banded bracket fungus on dead wood. An extract from its mycelium, polysaccharide-K (PSK, Krestin), is an approved adjunct to cancer treatment in Japan, and Japanese trials found modest survival gains when it was added to chemotherapy after surgery for stomach and bowel cancer. The evidence applies to that standardised drug, not to home teas.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "moderate",
+    "summary": "A 2007 meta-analysis of 8 randomised trials (8,009 patients) in gastric cancer found that adding PSK to chemotherapy after surgery improved overall survival (hazard ratio 0.88). A meta-analysis of 3 colorectal cancer trials (1,094 patients) found better 5-year survival (risk ratio 0.71). The trials are Japanese, older, and used PSK with chemotherapy that is no longer standard.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "A phase 1 trial in 9 women after breast-cancer radiotherapy found up to 9 g a day of a turkey-tail preparation was well tolerated, with dose-related rises in some lymphocyte counts; clinical outcomes were not measured.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Yun zhi",
+    "uses": "Decoctions used to clear damp-heat and support the spleen and lungs."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "PSK (Krestin) / PSP",
+    "uses": "PSK, a protein-bound polysaccharide from Japanese mycelium cultures, is given orally (typically 3 g a day in trials) alongside chemotherapy; PSP is a related Chinese extract."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "PSK is a prescription product in Japan; supplements sold elsewhere are not standardised to it.",
+    "amount": "NCI PDQ: lung-cancer trials of PSK used 3 g a day with chemotherapy.",
+    "for": [
+     "cancer-support"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Dried fruiting bodies simmered as a tea in Chinese practice; this is not what was tested in trials."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "polysaccharide-K (PSK, krestin)",
+    "note": "protein-bound β-glucan; approved in Japan"
+   },
+   {
+    "name": "polysaccharopeptide (PSP)",
+    "note": "related extract developed in China"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "PSK (Krestin), approved in Japan as an adjunct to cancer treatment",
+   "notes": "Neither the extract nor the mushroom is approved for any condition in the United States (NCI)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Few adverse events reported with PSK",
+    "Mild adverse events in the phase 1 breast-cancer trial"
+   ]
+  },
+  "history": "Turkey tail tea (yun zhi) has a long history in Chinese practice. In Japan, PSK was developed from cultured mycelium and approved as an adjunct to cancer treatment; NCI notes medicinal-mushroom products have been used this way in Japan and China for more than 30 years.",
+  "sources": [
+   {
+    "title": "NCI PDQ: Medicinal Mushrooms (health professional version)",
+    "url": "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+   },
+   {
+    "title": "Sakamoto J et al. Efficacy of adjuvant immunochemotherapy with polysaccharide K for patients with curatively resected colorectal cancer: a meta-analysis of centrally randomized controlled clinical trials. Cancer Immunol Immunother 2006",
+    "url": "https://doi.org/10.1007/s00262-005-0054-1"
+   },
+   {
+    "title": "Torkelson CJ et al. Phase 1 clinical trial of Trametes versicolor in women with breast cancer. ISRN Oncol 2012",
+    "url": "https://doi.org/10.5402/2012/251632"
+   },
+   {
+    "title": "Wikipedia: Trametes versicolor (names, status)",
+    "url": "https://en.wikipedia.org/wiki/Trametes_versicolor"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "saccharomyces-cerevisiae",
+  "scientific": "Saccharomyces cerevisiae",
+  "synonyms": [
+   "Saccharomyces boulardii (S. cerevisiae var. boulardii)"
+  ],
+  "common": "Baker's and brewer's yeast",
+  "otherNames": [
+   "Brewer's yeast",
+   "Baker's yeast",
+   "Saccharomyces boulardii (probiotic strain)"
+  ],
+  "family": "Saccharomycetaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "living cells (probiotic)",
+   "dried cells (brewer's yeast)",
+   "engineered cells (drug production)"
+  ],
+  "summary": "The yeast of bread, beer and wine. One strain, S. boulardii, is a probiotic with good evidence for preventing diarrhoea caused by antibiotics. Engineered strains are factories for medicines including insulin, hepatitis B vaccine antigen and the antimalarial artemisinin. In very ill or immunocompromised people, probiotic yeast can enter the bloodstream.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "strong",
+    "summary": "A 2015 meta-analysis of 21 randomised trials (4,780 people) found S. boulardii taken with antibiotics cut antibiotic-associated diarrhoea from 18.7% to 8.5% (risk ratio 0.47; about 1 case prevented for every 10 treated), in both children and adults.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "moderate",
+    "summary": "A 2017 Cochrane review of probiotics (several species, including S. boulardii) found moderate-certainty evidence that they reduce C. difficile diarrhoea by about 60% in people taking antibiotics, mainly when baseline risk is above 5%. For S. boulardii alone, the reduction was significant in children but not adults.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "strong",
+    "summary": "Engineered S. cerevisiae is one of the main production hosts for recombinant human insulin and insulin analogues; the medicine is the purified insulin, not the yeast.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "strong",
+    "summary": "Engineered yeast produces artemisinic acid, which is converted chemically to artemisinin, the basis of WHO first-line antimalarial combinations; again the medicine is the drug, not the yeast.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Saccharomyces boulardii",
+    "uses": "Probiotic capsules or sachets taken during antibiotic courses to prevent diarrhoea."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Recombinant yeast expression",
+    "uses": "Production of insulin, hepatitis B surface-antigen vaccine and semi-synthetic artemisinin."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Brewer's yeast",
+    "uses": "Dried yeast taken as a B-vitamin supplement and for skin complaints."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Freeze-dried S. boulardii capsules or sachets, usually started with the antibiotic and continued for its duration; separate from antifungal medicines.",
+    "for": [
+     "diarrhoea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "β-glucans",
+    "note": "cell-wall polysaccharides"
+   },
+   {
+    "name": "B vitamins",
+    "note": "in dried brewer's yeast"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "S. boulardii is licensed as a medicine in some European countries; engineered S. cerevisiae produces recombinant insulin, hepatitis B vaccine and semi-synthetic artemisinin",
+   "notes": "In the US, probiotics are sold as dietary supplements. In 2023 the FDA warned of serious infections in premature infants given probiotics."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Used in paediatric trials of antibiotic-associated diarrhoea; FDA warns against probiotics for premature infants.",
+   "interactions": [
+    {
+     "with": "oral or intravenous antifungals (e.g. fluconazole, nystatin)",
+     "effect": "Expected to kill the probiotic yeast and remove any benefit.",
+     "severity": "minor"
+    },
+    {
+     "with": "immunosuppressants and chemotherapy",
+     "effect": "Weakened immunity raises the risk of yeast bloodstream infection from probiotics.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Immunocompromised or critically ill patients",
+    "Central venous catheters or enteral feeding tubes (yeast can contaminate lines)",
+    "Premature infants"
+   ],
+   "sideEffects": [
+    "Bloating and thirst (uncommon)",
+    "Saccharomyces fungaemia: a Spanish ICU outbreak was traced to S. boulardii given by feeding tube; 17 of 60 reviewed patients with S. cerevisiae fungaemia died"
+   ]
+  },
+  "history": "Saccharomyces has raised bread and fermented beer for at least five thousand years. The French microbiologist Henri Boulard isolated S. boulardii from lychee and mangosteen skins in Indochina in 1923, and in the 1980s yeast became one of the first organisms engineered to make human medicines.",
+  "sources": [
+   {
+    "title": "Szajewska H, Kołodziej M. Systematic review with meta-analysis: Saccharomyces boulardii in the prevention of antibiotic-associated diarrhoea. Aliment Pharmacol Ther 2015",
+    "url": "https://doi.org/10.1111/apt.13344"
+   },
+   {
+    "title": "Goldenberg JZ et al. Probiotics for the prevention of Clostridium difficile-associated diarrhea in adults and children. Cochrane Database Syst Rev 2017",
+    "url": "https://doi.org/10.1002/14651858.CD006095.pub4"
+   },
+   {
+    "title": "NCCIH: Probiotics: what you need to know",
+    "url": "https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know"
+   },
+   {
+    "title": "Nielsen J. Production of biopharmaceutical proteins by yeast: advances through metabolic engineering. Bioengineered 2013",
+    "url": "https://doi.org/10.4161/bioe.22856"
+   },
+   {
+    "title": "Paddon CJ et al. High-level semi-synthetic production of the potent antimalarial artemisinin. Nature 2013",
+    "url": "https://doi.org/10.1038/nature12051"
+   },
+   {
+    "title": "Muñoz P et al. Saccharomyces cerevisiae fungemia: an emerging infectious disease. Clin Infect Dis 2005",
+    "url": "https://doi.org/10.1086/429916"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "xanthoria-parietina",
+  "scientific": "Xanthoria parietina",
+  "common": "Common orange lichen",
+  "otherNames": [
+   "Yellow wall lichen",
+   "Flor de piedra / rompepiedra (Andalusian Spanish)",
+   "Shi huang yi (Chinese, 'stone yellow clothes')",
+   "Gelbflechte (German)"
+  ],
+  "family": "Teloschistaceae",
+  "kingdom": "Fungi",
+  "partsUsed": [
+   "whole thallus"
+  ],
+  "summary": "The bright orange-yellow lichen of walls, roofs and tree bark. Early modern European healers boiled it in milk for jaundice because its colour matched the yellow skin, a textbook case of the doctrine of signatures. It has no proven medicinal value; its main modern use is as a monitor of air pollution.",
+  "actions": [
+   "astringent"
+  ],
+  "systems": [
+   "liver",
+   "reproductive",
+   "urinary",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Boiled with milk to treat jaundice in early modern Europe, chosen for its yellow colour under the doctrine of signatures. There is no evidence it works.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Andalusian healers gave it as a wine decoction for menstrual complaints.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "Called rompepiedra ('stone-breaker') in Andalusia and used as a water decoction for kidney disorders.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Andalusian water decoctions for toothache; also used as a general painkiller.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Added to cough syrups in Andalusian folk medicine.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Yellow wall lichen",
+    "uses": "Boiled with milk for jaundice, often with Polycauliona candelaria, following the doctrine of signatures; lichen remedies were largely abandoned by 1800."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Flor de piedra / rompepiedra (Andalusia)",
+    "uses": "Decoctions for menstrual complaints, kidney disorders, toothache and pain, and in cough syrups."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Shi huang yi",
+    "uses": "Valued for antibacterial properties."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "parietin (physcion)",
+    "note": "orange anthraquinone, about 2% of dry weight; shields the algal partner from UV-B light"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "No medicinal monograph. Widely used as a biomonitor of heavy metals and ammonia in air."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "It tolerates and accumulates heavy metals and other air pollutants, which is why it is used to monitor pollution; collections from roadsides, towns or farms may be contaminated."
+  },
+  "history": "Assyrian texts studied by Reginald Campbell Thompson in 1934 mention a 'yellow wall lichen' used as a dye. Its jaundice use is often cited as a classic example of the doctrine of signatures, in which a plant's appearance was taken to reveal its medical purpose.",
+  "sources": [
+   {
+    "title": "Wikipedia: Xanthoria parietina (human uses, chemistry, bioindication, citing Crawford 2019 and others)",
+    "url": "https://en.wikipedia.org/wiki/Xanthoria_parietina"
+   },
+   {
+    "title": "Crawford SD. Lichens used in traditional medicine. In: Ranković B (ed.), Lichen Secondary Metabolites, 2nd ed. Springer 2019",
+    "url": "https://doi.org/10.1007/978-3-030-16814-8_2"
+   },
+   {
+    "title": "Coppins BJ, Watling R. Lichenized and non-lichenized fungi: folklore and fact. Bot J Scotl 1995",
+    "url": "https://doi.org/10.1080/03746609508684832"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "apis-mellifera",
+  "scientific": "Apis mellifera",
+  "common": "Western honey bee",
+  "otherNames": [
+   "Honey bee",
+   "Asal (Arabic, honey)",
+   "Madhu (Sanskrit, honey)",
+   "Mel (Latin, honey)"
+  ],
+  "family": "Apidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "honey",
+   "propolis (bee glue)",
+   "venom",
+   "royal jelly",
+   "beeswax"
+  ],
+  "summary": "The honey bee gives medicine's oldest wound dressing. Cochrane reviews find honey dressings heal partial-thickness burns several days faster than conventional dressings, and that honey eases children's coughs about as well as common cough medicines. Honey must never be given to babies under one year, and bee venom therapy has killed people.",
+  "actions": [
+   "antibacterial",
+   "vulnerary",
+   "demulcent",
+   "antitussive",
+   "emollient"
+  ],
+  "systems": [
+   "skin",
+   "respiratory",
+   "mouth-throat",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "burns",
+    "evidence": "moderate",
+    "summary": "A 2015 Cochrane review found high-quality evidence from 2 trials (992 people) that honey dressings heal partial-thickness burns about 4.7 days faster than conventional dressings; compared with silver sulfadiazine, healing within 6 weeks was similar but adverse events were fewer.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "For other wounds (leg ulcers, diabetic foot ulcers, pressure sores), the Cochrane review found the evidence too weak or inconsistent to say whether honey helps; medical-grade, sterilised honey is used in wound care, not table honey.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "moderate",
+    "summary": "A 2018 Cochrane review (6 trials, 899 children) found honey probably reduces cough frequency more than no treatment or placebo, and may work about as well as dextromethorphan and better than diphenhydramine, for up to three days.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "limited",
+    "summary": "A 2020 meta-analysis of 14 studies found honey improved combined cold symptoms, cough frequency and cough severity compared with usual care; comparisons with placebo were few and inconsistent.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "Propolis mouthwashes and gels may reduce dental plaque and oral bacteria, but a 2026 review rated the certainty of evidence very low and found no direct evidence on tooth decay.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Live bee stings ('apitherapy') are used in folk practice for joint pain. No reliable benefit has been shown here, and a woman in Spain died of anaphylaxis during live-bee acupuncture after years of uneventful sessions.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Egyptian medicine",
+    "name": "Honey",
+    "uses": "The Edwin Smith surgical papyrus of ancient Egypt describes preventing and treating wound infection with honey.",
+    "text": "Edwin Smith Papyrus (c. 1600 BCE)"
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Asal",
+    "uses": "Honey is praised in the Qur'an as containing 'healing for people'; Prophetic medicine (tibb al-nabawi) recommends it for stomach complaints.",
+    "text": "Qur'an, Surah An-Nahl 16:69"
+   },
+   {
+    "tradition": "Ayurveda",
+    "name": "Madhu",
+    "uses": "A vehicle (anupana) for powders, and used for cough, wounds and eye complaints; Ayurveda warns against heating honey."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Medical-grade honey",
+    "uses": "Sterilised (often manuka) honey dressings for burns and wounds."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "A spoonful of honey on its own or stirred into warm (not boiling) water, as used in the children's cough trials; only for children over 12 months.",
+    "for": [
+     "cough",
+     "sore-throat",
+     "cold"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Sterile, medical-grade honey dressings are applied to burns and wounds in clinical care; raw honey from the jar is not sterile.",
+    "for": [
+     "burns",
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hydrogen peroxide",
+    "note": "produced slowly by the bee enzyme glucose oxidase when honey is diluted; antibacterial"
+   },
+   {
+    "name": "methylglyoxal",
+    "note": "the main antibacterial factor of manuka honey"
+   },
+   {
+    "name": "bee defensin-1 (royalisin)",
+    "note": "antimicrobial peptide"
+   },
+   {
+    "name": "melittin",
+    "note": "the main peptide of bee venom; causes pain and cell damage"
+   },
+   {
+    "name": "caffeic acid phenethyl ester (CAPE)",
+    "note": "phenolic compound of propolis"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Medical-grade honey dressings are regulated as medical devices in the EU, US and elsewhere. Bee venom is used under medical supervision for allergen immunotherapy for people with sting allergy."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "Never give honey to babies under 12 months: it can carry Clostridium botulinum spores that cause infant botulism (NHS).",
+   "interactions": [],
+   "contraindications": [
+    "Infants under 12 months (honey)",
+    "Allergy to bee stings, pollen or bee products",
+    "People with asthma or atopy should be cautious with propolis and royal jelly"
+   ],
+   "sideEffects": [
+    "Allergic reactions to bee products, including anaphylaxis",
+    "Propolis causes allergic contact dermatitis, cheilitis and lip swelling in some users",
+    "Honey raises blood sugar like other sugars"
+   ],
+   "toxicity": "'Mad honey' from rhododendron nectar contains grayanotoxins that cause dizziness, low blood pressure and slow heart rate. Bee venom therapy can cause fatal anaphylaxis, even after previous uneventful treatments."
+  },
+  "history": "Honey is one of the oldest recorded medicines, in Egyptian, Greek, Ayurvedic and Islamic texts. It fell out of use with the arrival of antibiotics, then returned as a wound dressing in the 1990s when manuka honey's antibacterial activity was studied in New Zealand.",
+  "sources": [
+   {
+    "title": "Jull AB et al. Honey as a topical treatment for wounds. Cochrane Database Syst Rev 2015",
+    "url": "https://doi.org/10.1002/14651858.CD005083.pub4"
+   },
+   {
+    "title": "Oduwole O et al. Honey for acute cough in children. Cochrane Database Syst Rev 2018",
+    "url": "https://doi.org/10.1002/14651858.CD007094.pub5"
+   },
+   {
+    "title": "Abuelgasim H et al. Effectiveness of honey for symptomatic relief in upper respiratory tract infections: a systematic review and meta-analysis. BMJ Evid Based Med 2021",
+    "url": "https://doi.org/10.1136/bmjebm-2020-111336"
+   },
+   {
+    "title": "NHS: Foods to avoid giving babies and young children",
+    "url": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
+   },
+   {
+    "title": "Vazquez-Revuelta P, Madrigal-Burgaleta R. Death due to live bee acupuncture apitherapy. J Investig Allergol Clin Immunol 2018",
+    "url": "https://doi.org/10.18176/jiaci.0202"
+   },
+   {
+    "title": "Wikipedia: Propolis (evidence summaries and contact allergy, with references)",
+    "url": "https://en.wikipedia.org/wiki/Propolis"
+   },
+   {
+    "title": "Quran.com: Surah An-Nahl 16:69",
+    "url": "https://quran.com/16/69"
+   },
+   {
+    "title": "Wikipedia: Edwin Smith Papyrus",
+    "url": "https://en.wikipedia.org/wiki/Edwin_Smith_Papyrus"
+   },
+   {
+    "title": "Wikipedia: Honey (health hazards including infant botulism and grayanotoxin 'mad honey', citing FDA)",
+    "url": "https://en.wikipedia.org/wiki/Honey"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "bombyx-mori",
+  "scientific": "Bombyx mori",
+  "common": "Domestic silkmoth",
+  "otherNames": [
+   "Silkworm",
+   "Can (Chinese)",
+   "Bai jiang can (Chinese, 'white stiff silkworm')",
+   "Beondegi (Korean, pupae as food)"
+  ],
+  "family": "Bombycidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "silk (fibroin)",
+   "larvae killed by the fungus Beauveria bassiana (jiangcan)",
+   "droppings (cansha)",
+   "pupae (food)"
+  ],
+  "summary": "The silkworm, domesticated in China more than 5,000 years ago, gives surgery its oldest suture thread, and its purified silk protein is now a well-studied biomaterial. Traditional Chinese Medicine also uses silkworms killed by a fungus and their droppings, with little clinical testing.",
+  "actions": [
+   "vulnerary"
+  ],
+  "systems": [
+   "skin",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "strong",
+    "summary": "Silk from B. mori has been used as surgical suture material for centuries and braided silk sutures remain in use; purified fibroin is as biocompatible as other common biomaterials, with earlier reactions traced to residual sericin.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Bai jiang can (Bombyx batryticatus)",
+    "uses": "Salty, pungent and neutral; used for convulsions, facial paralysis, headache and sore throat. Silkworm droppings (can sha) are also used in Chinese medicine.",
+    "text": "Shennong Bencao Jing"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Silk sutures and silk fibroin",
+    "uses": "Braided silk sutures in surgery; fibroin scaffolds and films for tissue engineering and slow drug release."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Boiled, fried or roasted pupae are eaten in China, Korea, Japan and Assam; they can cause severe allergy."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "fibroin",
+    "note": "the structural core protein of silk; used in sutures and scaffolds"
+   },
+   {
+    "name": "sericin",
+    "note": "gummy coating protein; removed for medical use because it can provoke reactions"
+   },
+   {
+    "name": "bombykol",
+    "note": "female sex pheromone, the first pheromone chemically identified (1959)"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Silk sutures (medical devices)",
+   "notes": "Strong evidence applies only to silk as a surgical material, not to traditional silkworm remedies."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Silkworm or insect allergy (pupae, jiangcan)"
+   ],
+   "sideEffects": [
+    "Silkworm pupae are a cause of anaphylactic shock in China",
+    "Tissue reactions to silk sutures, mostly attributed to residual sericin"
+   ]
+  },
+  "history": "Chinese sericulture dates to the Yangshao culture over 5,000 years ago, and B. mori descends from the wild moth B. mandarina. In 1835 Agostino Bassi showed that the 'muscardine' disease of silkworms was caused by a fungus, now Beauveria bassiana, one of the first demonstrations that a microbe causes disease in an animal.",
+  "sources": [
+   {
+    "title": "Altman GH et al. Silk-based biomaterials. Biomaterials 2003",
+    "url": "https://doi.org/10.1016/S0142-9612(02)00353-8"
+   },
+   {
+    "title": "Ji K et al. Anaphylactic shock caused by silkworm pupa consumption in China. Allergy 2008",
+    "url": "https://doi.org/10.1111/j.1398-9995.2008.01838.x"
+   },
+   {
+    "title": "Wikipedia: Bombyx mori (domestication, medical research uses, Chinese medicine)",
+    "url": "https://en.wikipedia.org/wiki/Bombyx_mori"
+   },
+   {
+    "title": "Wikipedia: Beauveria bassiana (Bassi 1835)",
+    "url": "https://en.wikipedia.org/wiki/Beauveria_bassiana"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "castor-canadensis",
+  "scientific": "Castor canadensis",
+  "common": "North American beaver",
+  "otherNames": [
+   "Castoreum (the gland secretion)",
+   "Castor (Latin/French)",
+   "Bibergeil (German, castoreum)"
+  ],
+  "family": "Castoridae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "castor sacs (castoreum)"
+  ],
+  "summary": "Beavers mark territory with castoreum, a musky secretion of their castor sacs. From Pliny to the 18th century it was a staple of European pharmacy for seizures, stomach complaints and 'hysteria', and demand for it helped drive beavers toward extinction. It is now only a perfume and flavouring ingredient, with no modern medical role.",
+  "actions": [
+   "antispasmodic",
+   "analgesic"
+  ],
+  "systems": [
+   "nervous",
+   "digestive",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Pliny the Elder recommended castoreum for sciatica and other pains; its action has been attributed to salicylic-acid compounds the beaver takes in from willow and aspen bark. There is no clinical evidence.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Pliny listed castoreum for stomach problems and flatulence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Pliny wrote that castoreum mixed with oil and put in the ear on the same side eased toothache.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Castoreum / Bibergeil",
+    "uses": "Prescribed for seizures, epilepsy, vertigo, hiccups and as an antidote to venom (Pliny), and in later centuries for 'hysteria' in women. Its use survives only in homeopathy.",
+    "text": "Pliny the Elder, Natural History"
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "salicin-derived phenolics",
+    "note": "from the beaver's willow and aspen diet; proposed as the basis of its traditional painkilling reputation"
+   },
+   {
+    "name": "castoreum phenolics and ketones",
+    "note": "give the leathery musk prized in perfumery"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Castoreum extract is GRAS (generally recognised as safe) as a food flavouring with the FDA and FEMA; it is not a recognised medicine. North American beaver populations, nearly trapped out for fur and castoreum, have largely recovered."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No adverse reactions reported from flavouring use; animal tests found the extract non-toxic and non-irritating"
+   ]
+  },
+  "history": "Castoreum was one of the classical animal drugs, discussed by Pliny and in Persian and Islamic medicine. The French physician Guillaume Rondelet showed in the 1500s that it came from scent glands, not, as long believed, from the beaver's testicles, which the beaver was said to bite off to escape hunters.",
+  "sources": [
+   {
+    "title": "Wikipedia: Beaver (castoreum in medicine, citing The Encyclopedia of Mammals and histories by Poliquin and Backhouse)",
+    "url": "https://en.wikipedia.org/wiki/Beaver"
+   },
+   {
+    "title": "MacDonald DW (ed.). The Encyclopedia of Mammals, 2nd ed. (2001): Beavers",
+    "url": "https://archive.org/details/encyclopediaofma0000unse_m0x7/page/590/mode/2up"
+   },
+   {
+    "title": "Burdock GA. Safety assessment of castoreum extract as a food ingredient. Int J Toxicol 2007",
+    "url": "https://doi.org/10.1080/10915810601120145"
+   },
+   {
+    "title": "Wikipedia: Castoreum",
+    "url": "https://en.wikipedia.org/wiki/Castoreum"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "channa-striata",
+  "scientific": "Channa striata",
+  "synonyms": [
+   "Channa striatus",
+   "Ophicephalus striatus"
+  ],
+  "common": "Striped snakehead",
+  "otherNames": [
+   "Haruan (Malay)",
+   "Ikan gabus (Indonesian)",
+   "Shol (Bengali)",
+   "Murrel (Indian English)",
+   "Cá lóc đồng (Vietnamese)"
+  ],
+  "family": "Channidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "flesh",
+   "extract"
+  ],
+  "summary": "A freshwater fish of South and Southeast Asia whose broth is a traditional food for women after childbirth and for people recovering from surgery in Malaysia and Indonesia. One small randomised trial after caesarean section found a haruan extract improved how the scar looked but not pain or wound healing scores.",
+  "actions": [
+   "vulnerary",
+   "tonic"
+  ],
+  "systems": [
+   "skin",
+   "whole-body",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "In a randomised trial of 76 women after caesarean section, 500 mg of C. striatus extract daily for 6 weeks did not change postoperative pain or wound-healing scores compared with placebo, but improved scar appearance and patient satisfaction.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fatigue",
+    "evidence": "traditional",
+    "summary": "Haruan broth is given to women after childbirth and to convalescents in Malay tradition; untested as such.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "In Hyderabad, India, the Bathini Goud family's 'fish medicine' (a live murrel swallowed with a herbal paste) draws large crowds each year; there is no evidence it works and a court ruled it may not be called medicine.",
+    "sources": [
+     1,
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Malay traditional medicine",
+    "name": "Haruan",
+    "uses": "Broth or extract taken in the confinement period after childbirth and after surgery to help wounds heal."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Snakehead (wu yu / sheng yu)",
+    "uses": "Snakehead soup is believed to help wound healing, especially after surgery."
+   },
+   {
+    "tradition": "Indian folk medicine",
+    "name": "Murrel 'fish prasadam' (Hyderabad)",
+    "uses": "Swallowed live with herbs as an asthma remedy once a year."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fish simmered into a clear broth, the traditional postpartum and convalescent preparation."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Freeze-dried or water extracts in capsules.",
+    "amount": "Ab Wahab et al. 2015 trial: 500 mg extract daily for 6 weeks after caesarean section.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "albumin and other proteins",
+    "note": "abundant in the flesh and extract"
+   },
+   {
+    "name": "arachidonic acid",
+    "note": "fatty acid involved in prostaglandin synthesis"
+   },
+   {
+    "name": "glycine and other amino acids",
+    "note": "building blocks for collagen"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold in Malaysia and Indonesia as food supplements. An invasive species outside its native range."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "likely safe",
+   "interactions": [],
+   "contraindications": [
+    "Fish allergy"
+   ],
+   "sideEffects": [
+    "No difference in safety measures from placebo in the caesarean trial"
+   ],
+   "toxicity": "Swallowing live fish carries a choking risk."
+  },
+  "history": "Haruan has been eaten as a recovery food in the Malay world for generations, and Malaysian university researchers have since tested its wound-healing reputation in the laboratory and in a small clinical trial.",
+  "sources": [
+   {
+    "title": "Ab Wahab SZ et al. The effect of Channa striatus (haruan) extract on pain and wound healing of post-lower segment caesarean section women. Evid Based Complement Alternat Med 2015",
+    "url": "https://doi.org/10.1155/2015/849647"
+   },
+   {
+    "title": "Wikipedia: Channa striata (names, traditional uses)",
+    "url": "https://en.wikipedia.org/wiki/Channa_striata"
+   },
+   {
+    "title": "BBC News: Indians flock for asthma 'cure' (2003)",
+    "url": "https://news.bbc.co.uk/2/hi/south_asia/2974810.stm"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "gekko-gecko",
+  "scientific": "Gekko gecko",
+  "common": "Tokay gecko",
+  "otherNames": [
+   "Ge jie (Chinese, 蛤蚧)",
+   "Tuko (Filipino)",
+   "Tokek (Indonesian)",
+   "Tukkae (Thai)"
+  ],
+  "family": "Gekkonidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "whole dried body"
+  ],
+  "summary": "A large, loud Asian gecko dried flat on bamboo sticks for Traditional Chinese Medicine, where it is taken for cough, asthma and as a 'kidney tonic'. There is no good clinical evidence for any use, and a trade in millions of animals a year led to its listing on CITES Appendix II in 2019.",
+  "actions": [
+   "tonic"
+  ],
+  "systems": [
+   "respiratory",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Used in Chinese medicine for chronic cough and wheeze, believed to strengthen the lungs and kidneys; these beliefs are not supported by clinical evidence.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Part of the same lung-kidney indication; no trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "traditional",
+    "summary": "Gecko wine and tonics are sold as aphrodisiacs and for erectile dysfunction; no evidence.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Ge jie",
+    "uses": "Salty and neutral; said to tonify lung and kidney qi, for chronic cough, asthma and impotence; dried in pairs and steeped in wine."
+   }
+  ],
+  "preparations": [],
+  "compounds": [],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Listed on CITES Appendix II in 2019 (international trade in animals, parts and derivatives needs permits); China and Indonesia objected to the listing. IUCN Red List: Least Concern overall (2019), but populations have fallen by about half across much of the range from collection for medicine. Over a million geckos a year are killed for the trade; Taiwan alone imported over 15 million in 2004–2013. A short-lived rumour in 2009–2011 that geckos cure HIV intensified poaching; there is no basis for it. Avoid wild-caught gecko products."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "No good safety data on gecko preparations."
+  },
+  "history": "Dried tokay geckos have been part of the Chinese materia medica for centuries and are still sold in pairs in herbal shops across East and Southeast Asia. In the Philippines in 2011, buyers were rumoured to pay thousands of dollars for large animals, prompting government warnings of jail terms for poachers.",
+  "sources": [
+   {
+    "title": "Wikipedia: Tokay gecko (traditional medicine, trade, CITES, HIV rumour)",
+    "url": "https://en.wikipedia.org/wiki/Tokay_gecko"
+   },
+   {
+    "title": "Turton M. Tokay geckos: not the cure for all that ails. Taipei Times, 16 Nov 2020",
+    "url": "https://www.taipeitimes.com/News/feat/archives/2020/11/16/2003746987"
+   },
+   {
+    "title": "Lwin K et al. Gekko gecko. IUCN Red List of Threatened Species 2019",
+    "url": "https://doi.org/10.2305/IUCN.UK.2019-1.RLTS.T195309A2378260.en"
+   },
+   {
+    "title": "Stuart BL. The harvest and trade of reptiles at U Minh Thuong National Park, southern Viet Nam. TRAFFIC Bulletin 2004",
+    "url": "http://archive.fieldmuseum.org/research_collections/zoology/pdf/Stuart_2004.pdf"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "hirudo-medicinalis",
+  "scientific": "Hirudo medicinalis",
+  "common": "European medicinal leech",
+  "otherNames": [
+   "Jalauka (Sanskrit)",
+   "Alaq / 'alaqa (Arabic; irsal-e-alaq, leeching, in Unani)",
+   "Blutegel (German)",
+   "Sangsue (French)"
+  ],
+  "family": "Hirudinidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "living leech",
+   "saliva (source of hirudin)"
+  ],
+  "summary": "The medicinal leech went from the bloodletting craze of the 19th century to a modern role in microsurgery, where leeches drain blood from reattached fingers and skin flaps whose veins cannot cope. The US FDA regulates them as a medical device. Its saliva gave medicine hirudin, the first known anticoagulant and the model for drugs such as bivalirudin.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "circulation",
+    "evidence": "moderate",
+    "summary": "When surgical repair of veins is not possible after replantation or free-tissue transfer, medicinal leeches are a useful adjunct to relieve venous congestion: their saliva keeps the bite bleeding for hours. Evidence comes from surgical case series rather than randomised trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "moderate",
+    "summary": "The FDA's device classification describes leeches as an adjunct to graft tissue healing where venous congestion may delay healing.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "strong",
+    "summary": "Hirudin from leech saliva was the first anticoagulant known, before heparin; it led to direct thrombin inhibitors such as recombinant hirudins and bivalirudin, used in heart procedures. These are manufactured drugs, not leeches.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Jalauka (jalaukavacharana, leech therapy)",
+    "uses": "Leeching to let 'vitiated blood' in skin disease, abscesses and joint pain, using local leech species.",
+    "text": "Sushruta Samhita"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Irsal-e-alaq",
+    "uses": "Leeching as part of regimental therapy to evacuate morbid humours.",
+    "text": "Ibn Sina, Canon of Medicine"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Blutegel / sangsue",
+    "uses": "Humoral bloodletting by leech for almost any illness, peaking in the early 19th century; Manchester Royal Infirmary used 50,000 leeches a year in 1831."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Hirudin and direct thrombin inhibitors",
+    "uses": "Recombinant hirudins and the synthetic analogue bivalirudin as injectable anticoagulants."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "In hospital only: sterile, farm-raised leeches are applied to the congested flap or digit, usually with preventive antibiotics, and each is used once and destroyed. Not for home use."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hirudin",
+    "note": "65-amino-acid peptide; the most potent natural thrombin inhibitor"
+   },
+   {
+    "name": "calin",
+    "note": "inhibits platelet adhesion to collagen; prolongs bleeding"
+   },
+   {
+    "name": "hyaluronidase",
+    "note": "spreading factor"
+   },
+   {
+    "name": "destabilase",
+    "note": "enzyme that breaks down fibrin"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Hirudin-derived anticoagulants (recombinant hirudins; bivalirudin)",
+   "notes": "Regulated by the US FDA as a medical device (product code NRN, 2004). Listed on CITES Appendix II; IUCN Near Threatened after 19th-century over-collection and wetland drainage. Genetic studies show most leeches sold commercially as H. medicinalis are actually H. verbana."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Used in paediatric replantation only in specialist surgical care.",
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelet drugs",
+     "effect": "Additive, prolonged bleeding from bite sites; blood loss may need transfusion.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Home or self-treatment of any kind",
+    "Arterial insufficiency (the leech needs inflow)",
+    "Bleeding disorders or severe anaemia",
+    "Immunosuppression (infection risk)"
+   ],
+   "sideEffects": [
+    "Prolonged bleeding from bites, the most common complication",
+    "Wound infection with Aeromonas hydrophila, a bacterium living in the leech gut; preventive antibiotics (often a fluoroquinolone) are standard",
+    "Allergic reactions",
+    "Scarring"
+   ],
+   "toxicity": "Wild-caught leeches carry a high infection risk and should never be used."
+  },
+  "history": "Leeches appear in the Sushruta Samhita and in Greek, Roman and Islamic medicine. The 19th-century 'leech mania' in Europe nearly wiped out wild populations. John Haycraft discovered the anticoagulant in leech saliva in 1884, and surgeons revived living leeches in the 1970s–80s for microsurgery.",
+  "sources": [
+   {
+    "title": "Wells MD et al. The medical leech: an old treatment revisited. Microsurgery 1993",
+    "url": "https://doi.org/10.1002/micr.1920140309"
+   },
+   {
+    "title": "FDA Product Classification: Leeches, medicinal (product code NRN)",
+    "url": "https://www.accessdata.fda.gov/scripts/cdrh/cfdocs/cfPCD/classification.cfm?ID=NRN"
+   },
+   {
+    "title": "Siddall ME et al. Diverse molecular data demonstrate that commercially available medicinal leeches are not Hirudo medicinalis. Proc R Soc B 2007",
+    "url": "https://doi.org/10.1098/rspb.2007.0248"
+   },
+   {
+    "title": "Montinari MR, Minelli S. From ancient leech to direct thrombin inhibitors and beyond: new from old. Biomed Pharmacother 2022",
+    "url": "https://doi.org/10.1016/j.biopha.2022.112878"
+   },
+   {
+    "title": "Snower DP et al. Aeromonas hydrophila infection associated with the use of medicinal leeches. J Clin Microbiol 1989",
+    "url": "https://doi.org/10.1128/jcm.27.6.1421-1422.1989"
+   },
+   {
+    "title": "Braga A et al. Sensitivities of Aeromonas hydrophila cultured from medicinal leeches to oral antibiotics. J Reconstr Microsurg 1990",
+    "url": "https://doi.org/10.1055/s-2007-1006813"
+   },
+   {
+    "title": "Wikipedia: Hirudo medicinalis (conservation, CITES, IUCN, history)",
+    "url": "https://en.wikipedia.org/wiki/Hirudo_medicinalis"
+   },
+   {
+    "title": "Şenel E et al. Scientometric analysis of medicinal leech therapy. J Ayurveda Integr Med 2020",
+    "url": "https://doi.org/10.1016/j.jaim.2018.11.006"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "limulus-polyphemus",
+  "scientific": "Limulus polyphemus",
+  "common": "Atlantic horseshoe crab",
+  "otherNames": [
+   "Horseshoe crab",
+   "Limulus"
+  ],
+  "family": "Limulidae",
+  "kingdom": "Animalia",
+  "partsUsed": [
+   "blood (amebocytes, source of Limulus amebocyte lysate)"
+  ],
+  "summary": "An ancient marine arthropod whose blue blood clots on contact with bacterial endotoxin. Limulus amebocyte lysate (LAL), made from that blood, has been the standard test since the 1970s for making sure vaccines, injectable drugs and implants are free of fever-causing endotoxins. It is not a treatment, and its harvest kills a share of the crabs bled; a synthetic alternative now exists.",
+  "actions": [],
+  "systems": [
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "fever",
+    "evidence": "strong",
+    "summary": "LAL detects bacterial endotoxins, which cause fever and shock if injected, so every batch of injectable drugs, vaccines and implanted devices is tested with it or an approved alternative; it replaced the slower rabbit pyrogen test after FDA approval in 1977. This protects patients indirectly; no one takes horseshoe crab blood as medicine.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Limulus amebocyte lysate (LAL); recombinant Factor C (rFC)",
+    "uses": "Endotoxin testing of pharmaceuticals and devices. rFC, made in insect cells without crabs, has been available since 2003, entered the European Pharmacopoeia in 2016 and gained its own USP chapter (<86>) in 2025."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "Factor C",
+    "note": "serine protease that triggers the clotting cascade on binding endotoxin; recombinant version replaces LAL"
+   },
+   {
+    "name": "coagulogen",
+    "note": "clotting protein that forms the gel"
+   },
+   {
+    "name": "haemocyanin",
+    "note": "copper-based oxygen carrier that makes the blood blue"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Limulus amebocyte lysate (FDA-licensed endotoxin test reagent since 1977)",
+   "notes": "IUCN Red List: Vulnerable (2016), due mainly to over-harvest (for bait and biomedical bleeding) and habitat loss. Crabs are bled and returned to the sea; studies estimate 5–15% of males and around 22–30% of females die, and survivors may be weakened. The decline also threatens migratory shorebirds such as red knots that feed on the eggs. Switching to recombinant Factor C could cut the industry's use of crab-derived reagents by about 90%."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Not taken as a medicine. Horseshoe crabs are not dangerous to handle; the tail is used for righting, not stinging."
+  },
+  "history": "In 1956 Frederik Bang at Woods Hole found that bacteria made horseshoe crab blood clot; with Jack Levin he traced the reaction to endotoxin and the amebocyte cells. LAL was approved by the FDA in 1977; the crabs are caught, bled at licensed facilities and released.",
+  "sources": [
+   {
+    "title": "Wikipedia: Limulus amebocyte lysate (discovery, approval, rFC, mortality, USP chapters)",
+    "url": "https://en.wikipedia.org/wiki/Limulus_amebocyte_lysate"
+   },
+   {
+    "title": "Iwanaga S. Biochemical principle of Limulus test for detecting bacterial endotoxins. Proc Jpn Acad Ser B 2007",
+    "url": "https://doi.org/10.2183/pjab.83.110"
+   },
+   {
+    "title": "Maloney T et al. Saving the horseshoe crab: a synthetic alternative to horseshoe crab blood for endotoxin detection. PLoS Biol 2018",
+    "url": "https://doi.org/10.1371/journal.pbio.2006607"
+   },
+   {
+    "title": "Leschen AS, Correia SJ. Mortality in female horseshoe crabs (Limulus polyphemus) from biomedical bleeding and handling. Mar Freshw Behav Physiol 2010",
+    "url": "https://doi.org/10.1080/10236241003786873"
+   },
+   {
+    "title": "Smith DR et al. Limulus polyphemus. IUCN Red List of Threatened Species 2016",
+    "url": "https://doi.org/10.2305/IUCN.UK.2016-1.RLTS.T11987A80159830.en"
+   },
+   {
+    "title": "Johns Hopkins Bloomberg School of Public Health: Frederik Bang (Heroes of Public Health)",
+    "url": "https://www.jhsph.edu/about/history/heroes-of-public-health/frederik-bang.html"
+   }
+  ],
+  "checked": "2026-10-23"
+ }
+]

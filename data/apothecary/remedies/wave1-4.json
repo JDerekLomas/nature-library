@@ -1,0 +1,4275 @@
+[
+ {
+  "slug": "punica-granatum",
+  "scientific": "Punica granatum",
+  "common": "Pomegranate",
+  "otherNames": [
+   "Dadima-phalam (Sanskrit)",
+   "Anar (Persian/Urdu/Hindi)",
+   "Quishr-al-romman (Arabic, the rind)",
+   "Shiliupi (Chinese, the rind)",
+   "Granada (Spanish)",
+   "Balaustion (ancient Greek, the flowers)"
+  ],
+  "family": "Lythraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit juice and arils",
+   "fruit rind (pericarp)",
+   "flowers",
+   "stem and root bark (historical)"
+  ],
+  "summary": "A fruit native from the eastern Mediterranean to northern India whose astringent rind is an official remedy for diarrhoea in the Chinese and Ayurvedic pharmacopoeias, and whose root bark was a standard tapeworm remedy into the 20th century. Today the juice is the most studied part: pooled trials show a modest fall in blood pressure, but a large placebo-controlled trial found no benefit in recurrent prostate cancer.",
+  "actions": [
+   "astringent",
+   "anthelmintic",
+   "antioxidant",
+   "hypotensive"
+  ],
+  "systems": [
+   "cardiovascular",
+   "digestive",
+   "endocrine",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "moderate",
+    "summary": "A 2024 meta-analysis of 22 randomised trials found pomegranate lowered systolic blood pressure by about 8 mmHg and diastolic by about 3 mmHg; an earlier analysis of 8 juice trials found about 5 and 2 mmHg. NCCIH says more research is needed.",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "Early uncontrolled trials suggested juice slowed the rise of PSA after prostate-cancer treatment, but a placebo-controlled trial of pomegranate extract did not significantly lengthen PSA doubling time; trials in other prostate-cancer groups were also negative. A benefit seen in one genetic subgroup (MnSOD AA) is unconfirmed.",
+    "sources": [
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "NCCIH reports it may lower blood glucose slightly; the human studies are limited.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Studies have not clearly shown effects on cholesterol or other blood lipids.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "The WHO monograph lists the dried rind for chronic diarrhoea and dysentery, and the root and stem bark for diarrhoea, as uses described in pharmacopoeias; it found no clinical data.",
+    "sources": [
+     8,
+     0,
+     5
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "Decoctions of the stem and root bark were a standard 19th-century treatment for tapeworm; WHO notes the alkaloid pelletierine makes the worm relax its grip on the gut wall so a purgative can expel it. The bark is toxic.",
+    "sources": [
+     8,
+     5
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "WHO lists the rind for gingivitis; one small study of a rind-extract mouthwash in 80 volunteers measured oral bacteria, not clinical outcomes.",
+    "sources": [
+     8
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "NCCIH and WHO list sore throat among its traditional uses; there is no clinical evidence.",
+    "sources": [
+     0,
+     8
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Dadima",
+    "uses": "The dried rind is an official drug of the Ayurvedic Pharmacopoeia of India.",
+    "text": "Ayurvedic Pharmacopoeia of India, Part I, Vol. II"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Shiliupi (pomegranate rind)",
+    "uses": "The dried rind is official in the Chinese Pharmacopoeia, used for chronic diarrhoea, dysentery and intestinal parasites.",
+    "text": "Pharmacopoeia of the People's Republic of China"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Granatum",
+    "uses": "Eclectic physicians used decoctions of the stem and root bark to expel tapeworm, followed by a purgative, and the rind and flowers (balaustion) as astringents.",
+    "text": "King's American Dispensatory (1898)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "juice",
+    "how": "Pressed juice of the arils, drunk as a food.",
+    "amount": "Sahebkar et al. 2017 meta-analysis: the trials used amounts both under and over 240 ml of juice a day.",
+    "for": [
+     "hypertension"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "The dried rind is taken by mouth as a traditional astringent. Root and stem bark preparations are poisonous and not used today.",
+    "amount": "WHO monograph (Pericarpium Granati): oral daily dose 2.5–4.5 g of dried rind, citing the Chinese Pharmacopoeia.",
+    "for": [
+     "diarrhoea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "punicalagins and other ellagitannins",
+    "note": "the most abundant polyphenols of the juice and rind"
+   },
+   {
+    "name": "urolithin A",
+    "note": "gut metabolite of ellagitannins; rose in prostate tissue of men given pomegranate extract in a pre-surgery trial"
+   },
+   {
+    "name": "pelletierine (and related alkaloids)",
+    "note": "in stem and root bark; isolated by Tanret in 1878–80; active against tapeworm; causes visual disturbance and paralysis in overdose"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": true,
+   "pharmacopoeia": [
+    "Pharmacopoeia of the People's Republic of China",
+    "Ayurvedic Pharmacopoeia of India"
+   ],
+   "notes": "WHO monographs cover the rind (Pericarpium Granati) and the root/stem bark (Cortex Granati); for both, WHO found no uses supported by clinical data. In the US, the juice is sold as a food and extracts as dietary supplements."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "WHO: medicinal use of the rind is not recommended under 12 years for lack of safety data. One case report describes transiently raised alkaline phosphatase in a 20-month-old who drank large amounts of juice.",
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Case reports of raised INR when patients drank pomegranate juice.",
+     "severity": "moderate"
+    },
+    {
+     "with": "statins",
+     "effect": "MSK cites a case report suggesting juice may raise the risk of rhabdomyolysis (muscle breakdown) with statins.",
+     "severity": "moderate"
+    },
+    {
+     "with": "CYP3A4 and CYP2C9 substrates",
+     "effect": "Rat studies suggested enzyme inhibition, but human studies found no clinically relevant effect.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to the plant",
+    "Medicinal use of the rind or bark in pregnancy or breastfeeding (WHO: not recommended for lack of safety data; NCCIH considers the juice likely safe)"
+   ],
+   "sideEffects": [
+    "Diarrhoea, especially at high doses",
+    "Nausea, constipation or reduced appetite (reported in a prostate-cancer trial)",
+    "Allergic reactions (reported)",
+    "Juice is high in sugar, relevant for people with diabetes (MSK)"
+   ],
+   "toxicity": "The root and stem bark are poisonous. WHO: more than 80 g of the bark can cause severe bloody vomiting, dizziness, fever, tremor and collapse, sometimes temporary blindness after 10 hours to 3 days, and death from cardiac and respiratory collapse; pelletierine causes dilated pupils, visual disturbances, headache and leg weakness or paralysis. NCCIH: root, stem and peel may not be safe in large amounts. Not for home use."
+  },
+  "history": "King's American Dispensatory (1898) called pomegranate 'one of the oldest of drugs': the ancients knew its flowers as balaustion, and the stem and root bark were used against tapeworm. The French chemist Tanret isolated its alkaloids in 1878–80 and named them pelletierine after the chemist Pelletier. The fruit is one of the Seven Species of the Hebrew Bible, and woven pomegranates trimmed the High Priest's robe.",
+  "sources": [
+   {
+    "title": "NCCIH: Pomegranate (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/pomegranate"
+   },
+   {
+    "title": "Memorial Sloan Kettering Cancer Center, About Herbs: Pomegranate",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/pomegranate"
+   },
+   {
+    "title": "Bahari H et al. The effects of pomegranate consumption on blood pressure in adults: a systematic review and meta-analysis. Phytother Res 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38410857/"
+   },
+   {
+    "title": "Sahebkar A et al. Effects of pomegranate juice on blood pressure: a systematic review and meta-analysis of randomized controlled trials. Pharmacol Res 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27888156/"
+   },
+   {
+    "title": "Paller CJ, Pantuck A, Carducci MA. A review of pomegranate in prostate cancer. Prostate Cancer Prostatic Dis 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28440320/"
+   },
+   {
+    "title": "King's American Dispensatory (1898): Granatum (Pomegranate)",
+    "url": "https://www.henriettes-herb.com/eclectic/kings/punica.html"
+   },
+   {
+    "title": "Komperda KE. Potential interaction between pomegranate juice and warfarin. Pharmacotherapy 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19637955/"
+   },
+   {
+    "title": "Jarvis S et al. Possible interaction between pomegranate juice and warfarin. Emerg Med J 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20029019/"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Cortex Granati and Pericarpium Granati",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Wikipedia: Pomegranate (history)",
+    "url": "https://en.wikipedia.org/wiki/Pomegranate"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "banisteriopsis-caapi",
+  "scientific": "Banisteriopsis caapi",
+  "common": "Ayahuasca vine",
+  "otherNames": [
+   "Ayahuasca",
+   "Caapi",
+   "Yagé",
+   "Hoasca (União do Vegetal, Brazil)",
+   "Soul vine"
+  ],
+  "family": "Malpighiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stems (woody vine)"
+  ],
+  "summary": "A South American liana, up to 30 m long, that is brewed with the DMT-containing plant Psychotria viridis to make the psychoactive ceremonial drink ayahuasca. Its harmala alkaloids are monoamine-oxidase inhibitors, which makes the DMT active by mouth and also makes the brew dangerous with many medicines. One small placebo-controlled trial suggests rapid antidepressant effects; it is not for home use.",
+  "actions": [
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "mind"
+  ],
+  "uses": [
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "In a double-blind trial of 29 people with treatment-resistant depression, one dose of ayahuasca brew reduced depression scores more than placebo at 1, 2 and 7 days (response at day 7: 64% vs 27%). The trial was small and short and was run under clinical supervision.",
+    "sources": [
+     0,
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Ayahuasca / caapi / yagé",
+    "uses": "Used for centuries by Indigenous South American peoples as a ceremonial brew; 16th-century Spanish and Portuguese explorers described these brews as 'diabolic'."
+   },
+   {
+    "tradition": "Brazilian ayahuasca religions",
+    "name": "Hoasca",
+    "uses": "Taken as a sacrament by the União do Vegetal (UDV) church; the US Supreme Court upheld the UDV's sacramental use in 2006."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Harmine",
+    "uses": "Extracts of Banisteriopsis caapi and of Peganum harmala (from which harmine was first isolated) were tried for parkinsonism in the 1920s and 1930s and abandoned as weaker than scopolamine and hyoscine; a 2015 review proposes reconsidering harmine."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In ceremonial practice the vine is brewed together with leaves of Psychotria viridis. Described for its history only: it is not a home preparation, and no safe self-dosing exists."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "harmine",
+    "note": "β-carboline; MAO-A inhibitor, which lets DMT from the admixture plant act when swallowed"
+   },
+   {
+    "name": "harmaline",
+    "note": "β-carboline MAO-A inhibitor; showed the most toxicity in animal studies"
+   },
+   {
+    "name": "tetrahydroharmine",
+    "note": "β-carboline alkaloid of the vine"
+   },
+   {
+    "name": "epicatechin and procyanidin B2",
+    "note": "polyphenols with antioxidant activity"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "drug": "None approved.",
+   "notes": "The DMT in the usual admixture plant is a Schedule I controlled substance in the US; the vine itself is not specifically regulated there, and its status differs by country. In Gonzales v. O Centro Espírita (2006) the US Supreme Court allowed the União do Vegetal's sacramental use of hoasca. A 1986 US plant patent on a caapi variety was challenged by the Coordinating Body of Indigenous Organizations of the Amazon Basin (COICA), overturned in 1999, reinstated in 2001, and expired in 2003."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
+   "children": "Not for children.",
+   "interactions": [
+    {
+     "with": "SSRIs, SNRIs and other serotonergic psychiatric drugs",
+     "effect": "Theoretical risk of serotonin syndrome with the MAO-inhibiting brew, with extremely rare case reports; clinical protocols exclude people taking these drugs.",
+     "severity": "major"
+    },
+    {
+     "with": "MAO inhibitor drugs",
+     "effect": "Excluded in clinical protocols because the brew is itself an MAO inhibitor.",
+     "severity": "major"
+    },
+    {
+     "with": "tyramine-rich foods",
+     "effect": "MAO inhibition prevents breakdown of tyramine, which can cause a hypertensive crisis.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Current or past psychiatric illness, or a family history of psychosis",
+    "Taking antidepressants or other serotonergic drugs",
+    "Pregnancy (abortifacient and teratogenic effects in animal studies)"
+   ],
+   "sideEffects": [
+    "Nausea and vomiting (common)",
+    "Rise in diastolic blood pressure",
+    "Rarely, psychosis, mainly in people with a psychiatric history or using other drugs"
+   ],
+   "toxicity": "Harmala alkaloid poisoning causes confusion, nausea, vomiting, tremors, convulsions and loss of consciousness and can be fatal; toxicity may increase with certain medicines. Not for home use."
+  },
+  "history": "Indigenous South American peoples used the vine for centuries; Spanish and Portuguese explorers described ayahuasca brews in the 16th century, and the English botanist Richard Spruce formally described the species in 1851. In the 1920s and 1930s, extracts of the vine and of harmine were tested against parkinsonism before being dropped in favour of belladonna-type alkaloids.",
+  "sources": [
+   {
+    "title": "Palhano-Fontes F et al. Rapid antidepressant effects of the psychedelic ayahuasca in treatment-resistant depression: a randomized placebo-controlled trial. Psychol Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29903051/"
+   },
+   {
+    "title": "Palhano-Fontes F et al. Ayahuasca for the treatment of depression. Curr Top Behav Neurosci 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34761362/"
+   },
+   {
+    "title": "White E et al. Ayahuasca and dimethyltryptamine adverse events and toxicity analysis: a systematic thematic review. Int J Toxicol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38363085/"
+   },
+   {
+    "title": "Djamshidian A et al. Banisteriopsis caapi, a forgotten potential therapy for Parkinson's disease? Mov Disord Clin Pract 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30713897/"
+   },
+   {
+    "title": "Gonzales v. O Centro Espírita Beneficente União do Vegetal, 546 U.S. 418 (2006)",
+    "url": "https://www.law.cornell.edu/supct/html/04-1084.ZS.html"
+   },
+   {
+    "title": "Wikipedia: Banisteriopsis caapi (history, patent dispute, legal status)",
+    "url": "https://en.wikipedia.org/wiki/Banisteriopsis_caapi"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "adansonia-digitata",
+  "scientific": "Adansonia digitata",
+  "common": "African baobab",
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit pulp",
+   "leaves",
+   "bark",
+   "seeds and seed oil"
+  ],
+  "summary": "A tree of Africa's semi-arid woodlands with more than three hundred recorded traditional uses, whose tart fruit pulp is used across the continent for diarrhoea and fever. The pulp is rich in vitamin C and fibre; small trials in healthy adults show it can blunt the blood-sugar rise after a starchy meal, but there are no trials in people with diabetes.",
+  "actions": [
+   "astringent",
+   "febrifuge",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "endocrine",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Pulp and seeds are used for diarrhoea and dysentery in many African countries, and for oral rehydration in Côte d'Ivoire and East Africa; its mucilage and fibre are a proposed mechanism. No clinical trial was found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Baobab was used as a substitute for cinchona (quinine bark) in traditional preparations against fever, and the leaves as a fever remedy and diaphoretic in Kenya; untested in trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "malaria",
+    "evidence": "traditional",
+    "summary": "Leaves are used against malaria in Sierra Leone. There is no clinical evidence that baobab treats malaria.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "In healthy adults, aqueous baobab fruit extract (18.5 g or 37 g) taken with white bread reduced the blood-glucose response, and a 2022 trial in healthy people found a similar effect. No trials have been done in people with diabetes.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "limited",
+    "summary": "Because its vitamin C aids iron absorption, baobab pulp was tested in a 12-week trial in 58 Kenyan schoolchildren with low haemoglobin; haemoglobin and iron status did not differ significantly from the control group.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Seed powder is used as an antitussive in South Africa, and pulp and seeds as antitussives elsewhere in Africa.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Leaves are used for toothache and gingivitis in Burkina Faso.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Seed oil is used in Africa to hydrate skin in eczema and psoriasis.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Baobab (West Africa)",
+    "uses": "Pulp and seeds for diarrhoea, dysentery and fever; leaves for toothache and gingivitis (Burkina Faso) and malaria (Sierra Leone); pulp and seeds for oral hydration in Côte d'Ivoire."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Baobab (East and southern Africa)",
+    "uses": "Pulp and seed powder for oral hydration and as a sudorific; fruit decoction in Tanzania for coughing up blood; fruit and seeds as a refreshing diuretic; leaves as a fever remedy in Kenya; seed powder against cough in South Africa."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "The fruit pulp is taken as a drink or food.",
+    "amount": "Coe et al. 2013 trial: 18.5 g or 37 g of aqueous fruit extract in 250 ml water, taken with white bread (research amounts, not a recommendation).",
+    "for": [
+     "diabetes"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "vitamin C (ascorbic acid)",
+    "note": "about 466 mg per 100 g of pulp in one analysis, though content differs between samples and locales"
+   },
+   {
+    "name": "mucilage and fibre",
+    "note": "proposed to aid oral rehydration in diarrhoea and to slow sugar absorption"
+   },
+   {
+    "name": "polyphenols (gallic acid, epicatechin, procyanidin B2, tannins)",
+    "note": "inhibit the starch-digesting enzymes α-amylase and α-glucosidase in lab studies"
+   },
+   {
+    "name": "malvalic and sterculic acids",
+    "note": "cyclopropenoid fatty acids in the seed oil"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "notes": "Dried baobab fruit pulp was authorised as a novel food ingredient in the European Union in 2008 (Commission Decision 2008/575/EC), following an application by PhytoTrade Africa."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Fruit pulp was given daily to Kenyan schoolchildren aged 6–12 for 12 weeks in a randomised trial.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "The seed oil contains cyclopropenoid fatty acids (malvalic and sterculic acids); oxalates and hydrocyanic acid have also been found in the plant."
+  },
+  "history": "A review counts more than three hundred traditional uses of baobab's fruit, leaves, bark and seeds, and notes it was eaten as a famine food in sauces, decoctions and drinks. Its use against fevers as a local substitute for cinchona made it one of the most studied trees of its subfamily.",
+  "sources": [
+   {
+    "title": "Silva ML et al. Adansonia digitata L. (Baobab) bioactive compounds, biological activities, and the potential effect on glycemia: a narrative review. Nutrients 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37432337/"
+   },
+   {
+    "title": "Das G et al. Systematics, phytochemistry, biological activities and health promoting effects of the plants from the subfamily Bombacoideae (family Malvaceae). Plants 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33805546/"
+   },
+   {
+    "title": "Coe SA et al. The polyphenol-rich baobab fruit (Adansonia digitata L.) reduces starch digestion and glycemic response in humans. Nutr Res 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24176228/"
+   },
+   {
+    "title": "Evang EC et al. Can the supplementary consumption of baobab fruit pulp improve the hemoglobin levels and iron status of schoolchildren in Kenya? Eur J Nutr 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33355689/"
+   },
+   {
+    "title": "Commission Decision 2008/575/EC authorising baobab dried fruit pulp as a novel food ingredient (EUR-Lex)",
+    "url": "https://eur-lex.europa.eu/eli/dec/2008/575/oj/eng"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "althaea-officinalis",
+  "scientific": "Althaea officinalis",
+  "common": "Marsh mallow",
+  "otherNames": [
+   "Khatmi / bardul khatmi (Urdu/Persian)",
+   "Eibisch (German)",
+   "Guimauve (French)",
+   "Altea (Spanish/Italian)",
+   "Malvavisco (Spanish)",
+   "White mallow"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root",
+   "leaf",
+   "flower"
+  ],
+  "summary": "A perennial herb of western Asia and Europe whose root is rich in mucilage, used as a soothing demulcent for the throat and stomach. The EMA recognises traditional use of the root for dry cough, throat irritation and mild stomach discomfort; WHO lists no uses supported by clinical data, and many tested products combine it with other herbs.",
+  "actions": [
+   "demulcent",
+   "emollient",
+   "antitussive",
+   "vulnerary"
+  ],
+  "systems": [
+   "respiratory",
+   "mouth-throat",
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication: a demulcent for dry cough associated with throat irritation. A 2020 review reports animal and clinical studies supporting effects on dry cough, but much of the clinical work tested combination products.",
+    "sources": [
+     0,
+     2,
+     5
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for symptomatic relief of oral or pharyngeal irritation, based on long-standing use rather than trials.",
+    "sources": [
+     0,
+     5
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "The EMA monograph allows oromucosal use of the macerate for irritation of the mouth.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional use as a demulcent for mild gastrointestinal discomfort in adults and adolescents.",
+    "sources": [
+     0,
+     5
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "WHO records pharmacopoeial and traditional use as an emollient for wounds and dry skin; poultices of the boiled root, leaves and flowers were used historically. No clinical trials.",
+    "sources": [
+     5,
+     3
+    ]
+   },
+   {
+    "condition": "lactation",
+    "evidence": "traditional",
+    "summary": "Promoted as a galactagogue and included in some milk-supply mixtures, but LactMed notes no scientifically valid clinical trials support this.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Eibisch / Guimauve",
+    "uses": "A decoction of the root for irritation and inflammation of mucous membranes; root, leaves and flowers boiled and bruised as a poultice."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Althaea (Radix Althaeae)",
+    "uses": "Demulcent root in decoctions, pills and electuaries; syrup of althaea was official in the US Pharmacopoeia of 1880 and 1890.",
+    "text": "The Dispensatory of the United States of America (1918)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Made as a cold-water macerate rather than a hot tea: chopped dried root is soaked in about 150 ml of cold water, then strained and used immediately (EMA).",
+    "amount": "EMA monograph (2016), cough and throat irritation: adults and adolescents 0.5–3 g root in 150 ml water as a macerate several times daily, maximum 15 g a day; children 6–11 years 0.5–1.5 g three times daily; children 3–5 years 0.5–1 g three times daily. For mild stomach discomfort (adults and adolescents): 2–5 g in 150 ml three times daily.",
+    "for": [
+     "cough",
+     "sore-throat",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "A syrup prepared from a macerate of the root, following pharmacopoeial recipes (Sirupus althaeae).",
+    "amount": "EMA monograph (2016): adults and adolescents 10–15 ml three to five times daily; children 6–11 years 5 ml three to five times daily; children 3–5 years 5 ml up to four times daily.",
+    "for": [
+     "cough"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "The cold macerate held in the mouth (oromucosal use in the EMA monograph).",
+    "for": [
+     "mouth",
+     "sore-throat"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Historically, root, leaves or flowers boiled, bruised and applied to inflamed skin.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "mucilage polysaccharides",
+    "note": "built from rhamnose, galactose, galacturonic and glucuronic acids"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA/HMPC monograph on the root (2016) recognises traditional use only; see a doctor if symptoms last more than 1 week (cough) or 2 weeks (stomach discomfort). The WHO monograph (vol. 2) lists no uses supported by clinical data; it gives 0.5–3 g as a cold macerate or 2–8 ml syrup for dry cough, up to 15 g a day, and 3–5 g as a cold macerate up to three times daily for gastric irritation."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 3 years; solid forms not under 6; use for stomach discomfort not under 12; alcoholic liquid extract not under 18. WHO: not to be given to children, or during pregnancy or breastfeeding, without medical supervision.",
+   "interactions": [
+    {
+     "with": "other oral medicines",
+     "effect": "The root may delay their absorption (EMA, WHO); EMA advises not taking it ½–1 hour before or after other medicines.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to marsh mallow",
+    "Seek medical advice if breathlessness, fever or purulent sputum appear (EMA)"
+   ],
+   "sideEffects": [
+    "None known in the EMA monograph",
+    "Allergic reactions, rarely (LactMed)"
+   ]
+  },
+  "history": "The Dispensatory of the United States (1918) records the root as a standard demulcent of European practice, used in decoctions, pills, electuaries and poultices; its syrup was dropped from the US Pharmacopoeia because it had a 'tendency to ferment rapidly'.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Althaea officinalis L., radix (2016)",
+    "url": "https://ema.europa.eu/documents/herbal-monograph/final-european-union-herbal-monograph-althaea-officinalis-l-radix_en.pdf"
+   },
+   {
+    "title": "LactMed: Marshmallow (NCBI Bookshelf, 2024)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501839/"
+   },
+   {
+    "title": "Mahboubi M. Marsh mallow (Althaea officinalis L.) and its potency in the treatment of cough. Complement Med Res 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31770755/"
+   },
+   {
+    "title": "The Dispensatory of the United States of America (1918): Althaea",
+    "url": "https://henriettes-herb.com/eclectic/usdisp/althaea.html"
+   },
+   {
+    "title": "EMA: Althaeae radix, herbal medicinal product summary",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/althaeae-radix"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Radix Althaeae",
+    "url": "https://iris.who.int/handle/10665/42052"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "durio-zibethinus",
+  "scientific": "Durio zibethinus",
+  "common": "Durian",
+  "otherNames": [
+   "Durian (Malay, from duri, 'thorn')"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit flesh (aril)",
+   "leaves",
+   "roots",
+   "fruit rind",
+   "seeds (cooked)"
+  ],
+  "summary": "The famously pungent fruit of Southeast Asia is above all a food, but Malay village medicine used its leaves and roots for fever and jaundice. There are no clinical trials of any medicinal use; its best-known health question is the old warning against eating it with alcohol, which a laboratory study partly supports.",
+  "actions": [
+   "febrifuge"
+  ],
+  "systems": [
+   "immune",
+   "liver",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "In Malaya a decoction of the leaves and roots was prescribed as a febrifuge and leaf juice was applied to a feverish patient's head; a Malay prescription combining durian root with other plants was recorded in 1930. Untested clinically.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Leaves were used in medicinal baths for people with jaundice. No clinical evidence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Decoctions of the leaves and fruit were applied to swellings and skin diseases. No clinical evidence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "The flesh is said to act as a vermifuge; this rests on folk report only.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Malay traditional medicine",
+    "name": "Durian",
+    "uses": "Leaf and root decoctions for fever; leaf baths for jaundice; ash of the burned rind taken after childbirth. Gimlette recorded that durian must not be eaten with brandy.",
+    "text": "Burkill & Haniff, 'Malay village medicine' (1930); Gimlette, Malay Poisons and Charm Cures (1929)"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Durian (Chinese food therapy)",
+    "uses": "Considered a 'heaty' (warming) food; combining it with alcohol, also heaty, is thought to cause heatiness."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Durio",
+    "uses": "Rumphius in the 18th century advised against drinking alcohol after eating durian, citing indigestion and bad breath.",
+    "text": "Rumphius, Herbarium Amboinense (1741)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "In Malay practice, leaves and roots were made into a decoction for fever, or the leaf juice applied to the head. No standard amount is recorded.",
+    "for": [
+     "fever"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The ripe arils are eaten fresh; the seeds are eaten only after boiling, drying and frying or roasting."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "sulfur-containing compounds",
+    "note": "the fruit's high sulfur content is linked to inhibition of aldehyde dehydrogenase in a laboratory study"
+   },
+   {
+    "name": "indole compounds",
+    "note": "believed to contribute to the odour; bacteriostatic"
+   },
+   {
+    "name": "vitamin C",
+    "note": "about 24–25 mg per 100 g of fresh aril"
+   },
+   {
+    "name": "cyclopropene fatty acids",
+    "note": "in the seeds; the reason uncooked seeds are considered potentially toxic"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "notes": "A food; no medicinal monograph was found."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "alcohol",
+     "effect": "A long-standing Southeast Asian warning. A 2009 laboratory study found durian extract inhibited aldehyde dehydrogenase, the enzyme that helps clear alcohol, by up to about 70%; this has not been confirmed in human studies.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "High in energy and sugar (about 144 kcal per 100 g of fresh aril)",
+    "In Southeast Asian tradition it is advised against in pregnancy and high blood pressure (folk belief, not tested)"
+   ],
+   "toxicity": "Uncooked seeds are considered potentially toxic (cyclopropene fatty acids; believed to cause shortness of breath) and are eaten only after cooking."
+  },
+  "history": "The earliest known European mention is by the 15th-century traveller Niccolò de' Conti, recorded in Latin by Poggio Bracciolini. Rumphius's Herbarium Amboinense (1741) gave the most detailed account for over a century, including its warning about alcohol. The name comes from the Malay duri, 'thorn', for the prickly rind.",
+  "sources": [
+   {
+    "title": "Morton JF. Durian. In: Fruits of Warm Climates (1987), Purdue NewCROP",
+    "url": "https://hort.purdue.edu/newcrop/morton/durian_ars.html"
+   },
+   {
+    "title": "Wikipedia: Durian (history, traditional beliefs, medicinal uses)",
+    "url": "https://en.wikipedia.org/wiki/Durian"
+   },
+   {
+    "title": "Maninang JS, Lizada MCC, Gemma H. Inhibition of aldehyde dehydrogenase enzyme by durian (Durio zibethinus Murray) fruit extract. Food Chemistry 2009",
+    "url": "https://doi.org/10.1016/j.foodchem.2009.03.106"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "gossypium-hirsutum",
+  "scientific": "Gossypium hirsutum",
+  "common": "Upland cotton",
+  "otherNames": [
+   "Cotton root (19th-century American pharmacy)",
+   "Gossypium (Eclectic and pharmacopoeial name for the root bark)"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root bark",
+   "seeds (source of gossypol)"
+  ],
+  "summary": "Cotton's root bark entered 19th-century American medicine as a uterine stimulant and abortifacient, a use physicians of the time credited to enslaved Black women in the cotton South. In the 1970s and 1980s gossypol, from cotton seed, was tested in more than 8,800 Chinese men as a male contraceptive; it worked, but spermatogenesis did not fully recover in 10–20% of men and it was abandoned. It is a history of medicine, not a home remedy.",
+  "actions": [
+   "emmenagogue",
+   "uterotonic"
+  ],
+  "systems": [
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Eclectic physicians gave fresh cotton-root bark as an emmenagogue for 'tardy menstruation' with backache and dragging pelvic pain. Old, dried bark was said to be worthless. There are no modern trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "traditional",
+    "summary": "Called 'parturient' in the 19th-century dispensatories and said to act in uterine inertia during labour, though Felter (1922) notes it was seldom used for this. Untested by modern standards.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "blood-loss",
+    "evidence": "traditional",
+    "summary": "The US Dispensatory (1918) lists the British Pharmacopoeia decoction for uterine haemorrhage as well as for bringing on menstruation. No modern evidence.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "moderate",
+    "summary": "As a male contraceptive, gossypol stopped sperm production in most of the more than 8,800 Chinese men tested, with over 90% efficacy in preventing pregnancy. It was abandoned because spermatogenesis did not fully recover in 10–20% of men (over 20% in one review) and about 1% developed low potassium, some with paralysis. Effective, but not acceptably safe.",
+    "sources": [
+     4,
+     5
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "A purified form, AT-101, was tested in cancer. In a phase II trial in recurrent small cell lung cancer none of the 14 evaluable patients responded and the study was closed early.",
+    "sources": [
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African American folk medicine",
+    "name": "Cotton root",
+    "uses": "A decoction of the root bark was used by enslaved women in the American South to end pregnancies. This is known almost entirely from white physicians' accounts, which credit the discovery to Black Southerners; the women's own accounts were not recorded.",
+    "text": "John King, American Eclectic Dispensatory (1854); J. U. Lloyd, History of the Vegetable Drugs of the U.S.P. (1911)"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Gossypium",
+    "uses": "Eclectic physicians used the fresh root bark as an emmenagogue, parturient and reputed abortifacient; a fluid extract was distributed to physicians from 1876 and the drug entered the U.S. Pharmacopeia.",
+    "text": "Felter, Eclectic Materia Medica (1922)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Gossypol",
+    "uses": "Tested in China, Africa and Brazil as a male contraceptive; development stopped because of irreversible infertility and low potassium. A purified form (AT-101) was trialled in cancer without success."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Historical only. The bruised inner root bark was boiled in water and reduced by half. Recorded here for history; it was used as an abortifacient and is not for use.",
+    "amount": "King (1854): 4 oz bark boiled in a quart of water down to a pint; British Pharmacopoeia (1914) decoction, as given in the US Dispensatory (1918): 200 g bark to 1000 ml, 15–60 ml per dose.",
+    "for": [
+     "menstrual-pain",
+     "blood-loss"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "gossypol",
+    "note": "polyphenol from cotton seed; arrests spermatogenesis; low potassium in a minority of men"
+   },
+   {
+    "name": "AT-101 (R-(−)-gossypol)",
+    "note": "purified form tested as an anticancer drug; little activity, gastrointestinal toxicity"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "pharmacopoeia": [
+    "U.S. Pharmacopeia (19th century, historical)",
+    "British Pharmacopoeia 1914 (decoction, historical)"
+   ],
+   "notes": "Gossypol is not an approved medicine; WHO stopped research on it as a male contraceptive because of irreversible infertility and its narrow safety margin."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy: the root bark was used specifically to cause abortion",
+    "Anyone wishing to keep fertility (gossypol)"
+   ],
+   "sideEffects": [
+    "Lasting loss of sperm production in 10–20% of men given gossypol",
+    "Low potassium and hypokalaemic periodic paralysis (about 1% in Chinese trials)",
+    "Gastrointestinal toxicity with AT-101 in cancer trials"
+   ],
+   "toxicity": "Gossypol suppresses spermatogenesis, irreversibly in a substantial minority of men, and can cause dangerous potassium loss. Root-bark decoctions were taken to induce miscarriage. Not for home use."
+  },
+  "history": "John King's American Eclectic Dispensatory (1854) records that the root bark 'is used by the slaves of the south for producing abortion'; John Uri Lloyd later wrote that the medical profession took the drug from them, and a fluid extract distributed in 1876 led to its entry in the U.S. Pharmacopeia. A decoction was in the British Pharmacopoeia of 1914. A century later gossypol was tested in more than 8,800 Chinese men as a male contraceptive, then abandoned when many did not recover their fertility.",
+  "sources": [
+   {
+    "title": "King J. The American Eclectic Dispensatory (1854): Gossypium herbaceum (via Henriette's Herbal)",
+    "url": "https://henriettes-herb.com/eclectic/king1854/gossypium.html"
+   },
+   {
+    "title": "Felter HW. The Eclectic Materia Medica, Pharmacology and Therapeutics (1922): Gossypium (via Henriette's Herbal)",
+    "url": "https://henriettes-herb.com/eclectic/felter/gossypium.html"
+   },
+   {
+    "title": "Lloyd JU. History of the Vegetable Drugs of the U.S.P. (1911): Gossypium (via Henriette's Herbal)",
+    "url": "https://henriettes-herb.com/eclectic/lloyd-hist/gossypium.html"
+   },
+   {
+    "title": "Remington & Wood. The Dispensatory of the United States of America (1918): Decoctum Gossypii (via Henriette's Herbal)",
+    "url": "https://henriettes-herb.com/eclectic/usdisp/gossypium_deco.html"
+   },
+   {
+    "title": "Coutinho EM. Gossypol: a contraceptive for men. Contraception 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12020773/"
+   },
+   {
+    "title": "Amory JK. What are the current approaches to non-hormonal male contraception? In: Handbook of Andrology, 3rd ed. American Society of Andrology, 2023",
+    "url": "https://andrologysociety.org/wp-content/uploads/2023/04/Chapter-31-Amory.pdf"
+   },
+   {
+    "title": "Baggstrom MQ et al. A phase II study of AT-101 (gossypol) in chemotherapy-sensitive recurrent extensive-stage small cell lung cancer. J Thorac Oncol 2011",
+    "url": "https://profiles.wustl.edu/en/publications/a-phase-ii-study-of-at-101-gossypol-in-chemotherapy-sensitive-rec/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "theobroma-cacao",
+  "scientific": "Theobroma cacao",
+  "common": "Cacao",
+  "otherNames": [
+   "Cocoa",
+   "Chocolate"
+  ],
+  "family": "Malvaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds (cocoa beans)",
+   "cocoa butter"
+  ],
+  "summary": "Cacao was a ritual drink and medicine in Mesoamerica before it was a sweet, and colonial and European texts record more than a hundred medicinal uses for chocolate. Modern trials of cocoa flavanols show a small fall in blood pressure and better blood-vessel function; a 21,000-person trial of cocoa extract did not significantly reduce total cardiovascular events.",
+  "actions": [
+   "stimulant",
+   "hypotensive",
+   "antioxidant",
+   "emollient"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "digestive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "moderate",
+    "summary": "A 2017 Cochrane review of 35 trials (1,804 mostly healthy adults, about 9 weeks) found flavanol-rich cocoa lowered blood pressure by about 1.8/1.8 mmHg overall and about 4 mmHg systolic in people with hypertension, with no clear effect in people with normal blood pressure. Moderate-certainty evidence.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "circulation",
+    "evidence": "moderate",
+    "summary": "A 2012 meta-analysis found cocoa improved flow-mediated dilatation of the arteries, a measure of blood-vessel function. EFSA (2012) accepted that 200 mg of cocoa flavanols a day helps maintain endothelium-dependent vasodilation.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "limited",
+    "summary": "In the COSMOS trial (21,442 older US adults, median 3.6 years), a cocoa extract with 500 mg flavanols a day did not significantly reduce total cardiovascular events (HR 0.90, 95% CI 0.78–1.02), though cardiovascular deaths, a secondary outcome, were 27% lower.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Short-term trials pooled in a 2012 meta-analysis showed a modest improvement in insulin resistance (HOMA-IR) with chocolate or cocoa; the evidence was of low to moderate quality.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "lactation",
+    "evidence": "limited",
+    "summary": "LactMed reports a small study in which cacao butter on the nipples in the first 10 days after birth led to less nipple pain, rash and cracking than the mother's own milk.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "fatigue",
+    "evidence": "traditional",
+    "summary": "Colonial and European sources from the 16th to early 20th century used chocolate to stimulate weak or exhausted patients.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "traditional",
+    "summary": "One of the three recurring historical uses identified by Dillinger and colleagues was to help emaciated patients gain weight.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Historical sources also used chocolate to stimulate digestion and bowel function, and as a vehicle to mask bitter medicines.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Cacao",
+    "uses": "Olmec, Maya and Mexica peoples used cacao in ritual and medicine.",
+    "text": "Early colonial manuscripts, reviewed by Dillinger et al. (2000)"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Chocolate",
+    "uses": "From the mid-1500s European physicians prescribed chocolate to help the wasted gain weight, stimulate the weak and aid digestion, and used it to carry other medicines."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Cocoa flavanols",
+    "uses": "Standardised flavanol extracts studied for blood pressure, blood-vessel function and cardiovascular disease prevention."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "High-flavanol cocoa powder or dark chocolate.",
+    "amount": "EFSA (2012): 200 mg cocoa flavanols daily, which can be supplied by 2.5 g high-flavanol cocoa powder or 10 g high-flavanol dark chocolate.",
+    "for": [
+     "circulation"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised cocoa-flavanol extract, as used in the COSMOS trial.",
+    "amount": "COSMOS trial: cocoa extract providing 500 mg flavanols daily.",
+    "for": [
+     "heart"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavanols (flavan-3-ols, including epicatechin)",
+    "note": "shown to increase endothelial nitric oxide formation, promoting vasodilation"
+   },
+   {
+    "name": "theobromine",
+    "note": "close relative of caffeine; the main methylxanthine of chocolate; detectable in breast milk"
+   },
+   {
+    "name": "caffeine",
+    "note": "present in smaller amounts than theobromine"
+   },
+   {
+    "name": "anandamide and two related compounds",
+    "note": "stimulate cannabinoid receptors; detectable in breast milk in small amounts"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "notes": "A food, not a licensed medicine. EFSA (2012) gave a positive scientific opinion on cocoa flavanols and maintenance of normal endothelium-dependent vasodilation at 200 mg flavanols a day."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "likely safe",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Stomach complaints or nausea (about 1% of cocoa-group participants in trials)"
+   ],
+   "toxicity": "LactMed: low intake by a nursing mother is not a problem, but extreme amounts can affect the infant."
+  },
+  "history": "Cacao was used in ritual and medicine by the Olmec, Maya and Mexica long before Europeans tasted it. After the conquest it spread to Europe in the mid-1500s as a medicine; Dillinger and colleagues counted more than 100 medicinal uses in sources from the 16th to early 20th centuries.",
+  "sources": [
+   {
+    "title": "Ried K, Fakler P, Stocks NP. Effect of cocoa on blood pressure. Cochrane Database Syst Rev 2017 (CD008893.pub3)",
+    "url": "https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD008893.pub3/information"
+   },
+   {
+    "title": "Hooper L et al. Effects of chocolate, cocoa, and flavan-3-ols on cardiovascular health: a systematic review and meta-analysis of randomized trials. Am J Clin Nutr 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22301923/"
+   },
+   {
+    "title": "Sesso HD et al. Effect of cocoa flavanol supplementation for the prevention of cardiovascular disease events: the COSMOS randomized clinical trial. Am J Clin Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35294962/"
+   },
+   {
+    "title": "EFSA NDA Panel. Scientific Opinion on the substantiation of a health claim related to cocoa flavanols and maintenance of normal endothelium-dependent vasodilation (2012)",
+    "url": "https://efsa.europa.eu/bg/efsajournal/pub/2809"
+   },
+   {
+    "title": "LactMed: Chocolate",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK532500/"
+   },
+   {
+    "title": "Dillinger TL et al. Food of the gods: cure for humanity? A cultural history of the medicinal and ritual use of chocolate. J Nutr 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10917925/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "azadirachta-indica",
+  "scientific": "Azadirachta indica",
+  "common": "Neem",
+  "otherNames": [
+   "Nimba / Arishta (Sanskrit)",
+   "Nim, Nimb (Hindi)",
+   "Margosa",
+   "Al Shurisha (Arabic)"
+  ],
+  "family": "Meliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "bark",
+   "twigs",
+   "seed oil (external)"
+  ],
+  "summary": "Neem has been called South Asia's 'village pharmacy': its twigs are chewed as toothbrushes and its leaves and bark are used for skin disease and fever. Human trials are few and small; the clearest modern fact about neem is a danger: swallowing the seed oil has poisoned and killed young children.",
+  "actions": [
+   "antibacterial",
+   "antifungal",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "skin",
+   "mouth-throat",
+   "digestive",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "A 2017 systematic review found only three short (2–4 week) trials of neem mouthrinse against chlorhexidine for plaque and gingivitis; they reported similar results but were poorly reported with unclear risk of bias, so no firm conclusion is possible.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "limited",
+    "summary": "MSK notes small human studies suggesting neem may reduce stomach acid; larger trials are needed.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Small studies of a neem leaf extract in people with HIV reported rises in CD4 counts; MSK describes the results as needing more research.",
+    "sources": [
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "A small study cited in a 2025 review reported that about 44% of patients with chronic wounds had 50% healing after 8 weeks; without good controls, this proves little.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Used for skin conditions in traditional and Ayurvedic medicine; evidence on safety and effectiveness is limited.",
+    "sources": [
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "cancer-support",
+    "evidence": "limited",
+    "summary": "Neem extracts slow cancer cell growth in the laboratory, but MSK states that no human studies show neem to be an effective cancer treatment.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Leaves, bark and other parts are used for fever and infection in South Asian traditional medicine, without clinical proof.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Nimba / Arishta ('reliever of illnesses')",
+    "uses": "Used for skin diseases, fevers and infections; called sarvaroga nivarini, 'the remedy for all ailments'."
+   },
+   {
+    "tradition": "South Asian folk medicine",
+    "name": "Neem twig",
+    "uses": "Green twigs used as toothbrushes for the teeth and gums; a small trial found no difference from a toothbrush and toothpaste for plaque."
+   },
+   {
+    "tradition": "Unani",
+    "name": "Neem",
+    "uses": "Used as a 'blood purifier' and resolvent."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "A fresh green twig used as a toothbrush.",
+    "for": [
+     "mouth"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "Neem mouthrinses, as tested against chlorhexidine in small trials. Not to be swallowed.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "azadirachtin",
+    "note": "limonoid"
+   },
+   {
+    "name": "nimbidin",
+    "note": "bitter constituent reported as beneficial for duodenal ulcers"
+   },
+   {
+    "name": "nimbin and salannin",
+    "note": "limonoids"
+   },
+   {
+    "name": "quercetin",
+    "note": "flavonoid"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Not an approved medicine for any condition. MSK: evidence on neem's safety and effectiveness is limited."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "Neem (margosa) oil swallowed by children has caused seizures, severe metabolic acidosis, a Reye-like brain and liver injury, and death; even small doses have caused severe poisoning.",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy or trying to conceive: neem flower extract partially blocked ovulation in animal studies",
+    "Swallowing the seed oil at any age"
+   ],
+   "sideEffects": [
+    "Skin rash or irritation when applied",
+    "Vomiting, drowsiness, seizures and coma after swallowing the oil"
+   ],
+   "toxicity": "Swallowing neem seed oil causes vomiting, drowsiness and coma within hours, then severe metabolic acidosis, liver failure and encephalopathy resembling Reye syndrome, mostly in young children; deaths are recorded. LiverTox rates margosa oil a probable rare cause of clinically apparent liver injury. There is no antidote; treatment is supportive."
+  },
+  "history": "Neem's Sanskrit names, nimba and arishta, mark it as a reliever of illness, and its twigs have long been used as toothbrushes. The danger of the oil came to light in 1981, when Sinniah and Baskaran described 13 Malaysian children who became drowsy and acidotic soon after taking margosa oil, with liver biopsies resembling Reye syndrome.",
+  "sources": [
+   {
+    "title": "Memorial Sloan Kettering Cancer Center: About Herbs, Neem",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/neem"
+   },
+   {
+    "title": "LiverTox: Margosa Oil (NIDDK, NCBI Bookshelf)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548429/"
+   },
+   {
+    "title": "Dhingra K, Vandana KL. Effectiveness of Azadirachta indica (neem) mouthrinse in plaque and gingivitis control: a systematic review. Int J Dent Hyg 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26876277/"
+   },
+   {
+    "title": "Dhongade RK, Kavade SG, Damle RS. Neem oil poisoning. Indian Pediatrics 2008",
+    "url": "https://www.indianpediatrics.net/jan2008/jan-56-57.htm"
+   },
+   {
+    "title": "Tufail T et al. Neem (Azadirachta indica): a review. Food Science & Nutrition 2025",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12400164/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "swietenia-macrophylla",
+  "scientific": "Swietenia macrophylla",
+  "common": "Big-leaf mahogany",
+  "otherNames": [
+   "Sky fruit / xiang-tian-guo (Chinese, the seeds)",
+   "Tunjuk langit (Malay)"
+  ],
+  "family": "Meliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds"
+  ],
+  "summary": "Better known for its timber, whose trade is controlled under CITES, big-leaf mahogany has seeds that are chewed in Malaysia and sold in China as 'sky fruit' for diabetes and high blood pressure. There are no human trials; the human data that exist are case reports of liver injury, often with autoimmune features.",
+  "actions": [
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "endocrine",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Seed extracts lowered blood sugar in some rat studies but not in others (no significant effect over 14 days in diabetic rats in one study). No human trial has been published.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "In Malaysia the seeds are chewed or pounded and swallowed for high blood pressure. Untested in people; one woman with liver injury had taken the seeds for 6 months instead of regular blood-pressure medicine.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Antipyretic properties are attributed to the plant in Chinese and other traditional pharmacology, without clinical study.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Malay traditional medicine",
+    "name": "Tunjuk langit",
+    "uses": "Raw seeds chewed for diabetes; chewed or pounded and swallowed for high blood pressure."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Xiang-tian-guo (sky fruit)",
+    "uses": "Seeds taken for diabetes and hypertension; the product linked to the published liver-injury cases."
+   },
+   {
+    "tradition": "Indian folk medicine",
+    "name": "Mahogany seed",
+    "uses": "Seeds used for diabetes and hypertension."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "fresh plant",
+    "how": "Malay practice: the raw seed is chewed, or pounded and swallowed. Recorded for reference only, given the liver-injury reports."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "fucosterol and β-sitosterol",
+    "note": "plant sterols suggested to contribute to blood-sugar effects in rats"
+   },
+   {
+    "name": "linoleic acid",
+    "note": "main fatty acid (about 72%) of a petroleum-ether seed extract"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "CITES: neotropical populations of Swietenia macrophylla have been in Appendix II since 15 November 2003 (Appendix III from 1995). The listing covers logs, sawn wood, veneer sheets and plywood, not other parts such as seeds; plantation timber grown outside the native range is not regulated. Not an approved medicine."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Acute hepatitis with jaundice, sometimes with autoantibodies and joint pains, weeks to months after starting the seeds"
+   ],
+   "toxicity": "By 2021 nine cases of liver injury after sky-fruit seeds had been reported, from China, Hong Kong and Singapore; causality was rated probable or highly probable by RUCAM scoring, and some showed autoimmune-like features on biopsy. Patients recovered after stopping the seeds."
+  },
+  "history": "Big-leaf mahogany is a prized tropical timber, and in November 2002 CITES parties voted 68–30 to list its neotropical populations in Appendix II, putting its trade under permit from 2003. The seed meanwhile became a remedy in Malaysia and China; in the late 2010s hepatologists in Hong Kong, Singapore and mainland China began reporting liver injury in people who ate it.",
+  "sources": [
+   {
+    "title": "Herb-induced autoimmune-like hepatitis associated with Xiang-tian-guo (Swietenia macrophylla seeds): a case report and literature review (2021)",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7808451/"
+   },
+   {
+    "title": "Consumption of Swietenia macrophylla seeds can lead to hepatitis and autoimmune phenomena (conference abstract, Singapore)",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6652638/"
+   },
+   {
+    "title": "Anti-hyperglycaemic activity of Swietenia macrophylla King (Meliaceae) seed extracts in normoglycaemic rats undergoing glucose tolerance tests",
+    "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3668191/"
+   },
+   {
+    "title": "CITES CoP12 Prop. 50: inclusion of Swietenia macrophylla in Appendix II",
+    "url": "https://cites.org/sites/default/files//eng/cop/12/prop/E12-P50.pdf"
+   },
+   {
+    "title": "RUCAM-based assessment of liver injury by xiang-tian-guo (Swietenia macrophylla) seeds. Annals of Hepatology",
+    "url": "https://www.elsevier.es/en-revista-annals-hepatology-16-articulo-rucam-based-assessment-liver-injury-by-S1665268119300316"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "tinospora-cordifolia",
+  "scientific": "Tinospora cordifolia",
+  "common": "Guduchi (Giloy)",
+  "otherNames": [
+   "Guduchi (Sanskrit)",
+   "Giloy (Hindi)",
+   "Heart-leaved moonseed"
+  ],
+  "family": "Menispermaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem",
+   "leaves",
+   "roots"
+  ],
+  "summary": "A climbing shrub of Ayurveda, sold in India as guduchi or giloy and heavily promoted as an 'immune booster' during the COVID-19 pandemic. One small trial suggests it may ease hay fever, but it is a well-established cause of liver injury: LiverTox gives it its highest likelihood rating, with more than 50 published cases.",
+  "actions": [
+   "immunomodulant"
+  ],
+  "systems": [
+   "immune",
+   "endocrine",
+   "musculoskeletal",
+   "liver"
+  ],
+  "uses": [
+   {
+    "condition": "allergy",
+    "evidence": "limited",
+    "summary": "In one randomised, double-blind trial of 75 people with allergic rhinitis over 8 weeks, a T. cordifolia extract relieved sneezing in 83% and nasal discharge in 69%, against little relief with placebo. It has not been confirmed in larger trials.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "traditional",
+    "summary": "Promoted in India as an immune booster to prevent COVID-19, with no clinical evidence that it does; the campaign was followed by a wave of liver-injury cases.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "traditional",
+    "summary": "Extracts are used for diabetes; support comes from animal and cell studies only.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Extracts of leaves, roots and bark are used for arthritis, without clinical proof.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "liver",
+    "evidence": "traditional",
+    "summary": "Used for liver diseases and hepatoprotective in animal studies, yet in people it is a recognised cause of acute, often autoimmune-like, hepatitis.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Guduchi",
+    "uses": "Leaves, roots and bark used for conditions including diabetes, arthritis and liver diseases."
+   },
+   {
+    "tradition": "South Asian folk medicine",
+    "name": "Giloy",
+    "uses": "Boiled twig extracts, syrups and tablets taken, and during COVID-19 promoted as an immune booster."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Tinospora cordifolia extract",
+    "uses": "Stem extracts sold in supplements, including combination allergy products in the US."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Twigs boiled in water, as taken by several patients in an Indian liver-injury case series.",
+    "for": [
+     "immune"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Tablets or capsules of stem extract.",
+    "amount": "LiverTox: typical dose 400 to 1,000 mg daily.",
+    "for": [
+     "allergy"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "cordifoliosides A and B",
+    "note": "proposed to contribute to immunostimulant activity"
+   },
+   {
+    "name": "syringin",
+    "note": "proposed immunostimulant"
+   },
+   {
+    "name": "cordiol and cordioside",
+    "note": "proposed immunostimulant constituents"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox reports that T. cordifolia itself is occasionally associated with acute liver injury; some authors still dispute this."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Autoimmune disorders, including latent autoimmune liver disease: case series urge caution"
+   ],
+   "sideEffects": [
+    "Acute hepatitis with jaundice, a few weeks to six months after starting"
+   ],
+   "toxicity": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting. Most recover after stopping, sometimes with steroids, but one patient with underlying liver disease died in a Mumbai series."
+  },
+  "history": "Guduchi is an herb of Ayurveda. During the COVID-19 pandemic it was widely promoted in India as an immune booster; in 2021 Nagral and colleagues in Mumbai described six patients with autoimmune-like hepatitis after taking it, and a 2022 study from 13 Indian centres described 43 more.",
+  "sources": [
+   {
+    "title": "LiverTox: Tinospora (NIDDK, NCBI Bookshelf), updated 2024",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK608429/"
+   },
+   {
+    "title": "Kulkarni AV et al. Tinospora cordifolia (giloy)-induced liver injury during the COVID-19 pandemic: multicenter nationwide study from India. Hepatol Commun 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35037744/"
+   },
+   {
+    "title": "Nagral A et al. Herbal immune booster-induced liver injury in the COVID-19 pandemic: a case series. J Clin Exp Hepatol 2021",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8252698/"
+   },
+   {
+    "title": "Badar VA et al. Efficacy of Tinospora cordifolia in allergic rhinitis. J Ethnopharmacol 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15619563/"
+   },
+   {
+    "title": "Nnamani I et al. Tinospora cordifolia (Guduchi/Giloy)-induced liver injury: a case review. Cureus 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "artocarpus-altilis",
+  "scientific": "Artocarpus altilis",
+  "common": "Breadfruit",
+  "otherNames": [
+   "ʻUlu (Hawaiian)",
+   "Sukun (Malay / Indonesian)",
+   "Rimas (Tagalog)",
+   "Buen pan (Dominican Republic)",
+   "Panapén (Puerto Rico)"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (as food)",
+   "latex",
+   "leaves",
+   "bark",
+   "root",
+   "male flower clusters"
+  ],
+  "summary": "A starchy Pacific staple carried across Oceania by Austronesian voyagers and to the Caribbean by the British in the 1790s. Its latex, leaves, bark and root are used in Pacific Island and West Indian folk medicine, but no clinical trial has tested any of these uses; the best-studied effect is that smoke from the dried male flowers repels mosquitoes in laboratory tests.",
+  "actions": [
+   "astringent",
+   "hypotensive",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "digestive",
+   "skin",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "In Jamaica and elsewhere in the West Indies a tea of the yellowing leaf is drunk to lower high blood pressure. A leaf water extract lowered blood pressure in rats at UWI Mona, but there are no human clinical studies, and the researchers warn against extrapolating to people.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "traditional",
+    "summary": "The same West Indian leaf tea is also thought to control diabetes. This has not been tested in people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "In the Pacific Islands diluted latex is taken by mouth for diarrhoea, stomach ache and dysentery. Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "traditional",
+    "summary": "Pacific Island healers massage the latex into the skin for broken bones and sprains, and bandage it onto the spine for sciatica. Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fungal-skin",
+    "evidence": "traditional",
+    "summary": "Latex is commonly applied in the Pacific for skin ailments and fungal infections such as thrush, which is also treated with crushed leaves. Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "On many Pacific islands the bark is used for headaches. Untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "insect-bites",
+    "evidence": "limited",
+    "summary": "Dried male flower clusters are burned throughout Oceania to keep mosquitoes away. In laboratory biting-deterrent tests on Aedes aegypti, fatty acids from the flowers (capric, undecanoic and lauric acid) deterred biting more than DEET; protection in real-world use has not been measured.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Pacific / Polynesian",
+    "name": "ʻUlu (Hawaiian)",
+    "uses": "Latex rubbed in for sprains and broken bones and bandaged on for sciatica; diluted latex drunk for diarrhoea and dysentery; latex and sap from crushed leaf stems for sore eyes and ear infections; root as an astringent and purgative; bark for headache; dried male flowers burned against mosquitoes."
+   },
+   {
+    "tradition": "Caribbean folk medicine",
+    "name": "Breadfruit",
+    "uses": "Tea of the yellowing leaf for high blood pressure and diabetes; in Jamaica leaves are also applied to the head for high blood pressure."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "West Indian practice: a yellowing leaf is steeped or brewed into a tea. No monograph gives an amount.",
+    "for": [
+     "hypertension"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The fruit is roasted, boiled, baked or fermented and eaten as a staple starch; unripe fruit must be cooked before eating. Breadfruit flour is gluten-free.",
+    "for": []
+   }
+  ],
+  "compounds": [
+   {
+    "name": "capric (decanoic), undecanoic and lauric acids",
+    "note": "fatty acids in the male flowers identified as the main mosquito-biting deterrents"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA herbal monograph or WHO monograph covers breadfruit. It is a food crop; none of its medicinal uses has been evaluated by a regulator."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "The cooked fruit is an ordinary food. For leaf tea and latex there are no human safety studies; UWI researchers advise extra care for children and pregnant or breastfeeding women.",
+   "interactions": [
+    {
+     "with": "blood-pressure medicines",
+     "effect": "Theoretical: the leaf extract lowered blood pressure in rats, so it could add to antihypertensive drugs. Anyone using the tea is advised to tell their doctor.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "High blood pressure needs monitoring by a clinician; the leaf tea is not a substitute for treatment"
+   ],
+   "sideEffects": [
+    "No adverse-effect data from human studies of the leaf tea or latex"
+   ]
+  },
+  "history": "Breadfruit was spread into Micronesia, Melanesia and Polynesia by Austronesian voyagers about 3,000 years ago. Joseph Banks, who saw it in Tahiti with Cook in 1769, later offered a bounty for bringing it to the Caribbean, where planters wanted a cheap, high-energy food. William Bligh's first attempt, on HMS Bounty, failed; his second expedition, in 1791, delivered plants to St Helena, St Vincent and Jamaica.",
+  "sources": [
+   {
+    "title": "National Tropical Botanical Garden: Tropical Plant Database, Artocarpus altilis",
+    "url": "https://www.ntbg.org/database/plants/detail/artocarpus-altilis"
+   },
+   {
+    "title": "UWI Mona, Faculty of Science and Technology: FST talks medicinal properties of the breadfruit (2024)",
+    "url": "https://www.mona.uwi.edu/fst/node/2895"
+   },
+   {
+    "title": "Jones AM et al. Isolation and identification of mosquito (Aedes aegypti) biting deterrent fatty acids from male inflorescences of breadfruit. J Agric Food Chem 2012;60:3867–73",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22420541/"
+   },
+   {
+    "title": "USDA ARS AgResearch Magazine: Breadfruit, a mosquito repellent (Nov 2013)",
+    "url": "https://agresearchmag.ars.usda.gov/2013/nov/breadfruit"
+   },
+   {
+    "title": "Wikipedia: Breadfruit",
+    "url": "https://en.wikipedia.org/wiki/Breadfruit"
+   },
+   {
+    "title": "Liu Y et al. Breadfruit flour is a healthy option for modern foods and food security. PLoS One 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32702056/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "artocarpus-heterophyllus",
+  "scientific": "Artocarpus heterophyllus",
+  "synonyms": [
+   "Artocarpus integrifolia"
+  ],
+  "common": "Jackfruit",
+  "otherNames": [
+   "Chakka (Malayalam)",
+   "Palaa (Tamil)",
+   "Kathal (Hindi / Bengali)",
+   "Phanas (Marathi)",
+   "Nangka (Malay / Tagalog)"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit",
+   "seeds",
+   "leaves",
+   "bark",
+   "latex"
+  ],
+  "summary": "The largest tree-borne fruit, native to India's Western Ghats and eaten across South and Southeast Asia. Folk medicine uses the leaves, bark and fruit for diabetes, diarrhoea, inflammation and wounds; the human evidence is two small studies on blood sugar. It is also a cause of food allergy in people allergic to birch pollen or latex.",
+  "actions": [
+   "hypoglycaemic",
+   "anti-inflammatory",
+   "vulnerary"
+  ],
+  "systems": [
+   "endocrine",
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 1991 Sri Lankan study found that a hot-water extract of the leaves improved glucose tolerance in healthy people and in people with type 2 diabetes; only the abstract is available and group sizes are not given. A 2021 randomised placebo-controlled trial in 40 people with type 2 diabetes found that replacing 30 g/day of rice or wheat flour with green jackfruit flour lowered HbA1c slightly more than placebo (−0.25% vs +0.02%) over 12 weeks; the product's inventor was an author.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Folk medicine uses parts of the tree for diarrhoea; not clinically tested.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Fruits, leaves and bark are used in traditional medicine for wounds and skin diseases; support comes from lab and animal studies only.",
+    "sources": [
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Parts of the tree are used for fever in traditional medicine; not clinically tested.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Recorded as a traditional use; not clinically tested.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "South Asian folk medicine",
+    "name": "Chakka (Malayalam) / Kathal (Hindi, Bengali)",
+    "uses": "Leaves, bark and fruit for inflammation, diarrhoea, diabetes, fever, asthma, skin disease and wounds; in Sri Lanka a hot-water extract of the leaves has been tested for diabetes."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Jacalin",
+    "uses": "The seed lectin jacalin is used as a laboratory reagent in immunology, including in assessing the immune state of people with HIV-1."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Sri Lankan practice: a hot-water extract of the leaves, as used in the 1991 study. No monograph gives an amount.",
+    "for": [
+     "diabetes"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Ripe bulbs are eaten raw; unripe fruit and seeds are cooked as vegetables or dried and milled into flour. The trial product replaced part of the rice or wheat flour in breakfast and dinner.",
+    "amount": "Rao et al. 2021 trial: 30 g green jackfruit flour per day for 12 weeks.",
+    "for": [
+     "diabetes"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "jacalin",
+    "note": "seed lectin used as a laboratory reagent in immunology"
+   },
+   {
+    "name": "flavonoids, stilbenoids and arylbenzofurans",
+    "note": "abundant in leaves, bark and wood; studied in the lab"
+   },
+   {
+    "name": "dietary fibre and resistant starch (unripe fruit)",
+    "note": "likely basis of the blood-sugar effect of green jackfruit flour"
+   },
+   {
+    "name": "Bet v 1-like protein (17 kDa)",
+    "note": "the allergen behind birch-pollen-related jackfruit allergy"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA or WHO herbal monograph. Jackfruit is a food."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Eaten as an ordinary food; no safety data for leaf extracts in children.",
+   "interactions": [
+    {
+     "with": "diabetes medicines (insulin, sulfonylureas and others)",
+     "effect": "Leaf extract and green jackfruit flour lowered blood sugar in small studies, including in people taking oral diabetes drugs; additive lowering is possible.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Birch-pollen allergy with oral allergy syndrome to apple or similar fruits (cross-reaction)",
+    "Latex allergy (latex-fruit syndrome; anaphylaxis reported)"
+   ],
+   "sideEffects": [
+    "Allergic reactions: oral itching and swelling in birch-pollen-allergic people; rare anaphylaxis"
+   ]
+  },
+  "history": "Archaeological evidence suggests jackfruit was cultivated in India 3,000 to 6,000 years ago. The English name comes from the Portuguese jaca, first recorded by Garcia de Orta in 1563, and Hendrik van Rheede described the tree in the third volume of Hortus Malabaricus. It is the national fruit of Bangladesh and Sri Lanka.",
+  "sources": [
+   {
+    "title": "Fernando MR et al. Effect of Artocarpus heterophyllus and Asteracanthus longifolia on glucose tolerance in normal human subjects and in maturity-onset diabetic patients. J Ethnopharmacol 1991;31:277–82",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2056756/"
+   },
+   {
+    "title": "Ranasinghe RASN et al. Nutritional and health benefits of jackfruit (Artocarpus heterophyllus Lam.): a review. Int J Food Sci 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30723733/"
+   },
+   {
+    "title": "Rao AG et al. Efficacy of green jackfruit flour as a medical nutrition therapy replacing rice or wheat in patients with type 2 diabetes mellitus: a randomized, double-blind, placebo-controlled study. Nutr Diabetes 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34127645/"
+   },
+   {
+    "title": "Tripathi K et al. Efficacy of jackfruit components in prevention and control of human disease: a scoping review. J Educ Health Promot 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38144022/"
+   },
+   {
+    "title": "Wikipedia: Jackfruit",
+    "url": "https://en.wikipedia.org/wiki/Jackfruit"
+   },
+   {
+    "title": "Bolhaar ST et al. Allergy to jackfruit: a novel example of Bet v 1-related food allergy. Allergy 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15461600/"
+   },
+   {
+    "title": "Hemmer W et al. Identification of Bet v 1-related allergens in fig and other Moraceae fruits. Clin Exp Allergy 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20447079/"
+   },
+   {
+    "title": "Jalil M et al. Jackfruit anaphylaxis in a latex allergic non-healthcare worker. Allergy Rhinol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34104534/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ficus-benghalensis",
+  "scientific": "Ficus benghalensis",
+  "synonyms": [
+   "Ficus bengalensis"
+  ],
+  "common": "Banyan",
+  "otherNames": [
+   "Vata / Nyagrodha (Sanskrit)",
+   "Nuga (Sinhala)",
+   "Indian fig"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "aerial roots",
+   "leaves",
+   "latex",
+   "fruit"
+  ],
+  "summary": "India's national tree, a strangler fig whose aerial roots let a single tree spread into a grove. Ayurveda uses its bark as an astringent for diarrhoea and in preparations for diabetes, and it is one of the five barks of the wound remedy Panchavalkala. Its blood-sugar effects have been shown only in rats and rabbits; no controlled human trial of banyan alone was found.",
+  "actions": [
+   "astringent",
+   "hypoglycaemic",
+   "vulnerary",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "digestive",
+   "endocrine",
+   "skin",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Bark decoctions are used in Ayurveda for dysentery and diarrhoea. Not clinically tested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "An infusion of the bark is a traditional Indian remedy for diabetes. Bark and leaf extracts lowered blood sugar and lipids in diabetic rats and inhibit α-glucosidase and α-amylase in the lab. Reviews in 2021 and 2026 note that clinical validation is still missing; no human trial of banyan alone was found.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Banyan (Vata) bark is one of five barks in Panchavalkala, described by Sushruta for cleansing and healing wounds. An uncontrolled clinical study of a Panchavalkala cream in infected chronic wounds reported less slough, discharge and bacterial load; banyan alone has not been tested.",
+    "sources": [
+     3,
+     0
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Bark decoctions are used for skin disorders and inflammation in Ayurveda. Not clinically tested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "fertility",
+    "evidence": "traditional",
+    "summary": "The latex is used in Indian traditional medicine to promote conception. Not tested.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Vata / Nyagrodha",
+    "uses": "Bark decoction as an astringent for diarrhoea, dysentery and skin disorders, and in diabetes; leaves for leucorrhoea; latex to promote conception; one of the five barks (Panchavalkala) of the Nyagrodhadi group used to wash and heal wounds.",
+    "text": "Sushruta Samhita (Nyagrodhadi varga, Vrana Ropana)"
+   },
+   {
+    "tradition": "Sri Lankan / Theravada Buddhist",
+    "name": "Nuga, Maha nuga",
+    "uses": "Sacred tree associated with the enlightenment of the earlier Buddha Kassapa; planted near temples."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Ayurvedic practice: stem bark boiled in water and taken as a decoction. No monograph gives an amount.",
+    "for": [
+     "diarrhoea",
+     "diabetes"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Panchavalkala: water extracts of the barks of five trees (banyan, sacred fig, cluster fig, Ficus lacor and Thespesia populnea) made into a cream or used as a wash for wounds.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "leucopelargonidin derivatives",
+    "note": "flavonoids of the bark"
+   },
+   {
+    "name": "quercetin, kaempferol, apigenin",
+    "note": "flavonoids reported in leaves and bark"
+   },
+   {
+    "name": "lupeol, α- and β-amyrin acetates, β-sitosterol",
+    "note": "triterpenes and sterols"
+   },
+   {
+    "name": "tannins",
+    "note": "basis of the bark's astringency"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA or WHO monograph. Used in Ayurvedic formulations in India."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No human safety data.",
+   "interactions": [
+    {
+     "with": "diabetes medicines",
+     "effect": "Theoretical additive blood-sugar lowering, based on animal studies.",
+     "severity": "minor"
+    },
+    {
+     "with": "anticoagulants and antiplatelet drugs",
+     "effect": "Theoretical: leaf extracts prolonged clotting time in human plasma in the lab and bark extracts showed antiplatelet activity in preclinical work.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "No adverse-effect data from human studies"
+   ],
+   "toxicity": "In rodent acute-toxicity tests, aerial-root extract caused no toxicity up to 5000 mg/kg and fruit extract none at 2000 mg/kg; long-term and human safety data are lacking."
+  },
+  "history": "Banyans are among the largest trees on Earth by canopy: the Great Banyan in Howrah, Kolkata, about 250 years old, covers roughly 18,900 m² with its aerial roots. In Jain tradition the first Tirthankara, Adinath, attained enlightenment under a banyan, and in Theravada Buddhism it is the tree of the earlier Buddha Kassapa.",
+  "sources": [
+   {
+    "title": "Murugesu S, Selamat J, Perumal V. Phytochemistry, pharmacological properties, and recent applications of Ficus benghalensis and Ficus religiosa. Plants (Basel) 2021;10:2749",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8707271/"
+   },
+   {
+    "title": "Ali Z et al. Pharmacological and phytochemical insights into Ficus benghalensis (Indian banyan). Food Sci Nutr 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42255707/"
+   },
+   {
+    "title": "Sahu AK et al. Therapeutic potential of Ficus benghalensis in thromboembolic disorders. J Ayurveda Integr Med 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39106616/"
+   },
+   {
+    "title": "Bhat KS et al. A clinical study on the efficacy of Panchavalkala cream in Vrana Shodhana. Ayu 2014;35:135–40",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25558157/"
+   },
+   {
+    "title": "Wikipedia: Ficus benghalensis",
+    "url": "https://en.wikipedia.org/wiki/Ficus_benghalensis"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ficus-carica",
+  "scientific": "Ficus carica",
+  "common": "Common fig",
+  "otherNames": [
+   "Anjir (Hindi / Sanskrit)",
+   "Anjīr kuhi (Persian, the wild mountain fig)"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (fresh and dried)",
+   "leaves",
+   "latex"
+  ],
+  "summary": "One of the first plants people cultivated, and a laxative food from antiquity to the syrup of figs of Victorian pharmacies. Small trials support fig paste for constipation and fig preparations for eczema and warts. The milky sap and leaves contain psoralens and can cause severe sun-triggered burns on the skin.",
+  "actions": [
+   "laxative",
+   "demulcent",
+   "expectorant",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "digestive",
+   "skin",
+   "respiratory",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "constipation",
+    "evidence": "limited",
+    "summary": "A 2016 Korean randomised, double-blind, placebo-controlled trial in 80 adults with functional constipation found that 8 weeks of fig paste shortened colon transit time and improved stool type and abdominal discomfort compared with placebo, with no changes in blood safety markers. It has not been independently repeated.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Fig sap is a rural Iranian and Mediterranean remedy for common warts. In an open trial in 25 patients, warts treated with fig latex cleared completely in 44%, compared with 56% for cryotherapy on the other side of the body; the study was small and unblinded.",
+    "sources": [
+     1,
+     8
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 45 children with mild-to-moderate atopic dermatitis, a cream of dried-fig fruit extract applied twice daily for two weeks reduced SCORAD scores more than 1% hydrocortisone or placebo. A small Japanese placebo-controlled trial of fig-leaf tea in adults with mild atopic dermatitis also reported lower eczema scores. Both trials were small.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "In a 1998 crossover study in 10 people with type 1 diabetes, a fig-leaf decoction with breakfast lowered post-meal blood sugar and average insulin dose by 12% compared with tea; two dropped out because of intolerance.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Figs are used in traditional medicine for coughs, sore throats and bronchial complaints, and in Indian medicine the fruit is used as a mild expectorant. Not clinically tested.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indian traditional medicine",
+    "name": "Anjir",
+    "uses": "Fruit as a mild laxative, expectorant and diuretic."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Fig (Hebrew Bible)",
+    "uses": "A lump of figs laid on a boil: the prophet Isaiah's remedy for King Hezekiah.",
+    "text": "2 Kings 20:7"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Fig",
+    "uses": "Milky sap dabbed on warts and calluses and used against parasites; syrup of figs, often combined with senna, as a laxative since the late 1800s."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ficus carica fruit and leaf extracts",
+    "uses": "Tested in small trials for constipation, atopic dermatitis, warts and blood sugar."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh or dried figs, or a fig paste, eaten daily. The Korean trial gave fig paste by mouth for 8 weeks.",
+    "for": [
+     "constipation"
+    ]
+   },
+   {
+    "form": "fresh plant",
+    "how": "Folk practice: fresh latex from a broken stem or unripe fruit dabbed onto a wart, avoiding surrounding skin and sun exposure afterwards.",
+    "for": [
+     "viral"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Fig leaves boiled in water, as in the 1998 Spanish study. The leaves contain psoralens; no monograph gives an amount.",
+    "for": [
+     "diabetes"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "psoralen and bergapten (5-methoxypsoralen)",
+    "note": "furanocoumarins in leaves and sap, absent from the fruit; cause phytophotodermatitis"
+   },
+   {
+    "name": "proteolytic enzymes (ficin)",
+    "note": "proteases in the latex; proposed basis of the anti-wart effect"
+   },
+   {
+    "name": "dietary fibre and sugars",
+    "note": "likely basis of the laxative effect of the fruit"
+   },
+   {
+    "name": "phenolic acids and flavonoids",
+    "note": "reported in leaves and fruit"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA or WHO herbal monograph. The fruit is a food; the FDA lists the plant (sap and leaves) in its poisonous plant database because of the phototoxic sap."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "The fruit is an ordinary food. Keep sap and leaves off children's skin in sunlight; no data on medicinal use in children beyond one two-week trial of a fig-fruit cream.",
+   "interactions": [
+    {
+     "with": "insulin and other diabetes medicines",
+     "effect": "Fig-leaf decoction lowered post-meal blood sugar and insulin needs in a small study; additive lowering is possible.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Allergy to Ficus benjamina (weeping fig) or natural rubber latex",
+    "Birch-pollen allergy with reactions to fresh figs (cross-reaction; dried figs are usually tolerated)"
+   ],
+   "sideEffects": [
+    "Phytophotodermatitis: painful redness and blisters, sometimes burn-like, where sap or leaf juice on the skin is exposed to sunlight",
+    "Allergic reactions to fresh fruit"
+   ],
+   "toxicity": "The latex and leaves are phototoxic on the skin: an arborist who pruned a fig on a sunny day needed burns-unit care for blistering on both arms. Latex given by mouth as a worm remedy caused haemorrhagic enteritis (bleeding inflammation of the gut) in an animal study, and its use was not recommended."
+  },
+  "history": "Nine sterile figs dated to about 9400–9200 BC found at Gilgal I in the Jordan Valley may be the earliest evidence of agriculture, older than domesticated wheat or barley. In 2 Kings 20:7 Isaiah orders 'a lump of figs' laid on Hezekiah's boil. Pliny the Elder recorded thirty fig varieties.",
+  "sources": [
+   {
+    "title": "Baek HI et al. Randomized, double-blind, placebo-controlled trial of Ficus carica paste for the management of functional constipation. Asia Pac J Clin Nutr 2016;25:487–96",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27440682/"
+   },
+   {
+    "title": "Bohlooli S et al. Comparative study of fig tree efficacy in the treatment of common warts (Verruca vulgaris) vs. cryotherapy. Int J Dermatol 2007;46:524–6",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17472688/"
+   },
+   {
+    "title": "Abbasi S et al. A new topical treatment of atopic dermatitis in pediatric patients based on Ficus carica L. (fig): a randomized, placebo-controlled clinical trial. Complement Ther Med 2017;35:85–91",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29154073/"
+   },
+   {
+    "title": "Abe T et al. Efficacy and safety of fig (Ficus carica L.) leaf tea in adults with mild atopic dermatitis: a double-blind, randomized, placebo-controlled preliminary trial. Nutrients 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36364740/"
+   },
+   {
+    "title": "Serraclara A et al. Hypoglycemic action of an oral fig-leaf decoction in type-I diabetic patients. Diabetes Res Clin Pract 1998;39:19–22",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9597370/"
+   },
+   {
+    "title": "Mawa S, Husain K, Jantan I. Ficus carica L. (Moraceae): phytochemistry, traditional uses and biological activities. Evid Based Complement Alternat Med 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24159359/"
+   },
+   {
+    "title": "Redgrave N, Solomon J. Severe phytophotodermatitis from fig sap: a little known phenomenon. BMJ Case Rep 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33462031/"
+   },
+   {
+    "title": "Hemmer W et al. Identification of Bet v 1-related allergens in fig and other Moraceae fruits. Clin Exp Allergy 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20447079/"
+   },
+   {
+    "title": "Wikipedia: Common fig",
+    "url": "https://en.wikipedia.org/wiki/Ficus_carica"
+   },
+   {
+    "title": "2 Kings 20:7 (KJV), Bible Gateway",
+    "url": "https://www.biblegateway.com/passage/?search=2%20Kings%2020%3A7&version=KJV"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ficus-religiosa",
+  "scientific": "Ficus religiosa",
+  "common": "Sacred fig (Bodhi tree)",
+  "otherNames": [
+   "Ashvattha (Sanskrit)",
+   "Peepal / Pimpala",
+   "Bo tree",
+   "Assattha (Pali)"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem bark",
+   "root bark",
+   "leaves",
+   "fruit",
+   "latex",
+   "young shoots"
+  ],
+  "summary": "The tree under which the Buddha is said to have attained enlightenment, sacred to Hindus, Buddhists and Jains. South Asian traditions use it for about 50 kinds of disorder, including asthma, diabetes, diarrhoea, wounds and sexual problems. Almost all the supporting research is on crude extracts in animals; the only controlled human trial found was a small Ayurvedic study in erectile dysfunction.",
+  "actions": [
+   "astringent",
+   "laxative",
+   "vulnerary",
+   "hypoglycaemic",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "respiratory",
+   "endocrine",
+   "digestive",
+   "skin",
+   "reproductive",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "A 2011 review names asthma as one of the main traditional uses; the evidence is from animal experiments with crude extracts.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Bark and leaf extracts lowered blood sugar in animal studies, but used uncharacterised crude extracts that are hard to reproduce; no human trials of blood-sugar control were found.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Bark is a traditional South Asian remedy for diarrhoea. Not clinically tested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "limited",
+    "summary": "In a 2010 Ayurvedic trial in 44 men with erectile dysfunction, with and without diabetes, 10 g of powdered root bark, stem bark, fruit and leaf buds prepared as a milk decoction twice daily improved erection and IIEF scores more than placebo. The trial was small, with small placebo groups. Sushruta recorded an aphrodisiac use.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Leaves are applied to wounds and skin diseases, and the bark (Ashvattha) is one of the five barks of Panchavalkala. An uncontrolled study of Panchavalkala cream in infected chronic wounds reported less slough and bacterial load; the sacred fig alone has not been tested.",
+    "sources": [
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "Root bark is used for stomatitis (mouth inflammation) and ulcers. Not tested.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "traditional",
+    "summary": "Leaves are applied for scabies and skin diseases. Not tested.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Ashvattha",
+    "uses": "Considered bitter-sweet and acrid; used as an astringent, cooling, purgative, laxative and aphrodisiac (vrishya) remedy. Root bark for stomatitis, ulcers and gout; young fruit for digestion and vomiting; leaves on wounds and scabies; bark as one of the five barks of Panchavalkala for washing wounds.",
+    "text": "Sushruta Samhita"
+   },
+   {
+    "tradition": "Theravada Buddhist / South Asian religious",
+    "name": "Bodhi / Bo tree, Assattha",
+    "uses": "Venerated as the tree of the Buddha's enlightenment rather than used as a medicine; cuttings of the Bodh Gaya tree were planted across Asia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Ayurvedic kshirapaka (milk decoction) of the powdered plant parts.",
+    "amount": "Virani et al. 2010 trial: 10 g powder of root bark, stem bark, fruit and tender leaf buds, twice daily.",
+    "for": [
+     "sexual-function"
+    ]
+   },
+   {
+    "form": "ointment / salve",
+    "how": "Panchavalkala: water extracts of the barks of five trees, including the sacred fig, made into a cream or used as a wash.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "phytosterols (e.g. β-sitosterol)",
+    "note": "isolated from bark and leaves"
+   },
+   {
+    "name": "furanocoumarins",
+    "note": "reported in the plant"
+   },
+   {
+    "name": "phenolic compounds and tannins",
+    "note": "basis of the bark's astringency"
+   },
+   {
+    "name": "amino acids, hydrocarbons and volatile compounds",
+    "note": "other classes isolated from the plant"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA or WHO monograph. Used in Ayurvedic formulations in India."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No human safety data.",
+   "interactions": [
+    {
+     "with": "diabetes medicines",
+     "effect": "Theoretical additive blood-sugar lowering, based on animal studies.",
+     "severity": "minor"
+    },
+    {
+     "with": "anticoagulants",
+     "effect": "Theoretical: leaf extracts prolonged clotting time in human plasma in the lab.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "No reliable adverse-effect data from human studies"
+   ],
+   "toxicity": "Leaf extract caused no deaths in rats at 4000 mg/kg by mouth; long-term and human safety have not been studied."
+  },
+  "history": "Buddhist tradition holds that Siddhartha Gautama attained enlightenment beneath this tree at Bodh Gaya, Bihar, around the 5th century BCE. A sapling from it was planted at Anuradhapura, Sri Lanka, in 288 BCE; the Jaya Sri Maha Bodhi is the oldest living human-planted tree with a known planting date.",
+  "sources": [
+   {
+    "title": "Singh D, Singh B, Goel RK. Traditional uses, phytochemistry and pharmacology of Ficus religiosa: a review. J Ethnopharmacol 2011;134:565–83",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21296646/"
+   },
+   {
+    "title": "Murugesu S, Selamat J, Perumal V. Phytochemistry, pharmacological properties, and recent applications of Ficus benghalensis and Ficus religiosa. Plants (Basel) 2021;10:2749",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8707271/"
+   },
+   {
+    "title": "Virani NV et al. Clinical study on erectile dysfunction in diabetic and non-diabetic subjects and its management with Ficus religiosa Linn. Ayu 2010;31:272–9",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22131726/"
+   },
+   {
+    "title": "Bhat KS et al. A clinical study on the efficacy of Panchavalkala cream in Vrana Shodhana. Ayu 2014;35:135–40",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25558157/"
+   },
+   {
+    "title": "Wikipedia: Bodhi Tree",
+    "url": "https://en.wikipedia.org/wiki/Bodhi_Tree"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "morus-alba",
+  "scientific": "Morus alba",
+  "common": "White mulberry",
+  "otherNames": [
+   "Sang (Chinese)",
+   "Sang bai pi (Chinese, root bark)",
+   "Shahtut (India)",
+   "Tut abiadh (Arabic)",
+   "Mûrier blanc (French)",
+   "Morera blanca (Spanish)"
+  ],
+  "family": "Moraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit",
+   "root bark",
+   "twigs"
+  ],
+  "summary": "The tree whose leaves feed the silkworm, used in Chinese medicine leaf, fruit and root bark alike. Modern interest centres on mulberry-leaf extract, which contains 1-deoxynojirimycin and modestly lowers the rise in blood sugar after a meal in small trials.",
+  "actions": [
+   "hypoglycaemic",
+   "antioxidant",
+   "febrifuge"
+  ],
+  "systems": [
+   "endocrine",
+   "cardiovascular",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2017 meta-analysis of 13 small trials found lower blood sugar 30–90 minutes after a meal (about 1 mmol/L at 30 minutes) but no change in fasting glucose or HbA1c. A 2023 meta-analysis of 12 trials (615 people) did find small falls in fasting glucose (−0.47 mmol/L) and HbA1c, mainly in people already above normal and with use of 8 weeks or more. A 2022 review judged the evidence insufficient to call it an effective treatment.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "The 2017 meta-analysis found no significant change in total, LDL or HDL cholesterol or triglycerides.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "A 2023 review records the leaves as a traditional sweat-inducing, cooling and fever-reducing remedy; the traditions are not named. No clinical trials.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "The same review lists the fruit as a traditional remedy for high blood pressure. Not tested in trials.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "The fruit and the twigs are recorded as traditional anti-rheumatic remedies (traditions not named in the review). No trials.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Sang; root bark Sang bai pi",
+    "uses": "The root bark is a traditional Chinese drug. Lab work found that its sanggenons act on GABA-A receptors."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Mulberry leaf extract",
+    "uses": "Leaf extracts rich in 1-deoxynojirimycin are studied for slowing starch digestion and blunting the rise in blood sugar after meals."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "1-deoxynojirimycin (DNJ)",
+    "note": "iminosugar in the leaves; inhibits α-glucosidase. Among the compounds the 2023 meta-analysis credits for the effect on blood sugar"
+   },
+   {
+    "name": "flavonoids",
+    "note": "major leaf constituents"
+   },
+   {
+    "name": "anthocyanins",
+    "note": "pigments of the fruit"
+   },
+   {
+    "name": "sanggenons",
+    "note": "root-bark flavonoids; positive GABA-A receptor modulators in lab tests"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Sold as food and as dietary-supplement leaf extracts. No EMA, WHO or Commission E monograph was found."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "diabetes medicines (insulin, sulfonylureas, others)",
+     "effect": "Trials show leaf extract lowers post-meal blood sugar, so an additive effect is possible; no interaction study was found.",
+     "severity": "minor"
+    }
+   ],
+   "sideEffects": [
+    "The 2017 meta-analysis found no serious adverse effects in the trials"
+   ]
+  },
+  "history": "Mulberry foliage has remained the primary food of silkworms for centuries. The leaves are also used as livestock feed, the fruit is made into foods, and leaves, fruit and root bark are used as medicine.",
+  "sources": [
+   {
+    "title": "Cui W et al. Effect of mulberry leaf or mulberry leaf extract on glycemic traits: a systematic review and meta-analysis. Food Funct 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36644880/"
+   },
+   {
+    "title": "Phimarn W et al. A meta-analysis of efficacy of Morus alba Linn. to improve blood glucose and lipid profile. Eur J Nutr 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26972284/"
+   },
+   {
+    "title": "Jeong HI et al. Morus alba L. for blood sugar management: a systematic review and meta-analysis. Evid Based Complement Alternat Med 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35656460/"
+   },
+   {
+    "title": "Batiha GE et al. Morus alba: a comprehensive phytochemical and pharmacological review. Naunyn Schmiedebergs Arch Pharmacol 2023",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10244279/"
+   },
+   {
+    "title": "Chan EW et al. Phytochemistry, pharmacology, and clinical trials of Morus alba. Chin J Nat Med 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26850343/"
+   },
+   {
+    "title": "Kim HJ et al. Discovery of sanggenons as GABA-A receptor modulators in the traditional Chinese drug Sang bai pi (Morus alba root bark). Planta Med 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22294264/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "moringa-oleifera",
+  "scientific": "Moringa oleifera",
+  "synonyms": [
+   "Moringa pterygosperma"
+  ],
+  "common": "Moringa (Drumstick tree)",
+  "otherNames": [
+   "Malunggay (Philippines)",
+   "Drumstick tree",
+   "Horseradish tree",
+   "Ben oil tree"
+  ],
+  "family": "Moringaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "immature seed pods",
+   "seeds",
+   "roots",
+   "bark"
+  ],
+  "summary": "A fast-growing tree of South Asia whose leaves and young pods are eaten across Asia and Africa. The best-supported medicinal use is as a galactagogue (to increase breast milk), where short trials report more milk. Claims for diabetes, cholesterol and blood pressure have not held up in pooled trials.",
+  "actions": [
+   "galactagogue",
+   "antioxidant",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "reproductive",
+   "endocrine",
+   "cardiovascular",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "lactation",
+    "evidence": "limited",
+    "summary": "LactMed cites a meta-analysis of 14 studies (865 women) in which moringa raised serum prolactin and milk volume. A 2025 systematic review of 8 short trials (3–10 days) found milk volume rose by up to 400 ml/day over controls. Long-term benefit to infants has not been studied.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2025 meta-analysis of 9 randomised trials (about 650 adults) with GRADE assessment found no significant effect on blood-sugar measures; certainty was very low.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "The same 2025 meta-analysis found no consistent effect on blood lipids.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A modest fall in diastolic blood pressure was seen in the 2025 meta-analysis, but it did not survive sensitivity analyses and the certainty was very low.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "A 2022 systematic review records its use in South Asian and African folk medicine for helminth infections, paralysis, sores and skin infections, with little clinical data.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Southeast Asian folk medicine",
+    "name": "Malunggay",
+    "uses": "Leaves eaten by nursing mothers to increase milk, particularly in the Philippines."
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Moringa",
+    "uses": "Leaves widely used as food and medicine; folk use for helminths, sores and skin infections."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Fresh or dried leaves and young pods are cooked as vegetables or added to soups; leaf powder is stirred into food.",
+    "for": [
+     "lactation"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Capsules of dried leaf powder, as used in the lactation trials. Products vary, and labels and contents often differ.",
+    "for": [
+     "lactation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "glucosinolates",
+    "note": "rhamnosyloxy-benzyl glucosinolates in leaves, seeds and roots"
+   },
+   {
+    "name": "quercetin and kaempferol glycosides",
+    "note": "leaf flavonoids"
+   },
+   {
+    "name": "caffeoylquinic acids",
+    "note": "phenolic acids in the leaves"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "notes": "Sold as a food and dietary supplement; supplements are not reviewed for effectiveness before sale (LactMed). No EMA, WHO or Commission E monograph was found."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "likely safe",
+   "children": "No data found.",
+   "interactions": [],
+   "contraindications": [
+    "High risk of blood clots: LactMed advises caution because moringa may stimulate blood clotting"
+   ],
+   "sideEffects": [
+    "Studies found no serious short-term adverse effects in nursing mothers or their breastfed infants (LactMed)"
+   ],
+   "toxicity": "Leaf preparations appear safe in animal studies and short human trials (Stohs 2015). An aqueous root extract prevented implantation in pregnant rats. A 2022 review notes toxicity and genotoxicity at high doses."
+  },
+  "history": "The English names come from its long pods (drumstick), the horseradish-like taste of the ground root, and ben oil pressed from the seeds. Leaves are a staple food in parts of Asia and Africa, valued for their protein, vitamins and minerals.",
+  "sources": [
+   {
+    "title": "LactMed: Moringa (NIH, updated 2026)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501899/"
+   },
+   {
+    "title": "Ammar M et al. Moringa oleifera supplementation as a natural galactagogue: a systematic review. Foods 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40724308/"
+   },
+   {
+    "title": "Crișan D et al. Effects of Moringa oleifera supplementation on cardiometabolic outcomes: a meta-analysis of RCTs with GRADE assessment. Nutrients 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41305552/"
+   },
+   {
+    "title": "Liu R et al. Moringa oleifera: a systematic review of its botany, traditional uses, phytochemistry, pharmacology and toxicity. J Pharm Pharmacol 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34718669/"
+   },
+   {
+    "title": "Stohs SJ, Hartman MJ. Review of the safety and efficacy of Moringa oleifera. Phytother Res 2015",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6680322/"
+   },
+   {
+    "title": "Prakash AO et al. Uterine histoarchitecture during pre- and post-implantation periods of rats treated with aqueous extract of Moringa oleifera (roots). Acta Eur Fertil 1987",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/3630576/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "musa-acuminata",
+  "scientific": "Musa acuminata",
+  "common": "Banana",
+  "otherNames": [
+   "Wild banana",
+   "Plantain (cooking types, Musa spp.)"
+  ],
+  "family": "Musaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "unripe (green) fruit",
+   "ripe fruit",
+   "peel",
+   "pseudostem",
+   "flowers",
+   "sap"
+  ],
+  "summary": "The wild ancestor of most edible bananas. Its clearest medical role is as food: cooked green banana, rich in resistant starch and pectin, sped recovery from childhood diarrhoea in randomised trials in Bangladesh and elsewhere. Banana is also one of the fruits most often involved in latex-fruit allergy.",
+  "actions": [
+   "astringent",
+   "demulcent",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "moderate",
+    "summary": "A 2024 meta-analysis of 9 randomised trials (3,996 children aged 8–34 months) found that green-banana foods added to standard treatment roughly doubled the rate of recovery (HR 1.96), with a larger effect in persistent diarrhoea. Most trials were open-label. The trials used cooked green (unripe) bananas, often labelled Musa paradisiaca, rather than wild M. acuminata itself.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "burns",
+    "evidence": "traditional",
+    "summary": "Banana peel is used in local and traditional practice to promote wound healing, mainly after burns. Not tested in trials.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "A 2017 review of wild banana records traditional use of various plant parts for fever, cough, bronchitis and dysentery.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Green banana diet",
+    "uses": "Cooked green banana (about 250 g per litre of a rice-based diet in the 2001 Dhaka trial) used as a dietary treatment of childhood diarrhoea."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Unripe green bananas boiled and mashed into rice-based diets for children with diarrhoea, alongside oral rehydration.",
+    "amount": "Rabbani et al. 2001 trial: rice-based diet containing 250 g/L cooked green banana for 7 days in hospitalised infants.",
+    "for": [
+     "diarrhoea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "resistant starch",
+    "note": "abundant in green banana; fermented in the colon to short-chain fatty acids"
+   },
+   {
+    "name": "pectin",
+    "note": "soluble fibre; reduced stool output in the Bangladesh trials"
+   },
+   {
+    "name": "dopamine and L-dopa",
+    "note": "biogenic amines in pulp and peel"
+   },
+   {
+    "name": "carotenoids",
+    "note": "pro-vitamin A pigments"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "notes": "Used as a food; no herbal monograph."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "children": "Green-banana diets were tested in infants and young children with diarrhoea without reported harm. Oral rehydration remains the core treatment.",
+   "interactions": [],
+   "contraindications": [
+    "Latex allergy: banana is among the fruits most often involved in latex-fruit syndrome",
+    "Known banana allergy"
+   ],
+   "sideEffects": [
+    "Allergic reactions. In latex-fruit syndrome about three-quarters of reported reactions were systemic rather than local"
+   ]
+  },
+  "history": "Musa acuminata is the wild species behind most dessert bananas. In 2001 a double-blind trial at the ICDDR,B in Dhaka found that green banana or pectin added to a rice diet more than tripled the share of infants recovered from persistent diarrhoea by day 3 (55% and 59% vs 15%).",
+  "sources": [
+   {
+    "title": "Gallo Ruelas M et al. Role of green banana consumption in the treatment of acute and persistent diarrhea in children: systematic review and meta-analysis of RCTs. Eur J Pediatr 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38972965/"
+   },
+   {
+    "title": "Rabbani GH et al. Clinical studies in persistent diarrhea: dietary management with green banana or pectin in Bangladeshi children. Gastroenterology 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11522739/"
+   },
+   {
+    "title": "Rabbani GH et al. Green banana-supplemented diet in the home management of acute and prolonged diarrhoea in children: community-based trial in rural Bangladesh. Trop Med Int Health 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20831671/"
+   },
+   {
+    "title": "Pereira A, Maraschin M. Banana (Musa spp) from peel to pulp: ethnopharmacology, source of bioactive compounds and its relevance for human health. J Ethnopharmacol 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25449450/"
+   },
+   {
+    "title": "Mathew NS, Negi PS. Traditional uses, phytochemistry and pharmacology of wild banana (Musa acuminata Colla): a review. J Ethnopharmacol 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27988402/"
+   },
+   {
+    "title": "Gromek W et al. Revisiting latex-fruit syndrome after 30 years of research. J Clin Med 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39064262/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "myristica-fragrans",
+  "scientific": "Myristica fragrans",
+  "common": "Nutmeg",
+  "otherNames": [
+   "Mace (the seed's red aril)"
+  ],
+  "family": "Myristicaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed kernel (nutmeg)",
+   "aril (mace)"
+  ],
+  "summary": "The seed of a tree native to the Maluku and Banda Islands, used as a kitchen spice and in Ayurvedic, Tibetan, Mongolian and Chinese medicine. In large amounts it is a poison and deliriant: poison centres see accidental exposures in young children and deliberate misuse by adolescents. There is no clinical evidence for its medicinal uses.",
+  "actions": [
+   "carminative",
+   "psychoactive"
+  ],
+  "systems": [
+   "digestive",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Used for digestive complaints in several Asian medical traditions. A 2025 review reports only laboratory and animal pharmacology, no clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "poisoning",
+    "evidence": "traditional",
+    "summary": "Not a remedy but a cause of poisoning. Poison-centre series from Illinois and Texas describe tachycardia, nausea, vomiting, agitation and hallucinations after large ingestions, often taken deliberately by adolescents.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Nutmeg",
+    "uses": "One of the traditional systems that use the dried kernel medicinally, according to a 2025 review."
+   },
+   {
+    "tradition": "Tibetan",
+    "name": "Nutmeg",
+    "uses": "Used in Tibetan and Mongolian medicine, according to the same review."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Nutmeg",
+    "uses": "Recorded in Chinese classic texts, according to the same review."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "myristicin",
+    "note": "alkenylbenzene in the volatile oil; blamed for most of the toxic and psychoactive effects"
+   },
+   {
+    "name": "elemicin",
+    "note": "alkenylbenzene; with myristicin, linked to anticholinergic-like effects"
+   },
+   {
+    "name": "safrole",
+    "note": "alkenylbenzene in the volatile oil"
+   },
+   {
+    "name": "lignans and neolignans",
+    "note": "main non-volatile constituent classes"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Sold as a spice. No EMA or WHO monograph was found. Not for medicinal or recreational use in large amounts."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "breastfeeding": "insufficient data",
+   "children": "In the Illinois series most accidental exposures (10 of 17) were in children under 13, including eye exposures. Keep whole nuts and ground spice out of reach.",
+   "interactions": [
+    {
+     "with": "other drugs or alcohol taken at the same time",
+     "effect": "Most of the serious outcomes in poison-centre series involved nutmeg taken with other drugs. One teenager on several drugs needed about 24 hours of ventilation. The two deaths in the literature both involved other drugs, the most recent flunitrazepam.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Use in more than culinary amounts"
+   ],
+   "sideEffects": [
+    "Culinary amounts in food are not associated with toxicity in these reports"
+   ],
+   "toxicity": "Large ingestions (in reported cases, 25 g, or ten tablespoons in coffee) caused tachycardia, nausea, vomiting, agitation, hallucinations and paranoia, dry mouth, dilated pupils, blurred vision, drowsiness and dizziness. Not for home use. Get emergency or poison-centre help after any large ingestion."
+  },
+  "history": "Nutmeg is native to the Maluku and Banda Islands. Case reports of nutmeg poisoning appear in the medical literature from at least 1908.",
+  "sources": [
+   {
+    "title": "Qi J et al. Nutmeg: a review on basic source, traditional use, chemical components, pharmacological activities, mechanism, and quality control. Planta Med 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41082903/"
+   },
+   {
+    "title": "Ha MT et al. Phytochemical and pharmacological properties of Myristica fragrans: an updated review. Arch Pharm Res 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33206347/"
+   },
+   {
+    "title": "Ehrenpreis JE et al. Nutmeg poisonings: a retrospective review of 10 years experience from the Illinois Poison Center, 2001–2011. J Med Toxicol 2014",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4057546/"
+   },
+   {
+    "title": "Forrester MB. Nutmeg intoxication in Texas, 1998–2004. Hum Exp Toxicol 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16323572/"
+   },
+   {
+    "title": "Götz ME et al. Myristicin and elemicin: potentially toxic alkenylbenzenes in food. Foods 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35804802/"
+   },
+   {
+    "title": "Cushny AR. Nutmeg poisoning. Proc R Soc Med 1908",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19973353/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "psidium-guajava",
+  "scientific": "Psidium guajava",
+  "common": "Guava",
+  "otherNames": [
+   "Bansoureicha (Japanese guava-leaf tea product)"
+  ],
+  "family": "Myrtaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit"
+  ],
+  "summary": "A fruit tree whose leaf is among the world's most widely used folk remedies for diarrhoea, recorded in 44 countries. A WHO monograph accepts acute diarrhoea and gingivitis as uses supported by clinical data, though the trials are small. In Japan, a guava-leaf tea is an approved Food for Specified Health Uses for moderating blood sugar after meals.",
+  "actions": [
+   "astringent",
+   "antispasmodic",
+   "antibacterial",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "digestive",
+   "mouth-throat",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "A double-blind trial in 50 adults found that a quercetin-standardised leaf product (500 mg every 8 hours for 3 days) shortened abdominal pain in acute diarrhoea. A randomised trial in 62 children with rotavirus enteritis reported 87% recovered by day 3 on a leaf decoction vs 58% of controls. WHO lists acute diarrhoea and rotaviral enteritis as uses supported by clinical data.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "In a 3-week placebo-controlled trial (70 people), a leaf-decoction mouthwash reduced gingival inflammation. A 2019 trial (60 people) tested a 0.15% guava-leaf rinse against chlorhexidine and placebo as an add-on to professional cleaning for gingivitis.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Guava-leaf tea (Bansoureicha) is approved in Japan as a Food for Specified Health Uses. Its leaf polyphenols inhibit α-glucosidase, and small clinical studies report a smaller rise in blood sugar after meals.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "worms",
+    "evidence": "traditional",
+    "summary": "WHO lists traditional use for worms, abdominal pain, cough, bleeding gums, wounds, ringworm and vaginitis. These uses have not been tested clinically.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Traditional external use on wounds and ringworm (WHO).",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Guava leaf",
+    "uses": "Ancestral use of the leaves for diarrhoea; the Mexican Institute of Social Security developed a quercetin-standardised leaf phytodrug (QG-5) from it."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Bansoureicha (guava leaf tea)",
+    "uses": "Aqueous leaf extract sold in Japan as a Food for Specified Health Uses for post-meal blood sugar."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Leaves boiled in water and strained. Decoction is the most commonly recorded preparation for diarrhoea.",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Powdered dried leaf, taken in capsules.",
+    "amount": "WHO monograph (vol. 4): 500 mg powdered leaf 3–4 times daily for diarrhoea.",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "An aqueous leaf extract used as a rinse.",
+    "amount": "WHO monograph (vol. 4): 15 ml of aqueous extract, rinsed for at least 1 minute, 3 times daily.",
+    "for": [
+     "mouth"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "quercetin and its glycosides",
+    "note": "flavonoids; the QG-5 phytodrug was standardised on quercetin and may underlie the antispasmodic effect"
+   },
+   {
+    "name": "benzophenone glycosides, terpenes, polysaccharides",
+    "note": "among about 27 antidiarrhoeal or antibacterial compounds isolated"
+   },
+   {
+    "name": "leaf polyphenols",
+    "note": "α-glucosidase inhibitors credited for the post-meal glucose effect"
+   },
+   {
+    "name": "α-pinene",
+    "note": "constituent of the leaf essential oil; analgesic in mice"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": true,
+   "notes": "WHO monographs on selected medicinal plants, vol. 4: Folium Guavae. Guava-leaf tea is an approved Food for Specified Health Uses (FOSHU) in Japan."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "WHO: not recommended under 12 years because of a lack of safety data.",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to the plant"
+   ],
+   "sideEffects": [
+    "One reported case of allergic dermatitis after a leaf tea was applied to the skin (WHO)"
+   ],
+   "toxicity": "WHO advises not to exceed the recommended dose or duration of treatment."
+  },
+  "history": "A 2024 review counted traditional use of guava for diarrhoea in 44 countries, mostly as a leaf decoction drunk by mouth. In 2002 researchers at the Mexican Institute of Social Security published a double-blind trial of a standardised guava-leaf phytodrug in acute diarrhoea.",
+  "sources": [
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Folium Guavae",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Lozoya X et al. Intestinal anti-spasmodic effect of a phytodrug of Psidium guajava folia in the treatment of acute diarrheic disease. J Ethnopharmacol 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12413703/"
+   },
+   {
+    "title": "Liu C et al. Ethnobotany, phytochemistry, and biological activities of Psidium guajava in the treatment of diarrhea: a review. Front Pharmacol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39246650/"
+   },
+   {
+    "title": "Nayak N et al. Evaluation of a mouthrinse containing guava leaf extract as part of comprehensive oral care regimen: randomized placebo-controlled trial. BMC Complement Altern Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31752836/"
+   },
+   {
+    "title": "Deguchi Y, Miyazaki K. Anti-hyperglycemic and anti-hyperlipidemic effects of guava leaf extract. Nutr Metab 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20181067/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "syzygium-aromaticum",
+  "scientific": "Syzygium aromaticum",
+  "synonyms": [
+   "Eugenia caryophyllus"
+  ],
+  "common": "Clove",
+  "otherNames": [
+   "Laung / lawang",
+   "Qaranfal / qoranful",
+   "Nägelein (German)",
+   "Nelkenöl (German, the oil)",
+   "Clou de girofle (French)"
+  ],
+  "family": "Myrtaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried flower buds",
+   "essential oil of the buds"
+  ],
+  "summary": "The dried flower bud of a Moluccan tree. Its oil, 60–95% eugenol, is the classic folk remedy for toothache. EMA recognises clove oil as a traditional medicine for minor mouth inflammation and as a stop-gap for the pain of a decayed tooth. Swallowed, the oil is dangerous, especially to small children.",
+  "actions": [
+   "analgesic",
+   "antibacterial",
+   "antifungal",
+   "anti-inflammatory",
+   "carminative"
+  ],
+  "systems": [
+   "mouth-throat",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "EMA traditional-use indication: temporary relief of toothache due to a dental cavity, as a provisional measure until dental care. WHO lists no uses supported by clinical data. In one small blinded study, clove gel numbed the gum before a needle stick about as well as benzocaine gel, and both beat placebo.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for symptomatic treatment of minor inflammations of the mouth or throat, as a mouthwash with 1–5% oil. WHO records local use for minor mouth infections.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "WHO records traditional use as lozenges for sore throats and coughs with the common cold.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "WHO records use as an antiseptic dressing for minor wounds and on minor skin infections. Clove extracts and eugenol inhibit bacteria and fungi in the laboratory.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "WHO lists dyspepsia among folk uses that are not supported by experimental or clinical data.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Eugenol / zinc oxide–eugenol",
+    "uses": "Zinc oxide–eugenol paste is one of the dressings used for dry socket; a Cochrane review found very-low-certainty evidence that Alvogyl eased pain at day 7 better than zinc oxide–eugenol."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Nelkenöl / clove oil",
+    "uses": "Oil applied on cotton wool to an aching tooth; EMA accepts this on the basis of long-standing use."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "essential oil",
+    "how": "A small piece of cotton wool soaked in the oil (or a diluted solution) and placed on the decayed part of the tooth, avoiding the gums.",
+    "amount": "EMA monograph (2011): undiluted oil, or solutions of at least 50%, or 20% gels; repeat after 20 minutes, then every 2 hours if needed, for no more than 1 week (adults only).",
+    "for": [
+     "toothache"
+    ]
+   },
+   {
+    "form": "gargle / mouthwash",
+    "how": "Mouthwash containing a small percentage of clove oil.",
+    "amount": "EMA monograph (2011): mouthwashes corresponding to 1–5% essential oil, several times daily, for no more than 1 week (adults only).",
+    "for": [
+     "mouth",
+     "sore-throat"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried buds steeped in hot water.",
+    "amount": "WHO monograph (vol. 2), citing the British Herbal Pharmacopoeia: 3–5 g crude drug as an infusion, preferably taken hot, three times daily.",
+    "for": [
+     "indigestion"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "eugenol",
+    "note": "60–95% of the essential oil; antimicrobial, inhibits prostaglandin synthesis and platelet aggregation in the laboratory"
+   },
+   {
+    "name": "eugenol acetate",
+    "note": "2–27% of the oil"
+   },
+   {
+    "name": "α- and β-caryophyllene",
+    "note": "5–10% of the oil"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": true,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA/HMPC community herbal monograph on clove oil (Caryophylli floris aetheroleum), adopted 2011. WHO monographs vol. 2: Flos Caryophylli."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 (no adequate data). Swallowing 5–10 ml of clove oil has caused life-threatening poisoning in children under 2.",
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelet drugs",
+     "effect": "Eugenol inhibits platelet aggregation in laboratory tests (WHO). No clinical interaction is documented; EMA reports no interactions.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Hypersensitivity to clove oil or to Peru balsam (EMA)",
+    "Allergy to plants of the Myrtaceae family (WHO)"
+   ],
+   "sideEffects": [
+    "Irritation of the mouth lining and allergic reactions (EMA)",
+    "Allergic contact dermatitis with regular handling (WHO)"
+   ],
+   "toxicity": "Swallowed oil can cause CNS depression, anion-gap acidosis, liver damage, low blood sugar, seizures and coma (EMA). LiverTox: therapeutic doses have not caused liver injury, but overdose can cause severe liver injury; N-acetylcysteine has been used as an antidote. Keep the oil away from children."
+  },
+  "history": "WHO describes the buds as taking the form of nails before they open. The tree is indigenous to the Moluccas and southern Philippines and is now cultivated in Madagascar, Tanzania, Indonesia, Malaysia, Sri Lanka and South America.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Syzygium aromaticum, floris aetheroleum (2011)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-syzygium-aromaticum-l-merill-et-l-m-perry-floris-aetheroleum_en.pdf"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Flos Caryophylli",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "Alqareer A et al. The effect of clove and benzocaine versus placebo as topical anesthetics. J Dent 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16530911/"
+   },
+   {
+    "title": "LiverTox: Eugenol (Clove Oil)",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK551727/"
+   },
+   {
+    "title": "Daly BJ et al. Local interventions for the management of alveolar osteitis (dry socket). Cochrane Database Syst Rev 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36156769/"
+   },
+   {
+    "title": "EMA: Caryophylli floris aetheroleum – herbal medicinal product",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/caryophylli-floris-aetheroleum"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "nelumbo-nucifera",
+  "scientific": "Nelumbo nucifera",
+  "common": "Sacred lotus",
+  "otherNames": [
+   "Indian lotus",
+   "Chinese water lily",
+   "Plumula Nelumbinis (seed embryo)"
+  ],
+  "family": "Nelumbonaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds",
+   "seed embryo (plumule)",
+   "leaves",
+   "stamens",
+   "flowers",
+   "rhizome"
+  ],
+  "summary": "An aquatic plant long held as a spiritual symbol in Asia. Every part of it, from rhizome to stamens, has been used in Chinese medicine for more than a thousand years, and in Indian, Thai, Japanese and Korean medicine too. Laboratory and animal research is extensive, but human trials are almost absent.",
+  "actions": [
+   "astringent",
+   "mild sedative",
+   "styptic",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "nervous",
+   "cardiovascular",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Reviews record whole-plant use for diarrhoea, gastritis and chronic dyspepsia in Asian traditional medicine. No clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "Used for insomnia and nervous disorders. In Chinese medicine the seed embryo is said to 'calm the mind'. Supporting evidence is from animal studies only.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "blood-loss",
+    "evidence": "traditional",
+    "summary": "Used as a haemostatic in Korea, India and China. In China the leaves are used for vomiting blood and for heavy uterine bleeding.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "traditional",
+    "summary": "The seed embryo is used for hypertension and arrhythmia in Chinese medicine. A 2021 review says these uses are supported only by laboratory and animal pharmacology.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "traditional",
+    "summary": "In China the leaves are used against high blood lipids, and in Thailand stamen tea is drunk to lower blood lipids and glucose. Leaf flavonoids inhibit lipase and α-glucosidase in lab tests.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "traditional",
+    "summary": "Dry-leaf tea is drunk in China and Taiwan to lose weight. The leaf alkaloid nuciferine is studied in animals for obesity.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Plumula Nelumbinis (seed embryo); lotus leaf",
+    "uses": "The embryo is used to 'clear heart heat', calm the mind and stop bleeding. The leaves are used for high blood lipids, vomiting blood, heavy uterine bleeding and fever.",
+    "text": "Chinese Pharmacopoeia (Plumula Nelumbinis)"
+   },
+   {
+    "tradition": "Indian traditional medicine",
+    "name": "Lotus",
+    "uses": "Part of traditional Indian medicine; used as a haemostatic."
+   },
+   {
+    "tradition": "Thai traditional medicine",
+    "name": "Lotus stamens",
+    "uses": "Stamens are an ingredient of Thai traditional medicines. Stamen tea is drunk for the circulation and to lower blood glucose and lipids."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Dried leaves, perianth or stamens are drunk as tea.",
+    "for": [
+     "cholesterol",
+     "weight"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Seeds are eaten fresh; rhizome powder is used medicinally; the leaves are an ingredient of the Korean dish Yeon Yip Bap."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "nuciferine",
+    "note": "aporphine alkaloid of the leaf; studied in animals for obesity and inflammation"
+   },
+   {
+    "name": "flavonoids",
+    "note": "glycosides of quercetin and related flavonols; inhibit α-amylase, α-glucosidase and lipase in lab tests"
+   },
+   {
+    "name": "seed-embryo alkaloids",
+    "note": "the embryo yields more than 130 compounds, including alkaloids, flavonoids and polysaccharides"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Plumula Nelumbinis is official in the Chinese Pharmacopoeia and used both as food and as medicine. No EMA, WHO or Commission E monograph was found."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "sideEffects": [
+    "No clinical safety data found. Seed extracts showed no acute toxicity in mice at 1000 mg/kg"
+   ],
+   "toxicity": "A 2021 review notes that the toxicology of the seed embryo is still incompletely studied."
+  },
+  "history": "The lotus has been eaten as a vegetable and used as a medicine for more than 2,000 years. China now produces over 800,000 tonnes of lotus leaves a year for traditional medicine and industry.",
+  "sources": [
+   {
+    "title": "Tungmunnithum D et al. Flavonoids from Nelumbo nucifera, a medicinal plant: uses in traditional medicine, phytochemistry and pharmacological activities. Medicines (Basel) 2018",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6313397/"
+   },
+   {
+    "title": "Chen G et al. Research advances in traditional and modern use of Nelumbo nucifera. Crit Rev Food Sci Nutr 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30633540/"
+   },
+   {
+    "title": "Chen S et al. Plumula Nelumbinis: a review of traditional uses, phytochemistry, pharmacology, pharmacokinetics and safety. J Ethnopharmacol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33011369/"
+   },
+   {
+    "title": "Wan Y et al. Nuciferine, an active ingredient derived from lotus leaf, lights up the way for the potential treatment of obesity. Pharmacol Res 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34826599/"
+   },
+   {
+    "title": "Mukherjee PK et al. The sacred lotus (Nelumbo nucifera): phytochemical and therapeutic profile. J Pharm Pharmacol 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19298686/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "olea-europaea",
+  "scientific": "Olea europaea",
+  "common": "Olive",
+  "otherNames": [
+   "Ölbaumblätter (German, leaf)",
+   "Olivier (French)",
+   "Olivo (Spanish, Italian)",
+   "Maslinov list (Croatian, leaf)"
+  ],
+  "family": "Oleaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit oil",
+   "leaves"
+  ],
+  "summary": "The olive gives two medicines of very different standing. Extra-virgin olive oil is the central fat of the Mediterranean diet: in the large PREDIMED trial it lowered cardiovascular events, and cohort studies link it to less heart disease and type 2 diabetes. The leaf has only an EMA traditional-use monograph, as a mild diuretic, and small, inconsistent trials for blood pressure and blood sugar.",
+  "actions": [
+   "antioxidant",
+   "diuretic",
+   "hypotensive"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "heart",
+    "evidence": "moderate",
+    "summary": "In PREDIMED (7,447 Spaniards at high cardiovascular risk, about 4.8 years), a Mediterranean diet with free extra-virgin olive oil cut major cardiovascular events compared with a low-fat control diet (3.8% vs 4.4%; HR 0.69). The trial was retracted and re-analysed in 2018 because of randomisation problems, and the result held. Cochrane judged its effect on strokes to be of moderate quality, and found little or no effect on cardiovascular or total mortality.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "In a 2022 meta-analysis of cohort studies, each extra 25 g/day of olive oil was associated with a 22% lower risk of type 2 diabetes. This is observational evidence, not proof of cause.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "moderate",
+    "summary": "EFSA accepted, and the EU authorised (Regulation 432/2012), a claim that olive-oil polyphenols contribute to the protection of blood lipids from oxidative stress, for oils providing at least 5 mg hydroxytyrosol and derivatives per 20 g. This concerns LDL oxidation, not cholesterol levels.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "EMA traditional use of olive leaf to promote renal water elimination in mild water retention, after a doctor has excluded serious conditions. Clinical evidence was judged insufficient.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A 2024 meta-analysis of 12 small trials of olive leaf extract (703 adults, up to 12 weeks) found inconsistent results. Only two trials showed lower blood pressure, and the evidence was rated low quality.",
+    "sources": [
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Oleae folium (olive leaf)",
+    "uses": "Leaf tea or decoction as a traditional diuretic; accepted by EMA as traditional use."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Extra-virgin olive oil",
+    "uses": "Studied as the main fat of the Mediterranean diet for cardiovascular prevention."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Fresh or dried leaves simmered in water until reduced to about 100 ml.",
+    "amount": "EMA monograph (2017): 10 g fresh or 5 g dried leaves in 150 ml water as a decoction, twice daily (morning and evening), adults; traditionally for 2–4 weeks.",
+    "for": [
+     "oedema"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Dried, cut leaves steeped in hot water.",
+    "amount": "EMA monograph (2017): 6–10 g up to 3 times daily (6–30 g a day), adults.",
+    "for": [
+     "oedema"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "Powdered dried leaf in capsules or tablets.",
+    "amount": "EMA monograph (2017): 275 mg 3–5 times daily or 210–400 mg 3 times daily (630–1375 mg a day), adults.",
+    "for": [
+     "oedema"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Extra-virgin olive oil used as the main culinary fat.",
+    "amount": "EU claim (Regulation 432/2012): the benefit relates to a daily intake of 20 g of qualifying olive oil.",
+    "for": [
+     "heart",
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hydroxytyrosol and its derivatives",
+    "note": "olive-oil polyphenols covered by the EU health claim"
+   },
+   {
+    "name": "oleuropein",
+    "note": "phenolic of the leaf, thought to lower cholesterol and inflammation (animal data, MSK)"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "traditional",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "EMA/HMPC European Union herbal monograph on Olea europaea L., folium (2017): traditional use as a diuretic. EU health claim for olive-oil polyphenols (Regulation (EC) 432/2012)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: olive leaf not recommended under 18 (no adequate data).",
+   "interactions": [],
+   "contraindications": [
+    "Olive leaf: conditions where reduced fluid intake is recommended, such as severe heart or kidney disease (EMA)"
+   ],
+   "sideEffects": [
+    "Olive leaf: none known (EMA)",
+    "Olive pollen can cause respiratory allergy (MSK)"
+   ]
+  },
+  "history": "In the 1960s the Seven Countries Study showed that Mediterranean populations had lower death rates from coronary heart disease, which led to the study of their diet. PREDIMED, first reported in 2013, was withdrawn and republished in 2018 after randomisation irregularities were found at some sites.",
+  "sources": [
+   {
+    "title": "Estruch R et al. Primary prevention of cardiovascular disease with a Mediterranean diet supplemented with extra-virgin olive oil or nuts. N Engl J Med 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29897866/"
+   },
+   {
+    "title": "Rees K et al. Mediterranean-style diet for the primary and secondary prevention of cardiovascular disease. Cochrane Database Syst Rev 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30864165/"
+   },
+   {
+    "title": "Martínez-González MA et al. Effect of olive oil consumption on cardiovascular disease, cancer, type 2 diabetes, and all-cause mortality: systematic review and meta-analysis. Clin Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36343558/"
+   },
+   {
+    "title": "EFSA NDA Panel. Scientific opinion on health claims related to polyphenols in olive and protection of LDL particles from oxidative damage. EFSA J 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42078706/"
+   },
+   {
+    "title": "Mastralexi A et al. Addressing analytical requirements to support health claims on 'olive oil polyphenols' (EC Regulation 432/2012). J Agric Food Chem 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24576103/"
+   },
+   {
+    "title": "EMA: Oleae folium – herbal medicinal product (EU herbal monograph, 2017)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/oleae-folium"
+   },
+   {
+    "title": "Álvares AA et al. Olive leaf extract effect on cardiometabolic risk factors: systematic review and meta-analysis of RCTs. Nutr Rev 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38287654/"
+   },
+   {
+    "title": "MSK About Herbs: Olive leaf (patient summary)",
+    "url": "https://mskcc.org/pdf/cancer-care/patient-education/herbs/olive-leaf"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "vanilla-planifolia",
+  "scientific": "Vanilla planifolia",
+  "common": "Vanilla orchid",
+  "otherNames": [
+   "Tlilxochitl (Aztec name for the pod)"
+  ],
+  "family": "Orchidaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "cured fruit (pod)"
+  ],
+  "summary": "An orchid whose cured pods give vanilla; the Totonac of Mexico were among the first to domesticate it and the Aztecs mixed it with cacao. Vanilla was once believed to help stomach ailments, but no clinical evidence supports any medicinal use; it is a flavouring and an occasional cause of skin allergy.",
+  "actions": [
+   "carminative"
+  ],
+  "systems": [
+   "digestive",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "The liquid extracted from the pods was once believed to help various stomach ailments, according to a general reference source. No clinical trials were found.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Tlilxochitl",
+    "uses": "The Totonac grew vanilla and used it in temples and amulets. The Aztecs used it to flavour food and drink, often mixed with cacao."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "vanillin",
+    "note": "main aroma compound; anti-inflammatory and antioxidant in laboratory studies only"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "notes": "Used as a food flavouring. A 2025 cosmetic-ingredient safety panel judged 7 vanilla-derived ingredients safe in cosmetics when formulated to be non-sensitising; data were insufficient for the flower and leaf-cell extracts."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "interactions": [],
+   "contraindications": [
+    "Known allergy to vanilla or vanillin"
+   ],
+   "sideEffects": [
+    "Hypersensitivity to vanilla or vanillin is rare, usually a limited itchy rash or swelling; long-term exposure may cause occupational sensitisation",
+    "Sap of the living vine can cause moderate to severe contact dermatitis; calcium oxalate crystals are thought to be responsible",
+    "A near-fatal anaphylaxis after vanilla ice cream has been reported, attributed to cross-reactivity"
+   ]
+  },
+  "history": "Hernán Cortés is credited with bringing vanilla and chocolate to Europe in the 1520s. Mexico remained the main producer until the mid-19th century. Outside Mexico the flowers must be pollinated by hand, a technique discovered on Réunion in 1841 by Edmond Albius, a 12-year-old enslaved boy.",
+  "sources": [
+   {
+    "title": "Wikipedia: Vanilla (history, medicinal use and dermatitis sections)",
+    "url": "https://en.wikipedia.org/wiki/Vanilla"
+   },
+   {
+    "title": "Lis K. Vanilla and vanillin as probable causes of hypersensitivity reactions and vaping cytotoxicity. Curr Issues Mol Biol 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42651770/"
+   },
+   {
+    "title": "Jappe U et al. Anaphylaxis to vanilla ice cream: a near fatal cross-reactivity phenomenon. J Eur Acad Dermatol Venereol 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28662315/"
+   },
+   {
+    "title": "Johnson W Jr et al. Safety assessment of vanilla as used in cosmetics. Int J Toxicol 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40673538/"
+   },
+   {
+    "title": "Singh S et al. Vanillin: a review on the therapeutic potential as an anti-inflammatory agent. Recent Adv Inflamm Allergy Drug Discov 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40739685/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "papaver-somniferum",
+  "scientific": "Papaver somniferum",
+  "common": "Opium poppy",
+  "otherNames": [
+   "Yingsuqiao (Chinese, poppy husk: Pericarpium Papaveris)"
+  ],
+  "family": "Papaveraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "latex of the unripe capsule (opium)",
+   "capsule husk",
+   "seeds (food)"
+  ],
+  "summary": "The source of opium, used since ancient Mesopotamia. Its latex yields morphine and codeine (both on the WHO Model List of Essential Medicines), papaverine and noscapine. The same alkaloids cause dependence and, in overdose, stop breathing; home preparations such as poppy-seed tea have killed people. Not for home use.",
+  "actions": [
+   "analgesic",
+   "antitussive",
+   "antispasmodic",
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous",
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "strong",
+    "summary": "Morphine, isolated from opium by Sertürner in 1804, and codeine are approved analgesics on the WHO Model List of Essential Medicines. They are prescription medicines given in measured doses, never home preparations of the plant.",
+    "sources": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "Noscapine, an opium alkaloid, has long been used as a cough suppressant; cultivated opium poppy remains its only commercial source. Opium itself was historically valued as an antitussive. Clinical trial evidence for noscapine was not reviewed here.",
+    "sources": [
+     4,
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Opium's antidiarrhoeal effect was recognised long before its alkaloids were isolated. Today opioid antidiarrhoeals are pharmaceutical products.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "circulation",
+    "evidence": "limited",
+    "summary": "Papaverine, a phosphodiesterase-inhibiting opium alkaloid, is applied topically by surgeons to relieve spasm of blood vessels during microsurgery. Evidence is mostly experimental.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Yingsuqiao (Pericarpium Papaveris)",
+    "uses": "Poppy husk is a regulated Chinese medicinal material. Analytical chemists have developed methods to detect it where it has been illegally added to foods."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Morphine, codeine, noscapine, papaverine, thebaine",
+    "uses": "The isolated alkaloids are the medicines. Opium was once sold over the counter as pills and tinctures, until laws restricted prescribing and closed opium dens."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "morphine",
+    "note": "principal analgesic alkaloid; isolated by Sertürner in 1804; direct precursor of heroin"
+   },
+   {
+    "name": "codeine",
+    "note": "opioid analgesic (WHO Model List: pain)"
+   },
+   {
+    "name": "thebaine",
+    "note": "high-thebaine seed teas caused strychnine-like poisoning (spasms, rigidity, convulsions)"
+   },
+   {
+    "name": "papaverine",
+    "note": "phosphodiesterase inhibitor; topical vasodilator in microsurgery"
+   },
+   {
+    "name": "noscapine",
+    "note": "phthalideisoquinoline alkaloid; cough suppressant"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "drug": "Morphine and codeine (WHO Model List of Essential Medicines, opioid analgesics); noscapine (cough suppressant); papaverine (vasodilator)",
+   "notes": "Legislation in the 19th–20th centuries restricted opium sales to prescription and outlawed opium dens; opioids remain prescription-only controlled medicines."
+  },
+  "safety": {
+   "rating": "toxic",
+   "children": "Children have been poisoned after opium was used as a folk remedy, mainly in traditional opium-producing regions and in emigrant communities. Not for home use in children under any circumstances.",
+   "interactions": [
+    {
+     "with": "MAO inhibitors (including linezolid and moclobemide)",
+     "effect": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it.",
+     "severity": "major"
+    },
+    {
+     "with": "benzodiazepines, alcohol and other sedatives",
+     "effect": "Additive depression of the central nervous system and breathing. Deaths after poppy-seed tea have involved other sedatives such as phenazepam.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Any home preparation of pods, latex or unwashed seeds (poppy-seed or pod tea)",
+    "Use outside medical prescription"
+   ],
+   "sideEffects": [
+    "Drowsiness and depressed breathing",
+    "Dependence and addiction",
+    "Constipation; large amounts of raw seed have caused fatal bowel obstruction"
+   ],
+   "toxicity": "Opium and home teas have caused fatal overdoses. In 2022–23 a batch of non-food-grade, high-thebaine poppy seeds in Australia caused 40 poisonings from seed tea: muscle spasms, rigidity, convulsions, kidney injury, two cardiac arrests and one death. LactMed: maternal opioids can sedate breastfed newborns, and drowsiness, poor feeding, breathing difficulty or limpness needs urgent medical attention. Poppy-seed foods can also cause positive opiate drug tests. Not for home use."
+  },
+  "history": "Opium has been used since ancient Mesopotamia, at first credited with near-magical powers, until its analgesic, antitussive and antidiarrhoeal properties were understood. Sertürner isolated morphine in 1804. Opium pills and tinctures sold without prescription led to consumer-protection and prescribing laws.",
+  "sources": [
+   {
+    "title": "WHO eEML: Morphine (Model List of Essential Medicines)",
+    "url": "https://list.essentialmeds.org/medicines/12"
+   },
+   {
+    "title": "Presley CC, Lindsley CW. DARK classics in chemical neuroscience: opium, a historical perspective. ACS Chem Neurosci 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30247870/"
+   },
+   {
+    "title": "Devereaux AL et al. DARK classics in chemical neuroscience: morphine. ACS Chem Neurosci 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29757600/"
+   },
+   {
+    "title": "WHO eEML: Codeine (Model List of Essential Medicines)",
+    "url": "https://list.essentialmeds.org/medicines/16"
+   },
+   {
+    "title": "Chen X et al. Noscapine comes of age. Phytochemistry 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25583437/"
+   },
+   {
+    "title": "Vargas CR et al. A systematic review of topical vasodilators for the treatment of intraoperative vasospasm in reconstructive microsurgery. Plast Reconstr Surg 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25909299/"
+   },
+   {
+    "title": "Gillman PK. Monoamine oxidase inhibitors, opioid analgesics and serotonin toxicity. Br J Anaesth 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16051647/"
+   },
+   {
+    "title": "Martínez MA, Ballesteros S. Opium poisoning in modern times: an overview. Forensic Sci Int 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31336283/"
+   },
+   {
+    "title": "Isoardi KZ et al. A cluster of acute thebaine poisonings from non-food grade poppy seeds in the Australian food supply. Clin Toxicol 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37855308/"
+   },
+   {
+    "title": "Bailey K et al. Fatality involving the ingestion of phenazepam and poppy seed tea. J Anal Toxicol 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21819799/"
+   },
+   {
+    "title": "Schuppener LM et al. Death due to complications of bowel obstruction following raw poppy seed ingestion. J Forensic Sci 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28543087/"
+   },
+   {
+    "title": "LactMed: Morphine",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501237/"
+   },
+   {
+    "title": "Zhang X et al. Fast determination of pericarpium papaveris illegally added in foods. Se Pu 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29372758/"
+   },
+   {
+    "title": "Lachenmeier DW et al. Poppy seed foods and opiate drug testing: where are we today? Ther Drug Monit 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19901868/"
+   }
+  ],
+  "checked": "2026-10-23"
+ }
+]

@@ -1,0 +1,4085 @@
+[
+ {
+  "slug": "passiflora-edulis",
+  "scientific": "Passiflora edulis",
+  "synonyms": [
+   "Passiflora edulis f. flavicarpa (yellow passion fruit)",
+   "Passiflora edulis f. edulis (purple passion fruit)"
+  ],
+  "common": "Passion fruit",
+  "family": "Passifloraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit pulp and juice",
+   "fruit peel (rind)",
+   "leaves",
+   "seeds"
+  ],
+  "summary": "A tropical fruit whose leaves and fruit are used as calming folk remedies in Brazil, China and elsewhere, and whose rind and seeds have been tested in a few small trials. It is easily confused with its relative Passiflora incarnata, the 'passionflower' of European herbal medicine: almost all the clinical and regulatory work on passionflower for anxiety and sleep concerns P. incarnata, not this species.",
+  "actions": [
+   "mild sedative",
+   "anxiolytic",
+   "antioxidant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "nervous",
+   "respiratory",
+   "musculoskeletal",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "Leaf and fruit preparations are used as sedatives in folk medicine in Brazil and elsewhere in the Americas, and the Chinese materia medica ZhongHuaBenCao lists insomnia among its uses. Extracts of the aerial parts were sedative at high doses in mice; there are no trials in people with insomnia.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "traditional",
+    "summary": "Used for 'nerves' in folk medicine; mouse studies found anxiolytic effects at low doses and sedation at high doses. A Cochrane review of 'passiflora' for anxiety found only two small trials and could draw no conclusions, and the passionflower trials generally used P. incarnata.",
+    "sources": [
+     0,
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "One 4-week randomised, placebo-controlled trial of purple passion fruit peel extract (150 mg/day) in adults with asthma reported less wheeze, cough and breathlessness and a rise in forced vital capacity, but no change in FEV1. It has not been independently repeated.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "One small randomised trial (33 patients with knee osteoarthritis) found that purple passion fruit peel extract, 150 mg daily for 2 months, reduced WOMAC pain and stiffness scores by about 18–20% compared with placebo.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Results with yellow passion fruit rind flour in type 2 diabetes are mixed: a 2020 meta-analysis reported a small effect on HbA1c, while an 8-week randomised trial found no improvement in blood glucose or HbA1c.",
+    "sources": [
+     5,
+     6
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "ZhongHuaBenCao lists the plant as a decoction for cough and hoarseness, along with constipation, painful periods, joint pain and dysentery.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Brazilian folk medicine",
+    "name": "Yellow passion fruit",
+    "uses": "Leaves and fruit as a calming remedy and for sleeplessness; yellow passion fruit juice, tinctures and tablets are sold as folk remedies."
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Passion fruit",
+    "uses": "Decoction for cough, dry throat and hoarseness, constipation, painful periods, joint pain, dysentery and insomnia.",
+    "text": "ZhongHuaBenCao"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "The dried plant simmered in water and drunk as a tea.",
+    "amount": "ZhongHuaBenCao (as cited by He et al. 2020): 10–15 g taken orally as a decoction.",
+    "for": [
+     "cough",
+     "insomnia"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The ripe pulp and juice are eaten or drunk as food; the unripe fruit and the leaves are not eaten raw.",
+    "for": []
+   }
+  ],
+  "compounds": [
+   {
+    "name": "isoorientin",
+    "note": "C-glycosyl flavone; identified as a main sedative and anxiolytic constituent in mouse studies"
+   },
+   {
+    "name": "vitexin, orientin and other C-glycosyl flavones",
+    "note": "flavonoids of the leaves"
+   },
+   {
+    "name": "piceatannol",
+    "note": "stilbene of the seeds; one small human trial on insulin sensitivity"
+   },
+   {
+    "name": "cyanogenic glycosides (prunasin, sambunigrin, passiedulin-type allosides)",
+    "note": "in leaves, stems and unripe fruit; release cyanide when crushed"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "The EMA monograph 'Passiflorae herba' and Commission E approval for passionflower apply to Passiflora incarnata, not to passion fruit. Products labelled 'passion flower' should state which species they contain."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "The ripe fruit is a normal food. No data on leaf or peel extracts in children.",
+   "interactions": [
+    {
+     "with": "sedatives (benzodiazepines, sleep medicines, alcohol)",
+     "effect": "Theoretical additive drowsiness from leaf extracts, based on sedation seen in animal studies.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Allergy to passion fruit"
+   ],
+   "sideEffects": [
+    "No adverse effects were reported in the small peel-extract trials"
+   ],
+   "toxicity": "Leaves, stems and unripe fruit contain cyanogenic glycosides; ripe pulp eaten as food is considered safe."
+  },
+  "history": "He et al. (2020) record its folk use as a tonic, digestive, sedative and diuretic in China, South America and India, and note that, despite this long use, the plant has hardly been tested in human trials. Its leaves are widely used as a sedative tea, which is why passion-fruit remedies are easily confused with the passionflower (P. incarnata) of European herbal medicine.",
+  "sources": [
+   {
+    "title": "Passiflora edulis: an insight into current researches on phytochemistry and pharmacology. Front Pharmacol 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32508631/"
+   },
+   {
+    "title": "Anxiolytic and sedative activities of Passiflora edulis f. flavicarpa. J Ethnopharmacol 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20051259/"
+   },
+   {
+    "title": "Passiflora for anxiety disorder. Cochrane Database Syst Rev 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17253512/"
+   },
+   {
+    "title": "Oral administration of the purple passion fruit peel extract reduces wheeze and cough and improves shortness of breath in adults with asthma. Nutr Res 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19083404/"
+   },
+   {
+    "title": "Oral intake of purple passion fruit peel extract reduces pain and stiffness and improves physical function in adult patients with knee osteoarthritis. Nutr Res 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20934601/"
+   },
+   {
+    "title": "Effectiveness of passion fruit peel flour versus turmeric flour on glycemic control: systematic review and meta-analysis. Curr Diabetes Rev 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31738145/"
+   },
+   {
+    "title": "The effect of flour from the rind of the yellow passion fruit on glycemic control of people with type 2 diabetes: a randomized clinical trial. J Diabetes Metab Disord 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28428951/"
+   },
+   {
+    "title": "Cyanogenic allosides and glucosides from Passiflora edulis and Carica papaya. Phytochemistry 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12150815/"
+   },
+   {
+    "title": "EMA/HMPC: Passiflorae herba (Passiflora incarnata L.)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/passiflorae-herba"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "harpagophytum-procumbens",
+  "scientific": "Harpagophytum procumbens",
+  "synonyms": [
+   "Harpagophytum zeyheri (second source species in trade)"
+  ],
+  "common": "Devil's claw",
+  "otherNames": [
+   "Teufelskralle (German)",
+   "Griffe du diable (French)",
+   "Sengaparile (Tswana)",
+   "Otjihangatene (Otjiherero)",
+   "Duiwelsklou (Afrikaans)",
+   "Grapple plant"
+  ],
+  "family": "Pedaliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "secondary storage roots (tubers)"
+  ],
+  "summary": "A creeping plant of the Kalahari whose bitter storage roots were used by Herero, Nama and other southern African healers, and which became one of Germany's best-selling herbal medicines for joint and back pain. Trials suggest a modest effect on low back pain and osteoarthritis, but the evidence is of low quality.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic",
+   "bitter"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "back-pain",
+    "evidence": "limited",
+    "summary": "A Cochrane review (2014) found low-quality evidence from two trials (315 people) that extracts standardised to 50 or 100 mg harpagoside daily may reduce short-term pain and use of rescue painkillers compared with placebo; one very-low-quality trial found it roughly equivalent to rofecoxib 12.5 mg.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "In a 4-month double-blind trial in knee and hip osteoarthritis, devil's claw was as effective as diacerhein and patients used fewer painkillers. Systematic reviews rate the overall evidence as limited to moderate, depending on the preparation. EMA accepts traditional use for minor joint pain.",
+    "sources": [
+     0,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "appetite",
+    "evidence": "traditional",
+    "summary": "EMA recognises traditional use where there is temporary loss of appetite, based on long use of this very bitter root.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for mild digestive disorders such as bloating and flatulence; recorded Namibian uses are mainly digestive.",
+    "sources": [
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Southern African healers used infusions and decoctions for fever, pain, in childbirth and as a tonic, and the dry powder as a wound dressing.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Otjihangatene (Herero); sengaparile (Tswana)",
+    "uses": "Infusions and decoctions for digestive complaints, pain, fever, midwifery and as a tonic; dry powder on wounds. In 1907 the Herero Samuel Kariko described its use for cough, diarrhoea, constipation and venereal disease.",
+    "text": "Hellwig's 1907 report from German South-West Africa, as reviewed in Pharmaceuticals 2021"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Teufelskralle / devil's claw",
+    "uses": "Tea and later standardised extracts for rheumatic pain, back pain and loss of appetite; registered in Germany as a medicine from 1977."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Chopped root left to steep in boiling water for a long time (8 hours in the EMA monograph), then divided into three doses.",
+    "amount": "EMA monograph (2016): 4.5 g in 500 ml water daily for minor joint pain; 1.5 g in 250 ml daily for digestive complaints. Adults only.",
+    "for": [
+     "arthritis",
+     "indigestion",
+     "appetite"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Water or ethanol extracts in tablets or capsules; trials used doses standardised by harpagoside content.",
+    "amount": "Cochrane review 2014: trials used extracts giving 50–100 mg harpagoside daily. EMA lists extract-specific doses (e.g. aqueous dry extract 5–10:1, 600–800 mg daily).",
+    "for": [
+     "back-pain",
+     "arthritis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "harpagoside",
+    "note": "iridoid glycoside used to standardise extracts; anti-inflammatory in lab studies"
+   },
+   {
+    "name": "harpagide and procumbide",
+    "note": "related iridoid glycosides"
+   },
+   {
+    "name": "verbascoside (acteoside)",
+    "note": "phenylethanoid glycoside"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "Listed in the European Pharmacopoeia since 1995, and the subject of a German Commission E monograph (1990) and ESCOP monographs. Almost all supply is wild-harvested in Namibia, with smaller amounts from Botswana and South Africa; exports reached about 1,000 tonnes of dried tuber in peak years. A proposal to list devil's claw on CITES Appendix II was raised in 2000 and withdrawn in 2004 after range states introduced harvest controls; it is not CITES-listed. Look for products from certified sustainable harvesting."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: not recommended under 18 (no adequate data).",
+   "interactions": [
+    {
+     "with": "warfarin and other anticoagulants",
+     "effect": "Interference has been suggested but not conclusively shown; worth monitoring INR.",
+     "severity": "minor"
+    },
+    {
+     "with": "drugs metabolised by CYP2C9, CYP2C19 and CYP3A4",
+     "effect": "Moderate inhibition in test-tube studies; clinical relevance thought unlikely.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Active stomach or duodenal ulcer (EMA)",
+    "Gallstones: consult a doctor first (EMA)",
+    "Allergy to the plant"
+   ],
+   "sideEffects": [
+    "Diarrhoea, nausea, vomiting, abdominal pain (about 3% in trials)",
+    "Headache, vertigo",
+    "Allergic reactions: rash, hives, facial swelling"
+   ]
+  },
+  "history": "Popular accounts credit a German soldier-farmer, G. H. Mehnert, with 'discovering' the root during the 1904–08 war against the Herero and Nama; a 2021 review argues this story is marketing and that the knowledge came from Namibian healers, recorded by the colonial medical officer Hellwig in 1907. Mehnert exported it under the name 'Harpago' from the 1950s, and German and then French demand grew rapidly from the 1960s.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Harpagophytum procumbens DC. and/or H. zeyheri Decne., radix (2016)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-harpagophytum-procumbens-dc-andor-harpagophytum-zeyheri-decne-radix_en.pdf"
+   },
+   {
+    "title": "Herbal medicine for low-back pain. Cochrane Database Syst Rev 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25536022/"
+   },
+   {
+    "title": "Harpagophytum procumbens for osteoarthritis and low back pain: a systematic review. BMC Complement Altern Med 2004",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15369596/"
+   },
+   {
+    "title": "Efficacy and tolerance of Harpagophytum procumbens versus diacerhein in treatment of osteoarthritis. Phytomedicine 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11185727/"
+   },
+   {
+    "title": "From bush medicine to modern phytopharmaceutical: a bibliographic review of devil's claw (Harpagophytum spp.). Pharmaceuticals 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34451822/"
+   },
+   {
+    "title": "Systematic review on the safety of Harpagophytum preparations for osteoarthritic and low back pain. Phytother Res 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18236448/"
+   },
+   {
+    "title": "The commercial harvest of devil's claw in southern Africa: the devil's in the details. J Ethnopharmacol 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16112533/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "phyllanthus-emblica",
+  "scientific": "Phyllanthus emblica",
+  "synonyms": [
+   "Emblica officinalis"
+  ],
+  "common": "Amla (Indian gooseberry)",
+  "otherNames": [
+   "Amalaki (Sanskrit)",
+   "Amla",
+   "Indian gooseberry"
+  ],
+  "family": "Phyllanthaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (fresh or dried)"
+  ],
+  "summary": "A sour, astringent fruit that is among the most important medicines of Ayurveda: one of the three fruits of Triphala and the main ingredient of chyawanprash. Small, short trials of fruit extracts report falls in LDL cholesterol, triglycerides and C-reactive protein, but the studies are few and varied.",
+  "actions": [
+   "antioxidant",
+   "astringent",
+   "tonic",
+   "laxative",
+   "hypoglycaemic"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "digestive",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A 2023 meta-analysis of 9 small RCTs (535 people, 500–1,500 mg/day for 2–12 weeks) found LDL cholesterol about 15 mg/dL lower and triglycerides about 22 mg/dL lower than placebo, with large differences between studies; the authors urged caution.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 5 RCTs reported lower fasting blood glucose with amla supplements; the trials were short and small.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "heart",
+    "evidence": "limited",
+    "summary": "Trials report lower high-sensitivity CRP, and a study in people with type 2 diabetes found that an amla extract reduced platelet aggregation and prolonged bleeding time, both alone and with aspirin or clopidogrel. Effects on heart attacks or strokes have not been studied.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "reflux",
+    "evidence": "limited",
+    "summary": "A 4-week Iranian randomised, placebo-controlled trial in non-erosive reflux disease found that amla tablets reduced the frequency and severity of heartburn and regurgitation more than placebo.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "In Ayurveda, Triphala (amla with two Terminalia fruits) is a mild laxative and bowel tonic; a few small clinical studies of Triphala exist, but not of amla alone.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Amalaki is a classic rasayana (rejuvenative) in Ayurveda and the base of chyawanprash.",
+    "sources": [
+     4,
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Amalaki",
+    "uses": "A rasayana for strength and longevity; one of the three fruits of Triphala, used as a digestive, mild laxative and bowel tonic; the main fruit of chyawanprash.",
+    "text": "Charaka Samhita; Sushruta Samhita"
+   },
+   {
+    "tradition": "Persian / Unani medicine",
+    "name": "Amla",
+    "uses": "Traditional use for stomach complaints, which prompted Iranian trials in reflux disease."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried fruit powder, alone or as Triphala (equal parts amla, bibhitaki and haritaki), taken with water.",
+    "for": [
+     "constipation"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised fruit extracts in capsules.",
+    "amount": "Trials in the 2023 meta-analysis used 500–1,500 mg/day of fruit extract for 2–12 weeks.",
+    "for": [
+     "cholesterol",
+     "diabetes"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "Chyawanprash: a jam of amla cooked with around 50 herbs, ghee, sugar or honey and spices.",
+    "for": [
+     "tonic"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "hydrolysable tannins (emblicanins, corilagin, chebulagic acid)",
+    "note": "main polyphenols; give the astringent taste"
+   },
+   {
+    "name": "gallic acid and ellagic acid",
+    "note": "phenolic acids"
+   },
+   {
+    "name": "ascorbic acid (vitamin C)",
+    "note": "high in the fresh fruit"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "No EU, Commission E or WHO monograph. Health Canada publishes a natural health product monograph for amla."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Eaten as a food in South Asia; no data on concentrated extracts in children.",
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelets (warfarin, aspirin, clopidogrel)",
+     "effect": "An extract reduced platelet aggregation and prolonged bleeding time in people with diabetes, including when combined with aspirin or clopidogrel; possible increased bleeding risk.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes medicines",
+     "effect": "Trials report lower fasting glucose; possible additive effect.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Bleeding disorders or upcoming surgery (antiplatelet effect)"
+   ],
+   "sideEffects": [
+    "Generally well tolerated in short trials",
+    "Stomach upset or loose stools at high doses"
+   ]
+  },
+  "history": "Amalaki appears in the Charaka and Sushruta Samhitas, and Triphala has been used for over a thousand years. Chyawanprash takes its name from the sage Chyavana.",
+  "sources": [
+   {
+    "title": "Clinical effects of Emblica officinalis fruit consumption on cardiovascular disease risk factors: a systematic review and meta-analysis. BMC Complement Med Ther 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37296402/"
+   },
+   {
+    "title": "The impact of Emblica officinalis (amla) on lipid profile, glucose, and C-reactive protein: a systematic review and meta-analysis of RCTs. Diabetes Metab Syndr 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36934568/"
+   },
+   {
+    "title": "Study of pharmacodynamic interaction of Phyllanthus emblica extract with clopidogrel and ecosprin in patients with type II diabetes mellitus. Phytomedicine 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24291054/"
+   },
+   {
+    "title": "Efficacy and safety of Amla in non-erosive reflux disease: a double-blind, randomized, placebo-controlled clinical trial. J Integr Med 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29526236/"
+   },
+   {
+    "title": "Therapeutic uses of Triphala in Ayurvedic medicine. J Altern Complement Med 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28696777/"
+   },
+   {
+    "title": "Chyawanprash: a traditional Indian bioactive health supplement. Biomolecules 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31035513/"
+   },
+   {
+    "title": "Memorial Sloan Kettering: Emblica officinalis (About Herbs)",
+    "url": "https://www.mskcc.org/pdf/cancer-care/patient-education/herbs/emblica-officinalis"
+   },
+   {
+    "title": "Health Canada: Natural health product monograph, Amla (Phyllanthus emblica) (French version)",
+    "url": "https://webprod.hc-sc.gc.ca/nhpid-bdipsn/dbImages/mono_amla--phyllanthus-emblica_francais.pdf"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cedrus-libani",
+  "scientific": "Cedrus libani",
+  "common": "Cedar of Lebanon",
+  "otherNames": [
+   "Sedir / katran (Turkish; katran is the tar)"
+  ],
+  "family": "Pinaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "wood and its essential oil",
+   "resin",
+   "tar (dry-distilled wood)",
+   "cones",
+   "leaves (needles)"
+  ],
+  "summary": "The cedar of the Bible and of ancient Egyptian craft, whose wood, resin and tar have been used in embalming, on wounds and against insects. Lab and animal studies show antimicrobial, wound-healing and anti-inflammatory activity, but it has never been tested as a medicine in people.",
+  "actions": [
+   "antibacterial",
+   "antiviral",
+   "vulnerary",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "skin",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Resin and tar ('katran') are applied to wounds, eczema and warts in Turkish folk medicine. Cone essential oil sped wound healing in rat and mouse models.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "External use of the resin for eczema is recorded in an ethnobotanical survey from Mersin, Turkey; there are no clinical studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "The resin is taken internally for stomach ache in Turkish folk medicine. Not tested; essential oils and tar are not safe to swallow in quantity.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "viral",
+    "evidence": "limited",
+    "summary": "Cone and leaf extracts and the wood oil were active against herpes simplex virus type 1 in cell culture. No human data.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "parasites-skin",
+    "evidence": "limited",
+    "summary": "Cedar tar killed and repelled cat fleas and brown dog ticks in laboratory tests; this is veterinary research, not human medicine.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ancient Egyptian medicine and embalming",
+    "name": "'Cedar oil'",
+    "uses": "Herodotus lists 'cedar oil' among embalming materials. Chemical analysis of mummy balms has found himachalene-type compounds pointing to Cedrus libani, and cedar tar made by dry distillation.",
+    "text": "Herodotus (about 450 BC)"
+   },
+   {
+    "tradition": "Turkish folk medicine",
+    "name": "Sedir / katran",
+    "uses": "Resin internally for stomach ache; resin and tar externally for wounds, eczema and warts. One of the most frequently cited medicinal plants in a Mersin survey."
+   },
+   {
+    "tradition": "Middle Eastern",
+    "name": "Cedar of Lebanon",
+    "uses": "Used in Lebanese traditional medicine for infectious diseases.",
+    "text": "As reported in Phytomedicine 2008"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "Resin or tar applied to the skin, traditionally sometimes mixed with fat or beeswax.",
+    "for": [
+     "wounds",
+     "eczema"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "himachalenes (α-, β-) and himachalol",
+    "note": "main sesquiterpenes of the wood oil; markers used to identify cedar in mummy balms"
+   },
+   {
+    "name": "germacrene D and β-caryophyllene",
+    "note": "main components of leaf extracts and oil"
+   },
+   {
+    "name": "α-pinene and β-myrcene",
+    "note": "main components of the cones"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Natural populations survive in restricted areas of Lebanon, Syria and Turkey, and climate modelling predicts further loss in Lebanon. Most commercial 'cedarwood oil' comes from other species (Atlas or Himalayan cedar, or junipers), so oils sold as cedar of Lebanon may not be."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "Keep essential oils away from children; swallowing essential oils is dangerous for them.",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to conifer resins"
+   ],
+   "sideEffects": [
+    "Skin irritation or allergic contact dermatitis from oil, resin or tar"
+   ],
+   "toxicity": "Essential oils and tar are not for internal use; no human toxicity data specific to this species were found."
+  },
+  "history": "Herodotus (about 450 BC) named 'cedar oil' among Egyptian embalming materials, a point long disputed. Modern chemistry of Egyptian balms and jars has found himachalene compounds pointing to Cedrus libani, and cedar tar made by dry distillation has been identified in mummification balms of 664–332 BC.",
+  "sources": [
+   {
+    "title": "An ethnobotanical study of medicinal plants in Mersin (Turkey). Front Pharmacol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34305586/"
+   },
+   {
+    "title": "Wound repair and anti-inflammatory potential of essential oils from cones of Pinaceae: preclinical research in animal models. J Ethnopharmacol 2011",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/21816214/"
+   },
+   {
+    "title": "Phytochemical analysis and in vitro evaluation of the biological activity against herpes simplex virus type 1 of Cedrus libani. Phytomedicine 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17482448/"
+   },
+   {
+    "title": "Insecticidal potential of Cedrus libani tar against cat flea from different populations in Türkiye. Heliyon 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39553682/"
+   },
+   {
+    "title": "Phytochemical and pharmacological properties of essential oils from Cedrus species. Nat Prod Res 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28670915/"
+   },
+   {
+    "title": "Organic chemistry of embalming agents in Pharaonic and Graeco-Roman mummies. Nature 2001",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11677605/"
+   },
+   {
+    "title": "An archaeo-metabolomics approach for identifying cedar tar in archaeological samples. Sci Rep 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42086643/"
+   },
+   {
+    "title": "Cedrus libani distribution in Lebanon: past, present and future. C R Biol 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20688283/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "piper-methysticum",
+  "scientific": "Piper methysticum",
+  "common": "Kava",
+  "otherNames": [
+   "Kava-kava",
+   "Awa",
+   "Ava pepper",
+   "Yagona / yangona",
+   "Rauschpfeffer (German)"
+  ],
+  "family": "Piperaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome and roots (peeled)"
+  ],
+  "summary": "A Pacific pepper whose root is pounded and mixed with water to make the ceremonial and medicinal drink of the Pacific Islands. Extracts reduced anxiety in an early Cochrane meta-analysis, but the largest recent trial in generalised anxiety disorder found no benefit, and rare severe liver injury led to bans in several countries and to the EU refusing to issue a monograph.",
+  "actions": [
+   "anxiolytic",
+   "mild sedative",
+   "psychoactive"
+  ],
+  "systems": [
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "anxiety",
+    "evidence": "moderate",
+    "summary": "A Cochrane review (2003) of 11 trials (645 people) found kava extract lowered Hamilton Anxiety scores by about 5 points more than placebo. But a well-run 16-week trial in 171 people with generalised anxiety disorder (2020) found no benefit over placebo and more liver-test abnormalities. NCCIH summarises it as possibly helpful for anxiety but not for generalised anxiety disorder.",
+    "sources": [
+     0,
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "stress",
+    "evidence": "limited",
+    "summary": "Commission E approved kava for 'nervous anxiety, stress and restlessness'; the authors of the negative 2020 trial suggest any benefit may be for short-term, situational anxiety rather than diagnosed disorders.",
+    "sources": [
+     1,
+     4
+    ]
+   },
+   {
+    "condition": "insomnia",
+    "evidence": "against",
+    "summary": "In an internet-based randomised trial of 391 adults with anxiety and insomnia, kava was no better than placebo.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "Formerly used in Western medicine as a liquid extract for inflammation of the urinary and genital tract (Martindale); not supported by modern evidence.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Pacific / Polynesian",
+    "name": "Kava",
+    "uses": "Kava beverages have been drunk for thousands of years for ceremonial and medicinal purposes.",
+    "text": "NCCIH: Kava"
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Kava-kava / Rauschpfeffer",
+    "uses": "Standardised extracts for nervous anxiety, stress and restlessness, approved by Commission E (1990) until withdrawals in 2002."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Traditional drink: the peeled root is ground or pounded and kneaded in cold water, then strained. Liver-injury reviews point to unsuitable varieties and plant parts as one possible risk factor.",
+    "for": []
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised ethanol or acetone extracts (now restricted in many countries).",
+    "amount": "Commission E (1990): equivalent of 60–120 mg kavalactones daily, for no more than 3 months. WHO monograph: 60–210 mg kavalactones daily.",
+    "for": [
+     "anxiety"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "kavalactones (kavain, dihydrokavain, methysticin, dihydromethysticin, yangonin, desmethoxyyangonin)",
+    "note": "six compounds make up about 96% of the kavalactones; act on GABA-A receptors and sodium and calcium channels in lab studies"
+   },
+   {
+    "name": "flavokavains A, B and C",
+    "note": "chalcones of the rhizome"
+   },
+   {
+    "name": "pipermethystine",
+    "note": "an alkaloid of kava"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": true,
+   "notes": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Not recommended; no data.",
+   "interactions": [
+    {
+     "with": "alcohol",
+     "effect": "Kava potentiated sedation and impaired coordination with alcohol; drinking alcohol with kava may also add to liver risk.",
+     "severity": "major"
+    },
+    {
+     "with": "benzodiazepines and other sedatives",
+     "effect": "Additive sedation; a case of coma with alprazolam was reported.",
+     "severity": "major"
+    },
+    {
+     "with": "levodopa",
+     "effect": "One case report of reduced effect in Parkinson's disease.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Liver disease or abnormal liver tests",
+    "Regular alcohol use",
+    "Pregnancy and breastfeeding",
+    "Parkinson's disease"
+   ],
+   "sideEffects": [
+    "Rare but sometimes severe or fatal liver injury, some needing liver transplant",
+    "Digestive upset, headache, dizziness",
+    "With heavy, long-term use: kava dermopathy (dry, scaly, yellowish skin), red eyes",
+    "Tremor and poorer memory were more common than with placebo in the 2020 trial"
+   ],
+   "toxicity": "Liver injury has been linked mainly to ethanol and acetone extracts, but also to water-based drinks. Suspected factors include unsuitable plant varieties or parts, adulteration, alcohol, other drugs, genetics, and large or prolonged intake. Kava intoxication impairs coordination and visual attention."
+  },
+  "history": "The species name methysticum comes from the Greek for 'intoxicating'. In Germany kava ethanol extracts were authorised medicines from 1976 until 2002, when spontaneous reports of liver injury, including liver failure leading to transplants and deaths, led to withdrawals across Europe.",
+  "sources": [
+   {
+    "title": "Kava extract for treating anxiety. Cochrane Database Syst Rev 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12535473/"
+   },
+   {
+    "title": "Kava for generalised anxiety disorder: a 16-week double-blind, randomised, placebo-controlled study. Aust N Z J Psychiatry 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31813230/"
+   },
+   {
+    "title": "NCCIH: Kava (fact sheet)",
+    "url": "https://www.nccih.nih.gov/health/kava"
+   },
+   {
+    "title": "Kava for generalized anxiety disorder: a review of current evidence. J Altern Complement Med 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29641222/"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Piper methysticum G. Forst., rhizoma (2017)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+   },
+   {
+    "title": "An internet-based randomized, placebo-controlled trial of kava and valerian for anxiety and insomnia. Medicine 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16010204/"
+   },
+   {
+    "title": "EMA/HMPC: Public statement on Piper methysticum G. Forst., rhizoma (2017)",
+    "url": "https://www.ema.europa.eu/en/documents/public-statement/public-statement-piper-methysticum-g-forst-rhizoma_en.pdf"
+   },
+   {
+    "title": "NIH LiverTox: Kava kava",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "piper-nigrum",
+  "scientific": "Piper nigrum",
+  "common": "Black pepper",
+  "otherNames": [
+   "Kali mirch (Hindi)",
+   "Pimienta negra (Spanish)",
+   "Poivre noir (French)"
+  ],
+  "family": "Piperaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (peppercorn)",
+   "essential oil"
+  ],
+  "summary": "A widely used spice, called the 'king of spices', and a long-standing folk remedy in India. Its pungent alkaloid piperine slows the body's breakdown of some drugs, which is why it is added to curcumin supplements and why it matters for people on narrow-margin medicines. Clinical evidence for pepper as a remedy is thin: one 2019 systematic review found only a single clinical trial among more than 80 pharmacological studies.",
+  "actions": [
+   "stimulant",
+   "carminative",
+   "antibacterial",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "respiratory",
+   "mouth-throat",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "addiction",
+    "evidence": "limited",
+    "summary": "In a single 3-hour laboratory session with 48 overnight-abstinent smokers, puffing a vapour of black pepper essential oil reduced reported cigarette craving compared with a menthol or empty device. It has not been tested as a quit-smoking treatment.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "A 2019 systematic review found that in India, where most traditional records come from, pepper is used above all for ear-nose-throat and menstrual complaints, usually as powders, pills or pastes. These uses have not been tested in trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "menstrual-pain",
+    "evidence": "traditional",
+    "summary": "Menstrual disorders are among the most frequently recorded Indian folk uses in the same review; there are no clinical trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Extracts and piperine inhibit a range of bacteria in the laboratory, including biofilm formation and bacterial efflux pumps, but this has not been tested in people.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "South Asian folk medicine",
+    "name": "Kali mirch",
+    "uses": "Peppercorns, mostly powdered or made into pills and pastes, for ear-nose-throat and menstrual complaints in people and for digestive disorders in livestock."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Piperine",
+    "uses": "Used as a 'bioenhancer': 20 mg of piperine taken with 2 g of curcumin raised curcumin exposure in volunteers about 20-fold. The same effect on drug metabolism raises levels of several medicines."
+   },
+   {
+    "tradition": "Japanese clinical aromatherapy",
+    "name": "Black pepper oil",
+    "uses": "Short nasal inhalation of black pepper oil tested in nursing homes to speed the swallowing reflex in older people after stroke."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Ground or whole peppercorns used as a spice. It is unclear whether culinary amounts cause clinically meaningful drug interactions."
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Piperine extracts, usually combined with curcumin or other supplements. The human interaction studies used about 15–20 mg piperine a day."
+   },
+   {
+    "form": "inhalation",
+    "how": "Smelling black pepper essential oil for about one minute, as in a Japanese trial in post-stroke nursing-home residents with swallowing difficulty."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "piperine",
+    "note": "main pungent alkaloid; inhibits CYP3A4, CYP2C9, P-glycoprotein and glucuronidation in human studies, raising levels of some drugs"
+   },
+   {
+    "name": "piperic acid, piperlonguminine, pellitorine",
+    "note": "other amides with laboratory activity"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "notes": "No EMA herbal monograph. Sold as a food and, as piperine, as an ingredient in dietary supplements."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Used as a food spice; no data on piperine supplements in children.",
+   "interactions": [
+    {
+     "with": "phenytoin",
+     "effect": "Piperine raised phenytoin levels in healthy volunteers and, in a study of 20 patients with epilepsy, a single 20 mg dose significantly raised phenytoin AUC and peak level.",
+     "severity": "moderate"
+    },
+    {
+     "with": "propranolol and theophylline",
+     "effect": "20 mg piperine daily for 7 days raised peak level and total exposure of both drugs in small volunteer studies.",
+     "severity": "moderate"
+    },
+    {
+     "with": "CYP3A4 substrates (e.g. carbamazepine, midazolam)",
+     "effect": "Piperine raised carbamazepine exposure by about 48% and prolonged midazolam sedation.",
+     "severity": "moderate"
+    },
+    {
+     "with": "CYP2C9 substrates (e.g. diclofenac, possibly warfarin)",
+     "effect": "Diclofenac exposure rose about 68%; an effect on warfarin is possible but unproven.",
+     "severity": "moderate"
+    },
+    {
+     "with": "P-glycoprotein substrates (e.g. fexofenadine, possibly digoxin)",
+     "effect": "Fexofenadine exposure rose about 68%; effect on digoxin not established.",
+     "severity": "minor"
+    },
+    {
+     "with": "curcumin and other supplements",
+     "effect": "Piperine is added deliberately to increase their absorption; this also increases exposure to anything taken with it.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "No adverse effects were reported with 20 mg piperine in the curcumin volunteer study."
+   ]
+  },
+  "history": "India holds the largest number of recorded folk uses of pepper. In 1998 a small study in human volunteers showed that piperine raised blood levels of curcumin about 20-fold, which is why most turmeric supplements now contain black pepper extract. A 2006 Japanese trial in 105 post-stroke nursing-home residents found that sniffing black pepper oil shortened the delay before the swallowing reflex.",
+  "sources": [
+   {
+    "title": "Takooree H et al. A systematic review on black pepper (Piper nigrum L.): from folk uses to pharmacological applications. Crit Rev Food Sci Nutr 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30740986/"
+   },
+   {
+    "title": "Bano G et al. Effect of piperine on bioavailability and pharmacokinetics of propranolol and theophylline in healthy volunteers. Eur J Clin Pharmacol 1991",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/1815977/"
+   },
+   {
+    "title": "Pattanaik S et al. Effect of piperine on the steady-state pharmacokinetics of phenytoin in patients with epilepsy. Phytother Res 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16767797/"
+   },
+   {
+    "title": "Shoba G et al. Influence of piperine on the pharmacokinetics of curcumin in animals and human volunteers. Planta Med 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9619120/"
+   },
+   {
+    "title": "Pharmacy Times: Piperine drug interactions",
+    "url": "https://www.pharmacytimes.com/view/piperine-drug-interactions"
+   },
+   {
+    "title": "Rose JE, Behm FM. Inhalation of vapor from black pepper extract reduces smoking withdrawal symptoms. Drug Alcohol Depend 1994",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8033760/"
+   },
+   {
+    "title": "Ebihara T et al. A randomized trial of olfactory stimulation using black pepper oil in older people with swallowing dysfunction. J Am Geriatr Soc 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16970649/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "bacopa-monnieri",
+  "scientific": "Bacopa monnieri",
+  "synonyms": [
+   "Bacopa monniera",
+   "Herpestis monnieria"
+  ],
+  "common": "Brahmi (Water hyssop)",
+  "otherNames": [
+   "Brahmi (Sanskrit/Hindi)",
+   "Water hyssop",
+   "Herb of grace"
+  ],
+  "family": "Plantaginaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole herb (aerial parts)"
+  ],
+  "summary": "A creeping wetland herb that Ayurveda ranks among the medhya rasayanas, remedies for memory and intellect. Standardised extracts have been tested in a handful of small trials of healthy adults, with modest gains on some memory and attention-speed tests after 12 weeks. No benefit has been confirmed in large, high-quality trials, and LiverTox states it has not been shown effective for any disease.",
+  "actions": [
+   "nervine",
+   "anxiolytic",
+   "antioxidant",
+   "tonic"
+  ],
+  "systems": [
+   "mind",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "memory",
+    "evidence": "limited",
+    "summary": "A 2012 systematic review of six 12-week trials (300–450 mg extract daily) found Bacopa improved 9 of 17 free-recall memory tests; the authors called the evidence limited and other cognitive effects unproven. Trials in healthy older adults found better delayed word recall.",
+    "sources": [
+     1,
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "focus",
+    "evidence": "limited",
+    "summary": "A 2014 meta-analysis of nine trials (518 people) found faster performance on an attention test (Trail Making B, about 18 ms) and quicker choice reaction time. These are small effects, and the analysis was based on few studies.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "In one 12-week trial in 54 people over 65, anxiety scores fell with Bacopa and rose with placebo. Anxiety is a secondary outcome in a few small trials, with inconsistent results.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "depression",
+    "evidence": "limited",
+    "summary": "The same small trial in older adults found depression scores (CESD-10) fell with Bacopa; this has not been tested in people with diagnosed depression.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Brahmi",
+    "uses": "A medhya rasayana (memory-enhancing rejuvenative) and aindra rasayana; used for memory and intellect, clarity of voice, complexion and mental disorders. The name refers to Brahmā, the creator in Hindu mythology."
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Standardised Bacopa extracts (e.g. CDRI-08, BacoMind)",
+    "uses": "Extracts standardised to bacosides, tested at 300–450 mg a day for memory and attention in healthy adults. ESCOP (2025) lists forgetfulness, cognitive ageing, mental fatigue and temporary anxiety in adults."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Standardised extract taken daily; effects in trials were measured after 12 weeks.",
+    "amount": "Trials in the 2012 systematic review: 300–450 mg extract per day for 12 weeks.",
+    "for": [
+     "memory",
+     "focus"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "bacosides",
+    "note": "a family of triterpenoid saponins (bacoside A and B) thought to account for most of its effects"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "notes": "No EMA monograph. ESCOP published a monograph (Bacopae monnieri herba) in 2025."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "children": "ESCOP (2025) includes indications for children and adolescents, but trials in children are few and small; no paediatric amounts are recorded here.",
+   "interactions": [
+    {
+     "with": "thyroid hormones (levothyroxine)",
+     "effect": "May increase thyroid hormone levels (animal data); MSD Manual advises people on thyroid medicines not to take it.",
+     "severity": "moderate"
+    },
+    {
+     "with": "fluoxetine and other serotonergic antidepressants",
+     "effect": "Reported confusion, agitation and changes in blood pressure or temperature with the combination.",
+     "severity": "moderate"
+    },
+    {
+     "with": "warfarin, glipizide, diltiazem, losartan",
+     "effect": "May raise blood levels of these drugs.",
+     "severity": "moderate"
+    },
+    {
+     "with": "cholinesterase inhibitors (Alzheimer's drugs) and glaucoma medicines",
+     "effect": "Possible interaction; MSD advises talking to a doctor first.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Slow heart rate",
+    "Stomach ulcers",
+    "Thyroid disease",
+    "Intestinal or urinary obstruction",
+    "Asthma or other lung disease"
+   ],
+   "sideEffects": [
+    "Nausea, stomach cramps, more frequent stools and diarrhoea (the commonest effects in trials)",
+    "Fatigue",
+    "May slow the heart rate"
+   ],
+   "toxicity": "LiverTox: not linked to liver enzyme elevations or to clinically apparent liver injury."
+  },
+  "history": "Ayurvedic writers say Brahmi has been used since Vedic times, and classical texts class it among the medhya rasayanas for intellect. In the late 20th century India's Central Drug Research Institute in Lucknow developed a standardised extract (CDRI-08), and Australian and American trials in the 2000s tested extracts in healthy older people, finding modest effects on memory.",
+  "sources": [
+   {
+    "title": "LiverTox (NIH): Bacopa",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK603563/"
+   },
+   {
+    "title": "Pase MP et al. The cognitive-enhancing effects of Bacopa monnieri: a systematic review of randomized, controlled human clinical trials. J Altern Complement Med 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22747190/"
+   },
+   {
+    "title": "Kongkeaw C et al. Meta-analysis of randomized controlled trials on cognitive effects of Bacopa monnieri extract. J Ethnopharmacol 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24252493/"
+   },
+   {
+    "title": "Calabrese C et al. Effects of a standardized Bacopa monnieri extract on cognitive performance, anxiety, and depression in the elderly: a randomized, double-blind, placebo-controlled trial. J Altern Complement Med 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18611150/"
+   },
+   {
+    "title": "Morgan A, Stevens J. Does Bacopa monnieri improve memory performance in older persons? J Altern Complement Med 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20590480/"
+   },
+   {
+    "title": "MSD Manual (Consumer Version): Bacopa",
+    "url": "https://www.msdmanuals.com/home/special-subjects/dietary-supplements-and-vitamins/bacopa"
+   },
+   {
+    "title": "Brain enhancing ingredients from Āyurvedic medicine: quintessential example of Bacopa monniera, a narrative review. Nutrients 2013",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3635207/"
+   },
+   {
+    "title": "ESCOP monograph: Bacopae monnieri herba (Bacopa), 2025",
+    "url": "https://www.escop.com/?p=29329"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "digitalis-purpurea",
+  "scientific": "Digitalis purpurea",
+  "common": "Foxglove",
+  "otherNames": [
+   "Purple foxglove",
+   "Fingerhut (German)",
+   "Digitale pourpre (French)"
+  ],
+  "family": "Plantaginaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf (historically)",
+   "isolated cardiac glycosides"
+  ],
+  "summary": "A deadly poisonous garden plant whose leaves gave medicine one of its oldest heart drugs. William Withering's 1785 account of foxglove for 'dropsy' (fluid build-up from heart failure) is a landmark of clinical pharmacology, and its glycoside digitoxin, like digoxin from the related woolly foxglove, is still prescribed. The plant itself is not for home use: the gap between a useful and a lethal dose is very small.",
+  "actions": [
+   "cardiotonic",
+   "diuretic"
+  ],
+  "systems": [
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "heart",
+    "evidence": "strong",
+    "summary": "As prescription drugs only. In the DIG trial (6,800 patients, 1997), digoxin did not change overall mortality but cut hospital admissions for worsening heart failure (26.8% vs 34.7%). In DIGIT-HF (1,212 patients, 2025), digitoxin added to modern therapy reduced death or heart-failure admission (39.5% vs 44.1%; hazard ratio 0.82).",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "Withering's 1785 case series used powdered leaf and leaf infusions for dropsy. This is history only: the plant is not used today, and the purified drugs are prescribed for the heart failure behind such swelling.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Foxglove",
+    "uses": "Part of a secret family recipe for dropsy kept by an old woman in Shropshire, which Withering identified as foxglove in 1775.",
+    "text": "William Withering, An Account of the Foxglove and Some of Its Medical Uses (1785)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Digitoxin / digoxin",
+    "uses": "Purified cardiac glycosides that inhibit the sodium-potassium pump of heart muscle; prescribed for heart failure with careful dose and blood-level control."
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "digitoxin",
+    "note": "cardiac glycoside from foxglove; long-acting, prescription drug (DIGIT-HF trial)"
+   },
+   {
+    "name": "lanatosides / digoxin",
+    "note": "from the related woolly foxglove, Digitalis lanata, the plant source of digoxin"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "drug": "Digitoxin (from foxglove) and digoxin (from Digitalis lanata): prescription-only cardiac glycosides for heart failure.",
+   "notes": "The herb is not an accepted herbal medicine anywhere; only the purified, dosed glycosides are used, under medical supervision. German poison-centre data show reports of digitoxin exposure rising each year even as prescriptions fall."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "All parts are poisonous; keep children and pets away from the plant.",
+   "interactions": [
+    {
+     "with": "digoxin, digitoxin or other cardiac glycosides",
+     "effect": "Additive, potentially fatal toxicity.",
+     "severity": "major"
+    },
+    {
+     "with": "diuretics (through low potassium)",
+     "effect": "Low potassium is the most important trigger of digitalis toxicity, often caused by diuretics.",
+     "severity": "major"
+    },
+    {
+     "with": "amiodarone, verapamil, diltiazem, quinidine, macrolide antibiotics (erythromycin, clarithromycin), ciclosporin, itraconazole",
+     "effect": "Raise digoxin levels and precipitate toxicity.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Not for home use in any form",
+    "Kidney failure, low potassium or magnesium and high calcium increase the danger of glycosides"
+   ],
+   "sideEffects": [
+    "Nausea, vomiting and loss of appetite (often the first signs of excess)",
+    "Yellow-green halos in vision (xanthopsia), blurred vision",
+    "Slow pulse and dangerous heart rhythms"
+   ],
+   "toxicity": "All parts contain cardiac glycosides. Poisoning causes nausea, vomiting, abdominal pain, yellow-green vision, a slow pulse and almost any heart rhythm disturbance; bidirectional ventricular tachycardia is characteristic, and high potassium in an acute poisoning marks severe toxicity. Withering himself recorded pulses falling to 35–40 a minute. Treatment is emergency care with digoxin-specific antibody fragments (DigiFab). Seek emergency help after any ingestion.",
+   "lookalikes": "In 1997 FDA traced cardiac glycoside poisoning to supplements whose bulk 'plantain' was actually woolly foxglove (Digitalis lanata). Oleander also contains cardiac glycosides and causes the same poisoning."
+  },
+  "history": "In 1775 the Birmingham physician William Withering was asked about a Shropshire woman's secret family cure for dropsy and recognised foxglove as its active herb. His 1785 Account of the Foxglove, describing years of cases and warning of its poisonous effects on pulse, stomach and vision, is one of the first detailed accounts of a drug's benefits and dangers in English. Two centuries later the DIG trial (1997) and DIGIT-HF (2025) defined what its glycosides can and cannot do in heart failure.",
+  "sources": [
+   {
+    "title": "Withering W. An Account of the Foxglove and Some of Its Medical Uses (1785), Project Gutenberg",
+    "url": "https://gutenberg.org/files/24886/24886-h/24886-h.htm"
+   },
+   {
+    "title": "Digitalis Investigation Group. The effect of digoxin on mortality and morbidity in patients with heart failure. N Engl J Med 1997",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9036306/"
+   },
+   {
+    "title": "Bavendiek U et al. Digitoxin in patients with heart failure and reduced ejection fraction (DIGIT-HF). N Engl J Med 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40879434/"
+   },
+   {
+    "title": "WikEM: Digoxin toxicity",
+    "url": "https://wikem.org/wiki/Digoxin_toxicity"
+   },
+   {
+    "title": "Ecker PAM et al. Critical analysis of digitalis glycosides: declining use but increasing poison-center exposure cases for digitoxin. Eur J Clin Pharmacol 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42334625/"
+   },
+   {
+    "title": "Slifman NR et al. Contamination of botanical dietary supplements by Digitalis lanata. N Engl J Med 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9738088/"
+   },
+   {
+    "title": "Prospecting endophytic fungal assemblage of Digitalis lanata (foxglove) as a novel source of digoxin. 3 Biotech 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28324591/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "plantago-major",
+  "scientific": "Plantago major",
+  "common": "Broadleaf plantain",
+  "otherNames": [
+   "Greater plantain",
+   "Groblad (Norwegian/Swedish)",
+   "Bartang (Persian/Urdu)",
+   "Llantén (Spanish)"
+  ],
+  "family": "Plantaginaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaf",
+   "seed"
+  ],
+  "summary": "A trampled roadside weed that has been laid on wounds 'for centuries in almost all parts of the world'. Lab and animal studies support wound-healing and anti-inflammatory effects, but there are almost no human trials: one small 2024 trial of a syrup for bronchitis cough, and an older study that found no diuretic effect. Not to be confused with the plantain banana, or with ribwort plantain (P. lanceolata), the species covered by the EMA monograph.",
+  "actions": [
+   "vulnerary",
+   "anti-inflammatory",
+   "demulcent",
+   "astringent"
+  ],
+  "systems": [
+   "skin",
+   "respiratory",
+   "digestive",
+   "urinary"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "The main use of the leaf in Europe and elsewhere for centuries. Wound-healing activity has been found in animal and lab studies, but no controlled human trials have been reported.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "In one Iranian double-blind trial in 80 adults with acute bronchitis, 30 ml a day of a P. major syrup for 10 days lowered bronchitis severity scores and cough frequency more than placebo. It has not been repeated.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Recorded for diarrhoea in India and Iran, among many other folk uses; untested.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "limited",
+    "summary": "Used as a diuretic in Chinese and Vietnamese folk medicine, but a small placebo-controlled crossover study in healthy volunteers found no effect on urine output or sodium excretion.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "burns",
+    "evidence": "traditional",
+    "summary": "Leaves are applied to burns in India and among Thai hill peoples; untested in people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "traditional",
+    "summary": "In Turkey powdered leaves are taken with honey before breakfast for stomach ulcers; anti-ulcer activity has been seen only in animal studies.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Groblad ('healing leaf')",
+    "uses": "Leaves on wounds, and for skin, respiratory and digestive complaints. Culpeper recommended it for bleeding and urinary problems.",
+    "text": "Dioscorides; Henrik Harpestreng (Denmark); Simon Paulli, Flora Danica (1648); Culpeper, Complete Herbal (1649)"
+   },
+   {
+    "tradition": "Unani",
+    "name": "Tukhm-e-bartang (seed)",
+    "uses": "Seed recorded for menstrual disorders in Indo-Persian medicine; in Iran the plant is used for coughs, diarrhoea, urinary infections and toothache.",
+    "text": "Ibn al-Baitar described it in the 12th–13th century, drawing on Greek sources"
+   },
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Llantén (Spanish name)",
+    "uses": "Among the Mapuche of Chile, an infusion is taken for diabetes; the plant is also used in folk medicine of Peru and Brazil."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "poultice",
+    "how": "Fresh leaves crushed or chewed and laid on a minor cut, sting or burn; the traditional European use.",
+    "for": [
+     "wounds",
+     "insect-bites",
+     "burns"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "A leaf syrup, as tested in one Iranian bronchitis trial.",
+    "amount": "Naderi et al. 2024 trial: 30 ml a day for 10 days.",
+    "for": [
+     "cough"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "polysaccharides (mucilage)",
+    "note": "linked to wound-healing and immune-modulating activity in lab studies"
+   },
+   {
+    "name": "aucubin and other iridoid glycosides",
+    "note": "anti-inflammatory in animal studies"
+   },
+   {
+    "name": "caffeic acid derivatives (plantamajoside, acteoside) and flavonoids",
+    "note": "antioxidant and anti-inflammatory in the lab"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "notes": "No EMA monograph for P. major. The EMA's plantain monograph (revised 2025) covers ribwort plantain, Plantago lanceolata leaf, for cough and throat irritation."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No safety data for medicinal use.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No significant adverse effects in the 10-day bronchitis trial"
+   ],
+   "toxicity": "Low toxicity in rats (oral LD50 above 4 g/kg). Laboratory genotoxicity tests have given contradictory results. The leaves are eaten as a vegetable and contain only small amounts of oxalic acid and nitrate.",
+   "lookalikes": "In 1997 FDA found that bulk 'plantain' used in US supplements was contaminated with woolly foxglove (Digitalis lanata), causing cardiac glycoside poisoning and 12 product recalls. Buy only from reputable sources."
+  },
+  "history": "Its Scandinavian name groblad means 'healing leaf', and its use on wounds runs from Dioscorides through the Viking age, the Danish physician Henrik Harpestreng and Culpeper's Herbal of 1649. It followed Europeans around the world, and today folk uses are recorded from Chile to Thailand. In 1997 the FDA traced a supplement poisoning to 'plantain' that was in fact foxglove, leading to 12 product recalls.",
+  "sources": [
+   {
+    "title": "Samuelsen AB. The traditional uses, chemical constituents and biological activities of Plantago major L. A review. J Ethnopharmacol 2000",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7142308/"
+   },
+   {
+    "title": "Naderi A et al. Effect of Plantago major on cough severity in acute bronchitis: a double-blind randomized clinical trial. Caspian J Intern Med 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39359439/"
+   },
+   {
+    "title": "Slifman NR et al. Contamination of botanical dietary supplements by Digitalis lanata. N Engl J Med 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9738088/"
+   },
+   {
+    "title": "EMA: Plantaginis lanceolatae folium (ribwort plantain) herbal monograph",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-lanceolatae-folium"
+   },
+   {
+    "title": "Pink Sheet (1998): Dietary supplement recalls total 20 in 1997, 12 related to digitalis",
+    "url": "https://pink.pharmaintelligence.informa.com/PS087936/Dietary-supplement-recalls-total-20-in-1997-12-related-to-digitalis"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "plantago-ovata",
+  "scientific": "Plantago ovata",
+  "synonyms": [
+   "Plantago ispaghula"
+  ],
+  "common": "Psyllium (Blond plantain)",
+  "otherNames": [
+   "Ispaghula",
+   "Isabgol (Hindi/Urdu)",
+   "Indische Flohsamenschalen (German)"
+  ],
+  "family": "Plantaginaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed husk",
+   "seed"
+  ],
+  "summary": "The seed husk of this Indian plantain is a soluble fibre that swells to many times its weight in water. It is a licensed bulk laxative in Europe with an EMA well-established-use monograph, carries a US FDA health claim for heart disease, and in meta-analyses lowers LDL cholesterol and improves blood sugar in type 2 diabetes. It must be taken with plenty of water: dry husk can choke or block the gut.",
+  "actions": [
+   "laxative",
+   "demulcent"
+  ],
+  "systems": [
+   "digestive",
+   "cardiovascular",
+   "endocrine"
+  ],
+  "uses": [
+   {
+    "condition": "constipation",
+    "evidence": "strong",
+    "summary": "An authorised medicine for habitual constipation under the EMA well-established-use monograph. It usually acts within 12–24 hours, sometimes taking 2–3 days for the full effect.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "haemorrhoids",
+    "evidence": "moderate",
+    "summary": "EMA well-established use where soft stools are needed, for example with painful defecation after anal or rectal surgery, anal fissures and haemorrhoids.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "strong",
+    "summary": "A 2018 meta-analysis of 28 trials (1,924 people) found about 10 g a day lowered LDL cholesterol by 0.33 mmol/L (about 13 mg/dL), with similar falls in non-HDL cholesterol and apoB. The FDA allows a claim that 7 g a day of soluble fibre from psyllium husk, in a low-fat diet, may reduce heart disease risk.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "moderate",
+    "summary": "A 2014 meta-analysis of 14 trials (906 patients) found soluble fibre helped IBS (about 1 in 7 treated benefited) while bran did not. EMA lists it as an adjuvant in constipation-predominant IBS.",
+    "sources": [
+     4,
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "moderate",
+    "summary": "A 2015 meta-analysis of 35 trials found psyllium taken before meals lowered fasting glucose by about 37 mg/dL and HbA1c by about 1% in people treated for type 2 diabetes, with little effect in people with normal blood sugar. Much of the data came from the manufacturer Procter & Gamble.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Ispaghula husk",
+    "uses": "Bulk-forming laxative (ATC A06AC01) and cholesterol-lowering fibre (C10AX); the husk is 85% water-soluble fibre and absorbs up to 40 times its weight in water.",
+    "text": "EMA/HMPC Community herbal monograph (2013)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Stir the husk into a full glass of water, milk or juice and drink at once, taking more fluid afterwards. Avoid breathing in the powder. Take at least 30–60 minutes apart from other medicines, and not just before bed.",
+    "amount": "EMA monograph (2013), constipation and soft stools: 7–11 g a day in 1–3 doses for adolescents, adults and elderly; 3–8 g a day for children 6–12; each gram with about 30 ml of liquid.",
+    "for": [
+     "constipation",
+     "haemorrhoids"
+    ]
+   },
+   {
+    "form": "powder",
+    "how": "As above, as a daily fibre supplement.",
+    "amount": "EMA monograph (2013), to increase fibre intake (IBS-C, adjunct to diet for high cholesterol): 7–20 g a day in 1–3 doses for adults and adolescents; cholesterol use under medical supervision.",
+    "for": [
+     "ibs",
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "arabinoxylan mucilage",
+    "note": "highly branched soluble fibre that forms a gel; partly fermented in the colon"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "well-established",
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "drug": "Ispaghula husk bulk laxatives (licensed medicines in the EU)",
+   "notes": "EMA well-established-use monograph adopted 2006, revised 2013 (EMA/HMPC/199774/2012); a second revision was opened for data in 2024. US FDA health claim for soluble fibre from psyllium husk and coronary heart disease (21 CFR 101.81, 1998)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "likely safe",
+   "breastfeeding": "likely safe",
+   "children": "EMA: not recommended under 6 for constipation, or under 12 as a fibre supplement, for lack of efficacy data.",
+   "interactions": [
+    {
+     "with": "other oral medicines (minerals, vitamin B12, digoxin, warfarin and other coumarins, carbamazepine, lithium)",
+     "effect": "Absorption may be delayed; take psyllium at least 30–60 minutes before or after them.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes medicines (including insulin)",
+     "effect": "Blood sugar may fall; EMA advises use only under medical supervision as doses may need adjusting.",
+     "severity": "moderate"
+    },
+    {
+     "with": "thyroid hormones",
+     "effect": "Thyroid hormone dose may need adjusting; use under medical supervision.",
+     "severity": "moderate"
+    },
+    {
+     "with": "opioids and other drugs that slow the gut",
+     "effect": "Raised risk of bowel obstruction; only under medical supervision.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Narrowing or blockage of the gut, ileus, paralysis of the intestine or megacolon",
+    "Difficulty swallowing, throat problems, diseases of the oesophagus",
+    "Sudden change in bowel habit lasting more than 2 weeks, undiagnosed rectal bleeding, or failure to pass stool after a laxative",
+    "Faecal impaction",
+    "Allergy to ispaghula"
+   ],
+   "sideEffects": [
+    "Flatulence and bloating, usually settling with continued use",
+    "Choking or blockage of the throat, oesophagus or bowel if taken with too little fluid",
+    "Allergic reactions (rhinitis, conjunctivitis, bronchospasm, rash, rarely anaphylaxis), especially in health workers repeatedly breathing the powder"
+   ]
+  },
+  "history": "The EMA's committee on herbal medicines granted it well-established-use status in 2006, and in 1998 the US FDA extended its oat-fibre heart-health claim to psyllium husk, making it one of the few plant medicines with regulatory acceptance on both sides of the Atlantic.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Community herbal monograph on Plantago ovata Forssk., seminis tegumentum (EMA/HMPC/199774/2012, 2013)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/plantaginis-ovatae-seminis-tegumentum"
+   },
+   {
+    "title": "EMA/HMPC: superseded Community herbal monograph on Plantago ovata seminis tegumentum (2006)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/superseded-community-herbal-monograph-plantago-ovate-forssk-seminis-tegumentum_en.pdf"
+   },
+   {
+    "title": "US eCFR 21 CFR 101.81: Health claims: soluble fiber from certain foods and risk of coronary heart disease",
+    "url": "https://www.ecfr.gov/current/title-21/chapter-I/subchapter-B/part-101/subpart-E/section-101.81"
+   },
+   {
+    "title": "Jovanovski E et al. Effect of psyllium fiber on LDL cholesterol and alternative lipid targets: a systematic review and meta-analysis of RCTs. Am J Clin Nutr 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30239559/"
+   },
+   {
+    "title": "Moayyedi P et al. The effect of fiber supplementation on irritable bowel syndrome: a systematic review and meta-analysis. Am J Gastroenterol 2014",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25070054/"
+   },
+   {
+    "title": "Gibb RD et al. Psyllium fiber improves glycemic control proportional to loss of glycemic control: a meta-analysis. Am J Clin Nutr 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26561625/"
+   },
+   {
+    "title": "LactMed (NIH): Psyllium",
+    "url": "https://www.ncbi.nlm.nih.gov/books/NBK501346/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "oryza-sativa",
+  "scientific": "Oryza sativa",
+  "common": "Asian rice",
+  "otherNames": [
+   "Shashtika (Sanskrit, a 60-day Ayurvedic rice)",
+   "Njavara (Malayalam)"
+  ],
+  "family": "Poaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "grain (cooked, as flour or powder)",
+   "bran and bran oil",
+   "grain fermented with the mould Monascus purpureus (red yeast rice)"
+  ],
+  "summary": "The staple food of half the world is also a medicine in three distinct ways: cooked rice powder is the base of rice oral rehydration solutions for cholera, rice bran oil modestly lowers cholesterol, and rice fermented with a mould becomes red yeast rice, which contains a natural statin. Rice also accumulates inorganic arsenic, which matters most for infants.",
+  "actions": [
+   "demulcent",
+   "tonic"
+  ],
+  "systems": [
+   "digestive",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "strong",
+    "summary": "A Cochrane review of 22 trials found that in cholera, rice-based oral rehydration solution reduced stool loss in the first 24 hours by about 67 ml/kg in children and 51 ml/kg in adults compared with standard glucose ORS; in children with non-cholera diarrhoea the benefit was small (about 4 ml/kg). A later Cochrane review of polymer-based ORS (mostly rice) found low-quality evidence of shorter diarrhoea compared with modern reduced-osmolarity ORS.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "moderate",
+    "summary": "Red yeast rice (rice fermented with Monascus purpureus) contains monacolin K, chemically identical to lovastatin. A meta-analysis of 15 RCTs found it lowered LDL cholesterol about as much as statins in the trials compared. NCCIH notes that effectiveness depends on monacolin K content, which varies widely and is usually not labelled.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Rice bran oil: a meta-analysis of 8 trials found it lowered LDL cholesterol by about 7.6 mg/dL and total cholesterol by about 7.3 mg/dL compared with other oils.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "Njavara (Shashtika), a fast-maturing rice described in the Charaka and Sushruta Samhitas, is still grown in Kerala because its grains are needed for several Ayurvedic treatments.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Shashtika / Njavara",
+    "uses": "A distinct 60-day rice whose grains are used in several Ayurvedic medicines and treatments, now grown for this purpose mainly in Kerala.",
+    "text": "Charaka Samhita; Sushruta Samhita"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Rice-based oral rehydration solution",
+    "uses": "Cooked rice powder replaces glucose in oral rehydration salts, especially for cholera."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Rice-based oral rehydration solution: cooked rice powder in place of glucose, mixed with the salts of standard ORS. Prepared to a set recipe; homemade versions with the wrong salt content can be harmful.",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "Red yeast rice sold as capsules; monacolin K content varies from almost none to statin-like doses.",
+    "for": [
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "starch (glucose polymers)",
+    "note": "slowly releases glucose that drives sodium and water absorption in rice ORS"
+   },
+   {
+    "name": "monacolin K",
+    "note": "in red yeast rice only; identical to the statin lovastatin"
+   },
+   {
+    "name": "citrinin",
+    "note": "kidney-toxic mould contaminant found in many red yeast rice products"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "drug": "Monacolin K in red yeast rice is identical to lovastatin, an approved cholesterol-lowering drug",
+   "notes": "In the US, red yeast rice products with added or significant monacolin K are treated by FDA as unapproved new drugs and cannot be sold as supplements. In 2018 the European Food Safety Authority said no safe level of monacolins could be identified (as reported by NCCIH). In Japan in 2024, Beni-koji CholesteHelp, a red yeast rice product, was linked to kidney injury; puberulic acid has been studied as the cause. FDA has an action level (2020) for inorganic arsenic in rice cereals for infants."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Rice as food is normal. FDA notes that fetuses, infants and children are especially vulnerable to arsenic and advises a varied diet rather than relying on rice cereal. Red yeast rice is not for children.",
+   "interactions": [
+    {
+     "with": "statins and drugs that interact with statins (red yeast rice)",
+     "effect": "Red yeast rice with significant monacolin K can interact with other medicines in the same ways as statins and add to statin side effects.",
+     "severity": "major"
+    }
+   ],
+   "contraindications": [
+    "Red yeast rice: pregnancy and breastfeeding (NCCIH)",
+    "Red yeast rice: people already taking a statin"
+   ],
+   "sideEffects": [
+    "Red yeast rice: statin-like muscle, liver and kidney damage; diarrhoea, nausea, stomach pain",
+    "Red yeast rice: kidney injury from citrinin or other contaminants (Japan, 2024)"
+   ],
+   "toxicity": "Rice takes up inorganic arsenic from soil and water; FDA has monitored infant rice cereals and set an action level. Cooking rice in excess water reduces arsenic but also some vitamins."
+  },
+  "history": "A Cochrane review of 22 trials established that rice-based ORS reduces stool loss in cholera more than glucose ORS. The Ayurvedic Njavara rice, described in the Charaka and Sushruta Samhitas, has been kept genetically distinct by farmers in Kerala because of its medicinal use. In 2024 kidney injury in Japan was linked to a red yeast rice product, Beni-koji CholesteHelp.",
+  "sources": [
+   {
+    "title": "Rice-based oral rehydration solution for treating diarrhoea. Cochrane Database Syst Rev 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10796624/"
+   },
+   {
+    "title": "Gregorio GV et al. Polymer-based oral rehydration solution for treating acute watery diarrhoea. Cochrane Database Syst Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27959472/"
+   },
+   {
+    "title": "NCCIH: Red yeast rice",
+    "url": "https://www.nccih.nih.gov/health/red-yeast-rice"
+   },
+   {
+    "title": "Red yeast rice for hyperlipidemia: a meta-analysis of 15 high-quality randomized controlled trials. Front Pharmacol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35111069/"
+   },
+   {
+    "title": "The impact of rice bran oil consumption on the serum lipid profile in adults: systematic review and meta-analysis. Crit Rev Food Sci Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33715544/"
+   },
+   {
+    "title": "The prehistoric Indian Ayurvedic rice Shashtika is an extant early domesticate with a distinct selection history. Front Plant Sci 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30154819/"
+   },
+   {
+    "title": "Acute kidney injury associated with red yeast rice (Beni-koji) supplement: a report of two cases. Kidney Med 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39507393/"
+   },
+   {
+    "title": "FDA: Arsenic in food",
+    "url": "https://www.fda.gov/food/environmental-contaminants-food/arsenic-food"
+   },
+   {
+    "title": "The pathophysiological mechanism of Beni-koji CholesteHelp or puberulic acid-induced kidney injury. Kidney Int Rep 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/41732753/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "saccharum-officinarum",
+  "scientific": "Saccharum officinarum",
+  "common": "Sugarcane",
+  "otherNames": [
+   "Gur / jaggery (Hindi, for the unrefined cane sugar)"
+  ],
+  "family": "Poaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stem juice",
+   "unrefined sugar (jaggery)",
+   "refined sugar (sucrose)",
+   "leaf and stem wax (source of policosanol)"
+  ],
+  "summary": "Sugarcane gives the world most of its sugar, and sugar itself has medical uses: a few drops of concentrated sucrose solution reduce pain in newborn babies during heel pricks and injections, and granulated sugar has been used as a wound dressing. Policosanol, a wax extract developed in Cuba to lower cholesterol, did not work in independent trials.",
+  "actions": [
+   "analgesic",
+   "vulnerary",
+   "tonic"
+  ],
+  "systems": [
+   "nervous",
+   "skin",
+   "cardiovascular",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "strong",
+    "summary": "A Cochrane review of 74 studies (7,049 infants) found high-quality evidence that 24% sucrose given by mouth or on a dummy before heel lance, venepuncture or injection reduces pain scores in preterm and term newborns, with only minor side effects. This applies to sucrose from any source (cane or beet).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Granulated sugar dressings have been used on chronic wounds. In a 40-patient comparison, honey dressings cleared bacteria and healed wounds faster than sugar dressings.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "against",
+    "summary": "Cuban trials of sugarcane policosanol reported large falls in LDL cholesterol, but a 2006 independent randomised trial in 143 patients (JAMA) found no effect beyond placebo at usual or high doses. A 2018 meta-analysis noted that the benefit came mainly from Cuban studies and was inconsistent.",
+    "sources": [
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "traditional",
+    "summary": "In Ayurveda, jaggery (gur) is credited with preventing anaemia and with 'blood purification'; it contains some iron, but no clinical trials show it treats anaemia.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "Ayurveda uses jaggery for throat and lung infections; not tested clinically.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Gur (jaggery)",
+    "uses": "Used as a sweetener in Ayurvedic medicines for some 3,000 years; credited with blood purification and preventing rheumatic and bile disorders, and used for throat and lung infections.",
+    "text": "Sushruta Samhita, ch. 45"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Sucrose 24% oral solution",
+    "uses": "Given to newborns for short painful procedures in neonatal care."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "syrup",
+    "how": "In neonatal units: a small volume of 24% sucrose solution placed on the tongue or on a dummy about two minutes before a procedure, by trained staff.",
+    "amount": "Cochrane review 2016: trials used 0.5–2 ml of 24% sucrose in newborns.",
+    "for": [
+     "pain"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "sucrose",
+    "note": "the sugar of cane juice; oral sweet taste reduces pain responses in newborns"
+   },
+   {
+    "name": "policosanol (octacosanol and other long-chain alcohols)",
+    "note": "from cane wax; failed to lower cholesterol in independent trials"
+   }
+  ],
+  "evidence": "strong",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sucrose is a food and pharmaceutical ingredient. Policosanol is sold as a supplement in some countries; its cholesterol claims are not supported by trials outside Cuba."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "children": "Neonatal sucrose is given by staff in hospital for procedures; it is not a home remedy for crying or colic.",
+   "interactions": [],
+   "contraindications": [
+    "Diabetes: sugar and jaggery raise blood glucose like any sugar"
+   ],
+   "sideEffects": [
+    "High sugar intake contributes to dental decay and excess energy intake"
+   ]
+  },
+  "history": "Jaggery has been made in India for about 3,000 years and appears as a remedy and medicine base in the Sushruta Samhita. Policosanol was developed in Cuba from sugarcane wax as a cholesterol-lowering agent; an independent randomised trial published in JAMA in 2006 found it ineffective.",
+  "sources": [
+   {
+    "title": "Sucrose for analgesia in newborn infants undergoing painful procedures. Cochrane Database Syst Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27420164/"
+   },
+   {
+    "title": "Sugar-based dressings for chronic wound care. J Am Acad Dermatol 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31568807/"
+   },
+   {
+    "title": "Effects of honey and sugar dressings on wound healing. J Wound Care 2007",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17708384/"
+   },
+   {
+    "title": "Berthold HK et al. Effect of policosanol on lipid levels among patients with hypercholesterolemia or combined hyperlipidemia: a randomized controlled trial. JAMA 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16705107/"
+   },
+   {
+    "title": "Efficacy and safety of sugarcane policosanol on dyslipidemia: a meta-analysis of randomized controlled trials. Mol Nutr Food Res 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28730734/"
+   },
+   {
+    "title": "Value addition and fortification in non-centrifugal sugar (jaggery): a potential source of functional and nutraceutical foods. Sugar Tech 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34334974/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "sorghum-bicolor",
+  "scientific": "Sorghum bicolor",
+  "common": "Sorghum",
+  "family": "Poaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "grain",
+   "leaf sheaths (red 'dye sorghum' varieties)"
+  ],
+  "summary": "A drought-hardy grain that feeds much of Africa and South Asia. Its medicinal uses are mostly as food: it is naturally gluten-free, and sorghum has been tested in oral rehydration solutions and therapeutic foods. Red leaf-sheath extracts from West Africa are sold as supplements, but have been studied only in the laboratory and in animals.",
+  "actions": [
+   "antioxidant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "digestive",
+   "endocrine",
+   "whole-body"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "A systematic review of sorghum and health found sorghum to be a suitable ingredient for oral rehydration solutions.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "The same review found that eating sorghum dampened blood glucose responses compared with other foods, in small studies.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 389 children with severe acute malnutrition, ready-to-use therapeutic foods made from soya, maize and sorghum corrected anaemia and iron deficiency better than the standard formula. Sorghum was one ingredient among several.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "immune",
+    "evidence": "limited",
+    "summary": "Extracts of West African sorghum leaf sheaths (sold as Jobelyn) showed anti-inflammatory and immune-modulating effects on human blood cells in the test tube and in animal models; no controlled human trials were found.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Sorghum leaf sheath",
+    "uses": "Sorghum-based foods, teas, beers and extracts are used in traditional medicine; the polyphenol-rich leaf sheaths of a West African variety are the basis of a commercial supplement."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Whole-grain porridge, flatbread or flour; a gluten-free grain suitable for people with coeliac disease when not cross-contaminated with wheat.",
+    "for": []
+   }
+  ],
+  "compounds": [
+   {
+    "name": "3-deoxyanthocyanidins and other polyphenols",
+    "note": "red pigments, concentrated in leaf sheaths and some grain varieties"
+   },
+   {
+    "name": "dhurrin",
+    "note": "cyanogenic glycoside in leaves and young shoots; releases cyanide"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "No herbal monographs. A review describes sorghum as a useful grain for diversifying the gluten-free diet in coeliac disease."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "children": "A common weaning and staple food.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Leaves and young growth contain dhurrin, which is broken down to cyanide; in 2022 sixty-six cows died on five Italian farms after eating cultivated or wild sorghum. Ruminants are especially sensitive."
+  },
+  "sources": [
+   {
+    "title": "Effect of sorghum consumption on health outcomes: a systematic review. Nutr Rev 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27694643/"
+   },
+   {
+    "title": "Soya, maize and sorghum ready-to-use therapeutic foods are more effective in correcting anaemia and iron deficiency than the standard RUTF: randomized controlled trial. BMC Public Health 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31234806/"
+   },
+   {
+    "title": "West African Sorghum bicolor leaf sheaths have anti-inflammatory and immune-modulating properties in vitro. J Med Food 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23289787/"
+   },
+   {
+    "title": "Jobelyn exhibited anti-inflammatory, antioxidant, and membrane-stabilizing activities in experimental models. J Basic Clin Physiol Pharmacol 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26020554/"
+   },
+   {
+    "title": "Sorghum: an ancient grain, a novel choice for a healthy gluten-free diet. Minerva Gastroenterol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36943204/"
+   },
+   {
+    "title": "Overview of cyanide poisoning in cattle from Sorghum halepense and S. bicolor cultivars in Northwest Italy. Animals 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38473128/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "triticum-aestivum",
+  "scientific": "Triticum aestivum",
+  "common": "Bread wheat",
+  "family": "Poaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bran (outer grain layers)",
+   "whole grain",
+   "young leaves (wheatgrass)"
+  ],
+  "summary": "Wheat bran is a traditional bulking remedy for constipation, though trials suggest psyllium works better and bran can worsen pain and bloating. For a sizeable minority, wheat is itself the problem: coeliac disease, wheat allergy and wheat-dependent exercise-induced anaphylaxis. Wheatgrass juice reduced disease activity in one small trial in ulcerative colitis, unconfirmed since.",
+  "actions": [
+   "laxative"
+  ],
+  "systems": [
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "constipation",
+    "evidence": "moderate",
+    "summary": "A 2022 meta-analysis of 16 RCTs found fibre supplements helped chronic constipation (66% vs 41% responders), most clearly at more than 10 g a day for at least 4 weeks. Psyllium and pectin showed significant effects; one wheat bran trial showed a large effect, but the authors recommend psyllium over bran because bran caused abdominal pain severe enough for some to withdraw.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "against",
+    "summary": "In a BMJ meta-analysis, five trials of bran (221 patients) showed no benefit for irritable bowel syndrome (54% had persistent symptoms with bran and with control); the fibre benefit was confined to ispaghula (psyllium).",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A Cochrane review of whole-grain diets (9 RCTs, 1,414 people) found no clear effect on total cholesterol and no trials reporting heart attacks or strokes; evidence was low quality.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Wheat bran",
+    "uses": "Bulk-forming dietary fibre for constipation."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Bran added to cereal or baking, with plenty of fluid; increasing the amount gradually reduces bloating.",
+    "amount": "Meta-analysis (2022): fibre benefits were seen at doses above 10 g a day for at least 4 weeks.",
+    "for": [
+     "constipation"
+    ]
+   },
+   {
+    "form": "juice",
+    "how": "Fresh juice pressed from young wheat leaves (wheatgrass).",
+    "for": []
+   }
+  ],
+  "compounds": [
+   {
+    "name": "insoluble fibre (arabinoxylans, cellulose)",
+    "note": "main fibre of bran; adds bulk to stool"
+   },
+   {
+    "name": "gluten proteins (gliadins, glutenins)",
+    "note": "trigger coeliac disease in genetically susceptible people"
+   },
+   {
+    "name": "omega-5 gliadin",
+    "note": "main allergen in wheat-dependent exercise-induced anaphylaxis"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": ""
+  },
+  "safety": {
+   "rating": "generally safe",
+   "children": "A staple food; not suitable for children with coeliac disease or wheat allergy.",
+   "interactions": [],
+   "contraindications": [
+    "Coeliac disease (a gluten-free diet is the only effective treatment)",
+    "Wheat allergy",
+    "Wheat-dependent exercise-induced anaphylaxis"
+   ],
+   "sideEffects": [
+    "Bloating, wind and abdominal pain with bran, especially when increased quickly"
+   ]
+  },
+  "sources": [
+   {
+    "title": "The effect of fiber supplementation on chronic constipation in adults: an updated systematic review and meta-analysis of RCTs. Am J Clin Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35816465/"
+   },
+   {
+    "title": "Effect of fibre, antispasmodics, and peppermint oil in the treatment of irritable bowel syndrome: systematic review and meta-analysis. BMJ 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19008265/"
+   },
+   {
+    "title": "Whole grain cereals for the primary or secondary prevention of cardiovascular disease. Cochrane Database Syst Rev 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28836672/"
+   },
+   {
+    "title": "Wheat grass juice in the treatment of active distal ulcerative colitis: a randomized double-blind placebo-controlled trial. Scand J Gastroenterol 2002",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11989836/"
+   },
+   {
+    "title": "Coeliac disease. Lancet 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28760445/"
+   },
+   {
+    "title": "Food-dependent exercise-induced anaphylaxis: importance of omega-5 gliadin and HMW-glutenin as causative antigens. Allergol Int 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19847096/"
+   },
+   {
+    "title": "Sorghum: an ancient grain, a novel choice for a healthy gluten-free diet. Minerva Gastroenterol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36943204/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "zea-mays",
+  "scientific": "Zea mays",
+  "common": "Maize",
+  "synonyms": [
+   "Maydis stigma (corn silk, the drug name)"
+  ],
+  "family": "Poaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "stigmas and styles (corn silk)",
+   "grain"
+  ],
+  "summary": "The silky threads of the maize cob are a traditional diuretic tea in China, North America and Europe, and the EU's herbal committee has drafted a traditional-use monograph for minor urinary complaints. The grain carries a lesson in nutrition: where people lived on untreated maize, pellagra (niacin deficiency) followed, while cooking methods such as nixtamalisation (alkali treatment) and fermentation make more of its niacin available.",
+  "actions": [
+   "diuretic"
+  ],
+  "systems": [
+   "urinary",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "The EMA draft monograph (2025) proposes traditional use for relief of symptoms of minor urinary tract complaints, to increase urine flow alongside drinking enough fluid. There are no good trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "Corn silk tea is used traditionally for cystitis, oedema, kidney stones and urinary infections; these uses have not been tested in trials.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A 2019 meta-analysis of 5 Chinese RCTs (567 people) found that corn silk tea added to blood-pressure drugs improved blood-pressure response compared with drugs alone, but most trials were of poor quality.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 4 RCTs in people with angina found corn silk decoction might improve blood lipids; the evidence is weak.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "oedema",
+    "evidence": "traditional",
+    "summary": "Used as a diuretic for oedema in Chinese and other traditional medicine.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Corn silk",
+    "uses": "Used as a diuretic and for high blood pressure; the subject of the Chinese trials above."
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Corn silk",
+    "uses": "Native Americans used corn silk for urinary tract infections, malaria and heart problems."
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Maydis stigma",
+    "uses": "Diuretic tea, used in Turkey, France and elsewhere; included in the Romanian pharmacopoeia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Chopped dried corn silk boiled in water for 5 minutes, drunk between meals.",
+    "amount": "EMA draft monograph (2025): 2–4 g in 200 ml as a decoction, 2–3 times daily (4–12 g daily); adolescents and adults.",
+    "for": [
+     "uti"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Boiling water poured over chopped dried corn silk.",
+    "amount": "EMA draft monograph (2025): 4–8 g in 200 ml, 3 times daily (12–24 g daily).",
+    "for": [
+     "uti",
+     "oedema"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids and other phenolic compounds",
+    "note": "antioxidants of the silk"
+   },
+   {
+    "name": "potassium and other mineral salts",
+    "note": "the silk is rich in potassium"
+   },
+   {
+    "name": "niacin (in the grain)",
+    "note": "nixtamalisation and fermentation increase its availability"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "An EU herbal monograph on Zea mays L., stigma (traditional use, minor urinary complaints) was released in draft for consultation from October 2025 to January 2026 and is not yet final."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA draft: not recommended under 12 (no adequate data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to corn silk",
+    "Conditions where reduced fluid intake is advised, such as some heart or kidney diseases (EMA draft)",
+    "Fever, painful urination, spasms or blood in the urine need medical assessment (EMA draft)"
+   ],
+   "sideEffects": [
+    "None known (EMA draft)"
+   ],
+   "toxicity": "Pellagra (niacin deficiency) has occurred where people depend on maize as a staple without other protective foods, as in parts of Europe, the US, Egypt and South Africa."
+  },
+  "history": "Pellagra appeared where poor people relied on maize without 'protective' foods such as meat, milk and vegetables, and special hospitals for pellagra patients were set up in Europe, the US and Egypt; it was recognised as a nutritional deficiency and largely overcome by better diets. In South Africa it was officially recorded from 1906 and had declined by the 1990s.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: Draft European Union herbal monograph on Zea mays L., stigma (2025)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/draft-european-union-herbal-monograph-zea-mays-l-stigma_en.pdf"
+   },
+   {
+    "title": "Corn silk (Stigma maydis) in healthcare: a phytochemical and pharmacological review. Molecules 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22890173/"
+   },
+   {
+    "title": "Corn silk tea for hypertension: a systematic review and meta-analysis of randomized controlled trials. Evid Based Complement Alternat Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30792743/"
+   },
+   {
+    "title": "Corn silk decoction for blood lipid in patients with angina pectoris: a systematic review and meta-analysis. Phytother Res 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31423665/"
+   },
+   {
+    "title": "Pellagra in South Africa from 1897 to 2019: a scoping review. Public Health Nutr 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33769244/"
+   },
+   {
+    "title": "Maize: a paramount staple crop in the context of global nutrition. Compr Rev Food Sci Food Saf 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33467836/"
+   },
+   {
+    "title": "The prevention and conquest of scurvy, beri-beri, and pellagra. Prev Med 1989",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2696957/"
+   },
+   {
+    "title": "EMA/HMPC: Maydis stigma (procedure page)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/maydis-stigma"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "aconitum-napellus",
+  "scientific": "Aconitum napellus",
+  "common": "Monkshood (Aconite, Wolfsbane)",
+  "otherNames": [
+   "Aconite",
+   "Wolfsbane",
+   "Monkshood"
+  ],
+  "family": "Ranunculaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root (historical)",
+   "whole plant is poisonous"
+  ],
+  "summary": "One of the most poisonous plants of Europe. Its alkaloid aconitine keeps heart and nerve sodium channels open, causing fatal heart rhythms. It was once given as a tincture and is still the subject of poisoning reports. It has no accepted medical use today and is not for home use in any form.",
+  "actions": [
+   "analgesic"
+  ],
+  "systems": [
+   "nervous",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Older Western texts gave small doses of root, and the plant was investigated as a medicine in the 19th century. The margin between a 'dose' and poisoning is so narrow that this use is abandoned. Home-made capsules taken for sleep have caused severe poisoning.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "In Traditional Chinese Medicine a different species, Aconitum carmichaelii, is used only after processing (as Fuzi) for rheumatic and pain-related conditions. Processing lowers but does not remove the toxicity, and poisoning still occurs. This does not apply to raw A. napellus.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Aconite / monkshood",
+    "uses": "Root preparations in very small doses, now abandoned because of toxicity.",
+    "text": "Fleming, An Inquiry into the Physiological and Medicinal Properties of the Aconitum napellus (1845)"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Fuzi (processed lateral root of A. carmichaelii, a different species)",
+    "uses": "Used in formulas for heart failure, shock, rheumatic pain, diarrhoea and oedema, only in processed forms (salt-processed, black or white slices, boiled).",
+    "text": "Pharmacopoeia of the People's Republic of China (2025), as reviewed by Tan et al. 2026"
+   }
+  ],
+  "preparations": [],
+  "compounds": [
+   {
+    "name": "aconitine",
+    "note": "diester diterpenoid alkaloid; keeps voltage-gated sodium channels open in heart and nerve cells, causing arrhythmias and numbness"
+   },
+   {
+    "name": "mesaconitine and hypaconitine",
+    "note": "related cardiotoxic and neurotoxic alkaloids"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Raw aconite roots are too toxic for medicinal use; most pharmacopoeias allow only processed forms of A. carmichaelii. NOT FOR HOME USE in any form."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated",
+   "children": "Poisonous. Keep children away from the plant.",
+   "interactions": [],
+   "contraindications": [
+    "Any use without medical supervision: the plant is deadly poisonous"
+   ],
+   "sideEffects": [
+    "Numbness and tingling of the mouth and limbs, nausea, vomiting, diarrhoea",
+    "Dizziness, palpitations, low blood pressure, coma",
+    "Ventricular arrhythmias and cardiac arrest"
+   ],
+   "toxicity": "All parts are poisonous, especially the roots. A case review gives about 5 mg of aconitine as a lethal adult dose, with 2 mg often enough for severe rhythm disturbances, and reports severe poisoning from 0.2 mg of pure aconitine or decoctions of 6 g of root. Three home-made capsules containing 237 mg of root each caused severe poisoning with ventricular extrasystoles. Poisoning has also followed absorption through the skin, overdose of a homeopathic product, and herbs contaminated with aconite roots. Death is usually from ventricular arrhythmia within 24 hours. There is no antidote; treatment is supportive, and early cardiopulmonary bypass is recommended for arrhythmias that do not respond to first-line treatment. This is a medical emergency.",
+   "lookalikes": "Herbal decoctions and soups have been poisoned by aconite roots mixed in with harmless herbs."
+  },
+  "history": "Fleming published an inquiry into the properties of Aconitum napellus in 1845, when aconite was still a medicine. Its use was abandoned, but poisonings continue: from self-medication, homeopathic overdoses, misprocessed Chinese aconite roots and contaminated herbs.",
+  "sources": [
+   {
+    "title": "Chan TYK. Aconite poisoning. Clin Toxicol 2009",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/19514874/"
+   },
+   {
+    "title": "Accidental poisoning with Aconitum: case report and review of the literature. Clin Case Rep 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32274038/"
+   },
+   {
+    "title": "Severe acute poisoning with homemade Aconitum napellus capsules: toxicokinetic and clinical data. Clin Toxicol 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16440517/"
+   },
+   {
+    "title": "Tan RY et al. Aconitum carmichaelii: a clinical-regulatory synthesis of traditional use, toxicological evidence, and global safety governance. Front Pharmacol 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42440987/"
+   },
+   {
+    "title": "Chemical constituents, pharmacological effects, toxicology, processing and compatibility of Fuzi (lateral root of Aconitum carmichaelii): a review. J Ethnopharmacol 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36773791/"
+   },
+   {
+    "title": "Chan TYK. Aconitum alkaloid poisoning because of contamination of herbs by aconite roots. Phytother Res 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/26481590/"
+   },
+   {
+    "title": "Aconite poisoning following the percutaneous absorption of Aconitum alkaloids. Forensic Sci Int 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22766196/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "hydrastis-canadensis",
+  "scientific": "Hydrastis canadensis",
+  "common": "Goldenseal",
+  "otherNames": [
+   "Yellow root",
+   "Goldenroot",
+   "Yellow pucoon"
+  ],
+  "family": "Ranunculaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "rhizome"
+  ],
+  "summary": "A woodland herb of eastern North America whose bright yellow rhizome Native American peoples used for wounds, digestive, skin and eye complaints. It is now sold for colds, but NCCIH finds no rigorous human studies for any condition. It strongly slows the liver's handling of many drugs, and wild populations are threatened by harvesting.",
+  "actions": [
+   "antibacterial",
+   "astringent",
+   "bitter"
+  ],
+  "systems": [
+   "immune",
+   "digestive",
+   "skin",
+   "eyes-ears"
+  ],
+  "uses": [
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "Promoted for colds and upper respiratory infections, but NCCIH states there is not enough evidence to know whether it helps any condition, and no rigorous studies in people.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Native Americans used it for wounds, skin and eye conditions, digestive disorders and as a dye. Not tested in trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Used traditionally for digestive disorders and ulcers; no clinical trials of goldenseal itself.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "Its alkaloid berberine has been studied for blood sugar and cholesterol, but little berberine is absorbed from goldenseal taken by mouth, so those results may not apply to the herb.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Goldenseal / yellow root",
+    "uses": "Used by the Cherokee, Catawba and other peoples for wounds, digestive disorders, skin and eye ailments and cancer, and as a colouring agent."
+   },
+   {
+    "tradition": "Western herbalism",
+    "name": "Goldenseal",
+    "uses": "Collected and used by European settlers from the 1700s; the rhizome was given for gastrointestinal disorders, ulcers, constipation, skin and eye infections and 'nervous prostration'."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "dry extract / capsule",
+    "how": "Powdered rhizome or extract in capsules.",
+    "amount": "NCCIH: small studies used about 3 g per day for short periods without serious harm; longer-term safety is unknown.",
+    "for": [
+     "cold"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "berberine",
+    "note": "yellow isoquinoline alkaloid; antimicrobial in the lab; displaces bilirubin from albumin"
+   },
+   {
+    "name": "hydrastine",
+    "note": "major alkaloid; contributes to inhibition of CYP enzymes"
+   },
+   {
+    "name": "canadine",
+    "note": "related alkaloid"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Listed in CITES Appendix II and as Vulnerable on the IUCN Red List because of over-harvesting and habitat loss. Wild plants are scarce; cultivation is possible but expensive. Some products contain other herbs or no goldenseal at all. Choose cultivated sources."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "NCCIH: do not give to infants; berberine can be harmful to newborns. Berberine displaces bilirubin from albumin and has been linked to a risk of kernicterus in jaundiced newborns.",
+   "interactions": [
+    {
+     "with": "drugs metabolised by CYP2D6 and CYP3A4 (e.g. midazolam)",
+     "effect": "In healthy volunteers goldenseal inhibited CYP2D6 and CYP3A4/5 by about 40%, and raised midazolam exposure by about 60%.",
+     "severity": "major"
+    },
+    {
+     "with": "metformin",
+     "effect": "Lowered metformin levels by about 25% in healthy adults; in people with type 2 diabetes the drop was about 20% at low metformin doses and not seen at high doses.",
+     "severity": "moderate"
+    },
+    {
+     "with": "indinavir",
+     "effect": "No significant change in a 10-person study.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy and breastfeeding",
+    "Newborns and infants, especially with jaundice",
+    "Use alongside prescription drugs without medical advice"
+   ],
+   "sideEffects": [
+    "NCCIH lists no specific side effects; long-term safety is uncertain"
+   ]
+  },
+  "history": "European settlers recorded and collected goldenseal from the 1700s, learning of it from Native American peoples. Commercial demand for the root, together with forest loss, led to its decline across the wild and its listing under CITES.",
+  "sources": [
+   {
+    "title": "NCCIH: Goldenseal (fact sheet, 2025)",
+    "url": "https://www.nccih.nih.gov/health/goldenseal"
+   },
+   {
+    "title": "Mandal SK et al. Goldenseal and its active constituents: a critical review of their efficacy and toxicological issues. Pharmacol Res 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32683037/"
+   },
+   {
+    "title": "Identification of goldenseal habitat and indicators in Pennsylvania: in situ conservation of an edge of range plant species. Ecol Evol 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40027423/"
+   },
+   {
+    "title": "Gurley BJ et al. In vivo effects of goldenseal, kava kava, black cohosh, and valerian on human cytochrome P450 1A2, 2D6, 2E1, and 3A4/5 phenotypes. Clin Pharmacol Ther 2005",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15900287/"
+   },
+   {
+    "title": "Gurley BJ et al. Supplementation with goldenseal, but not kava kava, inhibits human CYP3A activity in vivo. Clin Pharmacol Ther 2008",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17495878/"
+   },
+   {
+    "title": "The pharmacokinetic interaction between metformin and goldenseal is metformin dose-dependent: a crossover study in adults with type 2 diabetes. Clin Transl Sci 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39943692/"
+   },
+   {
+    "title": "Sandhu RS et al. Influence of goldenseal root on the pharmacokinetics of indinavir. J Clin Pharmacol 2003",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/14551183/"
+   },
+   {
+    "title": "Chan E. Displacement of bilirubin from albumin by berberine. Biol Neonate 1993",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/8513024/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "nigella-sativa",
+  "scientific": "Nigella sativa",
+  "common": "Black seed (Black cumin)",
+  "otherNames": [
+   "Black cumin"
+  ],
+  "family": "Ranunculaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seeds",
+   "seed oil"
+  ],
+  "summary": "Small black seeds honoured in Islamic Prophetic medicine and found in the tomb of Tutankhamun. Dozens of small trials report modest falls in blood pressure, blood sugar and cholesterol, but an overview of the meta-analyses rated most of the evidence very low quality. The oil has caused severe skin reactions, and case reports link it to kidney injury.",
+  "actions": [
+   "anti-inflammatory",
+   "antioxidant",
+   "hypoglycaemic",
+   "hypotensive"
+  ],
+  "systems": [
+   "cardiovascular",
+   "endocrine",
+   "respiratory",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A 2023 meta-analysis found systolic pressure about 3 mmHg and diastolic about 2.7 mmHg lower than control, with very high heterogeneity between trials.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 11 RCTs in prediabetes and type 2 diabetes found lower fasting glucose, HbA1c, total and LDL cholesterol; most trials were small and short.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A 2025 GRADE-assessed meta-analysis of 82 RCTs (5,026 people, 200–4,600 mg/day) reported improvements in lipids, blood pressure and glucose; an overview of earlier meta-analyses graded 88 of 110 outcomes as very low quality.",
+    "sources": [
+     3,
+     0
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 4 RCTs found better asthma-control scores and FEV1 as an add-on, but no change in peak flow.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "allergy",
+    "evidence": "limited",
+    "summary": "A 2024 meta-analysis of 8 small, lower-quality trials in allergic rhinitis reported better overall response and nasal symptoms than control.",
+    "sources": [
+     5
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Prophetic medicine (Tibb al-Nabawi)",
+    "name": "Black seed",
+    "uses": "Valued because of the saying attributed to the Prophet Muhammad that black cumin is a healing for every disease except death."
+   },
+   {
+    "tradition": "Unani",
+    "name": "Black cumin",
+    "uses": "Ibn Sina described it as restoring the body's energy and relieving tiredness and low spirits; used for asthma, bronchitis, rheumatism, headache and other complaints.",
+    "text": "Ibn Sina, Canon of Medicine"
+   },
+   {
+    "tradition": "Ayurveda",
+    "name": "Black cumin",
+    "uses": "Also used in Ayurveda and Siddha for asthma, inflammation and other ailments."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Ground seed, sometimes mixed with honey.",
+    "amount": "Trials in the 2025 meta-analysis used 200–4,600 mg per day.",
+    "for": [
+     "hypertension",
+     "diabetes",
+     "cholesterol"
+    ]
+   },
+   {
+    "form": "infused oil",
+    "how": "Cold-pressed seed oil taken in capsules or by the spoon. Applied to the skin it has caused severe reactions.",
+    "for": [
+     "asthma"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "thymoquinone",
+    "note": "main active compound of the oil; inhibits CYP2C9 in lab studies; implicated in contact dermatitis"
+   },
+   {
+    "name": "p-cymene",
+    "note": "volatile terpene; possible skin sensitiser"
+   },
+   {
+    "name": "linoleic acid",
+    "note": "main fatty acid of the oil"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Sold widely as a food and supplement; no EU, Commission E or WHO monograph."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No data on supplements in children.",
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Thymoquinone inhibited warfarin metabolism (CYP2C9) in lab studies; modelling suggests an interaction is possible above about 1 g/day of seed or oil.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes and blood pressure medicines",
+     "effect": "Trials report lower glucose and blood pressure; possible additive effect.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [
+    "Kidney disease (case reports of acute kidney injury)",
+    "Known allergy to the seed or oil"
+   ],
+   "sideEffects": [
+    "Nausea, bloating and burning sensation",
+    "Small rises in liver and kidney markers in some studies",
+    "Severe allergic contact dermatitis from oil on the skin, in some cases mimicking toxic epidermal necrolysis",
+    "Case reports of acute kidney injury, and of rhabdomyolysis with kidney and liver injury after drinking black seed oil"
+   ]
+  },
+  "history": "Black cumin seeds were found in the tomb of Tutankhamun. Ibn Sina discussed its properties in the Canon of Medicine, and the hadith calling it a cure for every disease except death made it central to Islamic Prophetic medicine.",
+  "sources": [
+   {
+    "title": "Nigella sativa and health outcomes: an overview of systematic reviews and meta-analyses. Front Nutr 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37057067/"
+   },
+   {
+    "title": "Antihypertensive effects of Nigella sativa supplementation: updated systematic review and meta-analysis. Phytother Res 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37341696/"
+   },
+   {
+    "title": "Nigella sativa supplementation improves cardiometabolic indicators in prediabetes and type 2 diabetes: systematic review and meta-analysis. Front Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/36034891/"
+   },
+   {
+    "title": "Does Nigella sativa supplementation improve cardiovascular disease risk factors? GRADE-assessed meta-analysis of 82 RCTs. Pharmacol Res 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40714301/"
+   },
+   {
+    "title": "The efficacy of Nigella sativa supplementation for asthma control: a meta-analysis of RCTs. Postepy Dermatol Alergol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34658694/"
+   },
+   {
+    "title": "Meta-analysis of RCTs assessing Nigella sativa supplementation for allergic rhinitis. Front Pharmacol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39372205/"
+   },
+   {
+    "title": "Hossain MS et al. Black cumin (Nigella sativa L.): a comprehensive review on phytochemistry, health benefits, molecular pharmacology, and safety. Nutrients 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34073784/"
+   },
+   {
+    "title": "Potential food-drug interaction risk of thymoquinone with warfarin. Chem Biol Interact 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35921950/"
+   },
+   {
+    "title": "Association between severe acute contact dermatitis due to Nigella sativa oil and epidermal apoptosis. JAMA Dermatol 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30073256/"
+   },
+   {
+    "title": "Rhabdomyolysis and acute kidney injury after consumption of black seed oil. Toxicon 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38844000/"
+   },
+   {
+    "title": "A case study report of acute renal failure associated with Nigella sativa in a diabetic patient. J Integr Med 2013",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23464648/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "ziziphus-jujuba",
+  "scientific": "Ziziphus jujuba",
+  "synonyms": [
+   "Ziziphus jujuba var. spinosa (wild or sour jujube, source of the seed medicine)"
+  ],
+  "common": "Jujube",
+  "family": "Rhamnaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (dried)",
+   "seed of the wild variety (var. spinosa)"
+  ],
+  "summary": "Two different medicines come from this species. The sweet dried fruit is a food and a top-grade tonic of Chinese medicine, traditionally used to nourish the blood. The seed of the wild sour jujube (var. spinosa), Suanzaoren, is a classic Chinese sleep remedy with a few small positive trials.",
+  "actions": [
+   "mild sedative",
+   "tonic",
+   "antioxidant"
+  ],
+  "systems": [
+   "nervous",
+   "whole-body",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "insomnia",
+    "evidence": "limited",
+    "summary": "A 2023 meta-analysis of 9 trials (about 900 people) of Suanzaoren, the seed of var. spinosa, found better self-reported sleep quality than placebo over the short term; long-term results were mixed and the trials were small.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "anaemia",
+    "evidence": "traditional",
+    "summary": "The fruit is used in China for 'blood deficiency', which the authors of a review liken to anaemia. Evidence comes from cell and rat studies, not trials in people.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "tonic",
+    "evidence": "traditional",
+    "summary": "The Shennong Bencao Jing lists jujube as a top-grade herb said to lengthen life by nourishing the blood, improving sleep and aiding digestion.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Jujube fruit",
+    "uses": "A top-grade medicinal food to nourish the blood, improve sleep and aid digestion; used for blood deficiency, especially in women.",
+    "text": "Shennong Bencao Jing"
+   },
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Suanzaoren (Ziziphi Spinosae Semen)",
+    "uses": "Seed of the wild sour jujube, used alone and in formulas such as Suanzaoren Decoction for insomnia."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "The dried fruit is eaten, cooked in soups, or added to herbal decoctions.",
+    "for": [
+     "tonic"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Seeds of the sour jujube simmered, alone or in Suanzaoren Decoction.",
+    "for": [
+     "insomnia"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "flavonoids",
+    "note": "proposed to stimulate erythropoietin expression in lab studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": "Fruit and seed are listed separately in Chinese practice; seed products should name Z. jujuba var. spinosa."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "The fruit is a common food. No data on seed preparations in children.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "Suanzaoren did not increase major adverse events in the trials"
+   ]
+  },
+  "history": "The Shennong Bencao Jing, compiled between about 300 BC and AD 200, ranks jujube among the top-grade medicines. Its use for blood deficiency continues in Chinese dietary therapy.",
+  "sources": [
+   {
+    "title": "The herbal medicine Suanzaoren (Ziziphi Spinosae Semen) for sleep quality improvements: a systematic review and meta-analysis. Integr Cancer Ther 2023",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/37014010/"
+   },
+   {
+    "title": "Chen J, Tsim KWK. A review of edible jujube, the Ziziphus jujuba fruit: a health food supplement for anemia prevalence. Front Pharmacol 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33324222/"
+   },
+   {
+    "title": "Suanzaoren formulae for insomnia: updated clinical evidence and possible mechanisms. Front Pharmacol 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29479317/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "rhizophora-mangle",
+  "scientific": "Rhizophora mangle",
+  "common": "Red mangrove",
+  "family": "Rhizophoraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bark"
+  ],
+  "summary": "A coastal tree of the Americas whose tannin-rich bark is used in Caribbean folk medicine as an antiseptic, astringent and to stop bleeding. Researchers have tested a 5% bark cream on wounds and leg ulcers with encouraging early results.",
+  "actions": [
+   "astringent",
+   "styptic",
+   "antibacterial",
+   "antifungal",
+   "vulnerary"
+  ],
+  "systems": [
+   "skin",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "In a 2026 randomised trial in venous leg ulcers, a 5% red mangrove cream reduced ulcer area by about half over 12 weeks, with complete healing in 34.5% of ulcers versus 15.6% with control. A small study of eyelid surgery wounds found faster epithelial healing than with dexpanthenol cream.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "limited",
+    "summary": "Bark extracts protected the stomach lining in rat models of ulcers caused by NSAIDs and other agents. No human studies.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "traditional",
+    "summary": "Used in Caribbean folk medicine as an antiseptic and antifungal; the aqueous extract is antibacterial in lab tests.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Caribbean folk medicine",
+    "name": "Red mangrove",
+    "uses": "Bark as an antiseptic, astringent, haemostatic and antifungal remedy."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "ointment / salve",
+    "how": "A cream containing bark extract applied to wounds.",
+    "amount": "Trials used a 5% R. mangle cream.",
+    "for": [
+     "wounds"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "tannins (condensed)",
+    "note": "main constituents of the bark; astringent and antioxidant"
+   },
+   {
+    "name": "polyphenols",
+    "note": "antioxidant; studied for gastroprotection"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "none",
+   "who": false,
+   "notes": ""
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "No data.",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No safety data from trials of oral use; no toxicity was seen in the rat studies"
+   ]
+  },
+  "history": "The bark is a folk remedy around the Caribbean. Laboratory work on its tannins for stomach protection was followed by small trials of a bark cream on wounds and leg ulcers.",
+  "sources": [
+   {
+    "title": "Efficacy of Rhizophora mangle cream in venous ulcer: a randomized controlled clinical trial. Wounds 2026",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/42319763/"
+   },
+   {
+    "title": "A preliminary study of cutaneous wound healing on the upper eyelid using Rhizophora mangle-based cream. An Acad Bras Cienc 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38597495/"
+   },
+   {
+    "title": "Mechanisms of action underlying the gastric antiulcer activity of Rhizophora mangle L. J Ethnopharmacol 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22100564/"
+   },
+   {
+    "title": "Protective and antioxidant effects of Rhizophora mangle L. against NSAID-induced gastric ulcers. J Ethnopharmacol 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16182483/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "cydonia-oblonga",
+  "scientific": "Cydonia oblonga",
+  "common": "Quince",
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit (as syrup or concentrated 'sauce')",
+   "seeds (for their mucilage)",
+   "leaves"
+  ],
+  "summary": "A hard, fragrant fruit native to Iran and Turkey, cooked into syrups and jellies and long used for stomach complaints. Small Iranian trials have tested quince syrup for reflux and for nausea in pregnancy with encouraging results, and the slimy seed coat yields a mucilage used for coughs, sore throats and wound dressings.",
+  "actions": [
+   "astringent",
+   "demulcent",
+   "antiemetic",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "reproductive",
+   "respiratory",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "reflux",
+    "evidence": "limited",
+    "summary": "In an open-label trial of 137 pregnant women with reflux, 4 weeks of quince 'sauce' (concentrated fruit extract) worked about as well as ranitidine. In children with reflux, adding quince syrup to ranitidine lowered symptom scores more than ranitidine alone. Both trials were small and from Iran.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "morning-sickness",
+    "evidence": "limited",
+    "summary": "In a randomised trial of 76 women with mild to moderate nausea and vomiting in early pregnancy, quince syrup (1 tablespoon three times daily for a week) reduced PUQE-24 scores more than vitamin B6. It was not blinded and has not been repeated.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "The seeds are used in Indian materia medica (Nadkarni) for cough, sore throat and bronchitis; their mucilage soothes the throat. No trials.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Seeds and fruit, which contain tannins, are used traditionally for diarrhoea and dysentery; untested in people.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "limited",
+    "summary": "Quince seed mucilage (a glucuronoxylan) has been used in experimental dermal patches and scaffolds for wound healing; evidence is from lab and animal work.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Middle Eastern",
+    "name": "Quince sauce",
+    "uses": "Concentrated quince fruit extract ('quince sauce') is traditionally used for a variety of gastrointestinal disorders, as described by the Iranian authors who tested it in reflux and pregnancy sickness.",
+    "text": "Shakeri et al. 2018"
+   },
+   {
+    "tradition": "Indian materia medica",
+    "name": "Quince seed",
+    "uses": "Seeds for diarrhoea, dysentery, cough, sore throat, constipation and bronchitis.",
+    "text": "Nadkarni, Indian Materia Medica (as cited by Ashraf et al. 2016)"
+   },
+   {
+    "tradition": "Uighur traditional medicine",
+    "name": "Quince fruit",
+    "uses": "The fruit is a traditional Uighur medicine; studied for anti-inflammatory compounds."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "syrup",
+    "how": "Quince fruit cooked down into a thick syrup or 'sauce'.",
+    "amount": "Pregnancy-sickness trial (Jafari-Dehkordi et al. 2017): 1 tablespoon three times daily for 1 week.",
+    "for": [
+     "morning-sickness",
+     "reflux"
+    ]
+   },
+   {
+    "form": "fresh plant",
+    "how": "Seeds soaked in water release a mucilage.",
+    "for": [
+     "cough",
+     "sore-throat"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "glucuronoxylan mucilage",
+    "note": "from the seed coat; swells in water"
+   },
+   {
+    "name": "caffeoylquinic acids (chlorogenic acid)",
+    "note": "main phenolics of peel and pulp"
+   },
+   {
+    "name": "pectin and tannins",
+    "note": "in the fruit"
+   },
+   {
+    "name": "cyanogenic (nitrile) compounds",
+    "note": "in the seeds"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EU herbal monograph."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "Quince syrup was given to children with reflux in one trial alongside ranitidine; cooked fruit is a normal food.",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to quince or other Rosaceae fruits"
+   ],
+   "sideEffects": [
+    "No significant adverse effects reported in the small trials"
+   ],
+   "toxicity": "The fruit is regarded as safe. The seeds contain nitrile (cyanogenic) compounds and may be toxic if eaten in large quantity."
+  },
+  "history": "Quince is native to Iran and Turkey and has spread to Europe, India, South Africa and the Middle East. Its concentrated 'sauce' is a traditional remedy for digestive complaints, which led Iranian researchers to test it against ranitidine and vitamin B6.",
+  "sources": [
+   {
+    "title": "Shakeri A et al. A comparative study of ranitidine and quince (Cydonia oblonga Mill) sauce on GERD in pregnancy: a randomised, open-label, active-controlled trial. J Obstet Gynaecol 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29553843/"
+   },
+   {
+    "title": "Naeimi M et al. Comparison of the efficacy of ranitidine and quince syrup on gastroesophageal reflux disease in children. Complement Ther Med 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31331564/"
+   },
+   {
+    "title": "Jafari-Dehkordi E et al. Comparison of quince with vitamin B6 for treatment of nausea and vomiting in pregnancy: a randomised clinical trial. J Obstet Gynaecol 2017",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28631509/"
+   },
+   {
+    "title": "Ashraf MU et al. Cydonia oblonga M., a medicinal plant rich in phytonutrients for pharmaceuticals. Front Pharmacol 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27445806/"
+   },
+   {
+    "title": "Megastigmane glycosides from the traditional Uighur medicine Cydonia oblonga Mill. Phytochemistry 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38878943/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "fragaria-x-ananassa",
+  "scientific": "Fragaria x ananassa",
+  "synonyms": [
+   "Fragaria × ananassa"
+  ],
+  "common": "Garden strawberry",
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit"
+  ],
+  "summary": "The cultivated strawberry is mainly food, but its leaves are one of the four Fragaria species covered by the EU monograph on 'wild strawberry leaf', a tannin-rich tea used traditionally for mild diarrhoea and as a mild diuretic. Trials of the fruit itself show small falls in C-reactive protein and inconsistent effects on cholesterol.",
+  "actions": [
+   "astringent",
+   "diuretic",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "urinary",
+   "cardiovascular",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "EMA recognises traditional use of strawberry leaf tea for symptomatic treatment of mild diarrhoea (adults and adolescents from 12), based on long use; its tannins make an astringent effect plausible. There are no clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "EMA traditional use to increase urine flow and relieve minor urinary tract complaints, alongside drinking plenty of fluid. No clinical trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "limited",
+    "summary": "Folk use as a gargle for inflamed mouth and throat. A pilot study cited by EMA (60 patients) found a strawberry-leaf gel reduced pain of minor mouth ulcers compared with a plain gel; it was published only as a thesis abstract.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "gout",
+    "evidence": "traditional",
+    "summary": "Leaf tea is used for gout and rheumatism in Central and Southern European folk medicine; not tested.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Meta-analyses of eating strawberries or freeze-dried strawberry powder disagree: one (14 trials) reported small falls in total cholesterol and oxidised LDL, another (11 trials) found no effect on lipids, blood pressure or glucose. Both found C-reactive protein reduced by about 0.5–0.6 mg/L.",
+    "sources": [
+     2,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Strawberry leaf",
+    "uses": "Leaf tea as an astringent for diarrhoea (especially the 'summer diarrhoea' of children), jaundice, as an intestinal tonic and mild diuretic; gargles for mouth and throat; for gout and rheumatism. In Serbia also for cough and kidney-stone pain.",
+    "text": "As compiled in the EMA/HMPC assessment report (2024), citing Kosch 1939 and Dragendorff 1898"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Chopped dried leaf steeped in boiling water as a tea.",
+    "amount": "EMA monograph (2024): 4–5 g in 150–200 ml boiling water, as infusion or decoction, 2–3 times daily for mild diarrhoea (adolescents: half a cup). Not under 12.",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Dried leaf simmered in water.",
+    "amount": "EMA monograph (2024): 5–10 g in 200 ml water as a decoction, 2–3 times daily, for minor urinary complaints, with plenty of fluid.",
+    "for": [
+     "uti"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Fresh fruit or freeze-dried strawberry powder, as used in trials.",
+    "for": [
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ellagitannins (agrimoniin, pedunculagin, sanguiin H-6)",
+    "note": "main tannins of the leaf, 5–9% or more; basis of the astringent effect"
+   },
+   {
+    "name": "condensed tannins",
+    "note": "leaf; Austrian Pharmacopoeia requires at least 3% tannins"
+   },
+   {
+    "name": "anthocyanins and vitamin C",
+    "note": "in the fruit"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "pharmacopoeia": [
+    "Austrian Pharmacopoeia (ÖAB)"
+   ],
+   "notes": "The EMA monograph 'Fragariae folium' (revised 2024) covers the leaves of Fragaria vesca, F. moschata, F. viridis and F. × ananassa. There is no European Pharmacopoeia monograph."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "EMA: leaf tea not recommended under 12 (no adequate data).",
+   "interactions": [],
+   "contraindications": [
+    "Allergy to strawberry",
+    "Conditions where fluid intake must be restricted (for the diuretic use, EMA)"
+   ],
+   "sideEffects": [
+    "No adverse effects reported for the leaf",
+    "The fruit can cause true IgE-mediated allergy, including rare anaphylaxis, and, because it is rich in histamine, non-allergic histamine reactions when eaten in large amounts"
+   ]
+  },
+  "history": "Wild strawberry leaf was an old European remedy for children's 'summer diarrhoea', recorded in pharmacy and folk-medicine texts from Dragendorff (1898) and Kosch (1939) onward. The EU monograph, first adopted in 2008 and revised in 2024, covers the leaves of the garden strawberry alongside three wild species.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Fragaria vesca, F. moschata, F. viridis, F. x ananassa, folium (Rev. 1, 2024)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-fragaria-vesca-l-fragaria-moschata-weston-fragaria-viridis-weston-fragaria-x-ananassa-weston-duchesne-ex-rozier-folium-revision-1_en.pdf"
+   },
+   {
+    "title": "EMA/HMPC: Assessment report on Fragaria spp., folium (Rev. 1, 2024)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-fragaria-vesca-l-fragaria-moschata-weston-fragaria-viridis-weston-fragaria-x-ananassa-weston-duchesne-ex-rozier-folium-revision-1_en.pdf"
+   },
+   {
+    "title": "Effects of strawberry supplementation on cardiovascular risk factors: systematic review and meta-analysis of RCTs. Food Funct 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31637390/"
+   },
+   {
+    "title": "Effects of strawberry intervention on cardiovascular risk factors: a meta-analysis of randomised controlled trials. Br J Nutr 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32238201/"
+   },
+   {
+    "title": "Strawberry and raspberry anaphylaxis. Rev Med Liege 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32779896/"
+   },
+   {
+    "title": "EMA: Fragariae folium (wild strawberry leaf) overview",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/fragariae-folium"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "malus-domestica",
+  "scientific": "Malus domestica",
+  "common": "Apple",
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit",
+   "pectin from the fruit",
+   "polyphenol extracts of unripe fruit"
+  ],
+  "summary": "A food first, but apple pectin has been tested for children's diarrhoea, dilute apple juice for mild gastroenteritis, and apple polyphenols for constipation. Trials of eating apples show only small, inconsistent effects on cholesterol. The seeds contain amygdalin, and in people allergic to birch pollen apples commonly cause itching of the mouth.",
+  "actions": [
+   "astringent",
+   "antioxidant",
+   "laxative"
+  ],
+  "systems": [
+   "digestive",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "limited",
+    "summary": "Double-blind trials in children with non-specific diarrhoea found that a combined apple pectin–chamomile preparation reduced stool frequency compared with placebo; apple pectin alone has not been tested in the same way. In 647 children with mild gastroenteritis, half-strength apple juice followed by preferred drinks led to fewer treatment failures than an electrolyte solution.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "limited",
+    "summary": "In a fibre meta-analysis, pectin was one of the fibres that improved constipation. A small 12-week trial (23 adults) found unripe-apple polyphenol tablets (600 mg/day) increased weekly bowel movements (7.0 vs 4.9).",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "A 2022 meta-analysis of 18 trials found only a non-significant trend to lower total and LDL cholesterol (about 3 mg/dL) with apples or apple products, larger in people with high cholesterol; another found higher HDL and lower C-reactive protein.",
+    "sources": [
+     4,
+     5
+    ]
+   }
+  ],
+  "traditions": [],
+  "preparations": [
+   {
+    "form": "juice",
+    "how": "Apple juice diluted with an equal volume of water, given to children with mild gastroenteritis in the 2016 trial.",
+    "for": [
+     "diarrhoea"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "Whole fruit; peel and pulp carry the fibre and polyphenols.",
+    "for": [
+     "constipation",
+     "cholesterol"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "pectin",
+    "note": "soluble fibre"
+   },
+   {
+    "name": "polyphenols (procyanidins, chlorogenic acid, phloridzin, quercetin glycosides)",
+    "note": "concentrated in unripe fruit and peel"
+   },
+   {
+    "name": "fructose and sorbitol",
+    "note": "poorly absorbed; large amounts of apple juice can cause loose stools in toddlers"
+   },
+   {
+    "name": "amygdalin",
+    "note": "cyanogenic glycoside in the seeds, 1–4 mg per gram of seed"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No herbal monograph; apple is regulated as food."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "children": "Large amounts of apple juice can cause chronic non-specific diarrhoea in toddlers because the fructose and sorbitol are poorly absorbed.",
+   "interactions": [],
+   "contraindications": [
+    "Apple allergy"
+   ],
+   "sideEffects": [
+    "Oral allergy syndrome (itching or swelling of the mouth) in people sensitised to birch pollen, through the Bet v 1-like protein Mal d 1; varieties differ in how allergenic they are",
+    "Loose stools from large amounts of juice"
+   ],
+   "toxicity": "The seeds contain amygdalin (1–4 mg/g), which releases cyanide when chewed; commercial apple juices contain very little and are not considered a risk."
+  },
+  "history": "A combined apple pectin and chamomile preparation was tested against placebo in children with diarrhoea in double-blind trials published in 1997 and 2006. In 2016 a trial of 647 children with mild gastroenteritis found that diluted apple juice followed by preferred drinks led to fewer treatment failures than an electrolyte maintenance solution.",
+  "sources": [
+   {
+    "title": "Becker B et al. Double-blind, randomized evaluation of clinical efficacy and tolerability of an apple pectin-chamomile extract in children with unspecific diarrhea. Arzneimittelforschung 2006",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16889120/"
+   },
+   {
+    "title": "Freedman SB et al. Effect of dilute apple juice and preferred fluids vs electrolyte maintenance solution on treatment failure among children with mild gastroenteritis. JAMA 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27131100/"
+   },
+   {
+    "title": "The effect of fiber supplementation on chronic constipation in adults: updated systematic review and meta-analysis of RCTs. Am J Clin Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35816465/"
+   },
+   {
+    "title": "Apple polyphenols and defecation in overweight adults with constipation: a randomized controlled trial. J Diet Suppl 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40766985/"
+   },
+   {
+    "title": "Metabolic and cardiovascular benefits of apple and apple-derived products: systematic review and meta-analysis of RCTs. Front Nutr 2022",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/35449537/"
+   },
+   {
+    "title": "Apple or apple polyphenol consumption improves cardiovascular disease risk factors: systematic review and meta-analysis. Rev Cardiovasc Med 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34565081/"
+   },
+   {
+    "title": "Allergy to apple cultivars among patients with birch pollinosis and oral allergy syndrome. Ann Allergy Asthma Immunol 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27593099/"
+   },
+   {
+    "title": "Bolarinwa IF et al. Determination of amygdalin in apple seeds, fresh apples and processed apple juices. Food Chem 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25306368/"
+   },
+   {
+    "title": "Kneepkens CM et al. Apple juice, fructose, and chronic nonspecific diarrhoea. Eur J Pediatr 1989",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/2744021/"
+   },
+   {
+    "title": "Double-blind comparison of an apple pectin-chamomile extract preparation with placebo in children with diarrhea. Arzneimittelforschung 1997",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9463302/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "prunus-amygdalus",
+  "scientific": "Prunus amygdalus",
+  "synonyms": [
+   "Prunus dulcis",
+   "Amygdalus communis"
+  ],
+  "common": "Almond",
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "seed (nut)",
+   "fixed oil (sweet almond oil)"
+  ],
+  "summary": "Sweet almonds are a well-studied food: dozens of trials show that eating them modestly lowers LDL cholesterol. Sweet almond oil is a traditional emollient for dry skin. Bitter almonds are a different matter: they contain enough amygdalin to cause serious cyanide poisoning, and almonds are a common cause of tree-nut allergy.",
+  "actions": [
+   "emollient",
+   "antioxidant"
+  ],
+  "systems": [
+   "cardiovascular",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cholesterol",
+    "evidence": "moderate",
+    "summary": "A 2025 meta-analysis of 36 publications (2,485 participants) found that eating almonds lowered LDL cholesterol by about 0.13 mmol/L (about 5 mg/dL), along with total cholesterol, non-HDL cholesterol and apolipoprotein B; the effect held in the higher-quality studies. An earlier meta-analysis using about 42.5 g/day found LDL about 6 mg/dL lower.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "hypertension",
+    "evidence": "limited",
+    "summary": "A meta-analysis of 16 trials found a small fall in diastolic blood pressure (about 1.3 mmHg) but no significant change in systolic pressure.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "eczema",
+    "evidence": "traditional",
+    "summary": "Almond oil was used in ancient Chinese, Ayurvedic and Greco-Persian medicine for dry skin conditions such as eczema and psoriasis. In a trial in preterm infants, almond oil improved skin hydration with no harm.",
+    "sources": [
+     3,
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Greco-Persian / Unani medicine",
+    "name": "Almond oil (Oleum amygdalae)",
+    "uses": "For dry skin conditions such as eczema and psoriasis.",
+    "text": "As reviewed by Ahmad 2010"
+   },
+   {
+    "tradition": "Ayurveda",
+    "name": "Almond oil",
+    "uses": "For dry skin conditions.",
+    "text": "As reviewed by Ahmad 2010"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "Whole sweet almonds eaten as part of the diet.",
+    "amount": "Trials pooled by Lee-Bravatti et al. 2019 used doses closest to 42.5 g (about 1.5 oz) per day.",
+    "for": [
+     "cholesterol"
+    ]
+   },
+   {
+    "form": "infused oil",
+    "how": "Cold-pressed sweet almond oil applied to the skin.",
+    "for": [
+     "eczema"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "monounsaturated fat (oleic acid)",
+    "note": "main fat of the nut and oil"
+   },
+   {
+    "name": "α-tocopherol (vitamin E)",
+    "note": "antioxidant"
+   },
+   {
+    "name": "amygdalin",
+    "note": "cyanogenic glycoside; high in bitter almonds, very low in sweet almonds"
+   }
+  ],
+  "evidence": "moderate",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "Regulated as a food. No EU herbal monograph."
+  },
+  "safety": {
+   "rating": "caution",
+   "children": "Almond is a tree nut; tree-nut allergy usually begins in childhood and rarely goes away.",
+   "interactions": [],
+   "contraindications": [
+    "Tree-nut allergy",
+    "Bitter almonds and bitter almond oil must not be eaten"
+   ],
+   "sideEffects": [
+    "Allergic reactions, including fatal anaphylaxis: tree nuts are among the main causes of fatal food allergy in children and adults"
+   ],
+   "toxicity": "Bitter almonds release hydrogen cyanide. A woman who ate about 40 bitter almonds developed severe metabolic acidosis and coma and needed intubation and antidotes; earlier case reports describe similar poisoning."
+  },
+  "history": "Almond oil (Oleum amygdalae) has a long history as a skin emollient across Chinese, Ayurvedic and Greco-Persian medicine. Trials pooled in recent meta-analyses show that eating the nut itself modestly lowers LDL cholesterol.",
+  "sources": [
+   {
+    "title": "Blood lipid levels in response to almond consumption: systematic review and meta-analysis of RCTs. Nutrients 2025",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/40944180/"
+   },
+   {
+    "title": "Lee-Bravatti MA et al. Almond consumption and risk factors for cardiovascular disease: systematic review and meta-analysis of RCTs. Adv Nutr 2019",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/31243439/"
+   },
+   {
+    "title": "The effect of almond intake on blood pressure: systematic review and meta-analysis of RCTs. Complement Ther Med 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32444059/"
+   },
+   {
+    "title": "Ahmad Z. The uses and properties of almond oil. Complement Ther Clin Pract 2010",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20129403/"
+   },
+   {
+    "title": "The effect of sunflower seed and almond oil on preterm infant skin: a randomized controlled trial. Adv Skin Wound Care 2020",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/32697476/"
+   },
+   {
+    "title": "Cyanide poisoning after bitter almond ingestion: a rare case report. Clin Case Rep 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38197062/"
+   },
+   {
+    "title": "Tree nut allergy. Postepy Dermatol Alergol 2021",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34658691/"
+   }
+  ],
+  "checked": "2026-10-23"
+ },
+ {
+  "slug": "prunus-armeniaca",
+  "scientific": "Prunus armeniaca",
+  "common": "Apricot",
+  "otherNames": [
+   "Kuxingren (Chinese, bitter apricot kernel)",
+   "Armeniacae semen amarum (pharmaceutical Latin)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "fruit",
+   "kernel (seed inside the stone)"
+  ],
+  "summary": "The fruit is a food; the medicine and the danger are in the kernel. Bitter apricot kernel is a classical Chinese medicine for cough, wheezing and constipation, given in processed form and small amounts. Its amygdalin is also the source of 'laetrile' or 'vitamin B17', promoted as a cancer cure: a Cochrane review found no evidence it works and a real risk of cyanide poisoning, and people have been poisoned by eating raw kernels.",
+  "actions": [
+   "antitussive",
+   "laxative"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "cancer-support",
+    "evidence": "against",
+    "summary": "A Cochrane review (updated 2015) found no sound clinical trials showing that laetrile or amygdalin helps people with cancer, and judged the risk-benefit balance 'unambiguously negative' because of the risk of cyanide poisoning, especially when taken by mouth.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "In Traditional Chinese Medicine bitter apricot kernel (kuxingren) relieves cough and wheezing; the Chinese Pharmacopoeia 2020 lists it for 'lowering qi' and relieving cough and asthma. It appears in many Chinese patent cough medicines, but controlled trials of the kernel itself are lacking.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Paired with ephedra in classical Chinese formulas for wheezing; studied only in animals.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "traditional",
+    "summary": "Chinese Pharmacopoeia: 'moistens the intestine and relaxes the bowels', for constipation.",
+    "sources": [
+     2
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Kuxingren (bitter apricot kernel)",
+    "uses": "Lowers qi, relieves cough and asthma, moistens the intestines to relieve constipation; used stir-baked or otherwise processed in formulas. Called sweet and warm in the Shennong Bencao Jing, but bitter and toxic in the Mingyi Bielu.",
+    "text": "Shennong Bencao Jing; Mingyi Bielu; Chinese Pharmacopoeia 2020"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "food",
+    "how": "The ripe fruit, fresh or dried. Raw kernels are not a food (see safety).",
+    "for": []
+   }
+  ],
+  "compounds": [
+   {
+    "name": "amygdalin",
+    "note": "cyanogenic glycoside of the kernel; broken down in the gut to benzaldehyde and hydrogen cyanide"
+   },
+   {
+    "name": "neoamygdalin and prunasin",
+    "note": "related cyanogenic compounds"
+   },
+   {
+    "name": "β-carotene",
+    "note": "in the fruit"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia (Armeniacae semen amarum)"
+   ],
+   "notes": "The Chinese drug 'Armeniacae semen amarum' may come from several Prunus species, not only P. armeniaca. EFSA (2016) set a one-off safe limit (acute reference dose) for cyanide of 20 µg per kg body weight, and concluded that more than three small raw kernels (about 370 mg) in one serving can exceed it for an adult, and that for toddlers even one small kernel may be too much."
+  },
+  "safety": {
+   "rating": "toxic",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "Raw kernels are especially dangerous to children: a 4-year-old given amygdalin and apricot kernels as alternative cancer treatment developed severe cyanide poisoning.",
+   "interactions": [],
+   "contraindications": [
+    "Raw apricot kernels, laetrile or 'vitamin B17' products for any purpose"
+   ],
+   "sideEffects": [
+    "Cyanide poisoning: weakness, breathlessness, confusion, coma, severe metabolic acidosis"
+   ],
+   "toxicity": "Eating raw kernels can cause life-threatening cyanide poisoning within minutes: a woman who ate kernels from a health-food shop became comatose within 20 minutes and needed antidotes. Treatment is emergency care with supportive therapy, gastric emptying and antidotes (Cyanokit, sodium thiosulfate). Not for home use. The ripe fruit is safe."
+  },
+  "history": "Bitter apricot kernel was recorded in the Shennong Bencao Jing, the earliest Chinese materia medica. Amygdalin from apricot kernels has been promoted as 'laetrile' or 'vitamin B17', an unproven cancer treatment that has caused cyanide poisoning.",
+  "sources": [
+   {
+    "title": "Milazzo S et al. Laetrile treatment for cancer. Cochrane Database Syst Rev 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25918920/"
+   },
+   {
+    "title": "Blaheta RA et al. Amygdalin, quackery or cure? Phytomedicine 2016",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27002407/"
+   },
+   {
+    "title": "Tang S et al. Armeniacae semen amarum: a review on its botany, phytochemistry, pharmacology, clinical application, toxicology and pharmacokinetics. Front Pharmacol 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38323080/"
+   },
+   {
+    "title": "EFSA: Apricot kernels pose risk of cyanide poisoning (news, 27 April 2016)",
+    "url": "https://www.efsa.europa.eu/en/press/news/160427"
+   },
+   {
+    "title": "Sauer H et al. Severe cyanide poisoning from an alternative medicine treatment with amygdalin and apricot kernels in a 4-year-old child. Wien Med Wochenschr 2015",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25605411/"
+   },
+   {
+    "title": "Suchard JR et al. Acute cyanide toxicity caused by apricot kernel ingestion. Ann Emerg Med 1998",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9832674/"
+   },
+   {
+    "title": "Intoxication due to apricot pits. Ned Tijdschr Geneeskd 2024",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39474828/"
+   }
+  ],
+  "checked": "2026-10-23"
+ }
+]
