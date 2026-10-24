@@ -9,6 +9,8 @@ import Stacks from "@/components/Stacks";
 import WikiText from "@/components/WikiText";
 import FoundGallery from "@/components/FoundGallery";
 import ShareButton from "@/components/ShareButton";
+import SeenIt from "@/components/me/SeenIt";
+
 import { findImages } from "@/lib/images";
 import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
@@ -83,6 +85,11 @@ export default async function ColPage({ params, searchParams }: { params: Promis
           <ShareButton name={mine ? mine.name.charAt(0).toUpperCase() + mine.name.slice(1) : name} scientific={name} />
         </span>
       </div>
+      {isSpecies && (
+        <div className="mt-4">
+          <SeenIt taxon={{ sci: name, common: mine ? mine.name : null }} />
+        </div>
+      )}
       <nav className="mt-3 text-sm text-ink-2 flex flex-wrap gap-x-1.5">
         {lineage.map((a, i) => (
           <span key={a.id}>

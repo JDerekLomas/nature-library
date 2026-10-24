@@ -47,6 +47,11 @@ export default async function ShelfPage({ params, searchParams }: { params: Prom
         <div>
           <h1 className="font-display text-[clamp(2.4rem,5vw,4.2rem)] leading-none">{s.title}</h1>
           <p className="mt-3 max-w-[64ch] text-lg text-ink-2 leading-relaxed">{s.blurb}</p>
+          {id === "medicinal" && (
+            <Link href={L("/apothecary")} className="btn btn-solid mt-5 !text-sm">
+              ✚ {T.apothecary.title} →
+            </Link>
+          )}
         </div>
       </div>
       <div className="double-rule mt-8 pt-4 flex flex-wrap items-center gap-4">

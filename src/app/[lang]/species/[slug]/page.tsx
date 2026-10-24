@@ -8,6 +8,10 @@ import { wikiSummaryIn } from "@/lib/wikipedia";
 import PhotoPlate from "@/components/PhotoPlate";
 import EBirdCard from "@/components/EBirdCard";
 import ShareButton from "@/components/ShareButton";
+import SeenIt from "@/components/me/SeenIt";
+import AddToGarden from "@/components/me/AddToGarden";
+import { groupOfEntry } from "@/lib/me/naturalist";
+import { getRemedy } from "@/lib/apothecary";
 import WhereItLives from "@/components/WhereItLives";
 import Stacks from "@/components/Stacks";
 import SpecimenCard from "@/components/SpecimenCard";
@@ -122,6 +126,13 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
             <div className="mt-4">
               <ShelfTags shelves={e.shelves} />
             </div>
+            <div className="mt-6">
+              <SeenIt
+                taxon={{ inat_id: e.inatId, sci: e.scientific, common: e.common, slug: e.slug, grp: groupOfEntry(e.kingdom, e.form), img: toCard(raw).img, observations: e.observations, iucn: e.iucn }}
+              >
+                {e.grow && e.kingdom === "Plantae" && <AddToGarden plant={{ slug: e.slug, sci: e.scientific, common: e.common, img: toCard(raw).img, inatId: e.inatId }} />}
+              </SeenIt>
+            </div>
             <p className="drop-cap mt-8 text-[1.2rem] leading-[1.65] max-w-[68ch]">{e.summary}</p>
             {lang !== "en" && !e.translated && <p className="mt-6 text-sm border-l-2 border-ochre pl-3 text-ink-2">{t.notTranslated}</p>}
             {wiki?.extract && (
@@ -168,6 +179,11 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
             {e.medicinal && e.medicinal.uses?.length > 0 && (
               <Section n={sec()} title={t.s.medicine}>
                 <Medicinal m={e.medicinal} />
+                {getRemedy(e.slug) && (
+                  <Link href={L(`/apothecary/${e.slug}`)} className="btn mt-6 !text-sm">
+                    ✚ {T.apothecary.title}: {T.apothecary.r.usedFor.toLowerCase()} →
+                  </Link>
+                )}
               </Section>
             )}
 

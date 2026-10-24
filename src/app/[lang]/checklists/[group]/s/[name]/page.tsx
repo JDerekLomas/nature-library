@@ -6,6 +6,8 @@ import { findImages } from "@/lib/images";
 import { wikiSections } from "@/lib/wikipedia";
 import FoundGallery from "@/components/FoundGallery";
 import ShareButton from "@/components/ShareButton";
+import SeenIt from "@/components/me/SeenIt";
+
 import WikiText from "@/components/WikiText";
 import WhereItLives from "@/components/WhereItLives";
 import Stacks from "@/components/Stacks";
@@ -48,6 +50,11 @@ export default async function ChecklistSpecies({ params }: { params: Promise<{ l
         {s.extinct && <span className="text-stamp">{T.rooms.gbif.extinct}</span>}
         <ShareButton name={s.en || s.sci} scientific={s.sci} className="ml-auto" />
       </div>
+      {!s.extinct && (
+        <div className="mt-4">
+          <SeenIt taxon={{ sci: s.sci, common: s.en || null }} />
+        </div>
+      )}
       <div className="grid lg:grid-cols-[minmax(0,420px)_minmax(0,1fr)] gap-10 lg:gap-16 mt-8">
         <div className="lg:sticky lg:top-24 self-start">
           <FoundGallery images={images} alt={s.sci} none={T.rooms.gbif.noImage} credit={T.rooms.gbif.foundCredit} />

@@ -5,6 +5,7 @@ import { GERARD, getEntry, gerardPage, gerardUrl, localize } from "@/lib/codex";
 import { asLang, lp } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
 import SpecimenCard from "@/components/SpecimenCard";
+import Track from "@/components/me/Track";
 import { toCard } from "@/lib/cards";
 
 export function generateStaticParams() {
@@ -34,6 +35,7 @@ export default async function GerardChapterPage({ params }: { params: Promise<{ 
 
   return (
     <article className="mx-auto max-w-[1320px] px-4 sm:px-6 pt-8">
+      <Track kind="herball" id={id} />
       <div className="flex flex-wrap gap-x-5 label text-ink-2 border-b border-ink pb-2">
         <Link href={L("/herball")} className="text-ink hover:text-moss">{t.back}</Link>
         <span>Gerard, 1597</span>

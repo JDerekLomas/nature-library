@@ -5,6 +5,8 @@ import Link from "next/link";
 import { loadIdentifier, identify, speciesNear, type Result } from "./bioclip";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp, LOCALE } from "@/i18n/config";
+import SeenIt from "@/components/me/SeenIt";
+import { logActivity } from "@/lib/me/session";
 
 interface AiCandidate {
   scientific: string;
@@ -148,6 +150,7 @@ export default function IdentifyDesk({ ai }: { ai: boolean }) {
       if (my !== runId.current) return;
       setStage(null);
       setRes(r);
+      logActivity("identify");
       const ids = r.guesses.slice(0, 6).map((g) => g.id);
       fetch(`https://api.inaturalist.org/v1/taxa/${ids.join(",")}`)
         .then((x) => x.json())
@@ -358,6 +361,9 @@ export default function IdentifyDesk({ ai }: { ai: boolean }) {
                     <Link href={lp(lang, g.slug ? `/species/${g.slug}` : `/taxon/${g.id}`)} className="inline-block mt-3 label text-moss hover:text-rust">
                       {g.slug ? t.openSheet : t.openLibrary}
                     </Link>
+                    <div className="mt-3">
+                      <SeenIt taxon={{ inat_id: g.id, sci: g.name, common: g.common || null, slug: g.slug ?? null }} source="identify" photo={file} />
+                    </div>
                   </div>
                 </li>
               ))}

@@ -7,6 +7,8 @@ import { wikiSections } from "@/lib/wikipedia";
 import { findImages } from "@/lib/images";
 import FoundGallery from "@/components/FoundGallery";
 import ShareButton from "@/components/ShareButton";
+import SeenIt from "@/components/me/SeenIt";
+
 import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
 import WhereItLives from "@/components/WhereItLives";
@@ -99,6 +101,11 @@ export default async function GbifPage({ params, searchParams }: { params: Promi
           <ShareButton name={english ?? name} scientific={name} />
         </span>
       </div>
+      {isSpecies && (
+        <div className="mt-4">
+          <SeenIt taxon={{ sci: name, common: english ?? null }} />
+        </div>
+      )}
       {parents && parents.length > 0 && (
         <ol className="flex flex-wrap items-center gap-y-1 text-sm mt-3 text-ink-2">
           {parents.map((a, i) => (

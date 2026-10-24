@@ -1,0 +1,488 @@
+[
+ {
+  "id": "insomnia",
+  "name": "Sleeplessness",
+  "system": "nervous",
+  "redFlags": "Lasting more than three months, loud snoring with pauses in breathing, or daytime sleepiness that is dangerous (driving)."
+ },
+ {
+  "id": "anxiety",
+  "name": "Anxiety and nervous tension",
+  "system": "nervous",
+  "redFlags": "Panic attacks, thoughts of self-harm, or anxiety that stops normal life."
+ },
+ {
+  "id": "depression",
+  "name": "Low mood and depression",
+  "system": "nervous",
+  "redFlags": "Thoughts of suicide or self-harm: contact emergency services or a crisis line now."
+ },
+ {
+  "id": "headache",
+  "name": "Headache",
+  "system": "nervous",
+  "redFlags": "Sudden 'worst ever' headache, headache with fever and stiff neck, after a head injury, or with weakness, confusion or loss of vision."
+ },
+ {
+  "id": "migraine",
+  "name": "Migraine",
+  "system": "nervous",
+  "redFlags": "A first migraine after 50, a change in pattern, or aura lasting over an hour."
+ },
+ {
+  "id": "nerve-pain",
+  "name": "Nerve pain and neuralgia",
+  "system": "nervous",
+  "redFlags": "Numbness or weakness that spreads, or loss of bladder or bowel control."
+ },
+ {
+  "id": "pain",
+  "name": "Pain (general)",
+  "system": "nervous",
+  "redFlags": "Severe, unexplained or worsening pain; chest pain is an emergency."
+ },
+ {
+  "id": "memory",
+  "name": "Memory and cognition",
+  "system": "mind",
+  "redFlags": "Memory loss that is getting worse, or confusion that comes on suddenly."
+ },
+ {
+  "id": "focus",
+  "name": "Attention and alertness",
+  "system": "mind",
+  "redFlags": ""
+ },
+ {
+  "id": "fatigue",
+  "name": "Fatigue and convalescence",
+  "system": "whole-body",
+  "redFlags": "Tiredness with weight loss, night sweats, breathlessness, or lasting more than a few weeks."
+ },
+ {
+  "id": "stress",
+  "name": "Stress (adaptogens)",
+  "system": "whole-body",
+  "redFlags": ""
+ },
+ {
+  "id": "indigestion",
+  "name": "Indigestion and dyspepsia",
+  "system": "digestive",
+  "redFlags": "Difficulty swallowing, vomiting blood, black stools, unexplained weight loss, or new symptoms after 55."
+ },
+ {
+  "id": "bloating",
+  "name": "Wind, bloating and colic",
+  "system": "digestive",
+  "redFlags": "Severe or constant abdominal pain, or a swollen, hard abdomen."
+ },
+ {
+  "id": "nausea",
+  "name": "Nausea and vomiting",
+  "system": "digestive",
+  "redFlags": "Vomiting for more than a day (sooner in children), blood in vomit, or signs of dehydration."
+ },
+ {
+  "id": "motion-sickness",
+  "name": "Motion sickness",
+  "system": "digestive",
+  "redFlags": ""
+ },
+ {
+  "id": "morning-sickness",
+  "name": "Nausea in pregnancy",
+  "system": "reproductive",
+  "redFlags": "Unable to keep fluids down (hyperemesis gravidarum) needs medical care."
+ },
+ {
+  "id": "constipation",
+  "name": "Constipation",
+  "system": "digestive",
+  "redFlags": "Blood in stools, a lasting change in bowel habit, or severe pain."
+ },
+ {
+  "id": "diarrhoea",
+  "name": "Diarrhoea",
+  "system": "digestive",
+  "redFlags": "Blood in stools, high fever, signs of dehydration, or lasting more than a few days; infants and the elderly sooner."
+ },
+ {
+  "id": "ibs",
+  "name": "Irritable bowel",
+  "system": "digestive",
+  "redFlags": "Weight loss, bleeding, or symptoms starting after 50."
+ },
+ {
+  "id": "ulcer",
+  "name": "Stomach ulcers and gastritis",
+  "system": "digestive",
+  "redFlags": "Black or bloody stools, vomiting blood, or sudden severe pain."
+ },
+ {
+  "id": "reflux",
+  "name": "Heartburn and reflux",
+  "system": "digestive",
+  "redFlags": "Difficulty swallowing, weight loss, or chest pain (which may be the heart)."
+ },
+ {
+  "id": "appetite",
+  "name": "Poor appetite",
+  "system": "digestive",
+  "redFlags": "Unexplained loss of appetite with weight loss."
+ },
+ {
+  "id": "worms",
+  "name": "Intestinal worms",
+  "system": "digestive",
+  "redFlags": "Treat with proven anthelmintic medicines; see a clinician."
+ },
+ {
+  "id": "haemorrhoids",
+  "name": "Haemorrhoids",
+  "system": "digestive",
+  "redFlags": "Rectal bleeding should be checked by a doctor, especially after 40."
+ },
+ {
+  "id": "liver",
+  "name": "Liver health",
+  "system": "liver",
+  "redFlags": "Yellow skin or eyes (jaundice), dark urine, or pale stools need urgent assessment."
+ },
+ {
+  "id": "gallbladder",
+  "name": "Gallbladder and bile flow",
+  "system": "liver",
+  "redFlags": "Severe pain under the right ribs, fever, or jaundice."
+ },
+ {
+  "id": "cough",
+  "name": "Cough",
+  "system": "respiratory",
+  "redFlags": "Coughing blood, a cough lasting over three weeks, breathlessness, or chest pain."
+ },
+ {
+  "id": "cold",
+  "name": "Common cold",
+  "system": "respiratory",
+  "redFlags": "Breathing difficulty, high fever over three days, or symptoms that improve then worsen."
+ },
+ {
+  "id": "flu",
+  "name": "Influenza",
+  "system": "respiratory",
+  "redFlags": "Breathlessness, chest pain, confusion, or high-risk groups (pregnant, elderly, chronic illness) should seek antivirals early."
+ },
+ {
+  "id": "sore-throat",
+  "name": "Sore throat",
+  "system": "mouth-throat",
+  "redFlags": "Difficulty swallowing saliva or breathing, a muffled voice, or lasting more than a week."
+ },
+ {
+  "id": "sinusitis",
+  "name": "Sinus congestion",
+  "system": "respiratory",
+  "redFlags": "Swelling around the eye, severe headache, or high fever."
+ },
+ {
+  "id": "asthma",
+  "name": "Asthma and wheeze",
+  "system": "respiratory",
+  "redFlags": "Herbs are not a substitute for inhalers. Severe breathlessness is an emergency."
+ },
+ {
+  "id": "bronchitis",
+  "name": "Bronchitis",
+  "system": "respiratory",
+  "redFlags": "Breathlessness, high fever, or symptoms over three weeks."
+ },
+ {
+  "id": "fever",
+  "name": "Fever",
+  "system": "immune",
+  "redFlags": "Fever over 39.5 °C, in a baby under three months, with a rash that does not fade under a glass, or lasting more than three days."
+ },
+ {
+  "id": "infection",
+  "name": "Bacterial infections",
+  "system": "immune",
+  "redFlags": "Spreading redness, fever, or a wound that worsens needs antibiotics."
+ },
+ {
+  "id": "viral",
+  "name": "Viral infections",
+  "system": "immune",
+  "redFlags": ""
+ },
+ {
+  "id": "immune",
+  "name": "Immune support",
+  "system": "immune",
+  "redFlags": "Frequent or severe infections warrant investigation."
+ },
+ {
+  "id": "allergy",
+  "name": "Hay fever and allergy",
+  "system": "immune",
+  "redFlags": "Swelling of the lips, tongue or throat, or difficulty breathing, is anaphylaxis: call emergency services."
+ },
+ {
+  "id": "malaria",
+  "name": "Malaria",
+  "system": "immune",
+  "redFlags": "Suspected malaria is a medical emergency. Use approved antimalarials (several derive from plants)."
+ },
+ {
+  "id": "wounds",
+  "name": "Wounds and cuts",
+  "system": "skin",
+  "redFlags": "Deep or gaping wounds, animal bites, wounds that will not stop bleeding, or signs of infection."
+ },
+ {
+  "id": "burns",
+  "name": "Burns and sunburn",
+  "system": "skin",
+  "redFlags": "Burns larger than the palm, on the face, hands or genitals, or that are white or charred."
+ },
+ {
+  "id": "eczema",
+  "name": "Eczema and dermatitis",
+  "system": "skin",
+  "redFlags": "Weeping, crusted or infected skin."
+ },
+ {
+  "id": "psoriasis",
+  "name": "Psoriasis",
+  "system": "skin",
+  "redFlags": "Painful swollen joints alongside psoriasis (psoriatic arthritis)."
+ },
+ {
+  "id": "acne",
+  "name": "Acne",
+  "system": "skin",
+  "redFlags": "Scarring or severe cystic acne."
+ },
+ {
+  "id": "fungal-skin",
+  "name": "Fungal skin and nail infections",
+  "system": "skin",
+  "redFlags": ""
+ },
+ {
+  "id": "insect-bites",
+  "name": "Insect bites and stings",
+  "system": "skin",
+  "redFlags": "Swelling of the face or throat, or difficulty breathing (anaphylaxis)."
+ },
+ {
+  "id": "bruises",
+  "name": "Bruises and sprains",
+  "system": "musculoskeletal",
+  "redFlags": "Possible fracture, inability to bear weight, or bruising without injury."
+ },
+ {
+  "id": "arthritis",
+  "name": "Arthritis and joint pain",
+  "system": "musculoskeletal",
+  "redFlags": "A hot, swollen joint with fever needs urgent assessment."
+ },
+ {
+  "id": "gout",
+  "name": "Gout",
+  "system": "musculoskeletal",
+  "redFlags": ""
+ },
+ {
+  "id": "muscle-pain",
+  "name": "Muscle pain and cramps",
+  "system": "musculoskeletal",
+  "redFlags": "Muscle pain with dark urine, or after starting a statin."
+ },
+ {
+  "id": "back-pain",
+  "name": "Back pain",
+  "system": "musculoskeletal",
+  "redFlags": "With numbness in the groin, loss of bladder or bowel control, fever, or after a fall."
+ },
+ {
+  "id": "hypertension",
+  "name": "High blood pressure",
+  "system": "cardiovascular",
+  "redFlags": "Herbs do not replace prescribed treatment. Very high readings with headache or chest pain are an emergency."
+ },
+ {
+  "id": "cholesterol",
+  "name": "Cholesterol",
+  "system": "cardiovascular",
+  "redFlags": ""
+ },
+ {
+  "id": "heart",
+  "name": "Heart",
+  "system": "cardiovascular",
+  "redFlags": "Chest pain, palpitations with fainting, or breathlessness: seek urgent care."
+ },
+ {
+  "id": "circulation",
+  "name": "Circulation and varicose veins",
+  "system": "cardiovascular",
+  "redFlags": "A swollen, hot, painful calf may be a blood clot."
+ },
+ {
+  "id": "diabetes",
+  "name": "Blood sugar and diabetes",
+  "system": "endocrine",
+  "redFlags": "Never stop prescribed diabetes medicine; some herbs add to its effect and can cause dangerous lows."
+ },
+ {
+  "id": "thyroid",
+  "name": "Thyroid",
+  "system": "endocrine",
+  "redFlags": ""
+ },
+ {
+  "id": "weight",
+  "name": "Weight",
+  "system": "endocrine",
+  "redFlags": ""
+ },
+ {
+  "id": "uti",
+  "name": "Urinary tract infections",
+  "system": "urinary",
+  "redFlags": "Fever, back pain, blood in urine, or any UTI in men, children or pregnancy."
+ },
+ {
+  "id": "kidney-stones",
+  "name": "Kidney stones",
+  "system": "urinary",
+  "redFlags": "Severe flank pain, fever, or inability to pass urine."
+ },
+ {
+  "id": "prostate",
+  "name": "Enlarged prostate",
+  "system": "reproductive",
+  "redFlags": "Blood in urine, inability to pass urine, or bone pain."
+ },
+ {
+  "id": "menstrual-pain",
+  "name": "Period pain",
+  "system": "reproductive",
+  "redFlags": "Pain that is severe, new, or between periods."
+ },
+ {
+  "id": "pms",
+  "name": "Premenstrual symptoms",
+  "system": "reproductive",
+  "redFlags": ""
+ },
+ {
+  "id": "menopause",
+  "name": "Menopause",
+  "system": "reproductive",
+  "redFlags": "Bleeding after menopause should always be investigated."
+ },
+ {
+  "id": "fertility",
+  "name": "Fertility",
+  "system": "reproductive",
+  "redFlags": ""
+ },
+ {
+  "id": "lactation",
+  "name": "Breast-milk supply",
+  "system": "reproductive",
+  "redFlags": ""
+ },
+ {
+  "id": "labour",
+  "name": "Childbirth and labour",
+  "system": "reproductive",
+  "redFlags": "Herbs that act on the uterus are dangerous without midwifery or medical care."
+ },
+ {
+  "id": "sexual-function",
+  "name": "Sexual function and libido",
+  "system": "reproductive",
+  "redFlags": ""
+ },
+ {
+  "id": "mouth",
+  "name": "Mouth ulcers and gum health",
+  "system": "mouth-throat",
+  "redFlags": "An ulcer lasting over three weeks needs checking."
+ },
+ {
+  "id": "toothache",
+  "name": "Toothache",
+  "system": "mouth-throat",
+  "redFlags": "Facial swelling or fever with toothache needs a dentist urgently."
+ },
+ {
+  "id": "eyes",
+  "name": "Eyes",
+  "system": "eyes-ears",
+  "redFlags": "Sudden loss of vision, a red painful eye, or chemicals in the eye."
+ },
+ {
+  "id": "ears",
+  "name": "Earache",
+  "system": "eyes-ears",
+  "redFlags": "Discharge, hearing loss, or high fever."
+ },
+ {
+  "id": "cancer-support",
+  "name": "Cancer: drugs and supportive care",
+  "system": "whole-body",
+  "redFlags": "Herbs do not cure cancer. Several important chemotherapy drugs come from plants; some herbs interfere with treatment, so tell the oncology team."
+ },
+ {
+  "id": "addiction",
+  "name": "Addiction and withdrawal",
+  "system": "nervous",
+  "redFlags": ""
+ },
+ {
+  "id": "parasites-skin",
+  "name": "Lice and scabies",
+  "system": "skin",
+  "redFlags": ""
+ },
+ {
+  "id": "poisoning",
+  "name": "Poisoning (antidotes)",
+  "system": "whole-body",
+  "redFlags": "Call a poison centre or emergency services."
+ },
+ {
+  "id": "hair",
+  "name": "Hair and scalp",
+  "system": "skin",
+  "redFlags": ""
+ },
+ {
+  "id": "tonic",
+  "name": "General tonic",
+  "system": "whole-body",
+  "redFlags": ""
+ },
+ {
+  "id": "blood-loss",
+  "name": "Bleeding",
+  "system": "cardiovascular",
+  "redFlags": "Heavy bleeding is an emergency."
+ },
+ {
+  "id": "anaemia",
+  "name": "Anaemia",
+  "system": "whole-body",
+  "redFlags": "Tiredness with breathlessness or palpitations; find the cause of anaemia."
+ },
+ {
+  "id": "oedema",
+  "name": "Fluid retention",
+  "system": "urinary",
+  "redFlags": "Swollen legs with breathlessness may be heart failure."
+ }
+]

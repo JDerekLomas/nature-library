@@ -105,3 +105,22 @@ body {
 .fade-up { animation: fade-up .6s ease both; }
 
 img { image-rendering: auto; }
+
+/* a new card turning over in the collection */
+@keyframes reward-flip { 0% { opacity: 0; transform: perspective(600px) rotateY(90deg) scale(.9); } 60% { opacity: 1; transform: perspective(600px) rotateY(-8deg) scale(1.03); } 100% { transform: none; } }
+.reward-flip { animation: reward-flip .7s cubic-bezier(.2,.7,.3,1) both; }
+.reward-flip:nth-child(2) { animation-delay: .08s; } .reward-flip:nth-child(3) { animation-delay: .16s; } .reward-flip:nth-child(4) { animation-delay: .24s; }
+
+/* form fields in the journal */
+.field { display: block; }
+.field > span { display: block; font-family: var(--font-plex-mono), monospace; font-size: .62rem; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-2); margin-bottom: .3rem; }
+.field input, .field select, .field textarea { width: 100%; background: var(--card); border: 1px solid #1b1d1699; padding: .55rem .7rem; outline: none; font-size: 1rem; }
+.field input:focus, .field select:focus, .field textarea:focus { border-color: var(--moss); }
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .5rem; border: 1px solid var(--ink); padding: .6rem 1.1rem; font-size: .95rem; transition: background-color .15s, color .15s, border-color .15s; }
+.btn:hover:not(:disabled) { background: var(--moss); border-color: var(--moss); color: var(--paper); }
+.btn:disabled { opacity: .5; }
+.btn-solid { background: var(--moss); border-color: var(--moss); color: var(--paper); }
+.btn-solid:hover:not(:disabled) { background: var(--ink); border-color: var(--ink); }
+.chip { border: 1px solid var(--rule); padding: .3rem .7rem; font-size: .85rem; white-space: nowrap; transition: border-color .15s, background-color .15s; }
+.chip:hover { border-color: var(--ink); }
+.chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }

@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import SearchBox from "@/components/SearchBox";
 import LangSwitch from "@/components/LangSwitch";
+import AccountButton from "@/components/me/AccountButton";
 import Mark from "@/components/Mark";
 import { LangProvider } from "@/i18n/LangProvider";
 import { LANGS, isLang, lp, type Lang } from "@/i18n/config";
@@ -69,6 +70,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               <span className="2xl:ml-0">
                 <LangSwitch />
               </span>
+              <AccountButton />
             </div>
             <nav className="xl:hidden flex scroll-x border-t rule px-2">
               {t.nav.map((d) => (

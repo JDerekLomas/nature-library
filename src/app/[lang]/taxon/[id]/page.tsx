@@ -9,6 +9,8 @@ import { dict } from "@/i18n/dict";
 import PhotoPlate from "@/components/PhotoPlate";
 import EBirdCard from "@/components/EBirdCard";
 import ShareButton from "@/components/ShareButton";
+import SeenIt from "@/components/me/SeenIt";
+import { toHit } from "@/lib/me/taxa";
 import WikiText from "@/components/WikiText";
 import { commonsImages } from "@/lib/images";
 import WhereItLives from "@/components/WhereItLives";
@@ -106,6 +108,11 @@ export default async function TaxonPage({ params }: { params: Promise<{ lang: st
         <div className="min-w-0">
           <h1 className="font-display text-[clamp(2.4rem,6vw,4.6rem)] leading-[0.95] tracking-tight">{name}</h1>
           {t.preferred_common_name && <p className="latin text-2xl mt-2 text-moss">{t.name}</p>}
+          {isSpecies && (
+            <div className="mt-6">
+              <SeenIt taxon={{ ...toHit(t), common: name, iucn: iucn ?? null }} />
+            </div>
+          )}
           {(wiki?.lead || summary) && (
             <div className="mt-8 space-y-4 max-w-[68ch]">
               {(wiki?.lead && wiki.lead.length > summary.length ? wiki.lead : summary).split(/\n\n+/).map((p, i) => (
