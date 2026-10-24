@@ -1,0 +1,2130 @@
+[
+ {
+  "slug": "lactuca-virosa",
+  "scientific": "Lactuca virosa",
+  "common": "Wild lettuce",
+  "otherNames": [
+   "Poison lettuce",
+   "Lactucarium (the dried latex)"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried milky latex (lactucarium)",
+   "leaves"
+  ],
+  "summary": "A wild lettuce species whose dried milky latex, lactucarium, was used in 19th-century European medicine as a weaker substitute for opium for pain, sleeplessness and cough. Its sedative reputation has not been tested in people, and eating the wild plant has put people in hospital.",
+  "actions": [
+   "mild sedative",
+   "analgesic",
+   "antitussive"
+  ],
+  "systems": [
+   "nervous",
+   "respiratory"
+  ],
+  "uses": [
+   {
+    "condition": "insomnia",
+    "evidence": "traditional",
+    "summary": "The latex of L. virosa, lactucarium, was taken as a sedative-hypnotic. Latex from some related Lactuca species (not L. virosa) had sedative effects in mice at 100 mg/kg; there are no human trials.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "19th-century Polish medical writers described lactucarium as a sedative and analgesic weaker than opium but, they believed, without its side effects. Attempts at the time to find the active substance failed. Untested in modern trials.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "An 1815 paper in Medico-Chirurgical Transactions dealt with its use in whooping cough. No modern clinical data were found.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Lactucarium (wild or poison lettuce)",
+    "uses": "The dried latex was regarded as an intoxicant and used as a sedative and analgesic, sometimes in place of opium.",
+    "text": "19th-century Polish medical publications (reviewed by Trojanowska 2005)"
+   }
+  ],
+  "compounds": [
+   {
+    "name": "lactucin and its esters",
+    "note": "sesquiterpene lactones first found in L. virosa latex; credited with the sedative effect of lactucarium"
+   },
+   {
+    "name": "lactucopicrin",
+    "note": "sesquiterpene lactone reported to bind GABA-A receptors in earlier studies cited by Ilgün et al."
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA herbal monograph (checked against EMA's herbal medicines list) and no WHO monograph. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "sedatives and alcohol",
+     "effect": "Theoretical only: additive drowsiness, based on its traditional sedative use; not studied.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Not for home use. Eating wild lettuce caused poisoning in eight people admitted to a hospital in northern Iran; one needed 48 hours in intensive care, and all recovered with supportive treatment. Abuse of L. virosa has been reported in France (title only). The active and toxic principles are not well defined and products are not standardised."
+  },
+  "history": "Lactucarium, the dried latex, was used in 19th-century European medicine as a sedative and analgesic weaker than opium, and an 1815 paper discussed its use in whooping cough. Researchers of the period tried and failed to isolate the substance responsible.",
+  "sources": [
+   {
+    "title": "Besharat S et al. Wild lettuce (Lactuca virosa) toxicity. BMJ Case Rep 2009 (abstract)",
+    "url": "https://doi.org/10.1136/bcr.06.2008.0134"
+   },
+   {
+    "title": "Ilgün S et al. Sedative effects of latexes obtained from some Lactuca L. species growing in Turkey. Molecules 2020",
+    "url": "https://europepmc.org/article/PMC/PMC7180447"
+   },
+   {
+    "title": "Trojanowska A. Lettuce, Lactuca sp., as a medicinal plant in Polish publications of the 19th century. Kwart Hist Nauki Tech 2005 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/17153150/"
+   },
+   {
+    "title": "Spadari M et al. [Abuse of Lactuca virosa]. Presse Med 2003 (title only)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/12762295/"
+   },
+   {
+    "title": "Gumprecht T. On the use of the Lactuca virosa in hooping-cough. Med Chir Trans 1815 (title only)",
+    "url": "https://europepmc.org/article/PMC/PMC2129023"
+   },
+   {
+    "title": "Kreitmair H. [Lactuca virosa, the poison lettuce]. Pharmazie 1948 (title only)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18102633/"
+   },
+   {
+    "title": "GBIF: Lactuca virosa L. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/3140346"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "fragaria-vesca",
+  "scientific": "Fragaria vesca",
+  "common": "Wild strawberry",
+  "otherNames": [
+   "Woodland strawberry",
+   "Erdbeerblätter (German, leaf)",
+   "Poziomka (Polish)",
+   "Smultron (Swedish)",
+   "Fraisier (French)"
+  ],
+  "family": "Rosaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "fruit",
+   "roots (Indigenous North American use)"
+  ],
+  "summary": "The small woodland strawberry of Europe, northern Asia and North America. Its leaf tea is an EMA-recognised traditional remedy for mild diarrhoea and minor urinary complaints. There are no clinical trials of the leaf.",
+  "actions": [
+   "astringent",
+   "diuretic",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "urinary",
+   "skin",
+   "mouth-throat"
+  ],
+  "uses": [
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "EMA traditional use for symptomatic treatment of mild diarrhoea in adults and adolescents, based on long use; the HMPC noted there are no studies in patients. Thompson and Diegueño peoples also drank leaf decoctions for diarrhoea.",
+    "sources": [
+     0,
+     1,
+     3
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "EMA traditional use to relieve minor urinary tract complaints by increasing urine flow, alongside drinking enough fluid. Not tested in trials.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "gout",
+    "evidence": "traditional",
+    "summary": "Infusions of the fruit and leaves are used as diuretics for gout in folk medicine; untested.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "traditional",
+    "summary": "The same diuretic folk use covers urinary and gall stones; no clinical evidence.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "The Okanagan-Colville applied leaf powder to open sores as a disinfectant, or mixed with deer fat as a poultice.",
+    "sources": [
+     3
+    ]
+   },
+   {
+    "condition": "mouth",
+    "evidence": "traditional",
+    "summary": "Okanagan-Colville people dusted leaf powder into a baby's sore mouth.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Wild strawberry leaf (Erdbeerblätter, poziomka)",
+    "uses": "Leaf and fruit infusions as diuretics for gout, urinary and gall stones and high blood pressure, and for uterine bleeding; leaf tea for diarrhoea. In ancient Rus the wild plant was gathered for food and medicine.",
+    "text": "EU herbal monograph (HMPC, 2018, revised 2026); Atazhanova et al. 2025"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Woodland strawberry",
+    "uses": "Thompson people drank leaf decoctions or root infusions for diarrhoea and dysentery, including for babies; the Diegueño used a leaf decoction for diarrhoea; Potawatomi used the root for stomach complaints; the Okanagan-Colville used leaf powder on sores. The berries were widely eaten.",
+    "text": "Native American Ethnobotany Database (Turner et al. 1990; Hedges 1986; Smith 1933; Turner et al. 1980)"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Cut dried leaves simmered in water and strained.",
+    "amount": "EMA monograph (minor urinary complaints, adults and adolescents): 5–10 g in 200 ml water as a decoction, 2–3 times daily, with plenty of fluid.",
+    "for": [
+     "uti"
+    ]
+   },
+   {
+    "form": "infusion",
+    "how": "Boiling water poured over the cut leaves (an infusion or decoction may be used).",
+    "amount": "EMA monograph (mild diarrhoea): 4–5 g in 150–200 ml boiling water, 2–3 times daily for adults; adolescents drink half the tea 2–3 times daily.",
+    "for": [
+     "diarrhoea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "ellagitannins",
+    "note": "agrimoniin is the main ellagitannin of the fruit; tannins underlie the astringent use"
+   },
+   {
+    "name": "proanthocyanidins",
+    "note": "found in leaf extracts and in the traditional infusion"
+   },
+   {
+    "name": "quercetin and kaempferol glucuronides",
+    "note": "leaf flavonoids; a leaf extract scavenged nitric oxide in cell studies"
+   }
+  ],
+  "evidence": "traditional",
+  "regulatory": {
+   "ema": "traditional",
+   "who": false,
+   "pharmacopoeia": [
+    "Austrian Pharmacopoeia (ÖAB)"
+   ],
+   "notes": "The EU herbal monograph on Fragariae folium (adopted 2018, Revision 1 adopted May 2026) covers the leaves of F. vesca, F. moschata, F. viridis and F. × ananassa; the material is specified by Austrian Pharmacopoeia monograph ÖAB 2013:076. A 'wild strawberry leaves' medicine is registered in Belarus. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "children": "EMA: not recommended under 12 years (lack of data).",
+   "interactions": [],
+   "contraindications": [
+    "Hypersensitivity to strawberry leaf",
+    "For the urinary indication: conditions where reduced fluid intake is advised, such as severe heart or kidney disease"
+   ],
+   "sideEffects": [
+    "None known (EMA monograph)"
+   ],
+   "toxicity": "EMA: no interaction, reproductive-toxicity, genotoxicity or carcinogenicity studies. Use in pregnancy and breastfeeding is not recommended for lack of data. See a doctor if diarrhoea lasts more than 3 days or urinary symptoms more than 2 weeks, or with fever, blood in urine or bloody stools."
+  },
+  "history": "In ancient Rus wild strawberry was gathered for both food and medicine, and berries, leaves and roots were used by many Indigenous peoples of North America. The EMA herbal committee recognised the leaf tea as a traditional remedy in 2018 and revised the monograph in 2026.",
+  "sources": [
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Fragaria vesca L.; F. moschata; F. viridis; F. x ananassa, folium. Final, Revision 1 (EMA/HMPC/10134/2024, 2026)",
+    "url": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-fragaria-vesca-l-fragaria-moschata-weston-fragaria-viridis-weston-fragaria-x-ananassa-weston-duchesne-ex-rozier-folium-revision-1_en.pdf"
+   },
+   {
+    "title": "EMA: Fragariae folium (wild strawberry leaf) - herbal medicinal product, summary page",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/fragariae-folium"
+   },
+   {
+    "title": "Atazhanova GA et al. A review of botany, phytochemistry, and biological activities of Fragaria vesca and Fragaria viridis widespread in Kazakhstan. Plants 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12252261"
+   },
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Fragaria vesca",
+    "url": "http://naeb.brit.org/uses/search/?string=Fragaria+vesca"
+   },
+   {
+    "title": "Liberal J et al. Bioactivity of Fragaria vesca leaves through inflammation, proteasome and autophagy modulation. J Ethnopharmacol 2014 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2014.09.043"
+   },
+   {
+    "title": "GBIF: Fragaria vesca L. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/3029817"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "thymus-serpyllum",
+  "scientific": "Thymus serpyllum",
+  "common": "Wild thyme",
+  "otherNames": [
+   "Creeping thyme",
+   "Mother of thyme",
+   "Serpylli herba (pharmacy name)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "flowering aerial parts",
+   "essential oil"
+  ],
+  "summary": "A creeping, aromatic thyme of Eurasia used much like garden thyme, mainly for coughs, catarrh and mild digestive complaints. German Commission E approved it for upper respiratory catarrh, but EMA has no monograph, and the clinical evidence is a single small gut-health trial.",
+  "actions": [
+   "expectorant",
+   "antispasmodic",
+   "carminative",
+   "antibacterial",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "respiratory",
+   "digestive",
+   "skin",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "bronchitis",
+    "evidence": "traditional",
+    "summary": "Commission E (1987, revised 1990) approved the cut herb for catarrh of the upper respiratory tract, and ESCOP (2014) describes it as a bath additive for acute or chronic respiratory disease. No controlled trials of wild thyme alone were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Its best-known traditional use; it appears in many Central and East European cough and cold products, usually mixed with other herbs. WHO notes it is used for the same indications as common thyme.",
+    "sources": [
+     0,
+     3
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Serpylli herba has a long history of use for mild gastrointestinal and dyspeptic complaints.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "limited",
+    "summary": "In a randomised trial in 40 overweight adults with functional gut disorders, 600 mg of an aqueous extract before breakfast for eight weeks improved gastrointestinal symptoms and stool frequency; anti-inflammatory and pain-relieving effects were also seen in a rat model of IBS. A single small trial.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "The essential oil inhibits a broad range of bacteria and fungi in the laboratory (MIC 0.039–0.078%), largely through thymol and carvacrol. Test-tube work only.",
+    "sources": [
+     0,
+     2
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "A paste of the plant was applied externally for arthritis, according to Greek physicians as reported in an Indian review.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "The same paste was used to disinfect wounds and scrapes.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Western herbalism",
+    "name": "Serpylli herba (wild thyme)",
+    "uses": "Infusions for catarrh of the upper airways and mild dyspepsia; baths for respiratory complaints.",
+    "text": "German Commission E monograph (1987/1990); ESCOP monograph (2014); British Herbal Pharmacopoeia (as cited by Jalil et al. 2024)"
+   },
+   {
+    "tradition": "Ancient Greek medicine",
+    "name": "Hérpullos ('creeping')",
+    "uses": "Juice of the whole plant against cough and asthma; paste externally for arthritis and wounds.",
+    "text": "Greek physicians, as cited by Salaria et al. 2023"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Wild thyme",
+    "uses": "Tea and seasoning across Central and Eastern Europe (for example in the Moldovan soup zeama) and in folk remedies for respiratory and digestive complaints."
+   },
+   {
+    "tradition": "Himalayan folk medicine (India)",
+    "name": "Thymus serpyllum",
+    "uses": "Used for respiratory and gastrointestinal complaints in the Himalayan foothills of Jammu and Kashmir, Himachal Pradesh and Uttarakhand."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "The dried flowering herb steeped in hot water as a tea.",
+    "amount": "Daily intake of up to 12 g of herb as tea is reported in the British Herbal Pharmacopoeia 1983 and Potter's (2002), as cited by Jalil et al. 2024.",
+    "for": [
+     "cough",
+     "bronchitis",
+     "indigestion"
+    ]
+   },
+   {
+    "form": "bath",
+    "how": "Added to bath water as a supportive treatment for respiratory catarrh (ESCOP).",
+    "for": [
+     "bronchitis"
+    ]
+   },
+   {
+    "form": "dry extract / capsule",
+    "how": "An aqueous dry extract taken before breakfast.",
+    "amount": "Trial dose: 600 mg daily for eight weeks (as reported by Jalil et al. 2024).",
+    "for": [
+     "ibs"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "carvacrol",
+    "note": "monoterpene phenol; 2–80% of the essential oil depending on chemotype"
+   },
+   {
+    "name": "thymol",
+    "note": "monoterpene phenol; 1–16% of the oil; antimicrobial"
+   },
+   {
+    "name": "rosmarinic acid",
+    "note": "main non-volatile phenolic of water extracts"
+   },
+   {
+    "name": "essential oil",
+    "note": "only 0.1–0.6% of the dried herb (ESCOP); Ph. Eur. requires at least 3.0 ml/kg"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "commissionE": "approved",
+   "who": false,
+   "pharmacopoeia": [
+    "Ph. Eur."
+   ],
+   "notes": "No EMA/HMPC monograph (confirmed against EMA's herbal medicines list). Commission E (1987, revised 1990) and ESCOP (2014) monographs exist, as reported by Jalil et al. 2024. WHO has no separate monograph; its Herba Thymi monograph notes that T. serpyllum is used for the same indications. Products labelled 'thyme' or 'wild thyme' may contain other Thymus species. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "generally safe",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "The ESCOP monograph reports no known interactions, undesirable effects, overdose or contraindications for oral use of the herb. Ethanolic extracts showed no acute toxicity in mice up to 2000 mg/kg. The concentrated essential oil has not been properly tested for toxicity.",
+   "lookalikes": "Commercial wild thyme can be substituted with other Thymus species; some national pharmacopoeias allow this."
+  },
+  "history": "The name serpyllum comes from the Greek hérpullos, 'creeping'. The Roman agronomist Palladius mentioned its planting in the 5th century. German Commission E approved it for upper airway catarrh in 1987, and it remains common in Central and East European cough teas.",
+  "sources": [
+   {
+    "title": "Jalil B et al. Wild thyme (Thymus serpyllum L.): a review of the current evidence of nutritional and preventive health benefits. Front Nutr 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11153689"
+   },
+   {
+    "title": "Salaria D et al. A comprehensive review on traditional applications, phytochemistry, pharmacology, and toxicology of Thymus serpyllum. Indian J Pharmacol 2023",
+    "url": "https://europepmc.org/article/PMC/PMC10821696"
+   },
+   {
+    "title": "Jarić S et al. Review of ethnobotanical, phytochemical, and pharmacological study of Thymus serpyllum L. Evid Based Complement Alternat Med 2015 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC4525464"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 1 (1999): Herba Thymi",
+    "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA: herbal medicines list (download of all HMPC assessments, accessed 2026-10-24)",
+    "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-herbal_medicines-report_en.xlsx"
+   },
+   {
+    "title": "GBIF: Thymus serpyllum L. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/6409622"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "pentanisia-prunelloides",
+  "scientific": "Pentanisia prunelloides",
+  "common": "Wild verbena",
+  "otherNames": [
+   "Broad-leaved pentanisia",
+   "Icishamlilo (isiZulu)",
+   "Isigcikamlilo (isiXhosa)",
+   "Sooibrandbossie (Afrikaans)"
+  ],
+  "family": "Rubiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "roots / rhizome",
+   "leaves"
+  ],
+  "summary": "A small perennial herb of South African grassland, one of the most often cited South African remedies for pain and inflammation. Pounded roots are put on burns and decoctions on rheumatic joints. The evidence is from rodent and test-tube studies only.",
+  "actions": [
+   "anti-inflammatory",
+   "analgesic",
+   "antibacterial",
+   "uterotonic"
+  ],
+  "systems": [
+   "musculoskeletal",
+   "skin",
+   "immune",
+   "reproductive"
+  ],
+  "uses": [
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Decoctions of leaves and roots are sprinkled on painful parts or drunk for rheumatism. Aqueous leaf and rhizome extracts (250–500 mg/kg) reduced paw swelling in rats; no human studies.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "burns",
+    "evidence": "traditional",
+    "summary": "Pounded roots are applied to burns. No experimental burn studies were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "limited",
+    "summary": "Used for general body pains, sprains and painful swellings. The aqueous extracts reduced formalin-induced paw licking in mice.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "Root and leaf extracts inhibited Gram-positive and Gram-negative bacteria and influenza A virus replication in the laboratory; palmitic acid was isolated as an antibacterial compound.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "tuberculosis",
+    "evidence": "limited",
+    "summary": "Used for tuberculosis and related symptoms; it was one of the plants singled out for further study against drug-resistant TB after lab screening.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "labour",
+    "evidence": "traditional",
+    "summary": "Used in remedies during pregnancy and childbirth and believed to stimulate uterine contraction. A crude decoction acted directly on isolated rat uterus.",
+    "sources": [
+     3,
+     2
+    ]
+   },
+   {
+    "condition": "snakebite",
+    "evidence": "traditional",
+    "summary": "Recorded in Zulu medicine as an antidote to snakebite; untested.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "African traditional medicine",
+    "name": "Icishamlilo (isiZulu)",
+    "uses": "For inflammation, infection, muscular pains, haemorrhoids, stomach upsets, toothache and as a snakebite antidote; believed to stimulate uterine contraction.",
+    "text": "Hutchings et al., Zulu Medicinal Plants (1996), as cited by Mathews et al. 2016"
+   },
+   {
+    "tradition": "African traditional medicine",
+    "name": "Isigcikamlilo (isiXhosa)",
+    "uses": "In the Eastern Cape for infections, fever and rheumatism; pounded roots on burns; leaf poultices or hot root decoctions on painful swellings, sprains and sores.",
+    "text": "Bryant 1966; Watt & Breyer-Brandwijk 1962, as compiled by Aremu & Pendota 2021"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "poultice",
+    "how": "Pounded roots applied to burns; leaf poultices applied to painful swellings, rheumatic joints, sprains and sores.",
+    "for": [
+     "burns",
+     "arthritis",
+     "pain"
+    ]
+   },
+   {
+    "form": "decoction",
+    "how": "Root decoction drunk for rheumatism, or decoctions sprinkled on painful areas; a root decoction is also used as a wash.",
+    "for": [
+     "arthritis",
+     "pain"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "palmitic acid",
+    "note": "isolated as the main antibacterial compound of the root ethyl acetate extract"
+   },
+   {
+    "name": "diosgenin and oleanolic acid",
+    "note": "steroidal saponin and triterpenoid isolated from the rhizome"
+   },
+   {
+    "name": "saponins, flavonoids, alkaloids, tannins",
+    "note": "found in phytochemical screening of leaf and rhizome"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "notes": "No EMA, Commission E or WHO monograph. Much of the ethnobotanical literature refers to subsp. latifolia (syn. Pentanisia variabilis var. latifolia). IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "avoid",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [
+    "Pregnancy: extracts act directly on uterine muscle in rat tissue and the plant is used traditionally to stimulate contractions"
+   ],
+   "sideEffects": [],
+   "toxicity": "No human safety data. Aqueous leaf and rhizome extracts had an oral LD50 of at least 5000 mg/kg in mice, and extracts were not mutagenic in the Ames test. Crude rhizome extracts were highly lethal to brine shrimp (LC50 1.8–5.8 ppm), a crude cytotoxicity screen."
+  },
+  "history": "A long-standing Zulu and Xhosa remedy, recorded in South African ethnobotanical works from the early 20th century (Gerstner 1941, Bryant 1966). Laboratory study of the plant began only in the late 1990s.",
+  "sources": [
+   {
+    "title": "Aremu AO, Pendota SC. Medicinal plants for mitigating pain and inflammatory-related conditions: an appraisal of ethnobotanical uses and patterns in South Africa. Front Pharmacol 2021",
+    "url": "https://europepmc.org/article/PMC/PMC8569556"
+   },
+   {
+    "title": "Mathews MG et al. Phytochemical screening, anti-inflammatory and analgesic properties of Pentanisia prunelloides from the Eastern Cape Province, South Africa. Afr J Tradit Complement Altern Med 2016",
+    "url": "https://europepmc.org/article/PMC/PMC5412191"
+   },
+   {
+    "title": "Yff BT et al. The pharmacological screening of Pentanisia prunelloides and the isolation of the antibacterial compound palmitic acid. J Ethnopharmacol 2002 (abstract)",
+    "url": "https://doi.org/10.1016/s0378-8741(01)00380-4"
+   },
+   {
+    "title": "Kaido TL et al. Preliminary screening of plants used in South Africa as traditional herbal remedies during pregnancy and labour. J Ethnopharmacol 1997 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/9080339/"
+   },
+   {
+    "title": "Madikizela B et al. Antimycobacterial, anti-inflammatory and genotoxicity evaluation of plants used for the treatment of tuberculosis and related symptoms in South Africa. J Ethnopharmacol 2014 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/24576406/"
+   },
+   {
+    "title": "Mpofu SJ et al. Cytotoxicity, phytochemical analysis and antioxidant activity of crude extracts from rhizomes of Elephantorrhiza elephantina and Pentanisia prunelloides. Afr J Tradit Complement Altern Med 2014 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC3957240"
+   },
+   {
+    "title": "GBIF: Pentanisia prunelloides (Klotzsch) Walp.",
+    "url": "https://www.gbif.org/species/2898462"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "satureja-montana",
+  "scientific": "Satureja montana",
+  "common": "Winter savory",
+  "otherNames": [
+   "Balkan savory",
+   "Vrijesak (Bosnian)"
+  ],
+  "family": "Lamiaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves, flowers and stems",
+   "essential oil",
+   "hydrolate"
+  ],
+  "summary": "A shrubby perennial savory of southern Europe and the Balkans, used as a kitchen spice, especially in Bulgaria, and in folk medicine as a tea for stomach complaints. Its carvacrol-rich oil is strongly antimicrobial in the laboratory, but there are no clinical trials.",
+  "actions": [
+   "carminative",
+   "antispasmodic",
+   "antibacterial",
+   "antifungal",
+   "antioxidant"
+  ],
+  "systems": [
+   "digestive",
+   "immune",
+   "nervous",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "Informants in Trentino (northern Italy) prepare the herb tea for nervous stomach pains; it is traditionally used for digestion, and in Bulgarian ethnobotany it has high fidelity values for digestive complaints.",
+    "sources": [
+     1,
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "bloating",
+    "evidence": "traditional",
+    "summary": "Trentino herb tea against bloating; the surveying authors found nothing in the literature to explain this use.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "nausea",
+    "evidence": "traditional",
+    "summary": "The same tea is taken against vomiting and nausea; untested.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "diarrhoea",
+    "evidence": "traditional",
+    "summary": "Listed among its traditional uses together with cramps and infections; no clinical studies.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "muscle-pain",
+    "evidence": "traditional",
+    "summary": "Traditionally used for cramps and muscle pain.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "limited",
+    "summary": "The essential oil inhibited pathogenic E. coli isolates at very low concentrations (MIC ≤0.0195–0.156%) and was among the five most active of 98 oils against dormant Candida albicans. Laboratory work only.",
+    "sources": [
+     5,
+     6
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "A dry extract standardised to rosmarinic acid and carvacrol had anxiolytic and antidepressant-like effects in stressed rodents, stronger than either compound alone. No human studies.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "European folk medicine",
+    "name": "Winter savory (Trentino, Italy)",
+    "uses": "Herb tea for nervous gastric pains, bloating and vomiting; one of the most cited medicinal plants in the Trento survey.",
+    "text": "Cavalloro et al. 2022 ethnobotanical survey"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Vrijesak (Bosnia and Herzegovina)",
+    "uses": "A medicinal plant of the Lukomir highlanders, who use eight endemic species including this one.",
+    "text": "Ferrier et al. 2015"
+   },
+   {
+    "tradition": "European folk medicine",
+    "name": "Balkan savory (Bulgaria)",
+    "uses": "One of the most common spices in Bulgaria, grown in home gardens; used medicinally mainly for digestive and respiratory ailments."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Leaves, flowers and stems steeped as a tea; also used in spice mixtures.",
+    "for": [
+     "indigestion",
+     "bloating",
+     "nausea"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "carvacrol",
+    "note": "main phenolic monoterpene of the oil (about 45% in several analyses); antimicrobial"
+   },
+   {
+    "name": "thymol",
+    "note": "dominant in some oils (up to about 82% reported)"
+   },
+   {
+    "name": "p-cymene and γ-terpinene",
+    "note": "monoterpene hydrocarbons of the oil"
+   },
+   {
+    "name": "rosmarinic acid",
+    "note": "main polyphenol of water-alcohol extracts"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "ema": "none",
+   "who": false,
+   "notes": "No EMA monograph (checked against EMA's herbal medicines list) and no WHO monograph. Listed among the endemic species used by the Lukomir highlanders of Bosnia; IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Safe enough to be a common culinary spice, but medicinal doses and the concentrated essential oil have not been tested in people. A review of Satureja species called for proper studies of acute and chronic toxicity and teratogenicity."
+  },
+  "history": "Winter savory has long been a garden and culinary herb of southern Europe and is one of the most widely used spices in Bulgarian cooking. Modern work has concentrated on its essential oil as an antimicrobial and food preservative.",
+  "sources": [
+   {
+    "title": "Dragomanova S et al. Protective potential of Satureja montana-derived polyphenols in stress-related central nervous system disorders, including dementia. Curr Issues Mol Biol 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12293361"
+   },
+   {
+    "title": "Cavalloro V et al. Walking around the Autonomous Province of Trento (Italy): an ethnobotanical investigation. Plants 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9460053"
+   },
+   {
+    "title": "Coban F et al. Phytochemical composition and bioactivities of Satureja montana L. and Satureja hortensis L. PLoS One 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12435695"
+   },
+   {
+    "title": "Ivanova A et al. Plants from Bulgarian botanical gardens: some selected species with potential for health food and medical applications. Plants 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12299724"
+   },
+   {
+    "title": "Ferrier J et al. An ethnobotany of the Lukomir Highlanders of Bosnia & Herzegovina. J Ethnobiol Ethnomed 2015",
+    "url": "https://europepmc.org/article/PMC/PMC4658798"
+   },
+   {
+    "title": "Cagnoli G et al. In vitro antibacterial activity of essential oils from Origanum vulgare, Satureja montana, Thymus vulgaris, and their blend against NTEC, EPEC and STEC isolates. Pathogens 2024 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC11728818"
+   },
+   {
+    "title": "Yuan X et al. Antifungal activity of essential oils and their potential synergistic effect with amphotericin B. Sci Rep 2024 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC11682416"
+   },
+   {
+    "title": "Jafari F et al. A critical overview on the pharmacological and clinical aspects of popular Satureja species. J Acupunct Meridian Stud 2016 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27342885/"
+   },
+   {
+    "title": "EMA: herbal medicines list (download of all HMPC assessments, accessed 2026-10-24)",
+    "url": "https://www.ema.europa.eu/en/documents/report/medicines-output-herbal_medicines-report_en.xlsx"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "lindera-aggregata",
+  "scientific": "Lindera aggregata",
+  "common": "Wu yao",
+  "synonyms": [
+   "Lindera strychnifolia"
+  ],
+  "otherNames": [
+   "Wu yao 乌药 (Chinese)",
+   "Linderae Radix (pharmacy name)",
+   "Spicebush root"
+  ],
+  "family": "Lauraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "root tuber",
+   "leaves"
+  ],
+  "summary": "An evergreen shrub of the laurel family whose root tuber, wu yao, has been used in Chinese medicine for thousands of years to move qi, ease pain, warm the kidney and dispel cold. It is best known in Suoquan Wan, a classical formula for frequent urination. The evidence is almost entirely from animal studies.",
+  "actions": [
+   "analgesic",
+   "anti-inflammatory",
+   "antispasmodic",
+   "antioxidant"
+  ],
+  "systems": [
+   "urinary",
+   "digestive",
+   "musculoskeletal"
+  ],
+  "uses": [
+   {
+    "condition": "overactive-bladder",
+    "evidence": "limited",
+    "summary": "Wu yao was often used for frequent urination in ancient times, but this use has not been systematically studied. It is the main herb of Suoquan Wan. In a randomised trial in children with bedwetting, desmopressin plus Suoquan gave more complete responses than behavioural treatment (37.5% vs 6.3%) and fewer relapses than desmopressin alone. Extracts improved bladder emptying in diabetic mice. The herb has not been tested alone in people.",
+    "sources": [
+     0,
+     2,
+     3,
+     6
+    ]
+   },
+   {
+    "condition": "pain",
+    "evidence": "traditional",
+    "summary": "Used to relieve pain and disperse cold, for example in the abdomen; no clinical trials of the herb alone.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "indigestion",
+    "evidence": "traditional",
+    "summary": "The root is reported to treat diseases of the gastrointestinal tract.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "ibs",
+    "evidence": "limited",
+    "summary": "A water extract (5.4 g/kg) reduced diarrhoea and visceral sensitivity in a rat model of diarrhoea-predominant IBS.",
+    "sources": [
+     5
+    ]
+   },
+   {
+    "condition": "ibd",
+    "evidence": "limited",
+    "summary": "A water extract reduced colitis in mice with chemically induced ulcerative colitis.",
+    "sources": [
+     4
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "Leaf extracts lowered triglycerides, total and LDL cholesterol in rats on high-fat diets.",
+    "sources": [
+     1
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "limited",
+    "summary": "Total alkaloids of the root (50–200 mg/kg) reduced disease severity in rats with collagen-induced arthritis.",
+    "sources": [
+     1
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Wu yao (Linderae Radix)",
+    "uses": "Dried root tubers promote qi, relieve pain, warm the kidney and disperse cold; long used for frequent urination. The root appears in 24 formulas of the Chinese Pharmacopoeia (2020).",
+    "text": "Suoquan Wan, originally named Gu Zhen Dan, from Wei Shi Jia Cang Fang (Wei's Family Stored Formulae)"
+   },
+   {
+    "tradition": "Japanese folk use",
+    "name": "Xufu tea (leaf)",
+    "uses": "The leaves are drunk as a functional tea in Japan; in a small study, young healthy men who drank it for a week showed less free-radical generation during LDL oxidation."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "As a pill (Suoquan Wan) combining wu yao with yizhiren (sharp-leaf galangal fruit) and Chinese yam rhizome. The original text says to take it with salt soup or salt wine while chewing fennel fruits.",
+    "for": [
+     "overactive-bladder"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "isolinderalactone and other sesquiterpenoids",
+    "note": "eudesmane- and lindenane-type lactones of the root; cytotoxic to cancer cells in vitro"
+   },
+   {
+    "name": "boldine, norisoboldine",
+    "note": "aporphine alkaloids of the root; inhibited nitric-oxide production in macrophages"
+   },
+   {
+    "name": "quercetin-3-O-α-L-rhamnopyranoside",
+    "note": "major leaf flavonoid; antioxidant in cell studies"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Linderae Radix is included in 24 formulae of the Chinese Pharmacopoeia (2020). No EMA or WHO monograph. IUCN: Least Concern (via GBIF), but the medicinal supply is mostly wild-harvested root tuber; reviewers suggest propagation and use of the higher-yielding straight root, and question the need for sulfur fumigation in storage."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Few studies of systemic toxicity exist; reviewers call for acute, chronic, reproductive and genotoxicity testing and for pharmacokinetic and long-term toxicity research."
+  },
+  "history": "Wu yao has been used in Chinese medicine for thousands of years. Its best-known formula, Suoquan Wan, comes from Wei Shi Jia Cang Fang, where it was called Gu Zhen Dan. The root is still often vinegar-processed before use.",
+  "sources": [
+   {
+    "title": "Tao Y et al. Traditional uses, phytochemistry, pharmacology, processing methods and quality control of Lindera aggregata (Sims) Kosterm: a critical review. J Ethnopharmacol 2024 (abstract)",
+    "url": "https://doi.org/10.1016/j.jep.2023.116954"
+   },
+   {
+    "title": "Lv Y et al. A review on the chemical constituents and pharmacological efficacies of Lindera aggregata (Sims) Kosterm. Front Nutr 2022",
+    "url": "https://europepmc.org/article/PMC/PMC9884700"
+   },
+   {
+    "title": "Wang C et al. [Research on fennel used in Suoquan Pill]. Zhonghua Yi Shi Za Zhi 2020 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/33287495/"
+   },
+   {
+    "title": "Ma Y et al. Effect of traditional Chinese and Western medicine on nocturnal enuresis in children: randomized controlled trial. Pediatr Int 2017 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/28891253/"
+   },
+   {
+    "title": "Wang Y et al. Linderae Radix extract attenuates ulcerative colitis by inhibiting the JAK/STAT signaling pathway. Phytomedicine 2024 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39032278/"
+   },
+   {
+    "title": "Liu T et al. [Linderae Radix water extract treats diarrhea-predominant irritable bowel syndrome in rats]. Zhongguo Zhong Yao Za Zhi 2023 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/38114125/"
+   },
+   {
+    "title": "Yang X et al. Effects of Radix Linderae extracts on a mouse model of diabetic bladder dysfunction in later decompensated phase. BMC Complement Altern Med 2019 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC6360732"
+   },
+   {
+    "title": "GBIF: Lindera aggregata (Sims) Kosterm. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/7304587"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "magnolia-biondii",
+  "scientific": "Magnolia biondii",
+  "common": "Xin yi",
+  "synonyms": [
+   "Magnolia fargesii"
+  ],
+  "otherNames": [
+   "Xin yi (hua) 辛夷 (Chinese)",
+   "Shin'i (Japanese)",
+   "Magnoliae Flos (pharmacy name)"
+  ],
+  "family": "Magnoliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "dried flower buds",
+   "volatile oil"
+  ],
+  "summary": "A Chinese magnolia whose dried flower buds are one of three official sources of xin yi, the Chinese medicine most often used for blocked noses, rhinitis and sinusitis. Laboratory work supports anti-allergic effects, but trials have tested only multi-herb formulas.",
+  "actions": [
+   "decongestant",
+   "anti-inflammatory",
+   "antibacterial"
+  ],
+  "systems": [
+   "respiratory",
+   "immune",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "sinusitis",
+    "evidence": "limited",
+    "summary": "Xin yi was the most frequent ingredient in classical Chinese formulas for bi yuan (sinusitis), in oral and nasal remedies alike, and the most frequent herb in nasal formulas tested in modern randomised trials. All of these trials tested formulas, not xin yi alone.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "allergy",
+    "evidence": "limited",
+    "summary": "Used for acute, chronic and allergic rhinitis. In lab and animal studies, extracts and lignans such as fargesin inhibited mast-cell histamine release and T-cell activation. No trials of the herb alone.",
+    "sources": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   {
+    "condition": "headache",
+    "evidence": "traditional",
+    "summary": "Has a long history of clinical use for headache alongside rhinitis and sinusitis.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "In a retrospective study, the Kampo formula Shin'iseihaito, which contains xin yi among other herbs, helped 21 of 40 asthma patients with upper airway disease.",
+    "sources": [
+     6
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Xin yi (hua)",
+    "uses": "Flower buds for bi yuan (sinusitis), nasal obstruction and headache, in oral and nasal formulas such as Xin yi san; today in products such as Xinyi rhinitis pills and nasal drops.",
+    "text": "Classical formularies 1117–1949 surveyed by Cui et al. 2025; Pharmacopoeia of the People's Republic of China"
+   },
+   {
+    "tradition": "Kampo",
+    "name": "Shin'i",
+    "uses": "An ingredient of Shin'iseihaito (Xinyiqingfeitang), used for upper airway disease."
+   },
+   {
+    "tradition": "Korean medicine",
+    "name": "Magnoliae flos",
+    "uses": "Used for allergic diseases in Korea."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Dried buds are decocted, mostly as part of multi-herb formulas.",
+    "for": [
+     "sinusitis",
+     "allergy"
+    ]
+   },
+   {
+    "form": "inhalation",
+    "how": "Nasal preparations (classical nasal powders; modern nasal drops and essential-oil products).",
+    "for": [
+     "sinusitis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "fargesin, magnolin, eudesmin",
+    "note": "tetrahydrofurofuran lignans; block ORAI1 calcium channels and mast-cell degranulation in vitro"
+   },
+   {
+    "name": "1,8-cineole",
+    "note": "major volatile; 14.5–16.4% of M. biondii bud oil at later growth stages"
+   },
+   {
+    "name": "monoterpenes and sesquiterpenes",
+    "note": "over 90% of the essential components"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "M. biondii (also called M. fargesii), M. denudata and M. sprengeri are the official sources of Xinyi in the Chinese Pharmacopoeia, which sets a minimum volatile oil content of 1%. More than 20 Magnolia species have been used as Flos Magnoliae, which complicates research. No EMA or WHO monograph. IUCN: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "No human safety studies of the herb alone were found. Drug-induced pulmonary sarcoidosis with lung injury has been reported with Shin'iseihaito, a formula containing xin yi (title only; the ingredient responsible is not known)."
+  },
+  "history": "Xin yi has long been the leading Chinese remedy for nasal disease. A survey of classical Chinese texts from 1117 to 1949 found it the most frequent ingredient in formulas for sinusitis. It is still listed in the Chinese Pharmacopoeia and in Japanese Kampo formulas.",
+  "sources": [
+   {
+    "title": "Cui J et al. Chinese herbal medicines for rhinosinusitis: a text-mining study with comparisons to contemporary research and clinical guidance. BMC Complement Med Ther 2025",
+    "url": "https://europepmc.org/article/PMC/PMC12054199"
+   },
+   {
+    "title": "Wu X et al. Assessment of quality in volatile oil from three basic sources of Xinyi from Hubei by anatomy, GC-MS, and chemometric methods. Sci Rep 2025",
+    "url": "https://europepmc.org/article/PMC/PMC11865492"
+   },
+   {
+    "title": "Shen Y et al. Chemistry and bioactivity of Flos Magnoliae, a Chinese herb for rhinitis and sinusitis. Curr Med Chem 2008 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/18673228/"
+   },
+   {
+    "title": "Hong PTL et al. Flos magnoliae constituent fargesin has an anti-allergic effect via ORAI1 channel inhibition. Korean J Physiol Pharmacol 2021 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC8050608"
+   },
+   {
+    "title": "Kim HM et al. Magnoliae flos inhibits mast cell-dependent immediate-type allergic reactions. Pharmacol Res 1999 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10072701/"
+   },
+   {
+    "title": "Kentaro S et al. Pulmonary sarcoidosis with lung injury induced by shin'iseihaito. Sarcoidosis Vasc Diffuse Lung Dis 2022 (title only)",
+    "url": "https://europepmc.org/article/PMC/PMC9766847"
+   },
+   {
+    "title": "Katayama Y et al. Effectiveness of Shin'iseihaito in asthmatic patients with upper airway diseases: a retrospective cohort study. J Altern Complement Med 2017 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/27960066/"
+   },
+   {
+    "title": "GBIF: Magnolia biondii Pamp. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/3153889"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "smallanthus-sonchifolius",
+  "scientific": "Smallanthus sonchifolius",
+  "common": "Yacón",
+  "synonyms": [
+   "Polymnia sonchifolia",
+   "Polymnia edulis"
+  ],
+  "otherNames": [
+   "Yacon"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "tuberous roots (as food, syrup, flour)",
+   "leaves"
+  ],
+  "summary": "An Andean crop whose tuberous roots are rich in fructo-oligosaccharides (FOS) and are sold as syrup and flour. The leaves are a folk remedy for diabetes. Meta-analyses of the roots show no reliable effect on blood sugar or cholesterol and an uncertain effect on weight, and one rat study found the leaves damaged the kidneys.",
+  "actions": [
+   "laxative",
+   "hypoglycaemic",
+   "antioxidant"
+  ],
+  "systems": [
+   "endocrine",
+   "digestive",
+   "cardiovascular"
+  ],
+  "uses": [
+   {
+    "condition": "diabetes",
+    "evidence": "limited",
+    "summary": "A 2025 meta-analysis of 7 trials (239 people) found no significant overall effect of yacón on fasting glucose, insulin or insulin resistance; fasting glucose fell only in subgroups treated longer than 8 weeks. Leaf extracts lowered blood glucose in rats, but in another rat study the fall reflected kidney damage, and its authors advise against using the leaves for diabetes.",
+    "sources": [
+     0,
+     4,
+     5
+    ]
+   },
+   {
+    "condition": "cholesterol",
+    "evidence": "limited",
+    "summary": "The same meta-analysis found no significant overall effect on total, LDL or HDL cholesterol or triglycerides; LDL fell in women and over-40s after more than 8 weeks.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "A 2026 meta-analysis of 7 trials (246 people) reported weight loss (−8.2 kg, 95% CI −16.0 to −0.4) but no significant change in BMI or waist size. The largest weight loss came from one trial in obese women.",
+    "sources": [
+     1,
+     2
+    ]
+   },
+   {
+    "condition": "constipation",
+    "evidence": "limited",
+    "summary": "In 16 healthy volunteers, 20 g of yacón syrup a day for two weeks shortened colonic transit time from 59.7 to 38.4 hours and increased stool frequency.",
+    "sources": [
+     2
+    ]
+   },
+   {
+    "condition": "kidney",
+    "evidence": "traditional",
+    "summary": "In Peruvian folk medicine the tubers are used for kidney problems; not tested.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Andean / Amazonian",
+    "name": "Yacón",
+    "uses": "A traditional crop of the original population of Peru, eaten for centuries; in folk medicine the tubers are used for high blood sugar, kidney problems and skin rejuvenation, and the leaves for diabetes.",
+    "text": "Valentová & Ulrichová 2003; Pereira et al. 2025"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "syrup",
+    "how": "Concentrated juice of the tuberous roots, rich in FOS.",
+    "amount": "Trials most often used 40 g of syrup a day (6.4–14 g FOS); a colonic transit study used 20 g a day for two weeks (Pereira et al. 2025 review).",
+    "for": [
+     "constipation",
+     "weight"
+    ]
+   },
+   {
+    "form": "food",
+    "how": "The raw or cooked roots, or flour made from them.",
+    "for": [
+     "constipation"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "fructo-oligosaccharides and inulin",
+    "note": "prebiotic sugars of the root; feed colonic bifidobacteria and increase short-chain fatty acids"
+   },
+   {
+    "name": "enhydrin",
+    "note": "main sesquiterpene lactone of the leaves; credited with the hypoglycaemic effect, and sesquiterpene lactones are suspected as the leaves' toxic principle"
+   },
+   {
+    "name": "chlorogenic acids",
+    "note": "phenolics of polar leaf extracts"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "notes": "Sold as a food (roots, syrup, flour) and as supplements; no EMA, Commission E or WHO monograph. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "diabetes medicines",
+     "effect": "Theoretical: leaf preparations lowered blood glucose in animals and could add to glucose-lowering drugs; not studied in people.",
+     "severity": "minor"
+    }
+   ],
+   "contraindications": [],
+   "sideEffects": [
+    "Flatulence (60% vs 10% on placebo in one trial)",
+    "At about 20 g FOS per 70 kg a day: diarrhoea, severe abdominal distension, flatulence and nausea"
+   ],
+   "toxicity": "Root syrup: mild gut discomfort that tends to lessen with continued use. Leaves: findings conflict. In one rat study leaf extracts (10–100 mg/kg) caused kidney damage, raising creatinine and glucose. In another, a 10% leaf decoction and enhydrin caused no changes over 90 days in rats."
+  },
+  "history": "Yacón was a traditional crop of the original population of Peru and spread from the Andes to other continents. By 2003 it was already sold in Europe as a functional food and supplement.",
+  "sources": [
+   {
+    "title": "Nilghaz M et al. The effect of yacon consumption on glycemic control and lipid profiles: a systematic review and meta-analysis of randomised controlled trials. Endocrinol Diabetes Metab 2025 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC12568385"
+   },
+   {
+    "title": "Porbafrani F et al. The effects of yacon consumption on body weight and C-reactive protein: a systematic review and meta-analysis of randomized controlled trials. Curr Ther Res Clin Exp 2026 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC12890843"
+   },
+   {
+    "title": "Pereira MF et al. Impacts of yacon syrup (Smallanthus sonchifolius) on human health: a systematic review of scientific evidence from the last decade. Nutrients 2025",
+    "url": "https://europepmc.org/article/PMC/PMC11902191"
+   },
+   {
+    "title": "Valentová K, Ulrichová J. Smallanthus sonchifolius and Lepidium meyenii: prospective Andean crops for the prevention of chronic diseases. Biomed Pap Med Fac Univ Palacky Olomouc 2003 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15037892/"
+   },
+   {
+    "title": "Aybar MJ et al. Hypoglycemic effect of the water extract of Smallantus sonchifolius (yacon) leaves in normal and diabetic rats. J Ethnopharmacol 2001 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/11167030/"
+   },
+   {
+    "title": "de Oliveira RB et al. Renal toxicity caused by oral use of medicinal plants: the yacon example. J Ethnopharmacol 2011 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/20951787/"
+   },
+   {
+    "title": "Barcellona CS et al. Safety assessment of aqueous extract from leaf Smallanthus sonchifolius and its main active lactone, enhydrin. J Ethnopharmacol 2012 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/23000115/"
+   },
+   {
+    "title": "GBIF: Smallanthus sonchifolius (Poepp. & Endl.) H.Rob.",
+    "url": "https://www.gbif.org/species/3145311"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "solanum-virginianum",
+  "scientific": "Solanum virginianum",
+  "common": "Yellow-berried nightshade",
+  "synonyms": [
+   "Solanum xanthocarpum",
+   "Solanum surattense"
+  ],
+  "otherNames": [
+   "Kantakari (Sanskrit/Hindi)",
+   "Kateli, choti kateri (Hindi)",
+   "Kandan katri (India)",
+   "Mao guo qie (Chinese)",
+   "Katabegun (Bengali)"
+  ],
+  "family": "Solanaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "whole plant",
+   "fruit",
+   "root",
+   "flowers"
+  ],
+  "summary": "A nightshade of South and Southeast Asia, kantakari in Ayurveda, used above all for cough and asthma and as an ingredient of the classical Dashamula. Small Indian trials suggest a modest bronchodilator effect. The plant is rich in steroidal glycoalkaloids.",
+  "actions": [
+   "expectorant",
+   "antitussive",
+   "anti-inflammatory",
+   "diuretic"
+  ],
+  "systems": [
+   "respiratory",
+   "urinary",
+   "mouth-throat",
+   "immune"
+  ],
+  "uses": [
+   {
+    "condition": "asthma",
+    "evidence": "limited",
+    "summary": "In small Indian studies of mild-to-moderate asthma, 300 mg of whole-plant powder improved lung function. The effect was smaller than salbutamol and, over 3 days, similar to deriphylline. A 69-patient open-label trial found two forms of the multi-herb Kantakari Avaleha similarly effective over 60 days, but had no placebo group.",
+    "sources": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "A traditional cough remedy in India and Pakistan. A pectic arabinogalactan from the plant suppressed citric-acid-induced cough in guinea pigs more strongly than codeine.",
+    "sources": [
+     0,
+     4
+    ]
+   },
+   {
+    "condition": "fever",
+    "evidence": "traditional",
+    "summary": "Root paste with black pepper and ajwain, or stem decoction, is used for fever in South Asian folk medicine.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "toothache",
+    "evidence": "traditional",
+    "summary": "Dried fruit is chewed and seeds or decoctions are used for toothache.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "uti",
+    "evidence": "traditional",
+    "summary": "Used for urinary problems; an aqueous extract (200–400 mg/kg) increased urine output in rats.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "kidney-stones",
+    "evidence": "limited",
+    "summary": "Solasodine and solasonine from the plant showed antiurolithiatic activity in animals; no human data.",
+    "sources": [
+     0
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Ayurveda",
+    "name": "Kantakari",
+    "uses": "For Shwasa (asthma), Kasa (cough) and Hikka (hiccup), notably as Kantakari Avaleha; fruit for liver disorders; an ingredient of Dashamula.",
+    "text": "Classical Kantakari Avaleha formula (Senarthne et al. 2022); Dasamula in Indian pharmacopoeia (Hasan et al. 2024)"
+   },
+   {
+    "tradition": "Siddha",
+    "name": "Kandan katri",
+    "uses": "Widely used for respiratory diseases in southern India."
+   },
+   {
+    "tradition": "South Asian folk medicine (Pakistan, India, Bangladesh)",
+    "name": "Kateli / katabegun",
+    "uses": "Stem decoction with black pepper and salt for indigestion, fever, cough and asthma; fried or powdered flowers with honey for asthma and cough; smoke inhalation for asthma."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "powder",
+    "how": "Dried whole-plant powder taken by mouth.",
+    "amount": "Clinical studies: 300 mg as a single dose, or 300 mg three times daily for 3 days (Govindan et al. 1999, 2004).",
+    "for": [
+     "asthma"
+    ]
+   },
+   {
+    "form": "syrup",
+    "how": "Kantakari Avaleha, a classical Ayurvedic linctus: a decoction of the whole plant cooked with twelve other herbs, sugar candy, honey, ghee and sesame oil.",
+    "amount": "Trial dose: 6 g with lukewarm water before breakfast and dinner for 60 days (Senarthne et al. 2022).",
+    "for": [
+     "asthma",
+     "cough"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "solasodine, solamargine, solasonine",
+    "note": "steroidal glycoalkaloids, concentrated in the fruit; cytotoxic in vitro, solamargine also inhibits P-glycoprotein"
+   },
+   {
+    "name": "pectic arabinogalactan",
+    "note": "water-extracted polysaccharide with antitussive activity in guinea pigs"
+   },
+   {
+    "name": "lupeol, apigenin, stigmasterol",
+    "note": "triterpene, flavone and sterol reported from several parts"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "notes": "Accepted name Solanum virginianum L.; much of the literature uses S. xanthocarpum or S. surattense (GBIF). Dasamula, containing it, appears in the Indian pharmacopoeia (Hasan et al. 2024). The review notes that many marketed products are neither approved nor controlled by Indian drug regulators. No EMA or WHO monograph. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [
+    "No untoward effects reported in the short asthma studies"
+   ],
+   "toxicity": "A nightshade whose fruit is rich in glycoalkaloids. Ethanol extracts caused no deaths in mice at doses up to 2 g/kg, but the plant is highly toxic to fish. No long-term human safety data."
+  },
+  "history": "Kantakari has long been used in Ayurveda for asthma and cough and is an ingredient of Dashamula. A clinical-experimental study of it in chronic bronchitis and asthma was published in India as early as 1971.",
+  "sources": [
+   {
+    "title": "Hasan K et al. Ethnomedicinal usage, phytochemistry and pharmacological potential of Solanum surattense Burm. f. Pharmaceuticals 2024",
+    "url": "https://europepmc.org/article/PMC/PMC11280019"
+   },
+   {
+    "title": "Govindan S et al. A pilot study on the clinical efficacy of Solanum xanthocarpum and Solanum trilobatum in bronchial asthma. J Ethnopharmacol 1999 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10433479/"
+   },
+   {
+    "title": "Govindan S et al. Further studies on the clinical efficacy of Solanum xanthocarpum and Solanum trilobatum in bronchial asthma. Phytother Res 2004 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15551394/"
+   },
+   {
+    "title": "Senarthne URSRK et al. Efficacy of Kantakari Avaleha and its modified dosage form in the management of bronchial asthma: an open-label randomized controlled clinical trial. Ayu 2022",
+    "url": "https://europepmc.org/article/PMC/PMC10710229"
+   },
+   {
+    "title": "Raja W et al. In vivo antitussive activity of a pectic arabinogalactan isolated from Solanum virginianum L. in guinea pigs. J Ethnopharmacol 2014 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25150526/"
+   },
+   {
+    "title": "Solanum xanthocarpum (Kantakari) in chronic bronchitis, bronchial asthma and non-specific unproductive cough. J Assoc Physicians India 1971 (title only)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/5132261/"
+   },
+   {
+    "title": "GBIF: Solanum virginianum L. (synonyms; IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/2929920"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "eriodictyon-californicum",
+  "scientific": "Eriodictyon californicum",
+  "common": "Yerba santa",
+  "otherNames": [
+   "California yerba santa",
+   "Herba Santa"
+  ],
+  "family": "Namaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves",
+   "flowers",
+   "branches"
+  ],
+  "summary": "A shrub of California with gummy leaves. Many California tribes chewed it or drank it as tea for coughs, colds, asthma and tuberculosis, and used it in steam baths for rheumatism. Pharmacy later used it to mask bitter tastes. One small trial of an extract for weight loss is the only human study.",
+  "actions": [
+   "expectorant",
+   "antitussive",
+   "decongestant",
+   "anti-inflammatory",
+   "vulnerary"
+  ],
+  "systems": [
+   "respiratory",
+   "musculoskeletal",
+   "skin"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "traditional",
+    "summary": "Miwok, Kashaya Pomo, Yurok, Yuki and Mahuna people took leaf infusions, decoctions or syrups, or chewed or smoked the leaves, for coughs; the Pomo used it as an expectorant.",
+    "sources": [
+     0,
+     1
+    ]
+   },
+   {
+    "condition": "cold",
+    "evidence": "traditional",
+    "summary": "One of the most widely recorded uses: Atsugewi, Costanoan, Karok, Kawaiisu, Miwok and Yurok people chewed the plant or drank the tea for colds.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "asthma",
+    "evidence": "traditional",
+    "summary": "Costanoan, Mahuna and Mendocino peoples used decoctions or chewed or smoked the leaves for asthma and bronchial inflammation. Untested in trials.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "tuberculosis",
+    "evidence": "traditional",
+    "summary": "Costanoan, Karok and Round Valley peoples took it for tuberculosis (consumption). There is no evidence it treats TB.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "arthritis",
+    "evidence": "traditional",
+    "summary": "Branches and leaves were used in steam baths (Atsugewi), as leaf poultices (Miwok) or as infusions (Round Valley) for rheumatism.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "wounds",
+    "evidence": "traditional",
+    "summary": "Leaf poultices were applied to sores, cuts and abrasions (Coahuilla, Miwok, Yuki); the Miwok also applied them to fractures and swellings.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "weight",
+    "evidence": "limited",
+    "summary": "In a 12-week placebo-controlled trial in 49 overweight or obese women, a Santa herba extract reduced body weight (P = .042) and body fat in the obese subgroup. A single small trial.",
+    "sources": [
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Indigenous North American",
+    "name": "Yerba santa (Miwok use)",
+    "uses": "Infusion of leaves and flowers, or chewed or smoked leaves, for coughs, colds, rheumatism and stomach ache; poultices of mashed leaves for cuts, fractures, swellings and sore spots.",
+    "text": "Barrett & Gifford 1933, Miwok Material Culture (via NAEB)"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Yerba santa (Costanoan use)",
+    "uses": "Heated-leaf poultice on the forehead for headache; decoctions for rheumatism, asthma, tuberculosis and as a blood medicine; eyewash; in mixtures for infected sores.",
+    "text": "Bocek 1984, Economic Botany (via NAEB)"
+   },
+   {
+    "tradition": "Indigenous North American",
+    "name": "Yerba santa (Atsugewi, Karok and Pomo use)",
+    "uses": "Chewed for colds and whooping cough and used in steam baths for rheumatism (Atsugewi); leaf decoction for colds, pleurisy and tuberculosis (Karok); leaf decoction for coughs, fever and sores (Kashaya Pomo).",
+    "text": "Garth 1953; Schenck & Gifford 1952; Goodrich & Lawson 1980 (via NAEB)"
+   },
+   {
+    "tradition": "Modern pharmacology",
+    "name": "Herba Santa",
+    "uses": "Used for many years in pharmacy to mask bitter tastes, though its aroma limits it; its flavanone homoeriodictyol is studied as a taste modifier."
+   }
+  ],
+  "preparations": [
+   {
+    "form": "infusion",
+    "how": "Leaves (sometimes with flowers) steeped in hot water and drunk, as recorded for colds and coughs.",
+    "for": [
+     "cold",
+     "cough"
+    ]
+   },
+   {
+    "form": "poultice",
+    "how": "Mashed or heated leaves laid on sores, cuts, aching joints or the forehead.",
+    "for": [
+     "wounds",
+     "arthritis"
+    ]
+   },
+   {
+    "form": "bath",
+    "how": "Branches and leaves used in a steam bath (Atsugewi).",
+    "for": [
+     "arthritis"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "homoeriodictyol",
+    "note": "flavanone; its sodium salt reduced the bitterness of caffeine, quinine and other bitter compounds by 10–40% in taste tests"
+   },
+   {
+    "name": "eriodictyol and sterubin",
+    "note": "flavanones; sterubin tracked the neuroprotective and anti-inflammatory activity of Eriodictyon extracts in cell studies"
+   },
+   {
+    "name": "eriolic acid C, rosmarinic acid",
+    "note": "prominent leaf polyphenols"
+   },
+   {
+    "name": "1,8-cineole and terpinen-4-ol",
+    "note": "main essential oil components (cineole 0.6–35.5%)"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "notes": "No EMA, Commission E or WHO monograph. Now placed in the family Namaceae (formerly Hydrophyllaceae). IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [],
+   "contraindications": [],
+   "sideEffects": [],
+   "toxicity": "Not studied: researchers note that in vivo, clinical and toxicological studies are still needed. Traditional use included smoking the leaves, which carries the general harms of inhaling smoke."
+  },
+  "history": "Yerba santa was one of the most widely used medicines of the California peoples, recorded by ethnographers from Chesnut in 1902 to Bocek in 1984. Pharmacists later used Herba Santa preparations to mask bitter drugs.",
+  "sources": [
+   {
+    "title": "Native American Ethnobotany Database (BRIT): Eriodictyon californicum (63 use records)",
+    "url": "http://naeb.brit.org/uses/search/?string=Eriodictyon+californicum"
+   },
+   {
+    "title": "Shock CC et al. Chemical composition of Eriodictyon californicum (California yerba santa) cultivated in Ontario, Oregon, USA. Molecules 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13118867"
+   },
+   {
+    "title": "Ley JP et al. Evaluation of bitter masking flavanones from Herba Santa (Eriodictyon californicum). J Agric Food Chem 2005 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/16028996/"
+   },
+   {
+    "title": "Mödinger Y et al. A food supplement with antioxidative Santa herba extract modulates energy metabolism and contributes to weight management. J Med Food 2021 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34255555/"
+   },
+   {
+    "title": "Maher P et al. The value of herbarium collections to the discovery of novel treatments for Alzheimer's disease, a case made with the genus Eriodictyon. Front Pharmacol 2020 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC7076189"
+   },
+   {
+    "title": "GBIF: Eriodictyon californicum (Hook. & Arn.) Greene",
+    "url": "https://www.gbif.org/species/7629056"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "fritillaria-thunbergii",
+  "scientific": "Fritillaria thunbergii",
+  "common": "Zhejiang fritillary",
+  "otherNames": [
+   "Zhe bei mu 浙贝母 (Chinese)",
+   "Fritillariae Thunbergii Bulbus (pharmacy name)"
+  ],
+  "family": "Liliaceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "bulb"
+  ],
+  "summary": "A fritillary cultivated in eastern China whose bulb, zhe bei mu, is a standard Chinese remedy for cough with thick phlegm and for abscesses and nodules. Animal studies support antitussive and expectorant effects. Its alkaloids caused tremors in rats at low doses, and Chinese medicine forbids combining it with aconite.",
+  "actions": [
+   "antitussive",
+   "expectorant",
+   "anti-inflammatory"
+  ],
+  "systems": [
+   "respiratory",
+   "mouth-throat",
+   "endocrine",
+   "digestive"
+  ],
+  "uses": [
+   {
+    "condition": "cough",
+    "evidence": "limited",
+    "summary": "Used as an antitussive herb for thousands of years. In animal studies, the powdered bulb and extracts reduced cough frequency and increased phlegm secretion (an expectorant effect). No modern human trials of the herb alone were found.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "bronchitis",
+    "evidence": "traditional",
+    "summary": "Used for cough with phlegm, bronchitis, pneumonia and lung injury in Chinese clinical practice, mostly within formulas.",
+    "sources": [
+     2,
+     3
+    ]
+   },
+   {
+    "condition": "sore-throat",
+    "evidence": "traditional",
+    "summary": "Pharyngitis is among the indications recorded by Zhang Jiebin (1624).",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "infection",
+    "evidence": "traditional",
+    "summary": "Classically used to 'remove toxicity and disperse abscesses': lung abscess, furuncles, carbuncles and acute mastitis.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "thyroid",
+    "evidence": "limited",
+    "summary": "Classically used to disperse nodules and scrofula; it lowered T3 and T4 in hyperthyroid mice.",
+    "sources": [
+     0
+    ]
+   },
+   {
+    "condition": "ulcer",
+    "evidence": "limited",
+    "summary": "Anti-ulcer and anti-diarrhoeal effects were reported in animal studies.",
+    "sources": [
+     0,
+     3
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Traditional Chinese Medicine",
+    "name": "Zhe bei mu",
+    "uses": "Bitter and cold, entering the Lung and Heart channels; clears heat, resolves phlegm, relieves cough, removes toxicity and disperses abscesses and nodules. Used in formulas such as Dang Gui Bei Mu Ku Shen Wan, Xiao Lei Wan (scrofula pill) and Qing Jin Ning Sou Tang.",
+    "text": "First recorded in Ben Cao Hui Yan (Ni Zhumo, 1624); indications in Zhang Jiebin (1624); Pharmacopoeia of the People's Republic of China"
+   }
+  ],
+  "preparations": [
+   {
+    "form": "decoction",
+    "how": "Sliced dried bulb decocted, usually within a formula.",
+    "amount": "Chinese Pharmacopoeia recommended adult dose 5–10 g (as cited by Li et al. 2019).",
+    "for": [
+     "cough"
+    ]
+   }
+  ],
+  "compounds": [
+   {
+    "name": "peimine and peiminine",
+    "note": "isosteroidal alkaloids; antitussive, bronchial-relaxant, anti-muscarinic and anti-inflammatory in animal and lab studies"
+   },
+   {
+    "name": "essential oils, diterpenoids, nucleosides",
+    "note": "134 constituents identified in total"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "pharmacopoeia": [
+    "Chinese Pharmacopoeia"
+   ],
+   "notes": "Fritillariae Thunbergii Bulbus is an official drug of the Chinese Pharmacopoeia. It is widely cultivated (Zhejiang, Jiangsu, Anhui, Hunan). No EMA or WHO monograph. IUCN: not evaluated (GBIF)."
+  },
+  "safety": {
+   "rating": "caution",
+   "pregnancy": "insufficient data",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "prepared aconite root (Radix Aconiti praeparata)",
+     "effect": "A forbidden pair in the classical 'eighteen incompatible medicaments'. In rats, fritillary inhibited intestinal P-glycoprotein and increased absorption of a toxic aconite alkaloid (benzoylmesaconine).",
+     "severity": "major"
+    },
+    {
+     "with": "P-glycoprotein substrate drugs",
+     "effect": "Theoretical: fritillary alkaloids inhibited P-gp in rat intestine and cells, so absorption of P-gp substrates could rise; not studied in people.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Combination with aconite preparations"
+   ],
+   "sideEffects": [],
+   "toxicity": "Considered non-toxic or of low toxicity in Chinese medicine. Animal data are less reassuring: high oral doses in mice caused tremors, restlessness, convulsions and death from respiratory failure, with widely differing LD50 values between studies. In a 26-week rat study, 1 mg/kg extract was safe but 3 mg/kg caused tremor and reduced movement."
+  },
+  "history": "Zhe bei mu is first recorded in Ni Zhumo's Ben Cao Hui Yan (1624). It is still one of China's main cough herbs.",
+  "sources": [
+   {
+    "title": "Li H et al. Fritillariae Thunbergii Bulbus: traditional uses, phytochemistry, pharmacodynamics, pharmacokinetics and toxicity. Int J Mol Sci 2019",
+    "url": "https://europepmc.org/article/PMC/PMC6479889"
+   },
+   {
+    "title": "Liu W et al. Studies on the incompatibility between Bulbus fritillariae and Radix aconiti praeparata based on the P-gp. Evid Based Complement Alternat Med 2021 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC8510812"
+   },
+   {
+    "title": "Wu F et al. Efficacy, chemical composition, and pharmacological effects of herbal drugs derived from Fritillaria cirrhosa and Fritillaria thunbergii. Front Pharmacol 2022 (abstract)",
+    "url": "https://europepmc.org/article/PMC/PMC9748432"
+   },
+   {
+    "title": "Nile SH et al. Fritillaria thunbergii Miq. (Zhe Beimu): a review on its traditional uses, phytochemical profile and pharmacological properties. Food Chem Toxicol 2021 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/34029669/"
+   },
+   {
+    "title": "GBIF: Fritillaria thunbergii Miq.",
+    "url": "https://www.gbif.org/species/5300784"
+   }
+  ],
+  "checked": "2026-10-24"
+ },
+ {
+  "slug": "montanoa-tomentosa",
+  "scientific": "Montanoa tomentosa",
+  "common": "Zoapatle",
+  "otherNames": [
+   "Cihuapahtli (Nahuatl)"
+  ],
+  "family": "Asteraceae",
+  "kingdom": "Plantae",
+  "partsUsed": [
+   "leaves"
+  ],
+  "summary": "A Mexican shrub whose leaf tea, cihuapahtli, has been used since Aztec times to induce labour, bring on menstruation and treat bleeding after childbirth. In a small 1979 study it caused uterine cramps, cervical dilatation and bleeding in early pregnancy. It is an abortifacient and not for home use.",
+  "actions": [
+   "uterotonic",
+   "emmenagogue",
+   "anxiolytic"
+  ],
+  "systems": [
+   "reproductive",
+   "nervous"
+  ],
+  "uses": [
+   {
+    "condition": "labour",
+    "evidence": "traditional",
+    "summary": "Used in Mexico for about five centuries to induce labour and produce rhythmic uterine contractions at birth. Its uterotonic action is confirmed in animal and human studies, but it has never been tested as a safe labour-induction agent.",
+    "sources": [
+     0,
+     2,
+     1
+    ]
+   },
+   {
+    "condition": "contraception",
+    "evidence": "limited",
+    "summary": "Used as a contraceptive and to induce abortion in early pregnancy. In six women in early pregnancy given leaf decoctions (1.0–1.4 g dry leaf/kg/day for 2 days) before a planned abortion, all had cramps and cervical dilatation, and four bled. In rats the extract interfered with embryo implantation.",
+    "sources": [
+     1,
+     0
+    ]
+   },
+   {
+    "condition": "irregular-periods",
+    "evidence": "traditional",
+    "summary": "Used as a menses inducer and for amenorrhoea.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "pregnancy",
+    "evidence": "traditional",
+    "summary": "Used after childbirth for postpartum bleeding and puerperal complaints; untested.",
+    "sources": [
+     2,
+     0
+    ]
+   },
+   {
+    "condition": "anxiety",
+    "evidence": "limited",
+    "summary": "Mesoamerican sources describe cihuapahtli for low mood. An extract (3.0 mg/kg) had anxiolytic-like effects in rodents through GABA-A receptors and was sedative at higher doses. No human trials.",
+    "sources": [
+     3,
+     0
+    ]
+   },
+   {
+    "condition": "sexual-function",
+    "evidence": "limited",
+    "summary": "The traditional aqueous extract (38–150 mg/kg) stimulated sexual behaviour in male rats; no human studies.",
+    "sources": [
+     4
+    ]
+   }
+  ],
+  "traditions": [
+   {
+    "tradition": "Mesoamerican",
+    "name": "Cihuapahtli",
+    "uses": "For women's reproductive disorders: to ease childbirth, treat amenorrhoea, induce abortion and relieve puerperal symptoms, and for mood disorders.",
+    "text": "Libellus de Medicinalibus Indorum Herbis (Martín de la Cruz and Juan Badiano, 1552); Bernardino de Sahagún, Historia General de las Cosas de la Nueva España (Florentine Codex)"
+   },
+   {
+    "tradition": "Mexican folk medicine",
+    "name": "Zoapatle",
+    "uses": "Aqueous leaf extract sold in street markets for inducing labour, postpartum bleeding and bringing on menstruation."
+   }
+  ],
+  "compounds": [
+   {
+    "name": "zoapatanol and montanol",
+    "note": "oxepane diterpenoids studied as the uterotonic principles"
+   },
+   {
+    "name": "kaurenoic and kauradienoic acids",
+    "note": "kaurane diterpenes; damaged human sperm in vitro and are suspected in the plant's toxic effects"
+   },
+   {
+    "name": "grandiflorenic acid",
+    "note": "diterpene with preliminary oestrogenic activity"
+   },
+   {
+    "name": "zoapatanolides",
+    "note": "sesquiterpene lactones of the leaves"
+   }
+  ],
+  "evidence": "limited",
+  "regulatory": {
+   "who": false,
+   "notes": "No EMA, Commission E or WHO monograph. In the 1970s–80s it was the subject of a long series of studies ('The zoapatle I–XV', Contraception and J Ethnopharmacol) as a source of new fertility-regulating drugs; no medicine resulted. IUCN: Least Concern (via GBIF)."
+  },
+  "safety": {
+   "rating": "significant risk",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "insufficient data",
+   "interactions": [
+    {
+     "with": "oxytocin, prostaglandins and other uterotonic drugs",
+     "effect": "Theoretical: additive uterine stimulation; not studied.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Pregnancy (causes uterine contractions, cervical dilatation and bleeding; abortifacient)",
+    "Trying to conceive"
+   ],
+   "sideEffects": [
+    "Menstrual-like cramps and uterine bleeding"
+   ],
+   "toxicity": "Not for home use. It is an effective uterotonic and abortifacient, and has been tested only in small, short studies. In rats it caused embryo resorption and abnormal embryos, and its kaurenoic acids damaged sperm in vitro. Short-term use in 1979 caused no changes in heart, blood, liver, kidney or thyroid tests. Reviewers warn that people use unregulated products without medical supervision."
+  },
+  "history": "Cihuapahtli appears in the Libellus de Medicinalibus Indorum Herbis (1552) and in Sahagún's Florentine Codex as a women's medicine for childbirth. In the 1970s and 1980s Mexican and Swedish researchers studied it intensively as a possible abortifacient or contraceptive drug.",
+  "sources": [
+   {
+    "title": "Rodríguez-Landa JF et al. Ethnobotanical uses and phytochemical, pharmacological, behavioral, and toxicological effects of Montanoa species used by pre-Columbian Mesoamerican cultures for anxiety and depression. Molecules 2026",
+    "url": "https://europepmc.org/article/PMC/PMC13567194"
+   },
+   {
+    "title": "Landgren BM et al. Clinical effects of orally administered extracts of Montanoa tomentosa in early human pregnancy. Am J Obstet Gynecol 1979 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/114055/"
+   },
+   {
+    "title": "Southam L et al. The zoapatle IV: toxicological and clinical studies. Contraception 1983 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/6851559/"
+   },
+   {
+    "title": "Sollozo-Dupont I et al. GABAA/benzodiazepine receptor complex mediates the anxiolytic-like effect of Montanoa tomentosa. J Ethnopharmacol 2015 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/25582489/"
+   },
+   {
+    "title": "Carro-Juárez M et al. Aphrodisiac properties of Montanoa tomentosa aqueous crude extract in male rats. Pharmacol Biochem Behav 2004 (abstract)",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/15159142/"
+   },
+   {
+    "title": "GBIF: Montanoa tomentosa Cerv. (IUCN category via GBIF)",
+    "url": "https://www.gbif.org/species/5406080"
+   }
+  ],
+  "checked": "2026-10-24"
+ }
+]

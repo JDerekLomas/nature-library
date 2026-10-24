@@ -2604,7 +2604,8 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "No EMA herbal page found for marjoram and no WHO monograph. In the EU, flavouring preparations from food plants such as marjoram may be used without separate approval if they pose no safety risk. EFSA (2025) found marjoram oil safe as an animal feed flavouring at 10 mg/kg feed but identified hazards of skin and eye irritation and skin and respiratory sensitisation for people handling it. Not evaluated by IUCN (GBIF)."
+   "notes": "EMA traditional use for mild indigestion and skin irritation; based on long use rather than clinical trials. No EMA herbal page found for marjoram and no WHO monograph. In the EU, flavouring preparations from food plants such as marjoram may be used without separate approval if they pose no safety risk. EFSA (2025) found marjoram oil safe as an animal feed flavouring at 10 mg/kg feed but identified hazards of skin and eye irritation and skin and respiratory sensitisation for people handling it. Not evaluated by IUCN (GBIF).",
+   "ema": "traditional"
   },
   "safety": {
    "rating": "generally safe",
@@ -2652,6 +2653,10 @@
    {
     "title": "GBIF Backbone Taxonomy: Origanum majorana L.",
     "url": "https://www.gbif.org/species/2926615"
+   },
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Origanum majorana L., herba",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/origani-majoranae-herba"
    }
   ],
   "checked": "2026-10-24"

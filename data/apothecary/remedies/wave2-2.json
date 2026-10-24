@@ -4056,7 +4056,8 @@
   "evidence": "moderate",
   "regulatory": {
    "who": true,
-   "notes": "Sold in the US as a dietary supplement or food. Since 2020 the US FDA has allowed a qualified health claim that there is 'limited' evidence that daily cranberry dietary supplements may reduce the risk of recurrent UTIs in healthy women ('limited and inconsistent' for juice beverages). A WHO monograph exists (vol. 4, Fructus Macrocarponii); no EMA or Commission E status was verified for this entry."
+   "notes": "EMA traditional use (2023): relief of symptoms of mild recurrent lower urinary tract infections, and prevention of recurrent uncomplicated lower urinary tract infections in women, after serious conditions have been excluded by a doctor. Sold in the US as a dietary supplement or food. Since 2020 the US FDA has allowed a qualified health claim that there is 'limited' evidence that daily cranberry dietary supplements may reduce the risk of recurrent UTIs in healthy women ('limited and inconsistent' for juice beverages). A WHO monograph exists (vol. 4, Fructus Macrocarponii); no EMA or Commission E status was verified for this entry.",
+   "ema": "traditional"
   },
   "safety": {
    "rating": "generally safe",
@@ -4094,6 +4095,10 @@
    {
     "title": "WHO monographs on selected medicinal plants, vol. 4 (2009): Fructus Macrocarponii",
     "url": "https://iris.who.int/handle/10665/42052"
+   },
+   {
+    "title": "EMA/HMPC: European Union herbal monograph on Vaccinium macrocarpon Aiton, fructus (2023)",
+    "url": "https://www.ema.europa.eu/en/medicines/herbal/vaccinii-macrocarpi-fructus"
    }
   ],
   "checked": "2026-10-24"
