@@ -2,3 +2,7 @@ tools
 data/raw
 *.log
 .env.local
+.next
+node_modules
+.git
+supabase/.temp
