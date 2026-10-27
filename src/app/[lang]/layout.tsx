@@ -52,8 +52,8 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               <nav className="hidden xl:flex items-stretch ml-1 2xl:ml-4 min-w-0">
                 {t.nav.map((d) => (
                   <Link key={d.href} href={L(d.href)} className="px-1.5 2xl:px-2.5 py-1 border-l rule first:border-l-0 hover:text-moss group">
-                    <span className="block text-[0.95rem] leading-tight">{d.label}</span>
-                    <span className="block label text-ink-2/70 !text-[0.58rem] group-hover:text-moss">{d.sub}</span>
+                    <span className="block text-[0.92rem] 2xl:text-[0.95rem] leading-tight whitespace-nowrap">{d.label}</span>
+                    <span className="hidden 2xl:block label text-ink-2/70 !text-[0.58rem] group-hover:text-moss">{d.sub}</span>
                   </Link>
                 ))}
               </nav>
