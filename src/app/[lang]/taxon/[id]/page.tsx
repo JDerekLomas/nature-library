@@ -10,6 +10,8 @@ import PhotoPlate from "@/components/PhotoPlate";
 import EBirdCard from "@/components/EBirdCard";
 import ShareButton from "@/components/ShareButton";
 import SeenIt from "@/components/me/SeenIt";
+import SaveButton from "@/components/me/SaveButton";
+
 import { toHit } from "@/lib/me/taxa";
 import WikiText from "@/components/WikiText";
 import { commonsImages } from "@/lib/images";
@@ -110,7 +112,9 @@ export default async function TaxonPage({ params }: { params: Promise<{ lang: st
           {t.preferred_common_name && <p className="latin text-2xl mt-2 text-moss">{t.name}</p>}
           {isSpecies && (
             <div className="mt-6">
-              <SeenIt taxon={{ ...toHit(t), common: name, iucn: iucn ?? null }} />
+              <SeenIt taxon={{ ...toHit(t), common: name, iucn: iucn ?? null }}>
+                <SaveButton item={{ kind: "species", ref: `inat:${t.id}`, title: name, sci: t.name, img: t.default_photo?.medium_url ?? null, href: `/taxon/${t.id}` }} />
+              </SeenIt>
             </div>
           )}
           {(wiki?.lead || summary) && (

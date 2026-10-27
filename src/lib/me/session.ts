@@ -4,6 +4,7 @@ import { useCallback, useEffect, useState } from "react";
 import type { User } from "@supabase/supabase-js";
 import { ACCOUNTS_ON, sb } from "./supabase";
 import { collect, type SightingRow, type Tally } from "./naturalist";
+import { toBitmap, toJpegIfNeeded } from "@/lib/photo";
 
 export interface Profile {
   id: string;
@@ -47,17 +48,18 @@ export const SIGHTING_COLS = "id,inat_id,sci,common,slug,grp,img,observations,iu
 
 /** Everything the reader has recorded, reduced to the collection and its counts. */
 export function useTally(user: User | null | undefined) {
-  const [tally, setTally] = useState<(Tally & { rows: SightingRow[] }) | null>(null);
+  const [tally, setTally] = useState<(Tally & { rows: SightingRow[]; saved: number }) | null>(null);
   const reload = useCallback(async () => {
     if (!user) return setTally(null);
     const c = sb();
-    const [s, o, d, g, h, a] = await Promise.all([
+    const [s, o, d, g, h, a, sv] = await Promise.all([
       c.from("sightings").select(SIGHTING_COLS).order("seen_at", { ascending: false }).limit(10000),
       c.from("outings").select("id", { count: "exact", head: true }),
       c.from("dives").select("id", { count: "exact", head: true }),
       c.from("garden_plants").select("id", { count: "exact", head: true }),
       c.from("garden_plants").select("id", { count: "exact", head: true }).eq("status", "harvested"),
       c.from("activity").select("kind,ref"),
+      c.from("saved").select("id", { count: "exact", head: true }),
     ]);
     const rows = (s.data ?? []) as SightingRow[];
     setTally({
@@ -69,6 +71,7 @@ export function useTally(user: User | null | undefined) {
       plants: g.count ?? 0,
       harvests: h.count ?? 0,
       activity: (a.data ?? []) as { kind: string; ref: string }[],
+      saved: sv.count ?? 0,
     });
   }, [user]);
   useEffect(() => {
@@ -94,7 +97,7 @@ export async function logActivity(kind: string, ref = "") {
 
 /** A reader's own photograph, re-encoded in the browser (drops the GPS tags) and stored under their id. */
 export async function uploadPhoto(file: Blob, userId: string): Promise<string> {
-  const bmp = await createImageBitmap(file);
+  const bmp = await toBitmap(await toJpegIfNeeded(file as File));
   const scale = Math.min(1, 1600 / Math.max(bmp.width, bmp.height));
   const canvas = document.createElement("canvas");
   canvas.width = Math.round(bmp.width * scale);

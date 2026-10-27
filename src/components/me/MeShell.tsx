@@ -13,13 +13,13 @@ export interface Me {
   user: User;
   profile: Profile | null;
   reloadProfile: () => Promise<void>;
-  tally: (Tally & { rows: SightingRow[] }) | null;
+  tally: (Tally & { rows: SightingRow[]; saved: number }) | null;
   reload: () => Promise<void>;
 }
 
-const TABS = ["overview", "collection", "journal", "birding", "dives", "garden", "settings"] as const;
+const TABS = ["overview", "collection", "map", "journal", "birding", "dives", "garden", "saved", "settings"] as const;
 const HREF: Record<(typeof TABS)[number], string> = {
-  overview: "/me", collection: "/me/collection", journal: "/me/journal", birding: "/me/birding", dives: "/me/dives", garden: "/me/garden", settings: "/me/settings",
+  overview: "/me", collection: "/me/collection", map: "/me/map", journal: "/me/journal", saved: "/me/saved", birding: "/me/birding", dives: "/me/dives", garden: "/me/garden", settings: "/me/settings",
 };
 
 /** Frame for every page of the reader's journal: the sign-in gate and the tab bar. */

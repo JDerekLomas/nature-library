@@ -8,6 +8,8 @@ import { EVIDENCE_ORDER, REMEDIES, getCondition, getRemedy, slugTradition, tradi
 import { EvidenceBadge, SafetyStamp } from "@/components/apothecary/Bits";
 import SeenIt from "@/components/me/SeenIt";
 import AddToGarden from "@/components/me/AddToGarden";
+import SaveButton from "@/components/me/SaveButton";
+
 import Track from "@/components/me/Track";
 import { groupOfEntry } from "@/lib/me/naturalist";
 
@@ -131,6 +133,7 @@ export default async function RemedyPage({ params }: { params: Promise<{ lang: s
             <p className="drop-cap mt-7 text-[1.2rem] leading-[1.65] max-w-[68ch]">{r.summary}</p>
             <div className="mt-6 flex flex-wrap gap-4 items-center">
               <SeenIt taxon={{ inat_id: r.inatId ?? null, sci: r.scientific, common: r.common, slug: r.inCodex ? r.slug : null, grp: groupOfEntry(r.kingdom), img: r.img ?? null }}>
+                <SaveButton item={{ kind: "remedy", ref: r.slug, title: r.common, sci: r.scientific, img: r.img ?? null, href: `/apothecary/${r.slug}` }} />
                 {r.kingdom === "Plantae" && <AddToGarden plant={{ slug: r.slug, sci: r.scientific, common: r.common, img: r.img, inatId: r.inatId }} />}
               </SeenIt>
             </div>

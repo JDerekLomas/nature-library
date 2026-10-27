@@ -10,6 +10,8 @@ import EBirdCard from "@/components/EBirdCard";
 import ShareButton from "@/components/ShareButton";
 import SeenIt from "@/components/me/SeenIt";
 import AddToGarden from "@/components/me/AddToGarden";
+import SaveButton from "@/components/me/SaveButton";
+
 import { groupOfEntry } from "@/lib/me/naturalist";
 import { getRemedy } from "@/lib/apothecary";
 import WhereItLives from "@/components/WhereItLives";
@@ -131,6 +133,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
                 taxon={{ inat_id: e.inatId, sci: e.scientific, common: e.common, slug: e.slug, grp: groupOfEntry(e.kingdom, e.form), img: toCard(raw).img, observations: e.observations, iucn: e.iucn }}
               >
                 {e.grow && e.kingdom === "Plantae" && <AddToGarden plant={{ slug: e.slug, sci: e.scientific, common: e.common, img: toCard(raw).img, inatId: e.inatId }} />}
+                <SaveButton item={{ kind: "species", ref: e.slug, title: e.common, sci: e.scientific, img: toCard(raw).img ?? null, href: `/species/${e.slug}` }} />
               </SeenIt>
             </div>
             <p className="drop-cap mt-8 text-[1.2rem] leading-[1.65] max-w-[68ch]">{e.summary}</p>
