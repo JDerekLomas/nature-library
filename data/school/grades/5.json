@@ -1,0 +1,1137 @@
+{
+  "id": "5",
+  "overview": "Grade 5 follows food. Pupils find out what plants are built from, collect evidence of who eats whom around the school, and watch decomposers return dead matter to the soil. They finish by using their own records to choose, carry out and measure one change that looks after their patch.",
+  "outcomes": [
+    "By the end of the year pupils can argue from their own measurements that plants build their bodies mainly from air and water, using energy from sunlight.",
+    "By the end of the year pupils can record feeding links, state the kind of evidence for each, and connect them into a food web of the school grounds.",
+    "By the end of the year pupils can explain what decomposers do, using results from their own decay test.",
+    "By the end of the year pupils can draw a model of matter moving among plants, animals, decomposers and the air, water and soil, and trace the energy in food back to the sun.",
+    "By the end of the year pupils can sample with a quadrat and keep a species list with a place and a confidence for each name.",
+    "By the end of the year pupils can plan one action that protects a local resource and take the counts needed to judge whether it worked."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Every outdoor lesson produces a dated page with a scaled drawing or a table, and each name on it carries a confidence: certain, probable or group only."
+    },
+    {
+      "method": "bird-count",
+      "how": "On a fixed day every fortnight a team counts birds for ten minutes from the same point, and the class keeps a running graph of the totals."
+    },
+    {
+      "method": "weather-log",
+      "how": "A team reads the thermometer and the rain gauge at the same place and time each week, and the totals are used in the decay test and the water map."
+    }
+  ],
+  "units": [
+    {
+      "id": "g5-u1",
+      "title": "What plants are made of",
+      "question": "A tree never eats. So where does all that wood come from?",
+      "weeks": 7,
+      "summary": "Pupils measure a tree and ask where its matter came from, then weigh soil, seeds and seedlings to test the obvious answer. They find that plants are built mainly from air and water, and that light supplies the energy.",
+      "lessons": [
+        {
+          "slug": "g5-u1-l1-how-much-tree",
+          "title": "How much tree is there?",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can measure a tree's girth and height, make a rough estimate of how much matter its trunk holds, and list evidence for and against the idea that this matter came from the soil.",
+          "vocabulary": [
+            "matter",
+            "mass",
+            "girth",
+            "estimate",
+            "evidence"
+          ],
+          "materials": [
+            "A tape measure, or string and a metre rule",
+            "Pencils and journals",
+            "A calculator for each group",
+            "A pot plant that has grown for a year or more in the same pot"
+          ],
+          "prep": "Choose the largest tree pupils can reach safely. Check overhead for dead branches.",
+          "steps": [
+            {
+              "title": "Header and first idea",
+              "minutes": 5,
+              "text": "Pupils write the date, place and weather. Ask: “Where did the stuff this tree is made of come from?” Each pupil writes a first idea without discussion and keeps it."
+            },
+            {
+              "title": "Measure",
+              "minutes": 12,
+              "text": "Groups measure the girth 1.3 metres above the ground, the height foresters use. They estimate height in pairs: one stands well back and holds a pencil upright at arm's length, moving until the pencil just covers the tree from its base to its top. Keeping the arm still, they turn the pencil level, with one end on the base of the trunk. The partner walks out sideways from the trunk until the watcher sees them at the other end of the pencil. The distance from the trunk to the partner, paced or taped, is about the height of the tree. Each group does this twice, records both results and uses the value halfway between them."
+            },
+            {
+              "title": "Estimate",
+              "minutes": 10,
+              "text": "Groups treat the trunk as a straight column. Girth times girth times height, all in metres, divided by 12, gives its rough volume in cubic metres. A cubic metre of fresh wood weighs about a tonne, roughly as much as thirty pupils. Groups work out how many pupils' worth of matter the trunk holds. They write down that this is a rough estimate, since a trunk narrows upwards and the branches, roots and leaves are left out."
+            },
+            {
+              "title": "Look at the ground",
+              "minutes": 8,
+              "text": "Ask: “If all that came out of the soil, what should the ground round the tree look like?” Pupils look for a hollow at the base and record what they find. They check the soil level in the old pot plant in the same way."
+            },
+            {
+              "title": "For and against",
+              "minutes": 10,
+              "text": "Pairs rule two columns, evidence that the matter came from soil and evidence against, and list other things a tree takes in: water, air, light. Do not give the answer. Tell the class the next lesson sets up a test."
+            }
+          ],
+          "method": "tree-study",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/shelves/tree",
+              "label": "The Grove",
+              "why": "Find the largest tree on the shelf and compare its girth and height with the school's tree."
+            },
+            {
+              "href": "/species/sequoiadendron-giganteum",
+              "label": "Giant sequoia",
+              "why": "A worked example of one of the most massive living things, to sharpen the question of where the matter came from."
+            }
+          ],
+          "record": "Girth, height, the rough estimate, what the ground at the base looked like, and the for-and-against table.",
+          "check": [
+            "Pupils repeat the height estimate and report both results.",
+            "Pupils describe the estimate as rough and say why.",
+            "Pupils use what they saw at the base of the tree as evidence."
+          ],
+          "extend": "Find last year's girth for the same tree in an older class journal, if there is one, and work out how much it has grown.",
+          "adapt": "With no tree in reach, use a street tree seen from the fence and estimate by counting fence panels or storeys, a large shrub, or a woody climber on a wall. In bad weather work from the pot plant and from a photograph of a tree with a door, a fence or a vehicle beside it for scale. A pupil who cannot go outside does the calculations and questions each group's method.",
+          "safety": [
+            "No climbing. Check overhead for dead branches before working beneath a tree. Check the ground pupils will walk back over for the height estimate.",
+            "A tree beside a road needs the school's own risk assessment."
+          ],
+          "standards": {
+            "ngss": [
+              "5-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g5-u1-l2-soil-that-stayed",
+          "title": "The soil that stayed",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can set up a growing test that compares the mass a plant gains with the mass its soil loses, and say what each possible result would show.",
+          "vocabulary": [
+            "mass",
+            "variable",
+            "control",
+            "germinate",
+            "evidence"
+          ],
+          "materials": [
+            "Kitchen scales that read to one gram",
+            "Potting compost, dried on a tray for a few days",
+            "Pots, labels and water",
+            "Bean or radish seeds and cress seeds from a known supplier",
+            "Paper towel and shallow trays"
+          ],
+          "prep": "Dry the compost so that it can be weighed dry now and again at the end. Find places in the grounds where plants grow with almost no soil. Expect the honest result to be \"no loss we can measure\", in the sown pot or the unsown one: air-dried compost holds a few grams more or less water from day to day, so the lesson rests on the comparison, not on an exact number.",
+          "steps": [
+            {
+              "title": "Plants with no soil",
+              "minutes": 7,
+              "text": "Outside, pupils write the header. They find green plants growing with almost no soil: moss on a wall, weeds in a crack, plants in a gutter. Each pupil sketches one and writes what it is rooted in. Ask: “What are these built from?”"
+            },
+            {
+              "title": "Plan two tests",
+              "minutes": 7,
+              "text": "Indoors, set out two tests. Test A: weigh dry compost, grow a plant in it for four weeks, then lift the plant out, shake the compost from its roots back into the pot, dry the compost as before and weigh it again. The plant is weighed as well. Test B: weigh dry cress seed, grow it on damp paper with no soil at all, and weigh the seedlings. Pupils say what must be recorded today for each."
+            },
+            {
+              "title": "Set up test A",
+              "minutes": 11,
+              "text": "Each group weighs an empty pot, fills it with dry compost, weighs it again and records the mass of compost. They sow three seeds, water and label. One pot for the class is filled, weighed and watered the same way but left unsown, as a control."
+            },
+            {
+              "title": "Set up test B",
+              "minutes": 9,
+              "text": "Each group weighs two grams of dry cress seed, spreads it on damp paper towel in a tray, labels it and puts it in the light."
+            },
+            {
+              "title": "Predict",
+              "minutes": 6,
+              "text": "Pupils predict how much mass the compost will lose and how much the plants will gain, and write what result would show that plants are made from soil and what result would show they are not."
+            },
+            {
+              "title": "An old experiment",
+              "minutes": 5,
+              "text": "Tell the story: about four hundred years ago a naturalist grew a young willow in a weighed tub of soil for five years and gave it only water. The tree gained about as much mass as a grown person. The soil lost no more than a small handful. Ask: “What would you conclude? What had he not thought of?” He decided the tree was made of water alone; nobody then knew that plants take in a gas from the air. Hold that answer back until the next lesson."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs both tests with their starting masses and the date of the final weighing."
+            },
+            {
+              "href": "/species/salix-alba",
+              "label": "White willow",
+              "why": "An example of a willow, the kind of tree grown in the tub in the old experiment."
+            }
+          ],
+          "record": "Starting masses for the compost, the control pot and the cress seed, the predictions, and in four weeks the final masses.",
+          "check": [
+            "Pupils weigh the compost dry and explain why wet compost would spoil the comparison.",
+            "Pupils can say what the unsown pot is for.",
+            "Predictions state which result would support which idea."
+          ],
+          "extend": "At the final weighing, the fresh cress will weigh many times more than the dry seed although it had no soil. Pupils work out how many times, and list what the extra can have come from: only water and air were there. Tell them that in young seedlings most of the gain is water, and that the share taken from the air grows as the plant goes on growing in the light.",
+          "adapt": "A paved yard is ideal for the first step, since plants in cracks and on walls make the point. In bad weather use photographs, or look at moss and weeds from a doorway. A pupil who cannot go outside studies a moss-covered stone or a potted moss indoors and takes charge of the weighing.",
+          "safety": [
+            "Use seeds from a known supplier. Nothing grown in the tests is eaten.",
+            "Wash hands after handling compost.",
+            "Plants on walls, roofs and gutters are looked at from the ground; nobody climbs or reaches up for them.",
+            "Dried compost is dusty: spoon it gently in a well-aired place, and keep pupils with asthma back from the dust."
+          ],
+          "standards": {
+            "ngss": [
+              "5-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g5-u1-l3-catching-sunlight",
+          "title": "Catching sunlight",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When plants are in leaf, on a bright day if possible",
+          "strand": "webs",
+          "objective": "Pupils can use quadrats to compare plant cover in a sunny place and a shaded one, and draw a flow chart that traces the energy in an animal's food back to the sun.",
+          "vocabulary": [
+            "quadrat",
+            "sample",
+            "percentage cover",
+            "energy",
+            "producer",
+            "carbon dioxide"
+          ],
+          "materials": [
+            "Quadrats: half-metre square frames, or four sticks and string",
+            "Two tape measures and two dice for each area",
+            "Recording sheets and journals"
+          ],
+          "prep": "Choose a sunny area and a deeply shaded one with the same kind of ground, such as open grass and the ground under a dense tree or on the shaded side of a building.",
+          "steps": [
+            {
+              "title": "Header and question",
+              "minutes": 7,
+              "text": "Pupils write the header. Recall the willow and the soil that lost almost nothing. Give the answer scientists reached later: a plant takes in water through its roots and a gas from the air, carbon dioxide, through its leaves, and uses the energy of sunlight to join them into sugars, the material it builds its body from. Only a small part, the minerals, comes from the soil. Ask: “If plants are built mainly from air and water, why are there fewer of them under the big tree?” Pupils write a prediction."
+            },
+            {
+              "title": "Learn the quadrat",
+              "minutes": 7,
+              "text": "Lay two tapes at right angles as axes. Roll dice for two numbers and place the frame at that point; it is never thrown. Practise estimating together what percentage of one square is covered by green, by imagining all the green pushed into one corner."
+            },
+            {
+              "title": "Sample",
+              "minutes": 14,
+              "text": "Each group places three quadrats in the sun and three in the shade. For each they record percentage green cover, the number of different kinds of plant (a letter and a sketch for any without a name) and the height of the tallest."
+            },
+            {
+              "title": "Results",
+              "minutes": 7,
+              "text": "Groups put their three results for each area in order and take the middle one. The class draws a bar graph of sun against shade and lists anything else that differs between the two places, such as trampling or dryness."
+            },
+            {
+              "title": "Follow the energy",
+              "minutes": 10,
+              "text": "Ask: “What does light give a plant that air and water do not?” Name the plant a producer: it makes its own food, and that food holds energy that came from the sun. Pupils draw a flow chart: the sun, a plant from their quadrat, an animal that eats it, an animal that eats that one. They label each arrow energy and add a sentence on what the last animal uses the energy for."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check likely names for the quadrat plants against those listed for your school."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest names from photographs taken inside the frame, and record a confidence for each."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Quadrat sampling step by step, to show before going out."
+            }
+          ],
+          "record": "For each quadrat: where it was, percentage cover, kinds present and tallest plant; then the bar graph and one flow chart.",
+          "check": [
+            "Frames are placed by the dice, not where the plants look best.",
+            "Pupils name at least one thing other than light that could explain the difference.",
+            "Flow charts begin with the sun and every arrow points the way the energy goes."
+          ],
+          "extend": "Repeat the sampling when the trees have changed and see whether the shaded quadrats change with them.",
+          "adapt": "On a paved yard, mark quadrats with chalk and record the moss and weeds in cracks on the sunny and the shaded side, or hold a frame against two walls. In bad weather estimate cover indoors from photographs of quadrats taken from directly above by the teacher. A pupil who cannot kneel samples a raised bed or planter, or estimates cover from a photograph.",
+          "safety": [
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "5-PS3-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-u2",
+      "title": "Who eats whom",
+      "question": "Who is eating what around our school?",
+      "weeks": 6,
+      "summary": "Pupils collect evidence of feeding in the grounds, write short accounts of the species involved and join them into a food web. A population game then shows why a place can feed only so many.",
+      "lessons": [
+        {
+          "slug": "g5-u2-l1-evidence-of-eating",
+          "title": "Evidence of eating",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When plants are in leaf and small animals are active",
+          "strand": "webs",
+          "objective": "Pupils can find and record feeding links in the grounds, stating for each whether the feeding was seen, shown by a sign or taken from a source, and write food chains from them.",
+          "vocabulary": [
+            "producer",
+            "consumer",
+            "herbivore",
+            "predator",
+            "food chain",
+            "evidence"
+          ],
+          "materials": [
+            "Journals and pencils",
+            "Hand lenses",
+            "White trays, soft paintbrushes and clear pots",
+            "A camera if there is one",
+            "A table for each pair: eater, eaten, evidence"
+          ],
+          "prep": "Find out which local small animals sting or bite. Walk the grounds for chewed leaves, leaf mines, galls, webs holding prey, sap-sucking insects on stems and places where birds feed.",
+          "steps": [
+            {
+              "title": "Header and kinds of evidence",
+              "minutes": 6,
+              "text": "Pupils write the header. Set out three grades of evidence: seen (we watched it eat), sign (we found the damage or the remains), source (a book or sheet says so). Every link recorded today carries one of the three."
+            },
+            {
+              "title": "Signs on plants",
+              "minutes": 12,
+              "text": "Pairs search leaves and stems for holes, mined trails, galls, chewed edges, clusters of sap-sucking insects and visitors at flowers. They draw one piece of damage at life size and record the link."
+            },
+            {
+              "title": "Hunters and hunted",
+              "minutes": 10,
+              "text": "Pairs look at webs with prey in them without touching, check under a log or planter with brush and tray, and watch for birds feeding. They record each link and return any animal moved."
+            },
+            {
+              "title": "Left-overs",
+              "minutes": 7,
+              "text": "Pairs look for gnawed cones and nuts, droppings with seeds in them, and dead leaves that are being eaten. These are looked at and left where they are."
+            },
+            {
+              "title": "Chains",
+              "minutes": 10,
+              "text": "Each pair writes two food chains from its own table. Every chain starts with a plant, and each arrow points from the eaten to the eater, showing where the food goes. Each link is marked seen, sign or source. Gaps are listed to look up."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Look up what the insects and spiders listed for your school eat, to fill gaps in the chains."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find the damaged plant on the school's list and note what its sheet says feeds on it."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name for an eater from a photograph and record how sure it is."
+            }
+          ],
+          "record": "The class table of feeding links with the kind of evidence for each, and two food chains from every pair.",
+          "check": [
+            "Every link carries seen, sign or source.",
+            "Arrows point from the eaten to the eater.",
+            "Every chain starts with a plant."
+          ],
+          "extend": "Photograph one damaged leaf each week from the same side and record how the damage grows.",
+          "adapt": "In a paved yard, look at webs on railings and window frames, leaf damage on a street tree or planter, ants carrying food and birds feeding on the ground. In bad weather search under shelter, or study a bag of dropped, damaged leaves indoors. A pupil who cannot go outside or kneel works from the leaves and from photographs of webs, and keeps the class table.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone. Webs are looked at, not touched.",
+            "Droppings, feathers and remains are not handled. No bare hands under logs. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "5-LS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g5-u2-l2-school-food-web",
+          "title": "The school food web",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can write a short species account from their own notes and a library sheet, and connect the class's accounts into a food web that starts with the sun.",
+          "vocabulary": [
+            "food web",
+            "producer",
+            "consumer",
+            "decomposer",
+            "energy",
+            "source"
+          ],
+          "materials": [
+            "The class table of feeding links",
+            "Devices, or printed sheets for the species chosen",
+            "A large card and a clothes peg for each pair",
+            "A ball of string",
+            "A yellow card for the sun"
+          ],
+          "prep": "From the class table, choose enough species for one per pair, making sure there are plants, plant-eaters, predators and at least one decomposer.",
+          "steps": [
+            {
+              "title": "Choose",
+              "minutes": 5,
+              "text": "Each pair takes one living thing that the class has recorded at school. One pair takes a decomposer: a living thing, such as a fungus, that feeds on dead matter and breaks it down. Animals that eat dead leaves, such as earthworms and woodlice, start that work by shredding; the next unit looks at both."
+            },
+            {
+              "title": "Write the account",
+              "minutes": 13,
+              "text": "On the card pairs write the name with a confidence, what the class observed (marked “we saw”), and from the library sheet what it eats and what eats it (marked “source”). They name the source on the back."
+            },
+            {
+              "title": "Build the web",
+              "minutes": 11,
+              "text": "Outside, the class stands in a circle with cards pegged to clothing. The sun stands in the middle and passes string to each plant. Each plant passes string to whatever eats it, and so on until every link on the cards is made. Pupils count the strings they hold."
+            },
+            {
+              "title": "Pull a thread",
+              "minutes": 7,
+              "text": "One organism is removed: that pupil tugs the strings and sits down, and everyone who feels a tug sits too. Try it with a plant, then with a predator. Record how many were affected each time."
+            },
+            {
+              "title": "Draw",
+              "minutes": 9,
+              "text": "Pupils draw the web in their journals, starting from the sun, with arrows showing the way food and energy move. Links the class saw are solid lines; links from a source are dotted. Last, they add an arrow from every plant and animal to the decomposer, since each of them dies in the end."
+            }
+          ],
+          "method": "species-account",
+          "near": [
+            "birds",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Find the sheet for each chosen species and read what it eats and what eats it."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See what else has been recorded around the school and add a missing link to the web."
+            },
+            {
+              "href": "/shelves/keystone",
+              "label": "The Engineers",
+              "why": "Read about one species whose removal changes everything around it, and compare with the string web."
+            }
+          ],
+          "record": "The species cards and one drawn web showing which links were observed and which came from sources.",
+          "check": [
+            "Accounts keep the class's own observations apart from what the source says.",
+            "Drawn webs start from the sun and every arrow points from the eaten to the eater.",
+            "Pupils can say why removing a plant affected more of the web than removing a predator, or why it did not."
+          ],
+          "extend": "Add people to the web: one food eaten at school, traced back to a plant and to the sun.",
+          "adapt": "The string web works on any hard surface, or in a hall or cleared classroom in bad weather. A pupil with limited mobility is the sun at the centre, which every chain passes through. Accounts can be written from printed sheets where there are no devices.",
+          "safety": [
+            "String is held in the hand at waist height and never looped round necks or wrists."
+          ],
+          "standards": {
+            "ngss": [
+              "5-LS2-1",
+              "5-PS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "g5-u2-l3-enough-to-go-round",
+          "title": "Enough to go round",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can run a population simulation over several rounds, graph the numbers, and explain why a place can feed only so many animals.",
+          "vocabulary": [
+            "population",
+            "resource",
+            "limit",
+            "compete",
+            "simulation"
+          ],
+          "materials": [
+            "Sixty card tokens of one colour for food and thirty of another for water",
+            "Cones or rope to mark an area about fifteen paces square",
+            "A paper cup for each pupil",
+            "A large sheet for the graph and a whistle"
+          ],
+          "prep": "Mark the area. Rule the graph: round number along the bottom, number of surviving animals up the side.",
+          "steps": [
+            {
+              "title": "Header and rules",
+              "minutes": 7,
+              "text": "Pupils write the header. Explain the model: the marked area is a habitat and each round is a year. Six pupils start as animals; the rest wait at the edge. In each round an animal must collect three food tokens and one water token, one at a time, to survive. An animal that succeeds brings one waiting pupil in as its young. One that fails goes to the edge."
+            },
+            {
+              "title": "Rounds one to five",
+              "minutes": 13,
+              "text": "Scatter all the tokens before each round and give thirty seconds of collecting. At the end of every round a recorder counts the animals that collected all four tokens and survived, and plots that number."
+            },
+            {
+              "title": "Read the graph",
+              "minutes": 7,
+              "text": "Gather at the graph. Ask: “What happened to the number? Why did it stop rising? How many animals can sixty food tokens feed?”"
+            },
+            {
+              "title": "Change the habitat",
+              "minutes": 10,
+              "text": "Say: “Half the feeding ground has been built on.” Play three more rounds with thirty food tokens and plot the numbers."
+            },
+            {
+              "title": "Explain",
+              "minutes": 8,
+              "text": "Pupils complete: “This place can feed about … animals because …” and write what happened when the food was halved. Ask what else limits real animals, such as shelter and space, and how the game differs from real life."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "birds",
+            "mammals"
+          ],
+          "library": [
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Read one sheet and find out whether loss of habitat is among the reasons the species is in trouble."
+            },
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "Compare the game's graph with the class's fortnightly bird counts and ask whether real numbers stay level."
+            }
+          ],
+          "record": "The population graph for all eight rounds, with the class's explanation of the level it reached and the drop.",
+          "check": [
+            "Pupils read the level the population settled at from the graph.",
+            "Explanations link the number of animals to the amount of food.",
+            "Pupils name one way the game is simpler than a real habitat."
+          ],
+          "extend": "Change one rule, such as adding a predator or a dry year with half the water, predict the graph and play again.",
+          "adapt": "Any hard surface or a hall will do. Where space is tight, pupils walk. A pupil who cannot run is the recorder at the graph, scatters the tokens, or plays with a partner who fetches tokens on their instructions.",
+          "safety": [
+            "Use clear, dry, level ground and walk if the space is small.",
+            "Collect every token afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-u3",
+      "title": "The clean-up crew",
+      "question": "Where do all the dead leaves go?",
+      "weeks": 7,
+      "summary": "Pupils take apart a patch of leaf litter layer by layer, set up a test of what rots and how fast, and record fungi without handling them. They put the year's work together in one model of matter cycling between living things and their surroundings.",
+      "lessons": [
+        {
+          "slug": "g5-u3-l1-life-in-the-litter",
+          "title": "Life in the litter",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When the ground is damp and not frozen",
+          "strand": "webs",
+          "objective": "Pupils can record the layers in a patch of leaf litter, tally the animals and fungi found in each, and identify which are breaking dead matter down.",
+          "vocabulary": [
+            "decomposer",
+            "leaf litter",
+            "decay",
+            "fungus",
+            "humus",
+            "nutrient"
+          ],
+          "materials": [
+            "White trays",
+            "Soft paintbrushes, spoons and clear pots with air holes",
+            "Hand lenses and rulers",
+            "Journals and tally sheets",
+            "A camera if there is one"
+          ],
+          "prep": "Find a litter spot: under a hedge or tree, at the bottom of a compost heap, beneath a log or an old planter. Where there is none, fill a crate with dropped leaves three weeks ahead and keep it damp in a shaded corner.",
+          "steps": [
+            {
+              "title": "Header and prediction",
+              "minutes": 5,
+              "text": "Pupils write the header. Ask: “Leaves come down every year. Why is the pile not as high as the school?” Pupils write a prediction."
+            },
+            {
+              "title": "Layers",
+              "minutes": 10,
+              "text": "Each group lifts a hand-sized patch of litter one layer at a time with a spoon: whole leaves on top, broken and skeleton leaves beneath, dark crumbs at the bottom. They draw a side view with the depth of each layer in millimetres and note dampness, colour and any white threads."
+            },
+            {
+              "title": "Fungi",
+              "minutes": 4,
+              "text": "Before anything more is disturbed, pupils photograph or draw any fungi, moulds or threads without touching them and record what each is growing on."
+            },
+            {
+              "title": "Who is here",
+              "minutes": 12,
+              "text": "Groups tip a spoonful from each layer in turn onto a tray and tally the animals by layer, moving them with brush and spoon. They note what each animal was on and what it was doing. Each spoonful goes back before the next is taken, so that no animal is out for more than a few minutes."
+            },
+            {
+              "title": "Put it back",
+              "minutes": 4,
+              "text": "Layers are replaced in order and every tray is checked for animals left behind."
+            },
+            {
+              "title": "Sort",
+              "minutes": 10,
+              "text": "Groups sort their tally into three: eats dead plants, eats other animals, not sure. Show the common earthworm sheet as a worked example of an animal that pulls dead leaves into the soil. Explain the two parts of the work. Small animals such as worms and millipedes shred and eat dead leaves. Fungi and bacteria, most of them too small to see, finish the breakdown. The matter is not lost: it returns to the soil as nutrients that roots take up, and to the air as gas and water. Each pupil completes: “Dead leaves become … because …”"
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts",
+            "fungi"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Check what the small animals listed for your school feed on, to settle the “not sure” column."
+            },
+            {
+              "href": "/species/lumbricus-terrestris",
+              "label": "Common earthworm",
+              "why": "A worked example of an animal that feeds on dead leaves and moves them into the soil, where fungi and bacteria finish the breakdown."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "The mushrooms and moulds listed for your school, to compare with the photographs."
+            }
+          ],
+          "record": "A side-view drawing of the litter layers with depths, the tally by layer, and the sorted list of who eats what.",
+          "check": [
+            "Drawings show at least three layers with a depth for each.",
+            "Pupils use the change from whole leaves to crumbs as evidence of decay, and say where the matter goes.",
+            "Pupils separate animals seen feeding on dead matter from those they have only read about."
+          ],
+          "extend": "Tally the same patch again after a dry spell and compare the numbers.",
+          "adapt": "With no green space, use the crate of leaves on paving, the soil of a large planter or the litter that gathers in a corner by a wall. In bad weather bring the crate under shelter. A pupil who cannot go outside or kneel has a tray of litter brought to a table.",
+          "safety": [
+            "Know which local animals sting or bite, and leave those alone. No bare hands in litter or under logs.",
+            "Fungi and moulds are looked at and photographed, not handled or sniffed closely. Pupils with asthma or a mould allergy stay back from mouldy material.",
+            "Wash hands afterwards.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g5-u3-l2-rot-test",
+          "title": "The rot test",
+          "minutes": 45,
+          "setting": "both",
+          "when": "When the ground is not frozen",
+          "strand": "webs",
+          "objective": "Pupils can set up a fair test of what decays and how fast, predict the result, and plan the measurements that will show whether decomposers are responsible.",
+          "vocabulary": [
+            "decompose",
+            "biodegradable",
+            "variable",
+            "control",
+            "mass"
+          ],
+          "materials": [
+            "Mesh bags, or squares of plastic netting and string",
+            "Dropped leaves from one tree",
+            "Plain paper, a piece of cotton cloth and a piece of plastic wrapper",
+            "Scales, squared paper and labels",
+            "Trowels and marker sticks",
+            "Clear plastic jars with lids"
+          ],
+          "prep": "Agree with the school where bags may be buried: a bed, a large planter or the litter crate. Collect enough leaves from one tree for every group and spread them indoors for a few days, so that they are weighed dry.",
+          "steps": [
+            {
+              "title": "Recall and question",
+              "minutes": 5,
+              "text": "Pupils write the header. From last lesson, ask: “What do decomposers need in order to work?” List damp, air, some warmth and something dead."
+            },
+            {
+              "title": "Plan",
+              "minutes": 10,
+              "text": "The class plans two comparisons. First: the same leaves buried in damp soil, and kept dry in a clean plastic jar indoors. Second: leaves, paper, cotton and plastic buried side by side. Pupils name what is changed and what is kept the same in each, and write predictions. In the first comparison more than one thing differs: the damp, the soil and whatever lives in it. Pupils list them all and say how that limits what the result can show."
+            },
+            {
+              "title": "Prepare",
+              "minutes": 10,
+              "text": "Each group weighs two ten-gram lots of leaves and bags them. They trace one leaf on squared paper and count the squares it covers. The class prepares one bag each of paper, cotton and plastic. Every bag is labelled."
+            },
+            {
+              "title": "Bury",
+              "minutes": 12,
+              "text": "Outside, groups bury one leaf bag at a trowel's depth in the agreed place, mark it with a stick and draw a map to find it. The class buries the material bags beside them. The second leaf bag goes into a dry jar indoors. Every bag, the plastic included, is dug up and taken away when the test ends."
+            },
+            {
+              "title": "Set the record",
+              "minutes": 8,
+              "text": "Pupils rule a table for checks every two weeks: date, mass, squares of leaf left, colour, anything living on it. Before each weighing the bag is brushed clean of soil and left indoors overnight to dry, because wet leaves and clinging soil add mass. They agree what result would show that decomposers, not time alone, break leaves down."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "fungi"
+          ],
+          "library": [
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs each check with its date so that the decay can be graphed."
+            },
+            {
+              "href": "/species/pleurotus-ostreatus",
+              "label": "Oyster mushroom",
+              "why": "A worked example of a fungus that lives by rotting dead wood."
+            }
+          ],
+          "record": "Starting masses and leaf areas, a map of where each bag is buried, the predictions and the dated table of checks.",
+          "check": [
+            "Pupils can say what the dry jar is for.",
+            "Leaf bags hold the same mass of leaves from the same tree.",
+            "Pupils state beforehand what result would count as evidence."
+          ],
+          "extend": "Use the weekly weather log to see whether the bags lose mass faster in warm, wet fortnights.",
+          "adapt": "With no soil, bury the bags in the litter crate, a large planter or a bucket of potting compost kept outdoors. In bad weather prepare the bags indoors and bury them on the next dry day. A pupil who cannot kneel buries a bag in a raised planter or a tub on a table.",
+          "safety": [
+            "Trowels and digging need the school's own risk assessment; dig only where the school allows.",
+            "Wash hands after handling soil and at every check.",
+            "A bag or jar that has gone mouldy is looked at through the mesh or the glass and is not opened indoors.",
+            "Tools are handed out and counted back in by the adult, carried point down, and used one pupil at a time.",
+            "Marker sticks are short and blunt or capped at the top, and are set where nobody runs.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Dug-up bags are weighed outdoors or on a covered surface that is wiped afterwards, and pupils with asthma or a mould allergy stay back from them."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g5-u3-l3-round-and-round",
+          "title": "Round and round",
+          "minutes": 45,
+          "setting": "both",
+          "when": "When fungi or moulds can be found: damp weather is best",
+          "strand": "webs",
+          "objective": "Pupils can photograph and record fungi without handling them, and build a model showing matter moving among plants, animals, decomposers and the air, water and soil.",
+          "vocabulary": [
+            "matter",
+            "cycle",
+            "decomposer",
+            "nutrient",
+            "model"
+          ],
+          "materials": [
+            "A device with a camera for each group, or one shared by the class",
+            "Rulers to place beside each find",
+            "Journals",
+            "Large paper, cards and card arrows"
+          ],
+          "prep": "Walk the grounds for fungi and moulds on dead wood, stumps, mulch, litter and dropped fruit. Dropped fruit draws wasps: check it first and keep pupils back from any that wasps are feeding on. Prepare eight cards for each group: sun, air, water, soil, plant, plant-eater, predator, decomposer.",
+          "steps": [
+            {
+              "title": "Header and rules",
+              "minutes": 5,
+              "text": "Pupils write the header. State the rules: fungi are looked at and photographed, not touched, and a name from a photograph is only a suggestion."
+            },
+            {
+              "title": "Fungus walk",
+              "minutes": 13,
+              "text": "Groups search dead wood, mulch, litter and damp corners. They photograph each find from above and from the side with a ruler beside it, and record what it is growing on and whether that is dead or alive."
+            },
+            {
+              "title": "Name with care",
+              "minutes": 7,
+              "text": "Groups run two photographs through the Identification Desk, compare the suggestion with the species sheet and write the name with a confidence: certain, probable or group only."
+            },
+            {
+              "title": "Tally",
+              "minutes": 5,
+              "text": "The class tallies what the fungi were growing on: dead wood, dead leaves, soil, a living tree, something else. Ask what the tally says about how fungi feed. Tell the class that fungi are not plants: they cannot make food from light. Most of those on dead wood and dead leaves feed by breaking down what they grow on; some take their food from living plants instead."
+            },
+            {
+              "title": "Build the model",
+              "minutes": 10,
+              "text": "Groups lay the eight cards on large paper and join them with arrows, labelling each arrow with what moves: water, gas from the air, food, dead matter, nutrients. Light from the sun is energy, not matter, so its arrow is drawn in a different colour. The model must show what happens to a dead leaf and to a dead animal."
+            },
+            {
+              "title": "Test the model",
+              "minutes": 5,
+              "text": "Say: “Follow one small bit of matter from the air, all the way round, and back to the air.” One group talks it through and the class looks for a missing arrow. Pupils copy the mended model into their journals."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "fungi"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggests a name from a photograph on the device; the class then judges how sure it is."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "The mushrooms, lichens and moulds listed for your school, to check a suggested name against."
+            },
+            {
+              "href": "/species/trametes-versicolor",
+              "label": "Turkey tail",
+              "why": "A worked example of a bracket fungus that rots dead wood."
+            }
+          ],
+          "record": "Photographs with what each fungus was growing on and the confidence in its name, the tally, and the finished model of matter moving.",
+          "check": [
+            "Every name carries a confidence and a note of what was checked.",
+            "Models show matter returning from dead things to soil, air and water, and from there to plants.",
+            "Pupils can trace one path all the way round the model aloud."
+          ],
+          "extend": "Add the rot-test results to the model when the last check is done, as the evidence for the decomposer arrows.",
+          "adapt": "In a paved yard, look for mould on a dropped fruit or leaf, fungi on mulch in planters and tree pits, and the contents of the rot-test bags seen through the mesh. In bad weather use photographs taken by the teacher beforehand and build the model indoors. A pupil who cannot go outside runs the Identification Desk for the groups' photographs.",
+          "safety": [
+            "Fungi are not handled. Nothing is tasted, and a name from a photograph is never proof that a fungus is safe.",
+            "Photographs are of fungi, plants and animals only, never of pupils.",
+            "Wash hands afterwards.",
+            "Fungi and moulds are not sniffed, and pupils with asthma or a mould allergy stay back from mouldy material.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "5-LS2-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g5-u4",
+      "title": "Looking after our patch",
+      "question": "What does our place need from us?",
+      "weeks": 7,
+      "summary": "Pupils list everything living in the grounds, map where the rain goes, and study how communities elsewhere protect soil, water and wildlife. They choose one change for their own school and take the first count needed to judge it.",
+      "lessons": [
+        {
+          "slug": "g5-u4-l1-school-bioblitz",
+          "title": "A bioblitz of the grounds",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When plants are in leaf and small animals are active",
+          "strand": "kinds",
+          "objective": "Pupils can work in a team to record as many different kinds of living thing as they can find in one zone, giving each record a place and a confidence in its name.",
+          "vocabulary": [
+            "bioblitz",
+            "species",
+            "record",
+            "confidence",
+            "zone",
+            "biodiversity"
+          ],
+          "materials": [
+            "A site map divided into four or five zones",
+            "Cameras or tablets if the school has them; a sketch and a description serve where it has not",
+            "White trays, soft paintbrushes, clear pots and hand lenses",
+            "Recording sheets",
+            "A tally board at a base table"
+          ],
+          "prep": "Divide the map into zones of different character: grass, trees or hedge, walls and paving, beds or planters. Print the lists of plants and insects recorded around the school from the lesson page.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 6,
+              "text": "Pupils write the header. Set the boundaries and the recall signal. Teams of three or four take one zone each, with a finder, a recorder and a photographer. Repeat the rules for small animals, plants and fungi."
+            },
+            {
+              "title": "Search",
+              "minutes": 18,
+              "text": "Teams record every different kind in their zone: a name, or a letter and a description; where it was; a photograph or a sketch. Small animals are recorded where they are found and put back at once. Plants, birds seen or heard, small animals, fungi and lichens all count."
+            },
+            {
+              "title": "Base table",
+              "minutes": 9,
+              "text": "Teams bring their records to the base. Names are checked with the Identification Desk and against the lists for the school, and each is given a confidence. A running total is kept by zone and by group."
+            },
+            {
+              "title": "Compare",
+              "minutes": 7,
+              "text": "Ask: “Which zone held the most kinds? Which group did we find least of? Is that because they are not here, or because we did not look well?” Compare the class total with the number recorded around the school in the Atlas."
+            },
+            {
+              "title": "What was missed",
+              "minutes": 5,
+              "text": "Pupils list what the search will have missed and why: time of day, weather, time of year, skill. They mark the zones poorest in life on the map for the lessons that follow."
+            }
+          ],
+          "method": "bioblitz",
+          "near": [
+            "plants",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Everything recorded around the school: the list to compare with, and to add to."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "First-pass names on the device at the base table, each then given a confidence."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher enters the checked list so that next year's class can repeat the search."
+            }
+          ],
+          "record": "A species list for the site with the date, the zone and the confidence in each name, and totals by zone.",
+          "check": [
+            "Every record has a place and a confidence.",
+            "Kinds without a name are still recorded, with a description or a photograph.",
+            "Pupils give reasons why the list is not complete."
+          ],
+          "extend": "Repeat the search at a different time of year and count how many kinds are new.",
+          "adapt": "In a paved school the zones are walls, paving cracks, planters, the fence line and the sky above. A short list is a true record and the reason for the project that ends this unit. In bad weather split the search into two shorter sessions and record birds and plants from shelter. A pupil who cannot go outside runs the base table, checking names and keeping the totals.",
+          "safety": [
+            "Agree boundaries and a recall signal. Teams of at least three stay in the adult's sight.",
+            "The rules for small animals and fungi apply: brush and spoon, nothing handled that stings, fungi not touched, everything returned.",
+            "Photographs are of organisms only, never of pupils. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g5-u4-l2-where-the-rain-goes",
+          "title": "Where the rain goes",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "During or just after rain, or with watering cans on a dry day",
+          "strand": "webs",
+          "objective": "Pupils can map where water soaks in, runs off and collects in the grounds, and draw a model of how water, ground, air and living things affect one another there.",
+          "vocabulary": [
+            "runoff",
+            "absorb",
+            "drain",
+            "surface",
+            "system"
+          ],
+          "materials": [
+            "A site plan for each pair and blue pencils",
+            "Watering cans or measuring jugs",
+            "Timers and rulers",
+            "Journals",
+            "The rain gauge and the weather log"
+          ],
+          "prep": "Choose four surfaces to test: paving, bare soil, grass or a planted bed, and the ground under a tree or mulch.",
+          "steps": [
+            {
+              "title": "Header and rain reading",
+              "minutes": 5,
+              "text": "Pupils write the header and read the rain gauge and the week's total from the log. Ask: “Where did all that water go?”"
+            },
+            {
+              "title": "Pour test",
+              "minutes": 12,
+              "text": "Groups pour one litre from the same height onto each of the four surfaces. They time how long it takes until no water stands, measure how far it spread and note what it carried with it."
+            },
+            {
+              "title": "Map the flow",
+              "minutes": 10,
+              "text": "On the plan pairs draw arrows where water runs, shade where it stands, write S where it soaks in and mark drains and downpipes. They mark any place where soil or litter is being washed along."
+            },
+            {
+              "title": "Water and life",
+              "minutes": 6,
+              "text": "Pairs add the richest and poorest zones from the bioblitz. Ask: “What lives where the water soaks in? What lives where it runs off?”"
+            },
+            {
+              "title": "Model",
+              "minutes": 12,
+              "text": "Each pupil draws a diagram with four parts: water, ground, air and living things. They add arrows for at least three ways one affects another here, such as roots opening the soil so water soaks in, paving sending water to the drain, or shade slowing the drying of a puddle. They add one sentence on where water from the school's drains ends up and what it carries there."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Ten years of rain for the school's location, to see how much water the grounds receive in a year."
+            },
+            {
+              "href": "/shelves/freshwater",
+              "label": "The River",
+              "why": "The life of rivers and lakes, which is where the water leaving the grounds is likely to go."
+            }
+          ],
+          "record": "Soak-in times for the four surfaces, the water map and one model diagram.",
+          "check": [
+            "Pour tests use the same amount of water from the same height.",
+            "Maps show running, standing and soaking water with different marks and a key.",
+            "Models show two parts affecting each other in each arrow, such as plants and water."
+          ],
+          "extend": "Work out from the rain gauge and the paved area roughly how many litres the yard sent down the drain this week.",
+          "adapt": "A paved yard gives the clearest result. In heavy rain watch from doorways and windows where water runs and pools, map that, and run the pour test on a dry day. A pupil who cannot go outside maps from a window and keeps the groups' timings.",
+          "safety": [
+            "Wet surfaces are slippery: walk, and stay off steps and slopes.",
+            "Keep away from roads and from open or loose drain covers, and follow the school's own risk assessment for work near them.",
+            "Do not go out, and come straight in, if there is thunder or lightning.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind.",
+            "Agree the edges and a recall signal before pairs spread out, and keep every pair in an adult's sight.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "5-ESS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g5-u4-l3-one-change",
+          "title": "One change for the better",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Pupils can combine their own records with information on how communities protect soil, water and wildlife, choose one change for the school grounds, and take a baseline count to judge it by.",
+          "vocabulary": [
+            "stewardship",
+            "resource",
+            "baseline",
+            "habitat",
+            "protect"
+          ],
+          "materials": [
+            "The bioblitz list, the water map and any habitat map of the grounds",
+            "Three short case cards written by the teacher",
+            "Tally sheets and timers",
+            "Large paper for the plan"
+          ],
+          "prep": "Agree with the head teacher and site staff which changes are allowed. Write three case cards in the same pattern (the problem, the science idea used, what was done): a town that plants hollows of deep-rooted plants to soak up runoff; farmers who keep the ground covered so soil is not washed away; a city that leaves strips of grass uncut so that insects have flowers.",
+          "steps": [
+            {
+              "title": "What the records say",
+              "minutes": 7,
+              "text": "Groups lay out the maps and lists. Each group names one problem in the grounds and the evidence for it: a zone with few kinds, bare ground where water runs off, a corner where litter gathers."
+            },
+            {
+              "title": "What others do",
+              "minutes": 9,
+              "text": "Groups read the three case cards and note, for each, the science idea the community used. They choose the idea that best fits the school's own problem and say why."
+            },
+            {
+              "title": "Choose",
+              "minutes": 6,
+              "text": "The class votes for one change that is possible, allowed and can be measured: a planter of flowers that local insects visit, a pile of logs and leaves, a patch left uncut, cover for a bare slope, a shallow water dish, a litter plan."
+            },
+            {
+              "title": "Baseline",
+              "minutes": 14,
+              "text": "Outside, pupils write the header. At the chosen place, before anything is changed, they count for ten minutes whatever the change is meant to improve: insect visits, kinds of plant, birds using the spot, pieces of litter, or the time a litre of water takes to soak in. The area and the time are fixed so the count can be repeated exactly."
+            },
+            {
+              "title": "Plan",
+              "minutes": 9,
+              "text": "The class writes who does what and when, and sets repeat counts for four and eight weeks after the change, at the same time of day. Pupils write the claim to be tested: “If we … then … will rise.” One group drafts a notice telling the rest of the school what is being done and why."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "insects",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/shelves/pollinator-plant",
+              "label": "The Nectary",
+              "why": "Plants that insects feed from; choose only those suited to your region."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Check which plants the school's climate will support before choosing what to plant."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs anything planted, so the repeat counts can be set against its growth."
+            }
+          ],
+          "record": "The problem and its evidence, the idea borrowed, the plan, and the baseline count with its exact place, time and method.",
+          "check": [
+            "Pupils support the chosen problem with their own records.",
+            "Pupils can state the science idea behind the change, not only the action.",
+            "The baseline is written so that someone else could repeat it exactly."
+          ],
+          "extend": "After the second repeat count, present the before-and-after numbers to the school and hand the record to next year's class.",
+          "adapt": "On a paved site, planters, a log pile in a corner, a water dish or a litter plan all work on hard ground. In bad weather do everything but the baseline indoors and count on the next dry day. A pupil who cannot go outside takes the baseline at a window box or drafts the plan and the notice.",
+          "safety": [
+            "Digging, lifting, tools and litter picking need the school's own risk assessment. Litter is collected with pickers and gloves, and sharp items are left for an adult.",
+            "Use plants from a known supplier that are not thorny, toxic or irritant.",
+            "A water dish is shallow, and is emptied, cleaned and refilled every week.",
+            "The water dish is cleaned outdoors by an adult, or by pupils wearing gloves, and hands are washed afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "5-ESS3-1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

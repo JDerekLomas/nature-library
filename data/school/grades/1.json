@@ -1,0 +1,1109 @@
+{
+  "id": "1",
+  "overview": "Grade 1 asks who lives around the school and how their bodies work. Pupils look at the parts of plants and animals and what each part does, compare young with their parents, and follow one tree and the sky through the year. Talk and drawing still lead; the teacher keeps the shared journal, and pupils begin to add labels, tallies and sound maps of their own.",
+  "outcomes": [
+    "By the end of the year pupils can name the main outside parts of a plant, a small animal and a bird, and say what each part does.",
+    "By the end of the year pupils can borrow an idea from a plant or animal part to make something that solves a simple problem.",
+    "By the end of the year pupils can describe how young plants and animals are like their parents and how they differ.",
+    "By the end of the year pupils can give examples of what young animals and their parents do that helps the young survive.",
+    "By the end of the year pupils can describe how shadows and the sun's place in the sky change through a day, and how daylight and the class tree change through the year.",
+    "By the end of the year pupils can keep a simple tally and make a sound map."
+  ],
+  "routines": [
+    {
+      "method": "phenology-check",
+      "how": "On the same weekday every fortnight the class visits its adopted tree, ticks what it has (buds, leaves, flowers, fruit, bare twigs) and colours two squares for whether it was light or dark at waking and at bedtime."
+    },
+    {
+      "method": "sit-spot",
+      "how": "Five minutes in the same place each week, ending with one drawing or one spoken sentence for the class journal."
+    },
+    {
+      "method": "weather-log",
+      "how": "Two pupils record sky, rain and wind each morning and read the thermometer's number with help."
+    }
+  ],
+  "units": [
+    {
+      "id": "g1-u1",
+      "title": "A plant's parts",
+      "question": "What is each part of a plant for?",
+      "weeks": 8,
+      "summary": "The class adopts a tree and starts the season watch that runs all year. Pupils find roots, stems and leaves on plants around the school, then borrow a leaf's way of shedding water to solve a problem of their own.",
+      "lessons": [
+        {
+          "slug": "g1-u1-l1-meet-our-tree",
+          "title": "Meet our tree",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can point to and name the trunk, bark, branches, roots and leaves or buds of a tree, and say what one of them does.",
+          "vocabulary": [
+            "trunk",
+            "bark",
+            "branch",
+            "root",
+            "leaf",
+            "bud"
+          ],
+          "materials": [
+            "Paper and wax crayons with the wrappers off",
+            "String long enough to go round the trunk, and scissors for the adult",
+            "A tick sheet for the season watch",
+            "The class journal"
+          ],
+          "prep": "Choose a tree the class can reach all year and stand round safely. Look up for dead branches. If the school has no tree, choose one that can be seen through the fence, or the largest shrub or climber on site.",
+          "steps": [
+            {
+              "title": "Greet the tree",
+              "minutes": 5,
+              "text": "Stand in a ring round the tree. In pairs, pupils say “I notice…” and “I wonder…”. Look from the ground up to the top."
+            },
+            {
+              "title": "Be a tree",
+              "minutes": 4,
+              "text": "Pupils plant their feet as roots, stand tall as a trunk, stretch arms as branches and spread fingers as leaves. As they hold each pose, say its job: roots hold on and take in water, the trunk holds the tree up and carries the water, leaves catch light to make the tree's food."
+            },
+            {
+              "title": "Bark and trunk",
+              "minutes": 8,
+              "text": "In pairs, one holds paper flat on the bark and the other rubs with the side of a crayon. Feel the bark and ask what it could be for. Wrap the string round the trunk at the height of the pupils' chests; the adult cuts it. Count how many pupils can join hands round the trunk."
+            },
+            {
+              "title": "Leaves, buds and roots",
+              "minutes": 8,
+              "text": "Look for leaves or buds without picking any. Find a leaf on the ground to compare. Look for roots at the surface, or the place where the trunk widens into the ground. Ask where the rest of the roots are."
+            },
+            {
+              "title": "Start the season watch",
+              "minutes": 5,
+              "text": "Tick what the tree has today: buds, leaves, flowers, fruit or seeds, bare twigs. Stick one rubbing and the string in the journal with the date."
+            }
+          ],
+          "method": "tree-study",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/shelves/tree",
+              "label": "The Grove",
+              "why": "Show the class a picture of one of the oldest or tallest trees known and compare it with their own."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs a leaf or the bark to find the tree's likely name."
+            }
+          ],
+          "record": "A bark rubbing, the string that measured the trunk, the first season-watch ticks, and the date and weather.",
+          "check": [
+            "Pupils point to the right part when it is named.",
+            "Pupils give a job for at least one part: “Roots hold it in the ground.”",
+            "Pupils describe bark from touch and sight, not from a picture in their heads."
+          ],
+          "extend": "Pupils look for a tree on the way home and check whether it has the same parts.",
+          "adapt": "With no tree on site, use one seen through the fence for the looking steps, and do the rubbing on a log, a wooden post or a large potted shrub. Rubbings fail on wet bark: in rain, do the looking and the string, and rub on a dry day. A pupil who cannot stand at the tree has a twig, a leaf and a piece of bark from the ground on a tray, and tells a partner where to measure.",
+          "safety": [
+            "No climbing. Check overhead for dead or hanging branches before working under the tree.",
+            "Check the trunk for stinging insects, irritant hairs and sap before pupils touch it."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g1-u1-l2-roots-stems-leaves",
+          "title": "Roots, stems and leaves",
+          "minutes": 30,
+          "setting": "both",
+          "when": "When plants are in leaf",
+          "strand": "lives",
+          "objective": "Pupils can find the stem, leaves and any flowers or seeds on a small plant, say where its roots are, and say what each part is for.",
+          "vocabulary": [
+            "root",
+            "stem",
+            "leaf",
+            "flower",
+            "seed"
+          ],
+          "materials": [
+            "One potted plant the school has grown or bought, ready to tip out of its pot",
+            "A sheet of newspaper",
+            "Hand lenses if there are any",
+            "Chalk or short sticks to mark plants",
+            "Slips of paper and pencils",
+            "The class journal"
+          ],
+          "prep": "Water the potted plant the day before so the root ball slides out whole. Outdoors, find five or six small plants growing where pupils can crouch round them, and check them for thorns, stings and irritant sap.",
+          "steps": [
+            {
+              "title": "The whole plant",
+              "minutes": 7,
+              "text": "Sit in a circle round the newspaper. Tip the plant gently from its pot and hold it up. Pupils say “I notice…” and name what they see. Trace the path of water with a finger: in at the roots, up the stem, out to the leaves. Put the plant back in its pot and water it."
+            },
+            {
+              "title": "Find the parts outside",
+              "minutes": 10,
+              "text": "In pairs, pupils go to a plant growing in the grounds. Without picking, they find its stem, its leaves and any flowers, buds or seeds. Ask “Where are the roots? How do you know?” Mark the plant with a chalk ring or a stick."
+            },
+            {
+              "title": "Compare",
+              "minutes": 5,
+              "text": "Pairs visit another pair's plant. Ask “What is the same? What is different?” Look at leaf shape, at the stem (stiff, soft, hairy, woody) and at height."
+            },
+            {
+              "title": "What is it for",
+              "minutes": 4,
+              "text": "Gather. Name each part and call out its job together: roots hold the plant and take in water; stems hold it up and carry the water; leaves catch light and make the plant's food; flowers make seeds; seeds grow into new plants."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "In the journal the teacher draws one of the plants large while pupils say where each label goes. Each pupil draws their own plant on a slip of paper to stick round it."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find one of the plants listed for your school and look for its roots, stem, leaves and flowers in the pictures."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Old botanical drawings often show the roots. Find one and name the parts together."
+            }
+          ],
+          "record": "One large labelled drawing made together, with the pupils' own small drawings around it.",
+          "check": [
+            "Pupils find the stem and leaves on a plant they have not seen before.",
+            "Pupils explain that roots are there even when they cannot be seen.",
+            "Pupils match each part to a job."
+          ],
+          "extend": "Stand a pale cut flower from a shop in coloured water and watch the colour climb the stem over a day.",
+          "adapt": "On paving, use weeds in cracks, moss on walls, plants in planters and street trees seen through the fence; none needs picking. In bad weather, use three or four potted plants indoors and look at outdoor plants through the window. A pupil who cannot crouch has a potted plant at table height.",
+          "safety": [
+            "Nothing is picked from plants in the grounds. Only the school's own potted plant is taken from its pot.",
+            "Wash hands after handling soil.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g1-u1-l3-leaf-idea",
+          "title": "Borrowing a leaf's idea",
+          "minutes": 30,
+          "setting": "both",
+          "when": "When plants are in leaf",
+          "strand": "people",
+          "objective": "Pupils can describe how a leaf sheds water and use that idea to make a cover that keeps a paper figure dry.",
+          "vocabulary": [
+            "waterproof",
+            "overlap",
+            "slope",
+            "design",
+            "test",
+            "copy"
+          ],
+          "materials": [
+            "A watering can with a rose, or a spray bottle",
+            "Paper, card, foil, cloth scraps, wax crayons and tape",
+            "A small figure for each pair, cut from tissue or kitchen paper so that wet shows",
+            "Trays",
+            "The class journal"
+          ],
+          "prep": "Choose two or three plants with different leaves that pupils can stand round, and check that none is irritant, stinging or thorny. Cut the tissue figures.",
+          "steps": [
+            {
+              "title": "Watch water on leaves",
+              "minutes": 7,
+              "text": "Outdoors, sprinkle water on the living leaves of two or three plants, or look at leaves after rain. Pupils say “I notice…”. Does the water sit in beads, run off the tip or soak in? Look at whether the leaves on a branch overlap, and where a drop goes when it falls from one leaf: on to the leaf below or to the ground. Feel a shiny leaf and a hairy one."
+            },
+            {
+              "title": "The problem",
+              "minutes": 3,
+              "text": "Show a tissue figure. Say: “This person gets wet in the rain. Can we keep them dry using a leaf's idea?” Collect ideas: a pointed tip so drops run off, a shiny or waxy surface, a slope, overlapping layers."
+            },
+            {
+              "title": "Make",
+              "minutes": 10,
+              "text": "Pairs build a cover from the scrap materials. They can wax paper with crayon, fold a slope, cut a point or layer pieces. Leaves from the ground can be drawn round as a pattern."
+            },
+            {
+              "title": "Test",
+              "minutes": 6,
+              "text": "Stand each figure under its cover on a tray and sprinkle the same amount of water over each. Lift the cover. Is the tissue dry? Watch where the water went."
+            },
+            {
+              "title": "Talk and record",
+              "minutes": 4,
+              "text": "Ask “Which leaf idea did you copy? What would you change?” In the journal draw two of the covers and write which leaf idea each used and whether the figure stayed dry."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look at the leaves of plants listed for your school and find ones with pointed tips or shiny surfaces."
+            },
+            {
+              "href": "/shelves/dye-fibre",
+              "label": "The Weaver's Shelf",
+              "why": "See plants that people use for cloth, rope and paper: other things borrowed from plants."
+            }
+          ],
+          "record": "Drawings of two covers, the leaf idea each copied, and the result of the test.",
+          "check": [
+            "Pupils describe what water does on a real leaf from their own looking.",
+            "Pupils name the leaf feature they copied: slope, tip, wax or overlap.",
+            "Pupils say what happened in the test and suggest one change."
+          ],
+          "extend": "Look at roofs, umbrellas and raincoats around the school and find the same ideas: slopes, overlaps and waterproof surfaces.",
+          "adapt": "Any planter, potted plant or weed gives leaves to sprinkle; on bare paving, carry two potted plants outside. In wet weather, real rain does the first step for you from under a covered way, and the test can be done over a tray indoors. A pupil who cannot go out sprinkles a potted plant at the table.",
+          "safety": [
+            "The adult checks leaves before pupils touch them: no irritant, stinging or thorny plants.",
+            "Wet paving is slippery. Test over trays, grass or soil."
+          ],
+          "standards": {
+            "ngss": [
+              "1-LS1-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g1-u2",
+      "title": "An animal's parts",
+      "question": "What do animals do with their legs, wings, beaks and ears?",
+      "weeks": 8,
+      "summary": "Pupils look closely at small animals and at birds, and link each outside part to the job they see it doing. They finish by making paper ears that copy an animal's and testing whether they help.",
+      "lessons": [
+        {
+          "slug": "g1-u2-l1-legs-and-feelers",
+          "title": "Legs, wings and feelers",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When the ground is damp and not frozen",
+          "strand": "lives",
+          "objective": "Pupils can describe the outside parts of a small animal, such as legs, feelers, a shell or wings, and say what the animal uses each for.",
+          "vocabulary": [
+            "legs",
+            "feelers",
+            "wings",
+            "shell",
+            "body",
+            "protect"
+          ],
+          "materials": [
+            "A white tray for each group",
+            "Soft paintbrushes and spoons",
+            "Clear pots",
+            "Hand lenses if there are any",
+            "The class journal"
+          ],
+          "prep": "Find three or four places to search: a log, a stone, a planter, a leaf pile, the foot of a wall. Use the lists for your school to find out which local animals sting or bite, and check each place for them.",
+          "steps": [
+            {
+              "title": "Remember the rules",
+              "minutes": 3,
+              "text": "Brush and spoon, never fingers. The adult does the lifting. Every animal goes home."
+            },
+            {
+              "title": "Search",
+              "minutes": 7,
+              "text": "The adult lifts each log or stone, tilting it towards themselves, and lowers it back once the group has looked. Each group moves two different animals into its tray with brush and spoon."
+            },
+            {
+              "title": "Look at the parts",
+              "minutes": 7,
+              "text": "In the shade, count the legs: none, six, eight, many. Look for feelers, eyes, wings or wing cases, a shell, a tail. Watch what each part does as the animal moves. Ask “What does it do with its feelers when it reaches the edge?” The teacher makes a quick sketch of two of the animals and tallies the legs."
+            },
+            {
+              "title": "Return",
+              "minutes": 3,
+              "text": "After a few minutes of looking, groups carry the trays back and tip the animals out gently at the edge of the log or stone they came from. Check that every tray is empty."
+            },
+            {
+              "title": "Parts and jobs",
+              "minutes": 6,
+              "text": "Gather without the trays. For each animal ask “What did this part help it do?” Legs to walk or dig, feelers to feel and smell the way, a shell or hard case to protect, wings to get away. Tell the class that an animal with six legs is an insect, and that one with eight legs is a spider or a relative of spiders and is not an insect. Pupils act each one out: walk as a six-legged animal in threes, curl up like an animal with a shell."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "In the journal draw two of the animals side by side from the sketch and label the parts in the pupils' words. Copy in the tally of legs: none, six, eight, many. Wash hands."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "See which insects, spiders and other small animals are recorded around the school."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs an animal in the tray and checks a likely name on the device."
+            },
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find where six-legged, eight-legged and shelled animals sit on the wheel."
+            }
+          ],
+          "record": "Two labelled drawings, a tally of animals by number of legs, and where each was found.",
+          "check": [
+            "Pupils count legs carefully and correct themselves by looking again.",
+            "Pupils link a part to what they saw it doing, not to a guess.",
+            "Pupils notice that different animals solve the same problem, such as protection, with different parts."
+          ],
+          "extend": "Start a class chart of “parts for protecting” and add to it whenever one is seen: shells, hard cases, spines, thorns.",
+          "adapt": "With no soil at all, look in planters, along the foot of walls, on railings and window sills, and under a plant pot left on the ground for a week beforehand. In heavy rain, search under a covered way, or bring one tray of damp leaf litter to a table for ten minutes and then return it. A pupil who cannot kneel has a tray brought to a table or lap tray.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "Adults lift logs and stones. No bare hands go underneath.",
+            "Animals are in the tray for a few minutes only, in shade, and go back to the same spot before the class talks. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g1-u2-l2-beaks-and-feet",
+          "title": "Beaks, feet and wings",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can watch birds from a still position, help tally what the birds do with beak, feet and wings, and say what each part is for.",
+          "vocabulary": [
+            "beak",
+            "wing",
+            "feather",
+            "perch",
+            "tally"
+          ],
+          "materials": [
+            "A large tally sheet on a clipboard with four pictures: feeding, perching, walking or hopping, flying",
+            "A timer",
+            "Sit mats",
+            "Scraps of paper",
+            "The class journal"
+          ],
+          "prep": "Find the place where birds are most often seen from the grounds: a roof line, a tree, a fence, a patch of grass. Look at the birds listed for your school so that you can name a few.",
+          "steps": [
+            {
+              "title": "Still as a post",
+              "minutes": 4,
+              "text": "Sit in a group facing the place. Practise freezing. Say: “Birds see movement. If we are still, they carry on.” Sit in silence for two minutes."
+            },
+            {
+              "title": "Count",
+              "minutes": 8,
+              "text": "For five timed minutes, each time a pupil sees a bird doing one of the four things they whisper it, and the teacher or a helper makes a tally mark. A bird that does two things gets two marks."
+            },
+            {
+              "title": "Look at the parts",
+              "minutes": 6,
+              "text": "Ask what the birds used for each action. Beak: “Was it pecking, picking up or tearing?” Feet: “Did it walk or hop? How did it hold on to the branch or wire?” Wings: “Did it flap all the time or glide?”"
+            },
+            {
+              "title": "Move like a bird",
+              "minutes": 6,
+              "text": "Pupils hop with feet together, walk one foot after the other, then “perch” by balancing on a chalk line. They make a beak with finger and thumb and pick up scraps of paper scattered on a mat, a tray or checked paving. Count the scraps back in so that none is left as litter."
+            },
+            {
+              "title": "Add up and record",
+              "minutes": 6,
+              "text": "Count the marks for each action. Ask “Which did we see most?” Write the totals in the journal with the date, time, weather and place. Name any birds the class could, and describe the rest: “small, brown, hops”."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Look at the beaks and feet of the birds listed for your school and guess from their shape what each feeds on."
+            },
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "The teacher taps in the birds the class could name."
+            },
+            {
+              "href": "/species/columba-livia",
+              "label": "Rock dove, as an example",
+              "why": "One worked example of a bird found in many towns. Look at its pictures and compare its beak and feet with a bird the class watched."
+            }
+          ],
+          "record": "Date, time, weather, place, minutes counted, and the tally for feeding, perching, walking or hopping, and flying.",
+          "check": [
+            "Pupils stay still and quiet enough for birds to remain.",
+            "Pupils report what a bird did and the part it used: “It held on with its feet.”",
+            "Pupils can read the tally and say which action was seen most."
+          ],
+          "extend": "Repeat the five-minute count at a different time of day and compare the tallies.",
+          "adapt": "Town yards usually have birds on roofs, wires and ledges. If none comes down, count birds flying over and watch how they use their wings. In bad weather, count from a window. If no bird appears in the five minutes, record zero, which is a real result, and use pictures from the Aviary for the parts. A pupil who cannot sit on the ground counts from a chair or a window.",
+          "safety": [
+            "Birds are watched from a distance. They are not chased, and not fed by hand.",
+            "Do not approach a nest.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g1-u2-l3-bigger-ears",
+          "title": "Bigger ears",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can make a simple sound map, and can make and test paper ears that copy an animal's to help them hear quiet sounds.",
+          "vocabulary": [
+            "ear",
+            "sound",
+            "direction",
+            "quiet",
+            "sound map"
+          ],
+          "materials": [
+            "A clipboard or card and a sheet of paper with an X in the middle for each pair",
+            "Pencils in two colours",
+            "Thin card or paper and tape for making cones and cups",
+            "Pictures of three animals with large ears, from the library"
+          ],
+          "prep": "Choose a place where pairs can sit apart and face the same way. Find the pictures beforehand.",
+          "steps": [
+            {
+              "title": "Ears of animals",
+              "minutes": 4,
+              "text": "Show the pictures. Pupils say “I notice…”: big ears, ears that turn, ears on top of the head. Ask what big, turning ears help an animal to do: hear food, hear danger coming."
+            },
+            {
+              "title": "Sound map",
+              "minutes": 8,
+              "text": "Pairs sit apart, all facing the same way. The X is the listener. For three minutes one pupil listens with eyes closed and points to each sound; the other marks it on the paper in that direction: a wavy line for wind, a tick for a bird, a zigzag for a machine."
+            },
+            {
+              "title": "Make ears",
+              "minutes": 6,
+              "text": "Each pupil rolls a card cone or folds a cup shape to hold behind each ear, or cups their hands. They try turning the “ears” forwards, sideways and back."
+            },
+            {
+              "title": "Test",
+              "minutes": 7,
+              "text": "Repeat the sound map for three minutes with the new ears, marking in the second colour. Then stand twenty steps away and say a word quietly. Pupils show by a raised hand whether they heard it with their paper ears, and again without."
+            },
+            {
+              "title": "Compare and record",
+              "minutes": 5,
+              "text": "Ask “Did you hear more? From further away? Did turning help?” Count the marks in each colour. Stick two maps in the journal and write what the class found."
+            }
+          ],
+          "method": "sound-map",
+          "near": [
+            "birds",
+            "mammals"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find the mammals listed for your school and compare their ears."
+            },
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Play the songs of birds listed for your school and match them to marks on the maps."
+            },
+            {
+              "href": "/species/vulpes-zerda",
+              "label": "Fennec fox, as an example",
+              "why": "One worked example of an animal with very large ears. Show its pictures at the start of the lesson."
+            }
+          ],
+          "record": "Two sound maps with before and after marks in two colours, the counts, and a sentence on whether bigger ears helped.",
+          "check": [
+            "Pupils mark sounds in the direction they came from.",
+            "Pupils explain their paper ears by pointing to the animal feature they copied.",
+            "Pupils compare before and after using their own marks."
+          ],
+          "extend": "Try cones of different sizes and find which hears best.",
+          "adapt": "A paved city yard gives a full sound map; pupils sort the marks into living sounds and machine sounds. In bad weather, map from an open window or a covered way: rain and wind are sounds too. A pupil with a hearing impairment can map what they see moving, or feel vibration by resting a hand on a fence or post, and can still design the paper ears and judge them with a partner.",
+          "safety": [
+            "Card cones are held behind the ear, never pushed into it.",
+            "No shouting or loud noises close to anyone's ears during the test."
+          ],
+          "standards": {
+            "ngss": [
+              "1-LS1-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g1-u3",
+      "title": "Young and their parents",
+      "question": "Do young ones look and act like their parents?",
+      "weeks": 8,
+      "summary": "Pupils find that the leaves of one plant are alike but never identical, then compare young plants with older ones and small animals with large ones of the same kind, and see that young are like their parents but not exactly the same. They then use pictures, recordings and their own watching to find out how parents and young behave so that the young survive.",
+      "lessons": [
+        {
+          "slug": "g1-u3-l1-same-not-same",
+          "title": "The same but not the same",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can show that the leaves of one plant are alike in shape but differ in size and detail, and can describe how a young plant is like an older plant of the same kind and how it differs.",
+          "vocabulary": [
+            "alike",
+            "different",
+            "young",
+            "parent",
+            "seedling",
+            "kind"
+          ],
+          "materials": [
+            "A tray or bag for each pair",
+            "A strip of card for each pair to line leaves along",
+            "The class journal and sticky tape"
+          ],
+          "prep": "Find one or two plants with plenty of dropped leaves beneath them, and if possible a plant with seedlings or young shoots growing near it. Choose plants whose leaves are all of one shape: a few kinds bear leaves of two or more shapes on the same plant, which spoils the comparison. Check both for irritant or stinging kinds. Keep a few leaves from a different kind of plant in your pocket.",
+          "steps": [
+            {
+              "title": "One plant's leaves",
+              "minutes": 7,
+              "text": "Each pair gathers ten leaves from the ground under the same plant. Say: “These all grew on one plant.”"
+            },
+            {
+              "title": "Put them in order",
+              "minutes": 7,
+              "text": "Pairs line their leaves up from smallest to largest on the card strip. Ask “What is the same about all of them? What is different?” Shape, edge and veins match; size, colour and damage differ."
+            },
+            {
+              "title": "Odd one out",
+              "minutes": 5,
+              "text": "While each pair looks away, slip a leaf from a different kind of plant into its line. They find it and explain how they know."
+            },
+            {
+              "title": "Young and old plants",
+              "minutes": 7,
+              "text": "Visit the plant with seedlings or young shoots beside it, or a young tree and an old tree of the same kind. Say: “A leaf is one part of a plant. A seedling is a whole new plant, the young of a plant like this one.” Without picking, compare leaf shape, bark or stem, and height. Ask “How do you know they are the same kind? How is the young one different?”"
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Tape one pair's ordered leaves into the journal, or draw round them. Write the class sentence, such as “Young plants are like their parents but not exactly the same.”"
+            }
+          ],
+          "method": "found-object-sort",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find a plant listed for your school and compare the leaves in its different pictures."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher checks whether a seedling and the large plant beside it are the same kind."
+            }
+          ],
+          "record": "A line of leaves from one plant in order of size, and a sentence on how young plants are like and unlike their parents.",
+          "check": [
+            "Pupils name features that stay the same along the line of leaves.",
+            "Pupils spot the odd leaf and give a reason from its shape, edge or veins.",
+            "Pupils describe one likeness and one difference between a young plant and an older one."
+          ],
+          "extend": "Sow seeds from one bought packet and compare the seedlings with the picture of the parent on the packet as they grow.",
+          "adapt": "On paving, collect leaves blown into corners and sort them by kind first, or bring a bag of leaves gathered from under one known tree. Weeds in cracks often stand in families, large and small together. In bad weather, sort the bag indoors and look at the tree from a window. A pupil who cannot bend sorts at a table.",
+          "safety": [
+            "Leaves are taken from the ground only. The adult checks the plants first.",
+            "Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "1-LS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "g1-u3-l2-big-and-small",
+          "title": "Big ones and small ones",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When the ground is damp and not frozen",
+          "strand": "lives",
+          "objective": "Pupils can find larger and smaller animals of the same kind and describe how the young are like the adults and how they differ.",
+          "vocabulary": [
+            "young",
+            "adult",
+            "grow",
+            "alike",
+            "different"
+          ],
+          "materials": [
+            "A white tray for each group",
+            "Soft paintbrushes and spoons",
+            "Clear pots",
+            "Hand lenses if there are any",
+            "Two pictures from the library: an animal whose young look like it, and one whose young do not",
+            "The class journal"
+          ],
+          "prep": "Search beforehand for a place where one kind of small animal is common in several sizes, such as snails on a wall or whichever kind is commonest under your logs. Check for animals that sting or bite.",
+          "steps": [
+            {
+              "title": "What to look for",
+              "minutes": 4,
+              "text": "Say: “Today we are looking for families: big ones and small ones of the same kind.” Repeat the rules: brush and spoon, the adult lifts, every animal goes home."
+            },
+            {
+              "title": "Search",
+              "minutes": 8,
+              "text": "The adult lifts logs, stones and pots, and lowers each back once the group has looked. Groups use brush and spoon to collect two or three animals of the same kind but of different sizes."
+            },
+            {
+              "title": "Compare",
+              "minutes": 7,
+              "text": "In the shade, put a small one and a large one side by side in the tray. Ask “What is the same?” Number of legs, body shape, shell shape, feelers. Ask “What is different?” Size, colour, how see-through it is, the number of turns on a shell."
+            },
+            {
+              "title": "Return and line up",
+              "minutes": 5,
+              "text": "After a few minutes of comparing, return the animals to the place where they were found. Pupils then line themselves up from shortest to tallest and say what is the same about all of them and what differs."
+            },
+            {
+              "title": "Record",
+              "minutes": 6,
+              "text": "Draw a small one and a large one in the journal with the likenesses and differences in the pupils' words. Show the two library pictures. Tell the class that some young look very unlike their parents at first, and keep that as a wondering for later years. Wash hands."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "See which small animals are recorded around the school and choose a common one to search for."
+            },
+            {
+              "href": "/species/helix-pomatia",
+              "label": "Roman snail, as an example",
+              "why": "One worked example of an animal whose young are small copies of the adult. Show its picture and ask how a young one would differ."
+            },
+            {
+              "href": "/species/danaus-plexippus",
+              "label": "Monarch butterfly, as an example",
+              "why": "One worked example of an animal whose young, a caterpillar, looks very unlike the adult. Show the pictures and leave the question open."
+            }
+          ],
+          "record": "A drawing of a small and a large animal of one kind, with what is the same and what is different.",
+          "check": [
+            "Pupils give a reason for saying two animals are the same kind.",
+            "Pupils name at least one likeness and one difference between small and large.",
+            "Animals are handled with brush and spoon and returned."
+          ],
+          "extend": "Visit the same place every fortnight and see whether the small ones are getting bigger.",
+          "adapt": "With no soil, look on walls, railings and planters, and under a plant pot left on the ground for a week beforehand. In heavy rain, search under a covered way; snails and slugs are often easier to find when it is wet. A pupil who cannot kneel has a tray brought to a table or lap tray.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "Adults lift logs and stones. No bare hands go underneath.",
+            "Animals are in the tray for a few minutes only, in shade, and go back to the same spot before the class lines up. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "1-LS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "g1-u3-l3-calling-and-caring",
+          "title": "Calling and caring",
+          "minutes": 30,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can describe, from pictures, recordings and their own watching, how young animals signal to their parents and how the parents respond to keep them alive.",
+          "vocabulary": [
+            "young",
+            "parent",
+            "signal",
+            "call",
+            "feed",
+            "protect"
+          ],
+          "materials": [
+            "Three or four pictures from the library showing parents with young",
+            "A device to play bird calls",
+            "Beanbags or balls of scrunched paper as “food”",
+            "Sit mats",
+            "The class journal"
+          ],
+          "prep": "From the Aviary and the Bestiary, choose two or three animals listed for your school whose sheets show or describe parents with young. Find a recording of a bird's call. Clear the game area of trip hazards.",
+          "steps": [
+            {
+              "title": "Look and listen",
+              "minutes": 7,
+              "text": "Indoors or in a shady spot, show each picture and play the call. Pupils say “I notice…” and “I wonder…”. Ask “What is the young one doing? What is the parent doing?” Sort the answers under two headings: young (calling, opening the beak, following, hiding) and parent (feeding, keeping warm, guarding, leading)."
+            },
+            {
+              "title": "Game: find your young",
+              "minutes": 9,
+              "text": "Outdoors. Half the class are young and crouch on mats spread over the space. Each pair has agreed a quiet call of its own. At the signal the young call; each parent listens, finds its own young by the call and brings it one piece of “food”. Swap roles. Then play with every young one using the same call, and ask why that was harder."
+            },
+            {
+              "title": "Watch for real",
+              "minutes": 6,
+              "text": "Sit still at the bird-watching place for five minutes. Look and listen for young following adults, calling or being fed, and for adults carrying food. If there are none, say so and explain that it depends on the time of year."
+            },
+            {
+              "title": "Talk",
+              "minutes": 4,
+              "text": "Ask “What did the young do to get help? What did the parents do?” Then ask “What would happen if the young stayed silent, or the parent did not come?”"
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "In the journal make two lists, “What young do” and “What parents do”, from the pictures, the game and the watching. Put a star beside anything the class saw for themselves."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "birds",
+            "mammals"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Play the calls of birds listed for your school and read aloud what their sheets say about nests and young."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find a mammal listed for your school and read aloud how it looks after its young."
+            },
+            {
+              "href": "/species/cygnus-olor",
+              "label": "Mute swan, as an example",
+              "why": "One worked example of parents that carry and guard their young. Show the pictures and ask how the young differ from the adults."
+            }
+          ],
+          "record": "Two lists, what young do and what parents do, with a star beside anything the class saw outdoors.",
+          "check": [
+            "Pupils name a signal from the young and a matching response from the parent.",
+            "Pupils separate what they saw themselves from what the pictures and recordings showed.",
+            "Pupils explain why these behaviours help the young survive."
+          ],
+          "extend": "When young birds are about, repeat the five-minute watch each week and add starred sightings to the lists.",
+          "adapt": "The game needs only open space. Town birds often raise young on ledges and roofs, and their calls carry well in a yard. In bad weather, play the game in a hall and watch from a window. A pupil who cannot move around plays a young one on a fixed mat, or runs the recordings.",
+          "safety": [
+            "Never approach a nest or young animals. Watch from a distance and move away if an adult bird seems disturbed.",
+            "Keep the calling quiet and the game at walking pace."
+          ],
+          "standards": {
+            "ngss": [
+              "1-LS1-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g1-u4",
+      "title": "Day, night and the turning year",
+      "question": "What changes between morning and night, and as the year goes round?",
+      "weeks": 8,
+      "summary": "Pupils follow a shadow through one day and compare their sit spot early and late. They end the year by reading back the season watch begun at the class tree, with its record of light and dark mornings and bedtimes.",
+      "lessons": [
+        {
+          "slug": "g1-u4-l1-following-a-shadow",
+          "title": "Following a shadow",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "On a sunny day",
+          "strand": "seasons",
+          "objective": "Pupils can show with chalk outlines that a shadow moves and changes length through the day, and predict where it will be next.",
+          "vocabulary": [
+            "shadow",
+            "sun",
+            "morning",
+            "midday",
+            "afternoon",
+            "predict"
+          ],
+          "materials": [
+            "Chalk in three colours",
+            "A fixed post, or a cone that stays in place all day",
+            "The class journal"
+          ],
+          "prep": "Choose an open area that is sunny all day, paved if possible so that chalk shows. Plan three short visits: early in the school day, around midday and near home time. Chalk a cross for each pair to stand on.",
+          "steps": [
+            {
+              "title": "Morning outline",
+              "minutes": 8,
+              "text": "One of each pair stands on the cross with the sun behind them. The partner draws round the shadow and writes “morning”. Pupils point, with their backs to the sun, to the side of the sky it is on. Draw round the shadow of the post too."
+            },
+            {
+              "title": "Predict",
+              "minutes": 4,
+              "text": "Ask “Where will your shadow be at midday? Will it be longer or shorter?” Each pair chalks a small mark for its guess."
+            },
+            {
+              "title": "Midday outline",
+              "minutes": 7,
+              "text": "Return. The same pupil stands on the same cross, facing the same way. Draw the shadow in a second colour and compare it with the guess. Point to the side of the sky the sun is on now."
+            },
+            {
+              "title": "Afternoon outline",
+              "minutes": 7,
+              "text": "Return near home time and draw in the third colour. Ask “Which way has the shadow moved each time? Which way has the sun seemed to move?” The sun appears to cross the sky from one side to the other, and shadows point away from it. It is the Earth that turns, not the sun that moves; at this age the pattern is enough."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Photograph or sketch the post's three shadows for the journal, with the times. Write the class's prediction for where tomorrow morning's shadow will be, and check it the next day."
+            }
+          ],
+          "method": "weather-log",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "The teacher looks up how sunny the school's location usually is at this time of year."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Use the weather log to note cloud at each visit, so the class knows why a shadow was faint or missing."
+            }
+          ],
+          "record": "Three outlines of the same post's shadow with times, the direction the shadow moved, and a prediction checked the next day.",
+          "check": [
+            "Pupils say the shadow moved because the sun's place in the sky changed.",
+            "Pupils predict the direction of the next shadow correctly.",
+            "Pupils notice that the shadow is shortest when the sun is highest."
+          ],
+          "extend": "Repeat on the same cross once a term, and each time cut a strip of paper to the length of the midday shadow to compare.",
+          "adapt": "Paving is the easiest surface. On grass or bare soil, mark each shadow with a length of string pegged down, or with sticks laid end to end, and mark the standing place with a stone. If cloud comes over, record that and finish on the next sunny day. A pupil who uses a wheelchair has the chair's shadow drawn, which works just as well. A pupil indoors tracks the edge of a patch of sunlight on the floor with tape.",
+          "safety": [
+            "Never look at the sun. Pupils point to its side of the sky with their backs turned.",
+            "Follow the school's sun policy: three short visits, with hats and shade as needed."
+          ],
+          "standards": {
+            "ngss": [
+              "1-ESS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g1-u4-l2-early-and-late",
+          "title": "Early and late",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Pupils can describe how light, shadows, sounds and animal activity differ between early and late in the school day, and say that the moon can be seen by day or by night while the stars, other than the sun, can be seen only when the sky is dark.",
+          "vocabulary": [
+            "day",
+            "night",
+            "dawn",
+            "dusk",
+            "moon",
+            "star"
+          ],
+          "materials": [
+            "Sit mats",
+            "A two-column page in the class journal, headed “early” and “late”",
+            "A slip for home with three tick boxes: dark at bedtime, moon seen, stars seen"
+          ],
+          "prep": "Plan two visits to the sit spots on the same day, as early and as late as the timetable allows. Walk the grounds first thing to find signs left overnight.",
+          "steps": [
+            {
+              "title": "Early sit",
+              "minutes": 7,
+              "text": "First thing, sit at the sit spots for five minutes. Pupils notice where the light comes from, how long the shadows are, how warm the air is, which sounds there are and which animals are about. Share, and fill the “early” column."
+            },
+            {
+              "title": "Look for the night shift",
+              "minutes": 6,
+              "text": "Still in the morning, look for signs left overnight: slime trails, webs hung with dew, moths resting near lights, droppings, footprints in mud or frost. Ask “Who was awake while we slept?”"
+            },
+            {
+              "title": "Late sit",
+              "minutes": 7,
+              "text": "Near home time, sit again for five minutes with the same questions. Fill the “late” column."
+            },
+            {
+              "title": "Compare",
+              "minutes": 5,
+              "text": "Read both columns aloud. Ask “What changed? What stayed the same?” Look for the moon in the day sky, well away from the sun, and say whether it is there today."
+            },
+            {
+              "title": "Night sky",
+              "minutes": 5,
+              "text": "Ask what the sky looks like at bedtime. Tell the class that the sun is a star, the only one near enough to look large and bright. The other stars are there all the time: by day the sun lights the sky so brightly that they cannot be seen. Give out the home slip: with a grown-up, look out before bed on three nights. Is it dark? Is the moon there? Are there stars? Tally the returned slips in the journal later in the week."
+            }
+          ],
+          "method": "sit-spot",
+          "near": [
+            "birds",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/shelves/songbird",
+              "label": "The Choir",
+              "why": "Listen to singers of the day and of the night, frogs and insects among them, and ask which the class has heard."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find animals listed for your school that are active at night."
+            }
+          ],
+          "record": "The early and late columns, any night-shift signs found, and the tally of home slips for dark, moon and stars.",
+          "check": [
+            "Pupils describe a difference in light or shadow between early and late.",
+            "Pupils name an animal or a sign that belongs to the night.",
+            "Pupils report that stars other than the sun are seen only when the sky is dark and that the moon is sometimes seen by day."
+          ],
+          "extend": "Keep a moon corner on the board for four weeks. Each day a pupil draws the moon's shape if anyone saw it.",
+          "adapt": "This works anywhere there is sky. In a city, street lights hide most stars: record that honestly and count how many could be seen. In bad weather, sit at windows for both visits. Home slips are optional and say nothing about where a child lives; a pupil without one joins a partner's tally.",
+          "safety": [
+            "Never look at the sun when searching the day sky for the moon.",
+            "Night-sky looking is done at home with a grown-up, from a window or doorway.",
+            "Droppings, slime trails, webs and resting moths are looked at and not touched."
+          ],
+          "standards": {
+            "ngss": [
+              "1-ESS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g1-u4-l3-reading-our-year",
+          "title": "Reading our year",
+          "minutes": 30,
+          "setting": "both",
+          "when": "Near the end of the school year, after the season watch has run for most of it",
+          "strand": "seasons",
+          "objective": "Pupils can use the class's season-watch record to describe how the tree and the amount of daylight have changed over the year, and predict what comes next.",
+          "vocabulary": [
+            "season",
+            "daylight",
+            "record",
+            "change",
+            "pattern",
+            "predict"
+          ],
+          "materials": [
+            "The season-watch tick sheets and photographs from the whole year",
+            "The daylight strip: two squares for each fortnight, coloured light or dark for waking time and for bedtime",
+            "The string from the first tree visit",
+            "Counters to use as markers",
+            "The class journal"
+          ],
+          "prep": "From the first tree visit onwards, ask two questions on each season-watch day and colour two squares: was it light or dark when you woke, and light or dark at bedtime. Before this lesson, lay the year's sheets out in order.",
+          "steps": [
+            {
+              "title": "Lay out the year",
+              "minutes": 6,
+              "text": "Indoors, lay the tick sheets and photographs in a line on the floor in date order. Pupils walk along the line and say “I notice…”."
+            },
+            {
+              "title": "The tree's year",
+              "minutes": 6,
+              "text": "Find the first visit with new leaves, the first with flowers, the first with fruit or seeds, and the first with leaves dropping, as far as the tree showed them. Put a counter on each. If the tree stayed green all year, find what did change: new shoots, flowers, fruit, visiting animals."
+            },
+            {
+              "title": "The daylight strip",
+              "minutes": 6,
+              "text": "Look along the strip. Ask “When were the mornings dark? When were bedtimes light?” Find the part of the year with the most daylight and the part with the least. Lay the strip beside the tree's line and ask what the tree was doing when the days were longest."
+            },
+            {
+              "title": "Visit the tree",
+              "minutes": 8,
+              "text": "Go out. Do today's ticks. Wrap the first string round the trunk again. Compare today's tree with the first photograph."
+            },
+            {
+              "title": "Predict",
+              "minutes": 4,
+              "text": "Ask “What will the tree look like at the start of next school year? Will the mornings be lighter or darker?” Write the predictions in the journal for next year's teacher to check."
+            }
+          ],
+          "method": "phenology-check",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Compare the class's record of warm and cold times with ten years of weather for the school's location."
+            },
+            {
+              "href": "/shelves/migrant",
+              "label": "The Travellers",
+              "why": "Animals that come and go as the year turns. Ask which arrivals or departures the class noticed."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher reads back the dates of things first seen during the year."
+            }
+          ],
+          "record": "The year's tick sheets in order with the main changes marked, the daylight strip, and predictions for next year.",
+          "check": [
+            "Pupils put three or more events in the tree's year in the right order.",
+            "Pupils say when daylight was longest and shortest from the strip, not from memory.",
+            "Pupils make a prediction and give the record as their reason."
+          ],
+          "extend": "Pass the strip and the tree's photographs up to the next class so that the record carries on.",
+          "adapt": "Near the equator the daylight strip will hardly change. That is the finding, and the class looks instead for wet and dry times in the weather chart. Where clocks are put forward or back during the year, mark the change on the strip: sunrise and sunset move by an hour on the clock, so the colours can jump although the daylight has not. With no tree on site, the record is of a street tree, a shrub or a planter. In bad weather, do the last tree check from a window. A pupil who cannot go out compares the photographs and tells the others what to look for.",
+          "safety": [
+            "Check overhead for dead or hanging branches before standing under the tree."
+          ],
+          "standards": {
+            "ngss": [
+              "1-ESS1-2"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

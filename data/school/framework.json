@@ -1,0 +1,32 @@
+{
+  "strands": [
+    { "id": "noticing", "title": "Noticing and recording", "blurb": "The naturalist's craft: looking closely, drawing, describing, counting and keeping a record that someone else could use." },
+    { "id": "kinds", "title": "Kinds of life", "blurb": "Telling living things apart, naming them, and seeing how they are grouped and related." },
+    { "id": "lives", "title": "How living things live", "blurb": "What bodies are built to do: needs, structures, senses, behaviour, growth and life cycles." },
+    { "id": "webs", "title": "Connections", "blurb": "Habitats, food webs and the flow of matter and energy that ties one living thing to another." },
+    { "id": "seasons", "title": "Change over time", "blurb": "Weather and seasons, migration and flowering times, and the slow changes of populations, climates and lineages." },
+    { "id": "people", "title": "People and nature", "blurb": "Food, medicine, materials and meaning; what past naturalists wrote; and what it takes to look after a place." }
+  ],
+  "bands": [
+    { "id": "wonderers", "title": "Wonderers", "grades": ["k", "1", "2"], "ages": "5–8", "blurb": "Senses first. Children learn to stop, look, listen and say what they notice, and to treat living things gently.", "observe": "Short outdoor sessions of 15 to 30 minutes. Talk and drawing come before writing. The class keeps one shared journal." },
+    { "id": "explorers", "title": "Explorers", "grades": ["3", "4", "5"], "ages": "8–11", "blurb": "From noticing to recording. Pupils keep dated field notes, count and compare, and begin to explain what they find.", "observe": "Sessions of 30 to 45 minutes. Every entry carries a date, a place and the weather. Simple tallies and labelled drawings." },
+    { "id": "investigators", "title": "Investigators", "grades": ["6", "7", "8"], "ages": "11–14", "blurb": "Measuring and sampling. Pupils use quadrats, transects and repeat counts, and learn what makes a record trustworthy.", "observe": "Sessions of 45 to 60 minutes. Standard methods, repeated so results can be compared. Photographs for identification." },
+    { "id": "field-scientists", "title": "Field scientists", "grades": ["9", "10"], "ages": "14–16", "blurb": "Designing studies. Students plan their own sampling, analyse data and compare their site with the world's records.", "observe": "Sessions of 60 to 90 minutes, some of them student-led. Sampling designs, biodiversity measures and open data." },
+    { "id": "naturalists", "title": "Naturalists", "grades": ["11", "12"], "ages": "16–18", "blurb": "Independent work. Students read the sources, weigh evidence, carry out a study of their own and report it.", "observe": "Sustained independent fieldwork. Records good enough to share with a recording scheme, and a written or spoken account of the findings." }
+  ],
+  "grades": [
+    { "id": "k", "label": "Kindergarten", "ages": "5–6", "theme": "Using my senses", "focus": "Living and not living; what plants and animals need; today's weather; colours, shapes, sounds and textures outdoors." },
+    { "id": "1", "label": "Grade 1", "ages": "6–7", "theme": "Who lives here?", "focus": "The parts of plants and animals and what they are for; parents and their young; patterns of day, night and season." },
+    { "id": "2", "label": "Grade 2", "ages": "7–8", "theme": "Homes and habitats", "focus": "Different places hold different living things; what plants need to grow; seeds, flowers and the animals that visit them." },
+    { "id": "3", "label": "Grade 3", "ages": "8–9", "theme": "Life cycles and survival", "focus": "Life cycles; how offspring resemble and differ from parents; living in groups; weather and climate; what fossils show." },
+    { "id": "4", "label": "Grade 4", "ages": "9–10", "theme": "Built to live", "focus": "Structures inside and out and the jobs they do; how animals sense and respond; how water, ice, wind and plants shape land." },
+    { "id": "5", "label": "Grade 5", "ages": "10–11", "theme": "Who eats whom", "focus": "Food webs; where plants get their matter; decomposers; how matter and energy move; protecting local resources." },
+    { "id": "6", "label": "Grade 6", "ages": "11–12", "theme": "Counting life", "focus": "Sampling a habitat fairly; identifying and classifying; variation within a species; what counts as a good record." },
+    { "id": "7", "label": "Grade 7", "ages": "12–13", "theme": "Ecosystems at work", "focus": "Populations and the resources that limit them; competition, predation and partnership; cycles of matter; disturbance." },
+    { "id": "8", "label": "Grade 8", "ages": "13–14", "theme": "Change over time", "focus": "Adaptation and natural selection; evidence from fossils and anatomy; shifting seasons; human impact and its monitoring." },
+    { "id": "9", "label": "Grade 9", "ages": "14–15", "theme": "Field ecology", "focus": "Designing a field study; sampling methods and their bias; measuring biodiversity; carrying capacity and population change." },
+    { "id": "10", "label": "Grade 10", "ages": "15–16", "theme": "The tree of life", "focus": "Common ancestry and classification; evidence for evolution; how species arise; why species live where they do." },
+    { "id": "11", "label": "Grade 11", "ages": "16–17", "theme": "People, plants and evidence", "focus": "Plants as food, medicine and material; reading historical sources; weighing evidence; conservation decisions." },
+    { "id": "12", "label": "Grade 12", "ages": "17–18", "theme": "The naturalist's project", "focus": "An independent field study from question to report; contributing records; communicating to a public audience." }
+  ]
+}

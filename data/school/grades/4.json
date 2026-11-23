@@ -1,0 +1,1119 @@
+{
+  "id": "4",
+  "overview": "Grade 4 asks what each part of a living thing is for. Pupils draw plants and animals to a stated scale, test what structures do, and watch how animals take in information and act on it. The year ends with the land itself: how water, wind, ice and roots reshape the ground, and what its layers record.",
+  "outcomes": [
+    "By the end of the year pupils can make a labelled journal drawing to a stated scale and say how sure they are of the name.",
+    "By the end of the year pupils can argue from their own observations that a named structure of a plant or animal does a particular job.",
+    "By the end of the year pupils can sort small animals by their body structures and write a key that a classmate can use.",
+    "By the end of the year pupils can describe, with a diagram, how an animal senses something, processes it and responds.",
+    "By the end of the year pupils can find, measure and map evidence of weathering and erosion, and test how plant cover changes it.",
+    "By the end of the year pupils can read the order of layers in soil or rock as a record of what happened first and what came later."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Every outdoor lesson produces one dated page with a drawing to a stated scale, such as “twice life size”, and a note of how sure the name is."
+    },
+    {
+      "method": "sit-spot",
+      "how": "Once a fortnight each pupil sits silently for ten minutes in the same spot and records one thing an animal did and what seemed to set it off."
+    },
+    {
+      "method": "bird-count",
+      "how": "On a fixed day every fortnight the class counts birds for ten minutes from the same point and adds the list to the class journal."
+    }
+  ],
+  "units": [
+    {
+      "id": "g4-u1",
+      "title": "Plants at work",
+      "question": "How can we tell what each part of a plant does?",
+      "weeks": 6,
+      "summary": "Pupils draw a whole plant from root to tip, measure a tree and test how water travels inside a stem. For every structure they name, they give an observation and the job they think it does.",
+      "lessons": [
+        {
+          "slug": "g4-u1-l1-root-to-tip",
+          "title": "A whole plant, root to tip",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When plants are in leaf",
+          "strand": "lives",
+          "objective": "Pupils can draw a whole plant to a stated scale, label its outside structures, and give an observation that supports the job they claim for each one.",
+          "vocabulary": [
+            "structure",
+            "function",
+            "root",
+            "stem",
+            "scale",
+            "evidence"
+          ],
+          "materials": [
+            "Journals, pencils and rulers",
+            "Hand lenses",
+            "One pot-grown plant for each group that the school has raised itself",
+            "Newspaper and a jug of water"
+          ],
+          "prep": "Choose an area with several kinds of small plant. Check that the pot plants can be tipped out and repotted without harm.",
+          "steps": [
+            {
+              "title": "Header and scale",
+              "minutes": 7,
+              "text": "Pupils write the date, place and weather. Teach scale with one leaf: draw it life size, then half life size, then twice life size, and write the scale beside each. Every drawing this year carries one."
+            },
+            {
+              "title": "Draw the plant where it grows",
+              "minutes": 13,
+              "text": "Each pupil chooses one living plant and draws everything above the ground without picking it. They label stem, leaf, bud, and flower or fruit if there is one, and add numbers: height, number of leaves, length of the longest leaf."
+            },
+            {
+              "title": "Roots",
+              "minutes": 8,
+              "text": "At each group, tip a pot-grown plant onto newspaper and rinse the soil from its roots. Pupils sketch the roots, measure the longest, and compare root length with shoot height. With a hand lens they look for the finest side roots. True root hairs are finer still, and most break off when a plant is tipped out and rinsed, so few will be seen."
+            },
+            {
+              "title": "Structure and job",
+              "minutes": 12,
+              "text": "Pupils rule three columns: structure, what I observed, the job I think it does. They fill a row for root, stem, leaf and one other part. Each job needs an observation beside it, such as “the roots held the soil in a lump” for “holds the plant in the ground”."
+            },
+            {
+              "title": "Challenge",
+              "minutes": 5,
+              "text": "Each group reads out one claim. The class asks: “What did you see that makes you think so?” Repot the plants and water them."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find the drawn plant among those listed for your school and check the labels against its sheet."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "See how naturalists four hundred years ago drew whole plants with their roots."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name from a photograph, then write how sure the class is."
+            }
+          ],
+          "record": "One page with a scaled, labelled drawing and the three-column table, copied into the class journal.",
+          "check": [
+            "Each drawing states its scale and the measurements agree with it.",
+            "Each job in the table has an observation beside it, not a remembered fact.",
+            "Pupils say how sure they are of the plant's name."
+          ],
+          "extend": "Draw the same plant again in a month and note which structures are new.",
+          "adapt": "With no green space, draw weeds in paving cracks, moss on a wall or pot plants on a windowsill. In bad weather the whole lesson can be done indoors from pots. A pupil who cannot go outside or kneel draws a pot plant at a table.",
+          "safety": [
+            "Check for thorny, stinging or irritant plants before pupils choose.",
+            "Only a plant the school has grown is tipped out; nothing is pulled up from the grounds. Wash hands after handling soil.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u1-l2-tree-at-work",
+          "title": "A tree at work",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can measure a tree, record its bark and small structures, and explain how at least three of them help it survive and grow.",
+          "vocabulary": [
+            "bark",
+            "trunk",
+            "girth",
+            "canopy",
+            "bud"
+          ],
+          "materials": [
+            "A tape measure, or string and a metre rule",
+            "Paper and wax crayons",
+            "Hand lenses",
+            "Journals and pencils"
+          ],
+          "prep": "Choose one tree for each group, or one tree for the class with groups working on different sides. Check overhead for dead branches.",
+          "steps": [
+            {
+              "title": "Header and first look",
+              "minutes": 5,
+              "text": "Pupils write the header. Ask: “What does a tree have to do to stay alive for a hundred years?” List the answers on a clipboard: stand up, lift water to the top, catch light, keep out damage, get through the hard part of the year."
+            },
+            {
+              "title": "Bark and trunk",
+              "minutes": 11,
+              "text": "Groups make a bark rubbing and measure the girth 1.3 metres above the ground, the height foresters use, so that the measurement can be repeated in later years. They look for old wounds and how the bark has closed over them, and list what lives on the bark."
+            },
+            {
+              "title": "Height and canopy",
+              "minutes": 12,
+              "text": "Pupils estimate height in pairs: one stands well back and holds a pencil upright at arm's length, moving until the pencil just covers the tree from its base to its top. Keeping the arm still, they turn the pencil level, with one end on the base of the trunk. The partner walks out sideways from the trunk until the watcher sees them at the other end of the pencil. The distance from the trunk to the partner, paced or taped, is about the height of the tree. They pace the width of the canopy and look up to see how leaves or twigs are spread to catch light."
+            },
+            {
+              "title": "Small structures",
+              "minutes": 8,
+              "text": "Pupils search for buds, leaf stalks, waxy or hairy leaf surfaces, thorns, roots at the surface and dropped seeds. Each draws one at twice life size with a hand lens."
+            },
+            {
+              "title": "Jobs",
+              "minutes": 9,
+              "text": "Each group fills the structure, observation, job table for three structures. Ask: “What does a tree have that last lesson's small plant did not, and what does that let it do?”"
+            }
+          ],
+          "method": "tree-study",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/shelves/tree",
+              "label": "The Grove",
+              "why": "Read the sheet of one very tall or very old tree and list the structures that make its size possible."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name the tree from a photograph of its leaf or bark and note how sure the name is."
+            }
+          ],
+          "record": "Girth, estimated height, canopy width, the bark rubbing and the list of life on the tree, kept so the tree can be measured again next year.",
+          "check": [
+            "Girth is measured at the same height by every group.",
+            "Each job claimed for a structure rests on something the group saw or measured.",
+            "Pupils can say what woody trunks and bark allow a tree to do."
+          ],
+          "extend": "Repeat the measurements when the tree looks different and compare the two pages.",
+          "adapt": "With no tree in the grounds, use a street tree seen from the fence and estimate its height by counting fence panels or storeys, or study a large shrub or a woody climber on a wall. In bad weather work indoors from a dropped branch, bark and twigs, and measure on another day. A pupil who cannot go outside is given the rubbing and a twig and directs a partner's measurements from a window.",
+          "safety": [
+            "No climbing. Check overhead for dead branches before working beneath a tree. Check the ground pupils will walk back over for the height estimate.",
+            "A tree beside a road needs the school's own risk assessment."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u1-l3-inside-a-stem",
+          "title": "Inside a stem",
+          "minutes": 45,
+          "setting": "both",
+          "when": "When plants are in leaf",
+          "strand": "lives",
+          "objective": "Pupils can use a dye test to show that stems contain tubes that carry water, and compare how far the dye travels in stalks with and without leaves.",
+          "vocabulary": [
+            "internal",
+            "transport",
+            "tube",
+            "absorb",
+            "evaporate"
+          ],
+          "materials": [
+            "Celery stalks with leaves, or any soft leafy stalk sold as food, four for each group; white cut flowers from a shop are for a teacher demonstration only",
+            "Food colouring, water and clear cups",
+            "Clear plastic bags and string",
+            "Rulers and hand lenses",
+            "A knife, for the teacher only"
+          ],
+          "prep": "Stand two stalks in dyed water the day before so there is a finished example to cut open. A celery stalk is strictly a leaf stalk and not a stem, but the same water-carrying tubes run through both. Choose a leafy shoot on a living plant in a sunny place, and a bare stick nearby.",
+          "steps": [
+            {
+              "title": "Bag a leaf",
+              "minutes": 8,
+              "text": "Outside, pupils write the header. Tie a clear bag over a leafy shoot that stays on its plant, and a second bag over a bare stick. Ask pupils to predict what each bag will look like in half an hour."
+            },
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Indoors, ask: “Water goes in at the roots. How does it reach a leaf at the top?” Pupils draw what they think the inside of a stem looks like."
+            },
+            {
+              "title": "Set up the test",
+              "minutes": 10,
+              "text": "Each group stands two stalks with leaves and two with the leaves removed in the same depth of dyed water, in the same place. They write the start time and name the one thing that differs."
+            },
+            {
+              "title": "Look inside",
+              "minutes": 10,
+              "text": "Cut yesterday's stalk across and along its length for each group. Pupils draw the dyed dots and lines at four times life size, measure how far the dye climbed and write what the dots are."
+            },
+            {
+              "title": "Back to the bag",
+              "minutes": 7,
+              "text": "Go out and compare the bags. Ask: “Where did the drops in this bag come from? Why is the other one dry?” Remove both bags."
+            },
+            {
+              "title": "Record",
+              "minutes": 5,
+              "text": "Groups measure the dye in their test stalks and note a time to measure again at the end of the day. Each pupil writes a claim that links the tubes, the leaves and the drops in the bag."
+            }
+          ],
+          "method": "fair-test",
+          "near": [],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Compare the stems of a tree, a herb and a vine among the plants listed for your school."
+            },
+            {
+              "href": "/species/sequoiadendron-giganteum",
+              "label": "Giant sequoia",
+              "why": "A worked example of how far water must climb inside one of the tallest trees."
+            }
+          ],
+          "record": "Dye height for stalks with and without leaves at two times, the drawing of the cut stem, and what was seen in the two bags.",
+          "check": [
+            "Pupils name the one thing that differs between the two sets of stalks.",
+            "Drawings of the cut stem show separate tubes, not a stem dyed all through.",
+            "Claims connect water leaving the leaves with water moving up the stem."
+          ],
+          "extend": "Split one stalk part-way up and stand each half in a different colour.",
+          "adapt": "With no plants outdoors, bag a leafy shoot of a pot plant on a sunny windowsill, which also serves in bad weather. A pupil who cannot go outside looks after the windowsill bag and reports on it.",
+          "safety": [
+            "Only the teacher uses the knife.",
+            "The dyed stalks are equipment and are not eaten. Food colouring stains clothes.",
+            "Remove the bags after the lesson so the shoot is not harmed.",
+            "Check the class allergy list before bringing in celery or any other food plant.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-u2",
+      "title": "Animal bodies",
+      "question": "Can you tell how an animal lives just by looking at its body?",
+      "weeks": 6,
+      "summary": "Pupils watch what birds do with their beaks and feet, sort small animals by their body structures into a key, and test model beaks on model foods. They learn to predict a way of life from a structure and then check the prediction.",
+      "lessons": [
+        {
+          "slug": "g4-u2-l1-beaks-and-feet",
+          "title": "Beaks, feet and what birds do with them",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year; early in the school day is best",
+          "strand": "lives",
+          "objective": "Pupils can record, during a bird count, what one bird is doing and which part of its body it is using, and link the shape of a structure to its job.",
+          "vocabulary": [
+            "beak",
+            "perch",
+            "forage",
+            "structure",
+            "behaviour"
+          ],
+          "materials": [
+            "Clipboards and count sheets with two extra columns: doing what, using what",
+            "Pictures of the birds listed for your school",
+            "A timer",
+            "Binoculars if there are any"
+          ],
+          "prep": "Print pictures of four birds from the school's list that differ in beak and feet.",
+          "steps": [
+            {
+              "title": "Predict from pictures",
+              "minutes": 8,
+              "text": "Pupils write the header. They study the four pictures: beak thick, thin, hooked or flat; feet for perching, walking, swimming or wading. For each bird they predict what it eats and where it finds it."
+            },
+            {
+              "title": "Count",
+              "minutes": 12,
+              "text": "At the count point, wait two quiet minutes, then count for exactly ten. For each kind, record the largest number seen at one moment."
+            },
+            {
+              "title": "Follow one bird",
+              "minutes": 10,
+              "text": "Each pair watches one bird from the count point for as long as it stays in view and writes every action as a verb with a body part: pecks the ground with its beak, grips the wire with its feet, wipes its beak on a branch."
+            },
+            {
+              "title": "Draw",
+              "minutes": 8,
+              "text": "Pupils sketch that bird's beak and one foot, using what they saw and the picture, and label the shape of each."
+            },
+            {
+              "title": "Check the prediction",
+              "minutes": 7,
+              "text": "Ask: “Did the bird do what its beak led you to expect?” Pupils write one claim in three parts: the structure, what they saw, the job. The teacher logs the count."
+            }
+          ],
+          "method": "bird-count",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Field marks for the birds listed for your school, to compare beaks and feet before going out."
+            },
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "The teacher logs the ten-minute count."
+            }
+          ],
+          "record": "The fortnight's count, and for one bird a list of actions with the body part used for each.",
+          "check": [
+            "Actions are written as what the bird did, not what it was thinking.",
+            "Each claim joins a structure, an observation and a job.",
+            "Pupils say where a prediction from the picture turned out wrong."
+          ],
+          "extend": "Add a column to the fortnightly count for where each bird was feeding: ground, trunk, twig, air or water.",
+          "adapt": "A paved yard still has birds on roofs, on wires and overhead; birds feeding on the ground are the easiest to follow. In bad weather watch from one window. If no bird appears, record zero and use a short video of a bird from the school's list for the actions. A pupil who cannot go outside counts from a window at the same time.",
+          "safety": [
+            "Never point binoculars towards the sun.",
+            "Pupils follow the bird with their eyes from the count point and do not walk after it."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u2-l2-minibeast-key",
+          "title": "Six legs, eight legs, many legs",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When small animals are active: mild, damp days are best",
+          "strand": "kinds",
+          "objective": "Pupils can sort the small animals they find by body structures and write a branching key that a classmate can use to tell them apart.",
+          "vocabulary": [
+            "key",
+            "classify",
+            "segment",
+            "antenna",
+            "invertebrate"
+          ],
+          "materials": [
+            "White trays",
+            "Soft paintbrushes and spoons",
+            "Clear pots with air holes",
+            "Hand lenses",
+            "Six small cards or slips of paper for each group",
+            "Large paper and pencils"
+          ],
+          "prep": "Find out which local small animals sting or bite. Choose search places under logs, planters and dead leaves and on low plants.",
+          "steps": [
+            {
+              "title": "Header and rules",
+              "minutes": 5,
+              "text": "Pupils write the header. Repeat the rules: brush and spoon, never fingers; lift and replace logs gently; every animal goes back where it was found, within a few minutes of being moved."
+            },
+            {
+              "title": "Find, record, return",
+              "minutes": 15,
+              "text": "Each group finds up to six different small animals, one at a time. Each is moved into a pot in the shade and given a card: a letter, a quick sketch, the number of legs (none, six, eight, more), wings, body sections, shell, antennae, and where it was found. It is put back before the group looks for the next."
+            },
+            {
+              "title": "Make the key",
+              "minutes": 12,
+              "text": "Groups lay out their cards and find one question that splits them into two sets, such as “Does it have legs?”, then split each set again until every card stands alone. They write the questions as a branching diagram. Animals without a name keep their letter."
+            },
+            {
+              "title": "Test",
+              "minutes": 7,
+              "text": "Groups swap keys and cards, and test the key on a card they have not seen. They rewrite any question that failed."
+            },
+            {
+              "title": "Structures and lives",
+              "minutes": 6,
+              "text": "Show how scientists use the same structures. An insect has six legs and a body in three parts. A spider has eight legs and a body in two parts, and is not an insect. Woodlice, centipedes and millipedes have more legs and are neither. Snails, slugs and worms have none. A caterpillar or grub is a young insect and may not fit at first glance. Ask: “What can an animal with many legs do that one with none cannot? And the other way round?” Each pupil writes one sentence linking a structure in the key to how that animal lives."
+            }
+          ],
+          "method": "key",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Check the group's letters against the insects and spiders listed for your school."
+            },
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "See how insects, spiders and snails branch apart and compare that with the class's key."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name from a photograph of an animal taken while it is in its pot."
+            }
+          ],
+          "record": "One finished key with its cards, and a note of which question failed in testing and how it was mended.",
+          "check": [
+            "Each question in the key can be answered yes or no by looking.",
+            "Questions use structures, such as number of legs, not size or colour alone.",
+            "Another group can reach the right animal with the key."
+          ],
+          "extend": "Add two animals from the Bestiary to the key without changing its first question.",
+          "adapt": "With no green space, search under planters and along wall bases and look at webs on fences without touching. In bad weather make the key from photographs of six small animals listed for your school. A pupil who cannot go outside or kneel has one pot at a time brought to a table for a few minutes, and writes the group's key.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "No bare hands under logs or stones. Wash hands afterwards.",
+            "One animal at a time: each is in its pot for a few minutes, in shade, and is returned before the next is collected.",
+            "Where venomous snakes, spiders, scorpions or centipedes live, only the adult turns logs and stones, with a stick or gloved hands.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched.",
+            "Know which pupils have a sting allergy, and have their emergency medicine and a first aider on the spot.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g4-u2-l3-beak-tool-test",
+          "title": "Which beak for which food",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can test model beaks on model foods, tally the results, and use them to argue that the shape of a beak suits a bird to some foods and not others.",
+          "vocabulary": [
+            "model",
+            "structure",
+            "function",
+            "compete",
+            "tally"
+          ],
+          "materials": [
+            "Model beaks: tweezers, clothes pegs, spoons, pipettes or straws",
+            "Model foods: beads scattered on a tray of sand, wool pieces pushed into a tray of bagged compost or soil checked for glass, paper scraps floating in a bowl of water, coloured water in narrow bottles",
+            "A paper cup for each pupil as a stomach",
+            "A timer and tally sheets"
+          ],
+          "prep": "Set out the four food stations on tables outdoors, or on the ground with trays.",
+          "steps": [
+            {
+              "title": "Recall",
+              "minutes": 5,
+              "text": "Pupils write the header and recall the beak shapes from the bird count. Explain that the tools are models: each stands for a kind of beak, and the model will be judged at the end."
+            },
+            {
+              "title": "Round one",
+              "minutes": 10,
+              "text": "Each group has one kind of tool. Groups spend one minute at each station, moving food into their cups with the tool only, then tally what they got. A straw is dipped into the coloured water and closed with a finger over the top to lift it; it does not go near the mouth."
+            },
+            {
+              "title": "Swap beaks",
+              "minutes": 10,
+              "text": "Groups change tools and repeat, so every food is tried with at least two beaks by each group."
+            },
+            {
+              "title": "Results",
+              "minutes": 10,
+              "text": "Build a class table of beaks against foods. Pupils circle the best beak for each food and draw a bar graph for one food."
+            },
+            {
+              "title": "Back to real birds",
+              "minutes": 10,
+              "text": "Pupils match each tool to a bird on the school's list by the shape of its beak. Show the grey heron sheet as a worked example of a long, spear-like beak. Ask: “If two birds have different beaks, do they need to compete for the same food? What does a real beak do that a peg cannot?” Each pupil writes an argument using the class table."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Match each model beak to a bird listed for your school."
+            },
+            {
+              "href": "/species/ardea-cinerea",
+              "label": "Grey heron",
+              "why": "A worked example of a beak built for one way of feeding."
+            },
+            {
+              "href": "/checklists",
+              "label": "Checklists",
+              "why": "Browse bird families and find a beak like each of the four tools."
+            }
+          ],
+          "record": "The class table, one bar graph and a list matching each tool to a local bird.",
+          "check": [
+            "Arguments quote numbers from the class table.",
+            "Pupils say that no beak was best at every food.",
+            "Pupils name one way the model falls short of a real beak."
+          ],
+          "extend": "Design a fifth beak from classroom materials for a food none of the four could manage.",
+          "adapt": "The stations work on tables indoors as well as in any paved yard. A pupil with limited grip uses larger tools, such as kitchen tongs or a ladle, and the result is entered as another beak.",
+          "safety": [
+            "Beads, wool and paper scraps are equipment: nothing goes in mouths. Count everything back in so that no piece is left where an animal could swallow it.",
+            "Wipe up spilled water.",
+            "Straws are used as droppers with a finger over the top and are never put to the mouth.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-u3",
+      "title": "Sense and respond",
+      "question": "How does an animal know what is happening around it, and what does it do next?",
+      "weeks": 6,
+      "summary": "Pupils map sounds, test which conditions a small animal settles in and record what sets off the behaviour of animals around the school. Each lesson ends with the same model: a sense picks something up, the brain deals with it, the body responds.",
+      "lessons": [
+        {
+          "slug": "g4-u3-l1-sound-map",
+          "title": "A map made with ears",
+          "minutes": 40,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can draw a sound map, sort the sounds by source, and describe with a diagram how one sound was sensed, processed and answered with a response.",
+          "vocabulary": [
+            "sense organ",
+            "stimulus",
+            "response",
+            "source",
+            "signal"
+          ],
+          "materials": [
+            "A card or clipboard for each pupil",
+            "Paper with an X in the centre",
+            "Pencils",
+            "Sit mats"
+          ],
+          "steps": [
+            {
+              "title": "Header and places",
+              "minutes": 5,
+              "text": "Pupils write the header. They sit apart, all facing the same way so that maps can be compared. The X is the listener."
+            },
+            {
+              "title": "Listen and map",
+              "minutes": 8,
+              "text": "For five silent minutes pupils mark each sound where it seems to come from, with a symbol, not a word. Distance from the X shows how far away it is; the size of the symbol shows how loud."
+            },
+            {
+              "title": "Key and count",
+              "minutes": 7,
+              "text": "Pupils add a key and count natural sounds against human-made ones. They circle any sound that was one animal signalling to another."
+            },
+            {
+              "title": "Change your ears",
+              "minutes": 5,
+              "text": "Pupils cup their hands behind their ears, then in front facing backwards, and note what changes. Ask: “Which animals have ears that do this by themselves, and what does it gain them?”"
+            },
+            {
+              "title": "From sound to action",
+              "minutes": 10,
+              "text": "Ask: “Which sound made you turn your head? Which did you ignore?” Each pupil draws a chain for one sound: source, ear, brain, response. They draw a second chain for a bird that hears another bird's alarm."
+            },
+            {
+              "title": "Compare",
+              "minutes": 5,
+              "text": "Neighbours compare maps: which sounds did both record and which only one? Ask why two listeners in nearly the same place differ."
+            }
+          ],
+          "method": "sound-map",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Play the songs of birds listed for your school and match them to marks on the map."
+            },
+            {
+              "href": "/shelves/songbird",
+              "label": "The Choir",
+              "why": "Choose one singer and read what its voice is used for."
+            }
+          ],
+          "record": "One map with its key, the count of natural and human-made sounds, and one sound-to-action chain.",
+          "check": [
+            "Maps use position and size to show direction, distance and loudness.",
+            "Chains include the sense organ, the brain and the response, in that order.",
+            "Pupils can give one sound an animal would act on and say what it would do."
+          ],
+          "extend": "Repeat the map at the same spot at a different time of day and compare the two.",
+          "adapt": "A city yard gives a full map, and the balance of human-made and natural sounds is itself the finding. In rain, map from under a shelter or at an open window. A pupil with hearing loss makes a movement map instead, marking what moved and where, and draws the same chain for sight. A pupil who cannot sit on the ground uses a chair or bench.",
+          "safety": [
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-2"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u3-l2-damp-or-dry",
+          "title": "Damp or dry, dark or light",
+          "minutes": 45,
+          "setting": "both",
+          "when": "When small animals can be found under wood, stones or pots",
+          "strand": "lives",
+          "objective": "Pupils can test which conditions a small animal ends up in, record where it settles as a tally, and explain the response as information received and acted on.",
+          "vocabulary": [
+            "stimulus",
+            "response",
+            "moisture",
+            "antenna",
+            "tally"
+          ],
+          "materials": [
+            "A shallow tray or box lid for each group",
+            "Paper towel, water and a sheet of card",
+            "Soft paintbrushes, spoons and clear pots with air holes",
+            "A timer and tally sheets"
+          ],
+          "prep": "Find where small crawling animals shelter at your school: under logs, bricks, planters or doormats. Woodlice are one example in many countries; use whatever harmless kind is common. Check which local animals sting or bite. Choose a level, shaded spot beside the shelter for the trays.",
+          "steps": [
+            {
+              "title": "Find and describe",
+              "minutes": 7,
+              "text": "Outside, pupils write the header. They look at where the animals are sheltering and describe it exactly: dark or light, damp or dry. Nothing is collected yet."
+            },
+            {
+              "title": "Predict and set up",
+              "minutes": 8,
+              "text": "From where the animals were found, pupils predict which side of a tray they will choose and write a reason. Half the groups prepare a damp-or-dry tray: damp paper towel on one half, dry on the other. The other half prepare a dark-or-light tray: dry paper throughout, with card shading one half. Trays are set down in the shade beside the shelter and are ready before any animal is moved."
+            },
+            {
+              "title": "Test",
+              "minutes": 8,
+              "text": "Each group moves five animals of one kind into the middle of its tray with brush and spoon. Every thirty seconds for three minutes pupils tally how many are on each side."
+            },
+            {
+              "title": "Return",
+              "minutes": 3,
+              "text": "Straight after the last tally the animals go back to the exact place they came from. No animal is used for a second test."
+            },
+            {
+              "title": "Class totals",
+              "minutes": 9,
+              "text": "Back indoors, add up the tallies from all the groups that ran each test. Ask whether the groups agreed with one another, and why several small tests are worth more than one."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Pupils draw a chain: dampness or light, the animal's senses, its brain, what it did. Ask: “How does ending up in the dark and damp help this animal stay alive? What else might explain the result?”"
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find the animal tested, or its nearest relative on the school's list, and read where it lives."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name from a photograph of the animal in its pot."
+            }
+          ],
+          "record": "Where the animals were found, the two tally tables with class totals, and one stimulus-to-response chain.",
+          "check": [
+            "Tallies are taken every thirty seconds, not only at the end.",
+            "Explanations link the response to survival, such as not drying out.",
+            "Pupils suggest one other thing that could explain where the animals went."
+          ],
+          "extend": "Design a third test, such as rough against smooth, and say what would have to be kept the same.",
+          "adapt": "With no green space, look under planters, loose bricks and doormats. If nothing is found, watch ants on paving and record what they do when a twig is laid across their path, without harming them. In bad weather run the test under a shelter or just inside a doorway: the trays are made ready first, and the animals are brought for the three minutes and returned straight after. A pupil who cannot go outside or kneel has the tray on a table and keeps the tally.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "No bare hands under logs or stones. Wash hands afterwards.",
+            "Each animal is out of its shelter for about five minutes, in shade and away from heat, is used for one test only and is returned."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-2"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u3-l3-alert-then-away",
+          "title": "Alert, then away",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can record, from a sit spot, what animals did and what set each action off, and model one example as sense, brain and response.",
+          "vocabulary": [
+            "alert",
+            "stimulus",
+            "response",
+            "behaviour",
+            "signal"
+          ],
+          "materials": [
+            "Sit mats",
+            "Journals and pencils",
+            "A clean blindfold for each guard, and a bunch of keys"
+          ],
+          "steps": [
+            {
+              "title": "Header and table",
+              "minutes": 5,
+              "text": "Pupils write the header and rule four columns: time, what happened, which animal responded, what it did."
+            },
+            {
+              "title": "Sit spot",
+              "minutes": 12,
+              "text": "Ten silent minutes at sit spots. Pupils record every pair they see: a door bangs and birds fly up; a shadow passes and a fly takes off; one bird calls and another answers. Nobody causes a response on purpose."
+            },
+            {
+              "title": "Sort by sense",
+              "minutes": 6,
+              "text": "Gather and collect the pairs. Sort them by the sense the animal seems to have used: sight, hearing, touch, smell."
+            },
+            {
+              "title": "The listening game",
+              "minutes": 12,
+              "text": "One pupil sits blindfolded with the keys on the ground in front. One at a time, others try to walk up and lift the keys. The guard points at any sound; a stalker who is pointed at goes back. Play three rounds. Ask: “Which sense did the guard use? What gave the stalkers away? How would ears that turn help?”"
+            },
+            {
+              "title": "Model",
+              "minutes": 10,
+              "text": "Each pupil draws one observed pair as a chain: stimulus, sense organ, brain, response, and writes how the response helps the animal survive. They draw a second chain for the guard in the game."
+            }
+          ],
+          "method": "sit-spot",
+          "near": [
+            "birds",
+            "mammals"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Listen to the birds listed for your school and note which calls made other birds in the yard react."
+            },
+            {
+              "href": "/species/tyto-alba",
+              "label": "Western barn owl",
+              "why": "A worked example of a hunter that relies on hearing; read how its senses are described."
+            }
+          ],
+          "record": "The class list of what-happened and what-it-did pairs, sorted by sense, with one chain diagram.",
+          "check": [
+            "Pupils record what the animal did, not what it felt.",
+            "Each chain names a sense organ and a response.",
+            "Pupils explain how the response helps the animal stay alive or find food."
+          ],
+          "extend": "Over the next three sit spots, note how close a person can walk before a bird moves off, without ever walking at the bird.",
+          "adapt": "In a paved yard, birds on roofs, insects at planters and a dog seen through the fence all give usable pairs. In rain, sit at windows or under a shelter and play the game in a hall. A pupil who cannot sit on the ground uses a chair or bench, and a pupil who cannot go outside records from a window.",
+          "safety": [
+            "Sit spots stay in the adult's line of sight. Check the ground before sitting.",
+            "Play the game on clear, level ground. Stalkers walk.",
+            "No one startles or chases an animal to get a response.",
+            "A pupil may close their eyes instead of wearing the blindfold, and each guard has a clean one."
+          ],
+          "standards": {
+            "ngss": [
+              "4-LS1-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g4-u4",
+      "title": "The shape of the land",
+      "question": "What is slowly changing the ground under our feet?",
+      "weeks": 6,
+      "summary": "Pupils map the cracks, worn paths and washed-out soil of their own grounds, test how plant cover protects a slope, and read layers as a record of time. They find that land is shaped by water, wind, ice and living things, a little at a time.",
+      "lessons": [
+        {
+          "slug": "g4-u4-l1-wear-and-tear",
+          "title": "Wear and tear: a map of change",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year; soon after rain is best",
+          "strand": "noticing",
+          "objective": "Pupils can find, measure and map evidence of weathering, erosion and deposition in the school grounds and give the likely cause of each.",
+          "vocabulary": [
+            "weathering",
+            "erosion",
+            "deposition",
+            "sediment",
+            "evidence"
+          ],
+          "materials": [
+            "An outline plan of the site for each pair",
+            "Coloured pencils",
+            "Rulers and a tape measure",
+            "Journals",
+            "A handful of dry soil and a cup of water",
+            "A camera if there is one"
+          ],
+          "prep": "Walk the grounds for cracks lifted by roots, worn paths, channels below downpipes, silt beside drains, flaking walls or steps, moss and lichen on stone, bare soil under trees and hollows where puddles form.",
+          "steps": [
+            {
+              "title": "Header and three words",
+              "minutes": 7,
+              "text": "Pupils write the header. Teach three words with a handful of dry soil: breaking it up is weathering, pouring water to carry it off is erosion, the place it settles is deposition."
+            },
+            {
+              "title": "Hunt",
+              "minutes": 15,
+              "text": "Pairs walk the site with the plan and find at least four pieces of evidence. Each is marked on the plan with a number and a symbol for weathering, erosion or deposition."
+            },
+            {
+              "title": "Measure one",
+              "minutes": 8,
+              "text": "Each pair chooses one find and measures it: the width of a crack in millimetres, the depth of a channel, the length of a worn path, the spread of a patch of silt. They draw it to scale."
+            },
+            {
+              "title": "What did it",
+              "minutes": 10,
+              "text": "Gather and sort the finds by cause: water, wind, ice or heat, plants, feet and wheels. Ask for the evidence each time. Ask: “Which cause is doing the most here?”"
+            },
+            {
+              "title": "Mark for return",
+              "minutes": 5,
+              "text": "The class chooses three finds to measure again in ten weeks and writes exactly where and how each was measured."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name for the moss, lichen or plant growing in a crack."
+            },
+            {
+              "href": "/species/xanthoria-parietina",
+              "label": "Common orange lichen",
+              "why": "A worked example of a living thing that grows on bare stone; check whether lichens are on your school's walls."
+            },
+            {
+              "href": "/me/map",
+              "label": "Journal map",
+              "why": "The teacher pins the three places chosen for measuring again."
+            }
+          ],
+          "record": "The marked plan with its key and date, and three measurements with exact places for the return visit.",
+          "check": [
+            "Pupils use weathering, erosion and deposition for three different things.",
+            "Each cause named is backed by something seen, such as a root under a lifted slab.",
+            "Measurements carry units and a note of where they were taken."
+          ],
+          "extend": "Measure the three places again after ten weeks and work out how much each changed.",
+          "adapt": "A paved yard is the best site for this lesson: cracks, drains, worn steps and flaking walls are all evidence. In heavy rain watch from doorways where water runs and what it carries, then map on a dry day. A pupil who cannot go outside maps what can be seen from the windows and measures from photographs taken by the teacher with a ruler in the picture.",
+          "safety": [
+            "Keep away from roads and from drains with loose or open covers; follow the school's own risk assessment near them.",
+            "No fingers in cracks or under slabs.",
+            "Agree the edges and a recall signal before pairs spread out, and keep every pair in an adult's sight.",
+            "Silt, puddles and drain water are measured with a ruler and not touched.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "4-ESS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u4-l2-rain-on-a-slope",
+          "title": "Rain on a slope",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year, on a dry day",
+          "strand": "people",
+          "objective": "Pupils can run a fair test comparing how much soil water carries off bare ground and covered ground, and use the result to propose how to protect a slope.",
+          "vocabulary": [
+            "runoff",
+            "sediment",
+            "slope",
+            "variable",
+            "ground cover"
+          ],
+          "materials": [
+            "Three matching trays with a notch cut in one end",
+            "Soil or potting compost",
+            "Cress or grass seed, sown in one tray two weeks before",
+            "Dead leaves",
+            "A watering can with a rose, a measuring jug and three clear plastic jars",
+            "A block to tilt the trays, a ruler, a timer and white paper"
+          ],
+          "prep": "Two weeks ahead, pupils sow one tray thickly with cress or grass. On the day, fill the other two with the same soil to the same depth and cover one with dead leaves.",
+          "steps": [
+            {
+              "title": "Header and prediction",
+              "minutes": 6,
+              "text": "Pupils write the header and recall the bare patches on last lesson's map. Show the three trays: bare soil, soil under dead leaves, soil with growing plants. Pupils predict which will lose most soil and why."
+            },
+            {
+              "title": "Make it fair",
+              "minutes": 7,
+              "text": "The class agrees what stays the same: the tilt, one litre of water, the height it is poured from, the time taken to pour. Only the cover changes."
+            },
+            {
+              "title": "Rain",
+              "minutes": 11,
+              "text": "Pour the water over each tray in turn with a jar under the notch. Pupils time how long it takes for water to start running out and watch what the surface does."
+            },
+            {
+              "title": "Measure",
+              "minutes": 9,
+              "text": "For each jar pupils record how much water ran off and its colour against white paper: clear, cloudy or muddy. They leave the jars to settle and measure the depth of sediment at the end of the day."
+            },
+            {
+              "title": "Explain",
+              "minutes": 7,
+              "text": "Ask: “What did the plants and the dead leaves do to the water?” Pupils write a claim with numbers from the table."
+            },
+            {
+              "title": "Apply",
+              "minutes": 5,
+              "text": "Pupils return to the wear-and-tear map, choose one eroding place in the grounds and propose a cover for it."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Find low plants that will grow in the school's climate and could cover bare ground."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the sown tray from sowing to test day."
+            }
+          ],
+          "record": "A table of runoff volume, water colour and sediment depth for the three trays, and the class's proposal for one place in the grounds.",
+          "check": [
+            "Pupils name what was changed and at least three things kept the same.",
+            "Claims quote the measurements.",
+            "Proposals follow from the result, not from a guess."
+          ],
+          "extend": "Test a steeper tilt with the bare tray only and compare the sediment.",
+          "adapt": "The trays hold all the soil, so the test works on paving. In rain, run it under a shelter or over a large tub indoors. A pupil who cannot kneel works with the trays on a table and reads the jars.",
+          "safety": [
+            "Use bagged compost or soil that has been checked for glass. Wash hands afterwards.",
+            "Mop up spilled water on hard surfaces.",
+            "Use plastic jars and jugs outdoors, not glass."
+          ],
+          "standards": {
+            "ngss": [
+              "4-ESS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g4-u4-l3-reading-the-layers",
+          "title": "Reading the layers",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Pupils can make layers settle in a jar, draw and measure them, and use the order of layers and fossils in a picture of a rock face to say what came first and how the place changed.",
+          "vocabulary": [
+            "layer",
+            "sediment",
+            "settle",
+            "fossil",
+            "sequence"
+          ],
+          "materials": [
+            "Clear plastic jars with lids",
+            "A cup of soil for each group, or a mix of gravel, sand and soil",
+            "A spoonful of sand, or of soil of a different colour, for each group",
+            "Water and rulers",
+            "Two drawings on a sheet: a rock face with three layers (plant fossils at the bottom, none in the middle, sea shells at the top), and a canyon with a river at the bottom cutting through layers"
+          ],
+          "prep": "Draw or print the two pictures. Agree with the school where soil may be taken from, and choose ground that dogs and cats do not use. Look for layers on site: a bank, the edge of a path, a stone wall, the bed of a dry puddle.",
+          "steps": [
+            {
+              "title": "Collect and look",
+              "minutes": 9,
+              "text": "Outside, pupils write the header. Each group takes a cup of soil from the agreed place. The class looks at any layers on site and each pupil sketches one set with the top and bottom labelled."
+            },
+            {
+              "title": "Shake",
+              "minutes": 5,
+              "text": "Groups put the soil in a jar, fill it with water, shake for thirty seconds and set it down where it will not be moved."
+            },
+            {
+              "title": "Watch and draw",
+              "minutes": 12,
+              "text": "Pupils draw the jar after one minute and after five, measuring each layer. Then they tip in the spoonful of sand or different soil, without shaking, and watch it settle on top. Ask: “Which layer was laid down first? Which is the newest? Where is the oldest layer in a pile that has not been disturbed?” Say how the jar differs from rock: in the jar the heaviest grains sank first within minutes, while layers of rock were laid down one after another over thousands or millions of years."
+            },
+            {
+              "title": "Read the rock face",
+              "minutes": 11,
+              "text": "Pairs study the first picture and write the order of events: what the place was like when each layer formed, and the evidence. For the second picture ask: “Which is older, the layers or the canyon? What made the canyon?”"
+            },
+            {
+              "title": "Write",
+              "minutes": 8,
+              "text": "Each pupil completes: “The oldest layer is … because …” and “This place was once … and later became …” Groups take a last measurement and leave the jars until tomorrow."
+            }
+          ],
+          "method": "journal-page",
+          "near": [],
+          "library": [
+            {
+              "href": "/shelves/ancient",
+              "label": "The Old Ones",
+              "why": "Living things whose relatives are found as fossils in old layers."
+            },
+            {
+              "href": "/species/nautilus-pompilius",
+              "label": "Chambered nautilus",
+              "why": "A worked example of a living shelled sea animal, to compare with shell fossils found in rock that is now dry land."
+            }
+          ],
+          "record": "Two timed drawings of the jar with measurements, a third showing the added layer, and the written order of events for the rock face.",
+          "check": [
+            "Pupils say the lowest layer was laid down first and is therefore the oldest, and that the added layer on top is the newest.",
+            "Pupils use the kind of fossil in a layer to say whether the place was land or sea.",
+            "Pupils explain that the canyon must be younger than the layers it cuts through."
+          ],
+          "extend": "Look at the jar next day and explain the cloudy water still above the top layer.",
+          "adapt": "With no soil on site, use potting compost mixed with sand and gravel, and look for layers in walls, kerbs and the beds of dry puddles. In bad weather the teacher collects the soil beforehand and the lesson runs indoors. A pupil who cannot go outside keeps the timer and draws the jar.",
+          "safety": [
+            "Digging and trowels need the school's own risk assessment; take soil only where the school allows.",
+            "Use plastic jars. Wash hands after handling soil.",
+            "Cover cuts and grazes before handling soil, and wash hands with soap and water afterwards.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": [
+              "4-ESS1-1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

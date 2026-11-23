@@ -1,0 +1,1088 @@
+{
+  "id": "k",
+  "overview": "Kindergarten is about learning to stop and use the senses. Children look, listen, touch and smell outdoors, say what they notice, and begin to sort the world into living and not living. By the end of the year they can say what plants and animals need, and can read a simple weather chart they have kept themselves.",
+  "outcomes": [
+    "By the end of the year pupils can use sight, hearing, touch and smell to describe something outdoors, and know that nothing found outdoors goes in the mouth.",
+    "By the end of the year pupils can say “I notice” and “I wonder” about an object or a view without being prompted.",
+    "By the end of the year pupils can sort found things into living, once living and never living, and give a reason.",
+    "By the end of the year pupils can describe today's weather and say what the class chart shows about the last few weeks.",
+    "By the end of the year pupils can say that animals need food, water, air and shelter, and that plants need water and light.",
+    "By the end of the year pupils can watch a small animal without harming it and put it back where it was found."
+  ],
+  "routines": [
+    {
+      "method": "weather-log",
+      "how": "Each morning two children look at the sky from the same doorway and put picture cards for cloud, rain and wind on the class chart."
+    },
+    {
+      "method": "sit-spot",
+      "how": "Once a week every child sits in the same place for three minutes, then tells the class one thing seen or heard."
+    },
+    {
+      "method": "notice-wonder",
+      "how": "Every outdoor session opens with “I notice” and “I wonder”, spoken in pairs, and the teacher writes one of each in the class journal."
+    }
+  ],
+  "units": [
+    {
+      "id": "gk-u1",
+      "title": "Senses outdoors",
+      "question": "What can I find out with my eyes, my ears, my hands and my nose?",
+      "weeks": 8,
+      "summary": "Children learn the rules for being outdoors and practise using one sense at a time. They sort what they find by colour, shape and texture, and each child is given a sitting place to return to all year.",
+      "lessons": [
+        {
+          "slug": "gk-u1-l1-slow-walk",
+          "title": "A slow walk",
+          "minutes": 25,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can name the sense they are using and say one thing they found out with each of sight, hearing, touch and smell.",
+          "vocabulary": [
+            "senses",
+            "notice",
+            "look",
+            "listen",
+            "touch",
+            "smell"
+          ],
+          "materials": [
+            "A route of about fifty steps, walked beforehand",
+            "A rope or chalk line to mark the edge of the route",
+            "The class journal and a thick pen"
+          ],
+          "prep": "Walk the route first. Choose three safe things to touch and one safe thing to smell, and check for thorns, stinging plants, glass and animal mess.",
+          "steps": [
+            {
+              "title": "Gather",
+              "minutes": 4,
+              "text": "Stand in a circle at the door. Point to eyes, ears, hands and nose in turn and name each sense. Say the rule together: “We look, we listen, we touch what the teacher shows us, and nothing goes in our mouths.” Show the edge of today's route."
+            },
+            {
+              "title": "Eyes",
+              "minutes": 5,
+              "text": "Walk slowly in a line and stop twice. Ask for the smallest thing anyone can see, then the highest thing, then something that is moving. Children point and say “I see…”"
+            },
+            {
+              "title": "Ears",
+              "minutes": 4,
+              "text": "Stop and stand still. Everyone closes their eyes and holds up a fist. Each time they hear a new sound they put up one finger. After one minute, open eyes and compare fingers. Name the sounds together."
+            },
+            {
+              "title": "Hands",
+              "minutes": 6,
+              "text": "Lead the class to the three things you chose, such as bark, a leaf still on its plant and a stone. Each child touches with one finger, then with the whole hand. Collect a word for each: rough, smooth, cold, bumpy, damp."
+            },
+            {
+              "title": "Nose",
+              "minutes": 3,
+              "text": "Rub the grass or leaf you checked beforehand between your own fingers and let children smell your hand, or smell damp soil or a wet wall together. Ask “What does it smell like?” and accept any answer."
+            },
+            {
+              "title": "Share",
+              "minutes": 3,
+              "text": "Back at the door, each child tells a partner one thing they noticed. Write four of them in the class journal, one for each sense, with the date."
+            }
+          ],
+          "method": "senses-walk",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look up a plant the class touched or smelled and show its picture on the board."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The senses walk set out step by step, to use again through the year."
+            }
+          ],
+          "record": "The date, the weather, and one thing the class found out with each sense, written by the teacher.",
+          "check": [
+            "Children name the sense they used: “I heard it”, “I felt it”.",
+            "Children describe what is there (“it is bumpy”) rather than what they like or dislike.",
+            "By the end, every child keeps the rule about mouths without being reminded."
+          ],
+          "extend": "Ask children to listen for one sound on the way home and tell the class about it the next day.",
+          "adapt": "In a paved yard, touch a brick wall, a metal post, a tree trunk or a weed in a crack, and smell rain on tarmac or soil in a planter. In heavy rain, do the walk under a covered way or at open windows and doors. A pupil who cannot walk the route can be given a tray with three touch objects (fallen material only) and can sit at the door for the listening minute.",
+          "safety": [
+            "Nothing goes in mouths. Say it at the start of every outdoor session.",
+            "The adult chooses what is touched and smelled and checks it first. Children do not crush or smell plants they have chosen themselves.",
+            "Wash hands when you come in."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "gk-u1-l2-colours-and-textures",
+          "title": "Colours, shapes and textures",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can sort fallen natural objects by colour, by shape and by texture, and say the rule they used.",
+          "vocabulary": [
+            "sort",
+            "colour",
+            "shape",
+            "texture",
+            "rough",
+            "smooth"
+          ],
+          "materials": [
+            "A paper bag or tray for each pair",
+            "Three hoops or chalk circles",
+            "Squares of coloured paper or paint sample cards in six colours",
+            "A cloth bag for the feely game",
+            "The class journal"
+          ],
+          "prep": "Check the collecting area for glass, animal mess and plants that sting or prickle. If the ground is bare, scatter a basket of fallen leaves, twigs, cones, seed cases and stones gathered elsewhere.",
+          "steps": [
+            {
+              "title": "Colour match",
+              "minutes": 6,
+              "text": "Give each pair one coloured square. They look for something outdoors of the same colour and stand beside it without picking it. Walk round and let each pair show their match. Ask “Is it exactly the same, or a little lighter or darker?”"
+            },
+            {
+              "title": "Collect",
+              "minutes": 6,
+              "text": "Each pair fills a bag with ten things that have already dropped to the ground: leaves, twigs, seed cases, stones, bark. Say the rule: “Only from the ground. Nothing from a living plant.”"
+            },
+            {
+              "title": "Sort",
+              "minutes": 8,
+              "text": "Tip the finds beside the hoops. Sort by colour first, as a class. Mix them up. Ask a child to choose a new rule and sort again: by shape (round, long, pointed), then by feel (rough, smooth)."
+            },
+            {
+              "title": "Feely bag",
+              "minutes": 6,
+              "text": "Put one find in the cloth bag without the class seeing. A child feels it and describes it using texture and shape words only. The class guesses which pile it belongs to."
+            },
+            {
+              "title": "Record and return",
+              "minutes": 4,
+              "text": "Draw one sort in the class journal as circles with a few objects sketched in each, and write the rule underneath in the children's words. Scatter the finds back where they came from."
+            }
+          ],
+          "method": "found-object-sort",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Show the class that scientists sort living things into groups too, as they have just done."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Look at one old drawing of a leaf or a shell and name its colours and shapes together."
+            }
+          ],
+          "record": "A drawing of one sort with its rule, for example “smooth things and rough things”, and the date.",
+          "check": [
+            "A child can say the rule for a pile: “These are all pointed.”",
+            "Children can sort the same objects again by a different rule when asked.",
+            "Children use at least two texture words correctly."
+          ],
+          "extend": "Leave a sorting tray and a basket of fallen finds on a table for a week so children can sort in their own way.",
+          "adapt": "In a paved yard, bring in a basket of fallen leaves, twigs and stones from a park, and match colours against walls, lichen, moss and weeds. In bad weather, sort the basket indoors on a sheet. A pupil who cannot bend or kneel sorts on a tray at table height while a partner collects.",
+          "safety": [
+            "Fallen material only. Feathers and fungi are looked at where they lie and are not picked up.",
+            "Some seeds and berries are poisonous. Nothing goes in mouths, and hands are washed afterwards.",
+            "A basket left out for free sorting holds only finds the adult has checked, with no berries or small seeds, and hands are washed after using it."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "gk-u1-l3-sitting-place",
+          "title": "My sitting place",
+          "minutes": 20,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can sit still and quiet in their own place for three minutes and say one thing they saw or heard from it.",
+          "vocabulary": [
+            "still",
+            "quiet",
+            "sound",
+            "near",
+            "far"
+          ],
+          "materials": [
+            "A sit mat for each child: a square of carpet, or folded newspaper in a plastic bag",
+            "A bell or shaker for the signal",
+            "The class journal"
+          ],
+          "prep": "Choose an area where every child can sit a few steps apart and still be seen. Check the ground for ants' nests, glass and animal mess.",
+          "steps": [
+            {
+              "title": "Practise",
+              "minutes": 4,
+              "text": "At the door, practise one minute of stillness. Say: “Still bodies let the birds and insects come back.” Show the signal that ends the sit."
+            },
+            {
+              "title": "Choose a place",
+              "minutes": 4,
+              "text": "Walk to the area. Place children one at a time, a few steps apart, facing away from each other. Each puts down a mat. Tell them: “This is your place all year.”"
+            },
+            {
+              "title": "Sit",
+              "minutes": 3,
+              "text": "Three minutes of silence. Children watch and listen. For each new sound, one finger goes up. Stand where all can see you and stay still yourself."
+            },
+            {
+              "title": "Share",
+              "minutes": 5,
+              "text": "At the signal, gather with the mats. Go round the circle. Each child finishes the sentence “From my place I noticed…” Ask who heard a sound from near and who heard one from far away."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Write the date and the weather in the class journal and list the sounds and sights the class named. Draw a quick plan of the places, marked with first names or initials only, on paper kept by the teacher; do not photograph or upload it."
+            }
+          ],
+          "method": "sit-spot",
+          "near": [
+            "birds",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Play the song of one bird listed for your school and ask whether anyone heard it from their place."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs anything the class could name, so the year's list grows."
+            }
+          ],
+          "record": "The date, the weather, what was seen and heard from the sitting places, and a plan of the places, marked with first names or initials only, kept on paper by the teacher and not photographed or uploaded.",
+          "check": [
+            "Children stay in place and silent for the three minutes.",
+            "Each child reports something they sensed themselves, not something a friend said.",
+            "Over the weeks, children begin to say what is the same and what has changed."
+          ],
+          "extend": "Repeat weekly. Add half a minute every few weeks until the class can sit for five.",
+          "adapt": "In a paved yard, places can be along a wall, by a fence with a view of a street tree, or beside planters. The sky, the wind and passing birds are enough to notice. In bad weather, sit at windows or under a covered way with the door open. A pupil who cannot sit on the ground uses a chair or wheelchair in a fixed place of their own.",
+          "safety": [
+            "Every place stays in the adult's line of sight.",
+            "Check the ground before sitting every time, not only the first time."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "gk-u2",
+      "title": "Today's weather",
+      "question": "What is the sky doing today?",
+      "weeks": 8,
+      "summary": "Children start a class weather chart and keep it going for the rest of the year. They find out by touch what sunlight does to the ground, then count up their chart to say what the weather has mostly been.",
+      "lessons": [
+        {
+          "slug": "gk-u2-l1-weather-watchers",
+          "title": "Weather watchers",
+          "minutes": 25,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Pupils can describe today's weather using words for cloud, rain, wind and warmth, and place the matching pictures on the class chart.",
+          "vocabulary": [
+            "weather",
+            "cloud",
+            "wind",
+            "rain",
+            "warm",
+            "cold"
+          ],
+          "materials": [
+            "A wall chart with a row for each school day",
+            "Picture cards: clear sky, some cloud, covered sky, rain, snow, fog, still, breezy, windy",
+            "A ribbon or strip of light cloth for each pair, held in the hand or tied to a short, blunt stick",
+            "An outdoor thermometer with its scale coloured in four bands: cold, cool, warm, hot"
+          ],
+          "prep": "Choose the spot the class will use every day: the same doorway, facing the same way. Colour the thermometer scale in four bands so children can read it without numbers.",
+          "steps": [
+            {
+              "title": "Look up",
+              "minutes": 5,
+              "text": "Stand at the chosen spot. Ask “How much of the sky is covered?” Children answer with their hands: open for clear, half closed for some cloud, fists for covered. Look at the sky well away from the sun, never at the sun."
+            },
+            {
+              "title": "Feel the wind",
+              "minutes": 6,
+              "text": "Each pair holds up a ribbon. Is it hanging, lifting or streaming? Look at leaves, flags or litter for the same clues. Children turn to face the wind and point to where it is coming from."
+            },
+            {
+              "title": "Wet or dry",
+              "minutes": 4,
+              "text": "Look at the ground. Find a puddle, a damp patch or a dry dusty one. Hold out a hand: is anything coming down from the sky?"
+            },
+            {
+              "title": "Warm or cold",
+              "minutes": 4,
+              "text": "Read the thermometer in the shade together by its colour band. Ask how faces and hands feel."
+            },
+            {
+              "title": "Chart it",
+              "minutes": 6,
+              "text": "Back inside, choose today's cards for sky, rain and wind and fix them on the chart. Say a weather sentence together: “Today is covered, dry and breezy.” Name two weather watchers for tomorrow."
+            }
+          ],
+          "method": "weather-log",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "The teacher looks up ten years of weather for the school's location and tells the class what is usual at this time of year."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The weather log set out step by step."
+            }
+          ],
+          "record": "One row of the weather chart each school day: sky, rain or none, wind, and the thermometer's colour band.",
+          "check": [
+            "Children choose the right card for today's sky without help.",
+            "Children give evidence for wind: “The ribbon is streaming”, not only “It is windy”.",
+            "Children say a whole weather sentence using two or three of the new words."
+          ],
+          "extend": "Leave a straight-sided pot outside and look each morning to see whether rain has collected in it.",
+          "adapt": "This needs only sky, so it works in any yard. In severe weather, observe from a window or doorway; watching rain run down glass and gutters counts. A pupil who stays indoors is the chart keeper and questions the watchers when they return.",
+          "safety": [
+            "Never look at the sun. Say so each time the class looks up.",
+            "Follow the school's policy for sun, cold and storms, and stay in if there is lightning.",
+            "Ribbon sticks are short and blunt, held at arm's length and kept away from faces."
+          ],
+          "standards": {
+            "ngss": [
+              "K-ESS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "gk-u2-l2-warm-and-cool",
+          "title": "Warm places, cool places",
+          "minutes": 25,
+          "setting": "outdoors",
+          "when": "On a sunny day",
+          "strand": "seasons",
+          "objective": "Pupils can find by touch that ground in sunlight is warmer than ground in shade, and say that the sun warms it.",
+          "vocabulary": [
+            "sun",
+            "shade",
+            "shadow",
+            "warm",
+            "cool"
+          ],
+          "materials": [
+            "Chalk",
+            "A tray of dry soil or sand and a tray of water",
+            "The class journal"
+          ],
+          "prep": "On a sunny day, walk the grounds mid-morning and find pairs of the same surface in sun and in shade: paving, soil, a wall, a bench. Touch each yourself to be sure none is too hot. Put the two trays out in full sun an hour beforehand. In hot weather run it before the hottest part of the day; surfaces in sun and shade already differ by then.",
+          "steps": [
+            {
+              "title": "Find the shade",
+              "minutes": 5,
+              "text": "Ask children to stand in a sunny place, then in a shady one. Ask “How does your skin feel in each?” Find what is making the shade: a wall, a tree, a cloud."
+            },
+            {
+              "title": "Touch pairs",
+              "minutes": 8,
+              "text": "Go to each pair of surfaces. Children say “warm” or “cool” as a guess, then put a flat hand on the sunny one and on the shady one. Chalk a sun beside warm places and a cloud beside cool ones."
+            },
+            {
+              "title": "Different surfaces",
+              "minutes": 5,
+              "text": "In full sun, touch the soil in its tray, the water in its tray, a stone and a patch of grass or leaves if there is one. Ask which feels warmest and which coolest."
+            },
+            {
+              "title": "Who likes where",
+              "minutes": 4,
+              "text": "Look for living things in each kind of place: plants growing in sun or in shade, insects resting on warm walls, moss in damp shady corners. Ask where the children would choose to sit on a hot day, and on a cold one."
+            },
+            {
+              "title": "Say it and record it",
+              "minutes": 3,
+              "text": "Say together: “The sun warms the ground. Shade keeps it cooler.” Write that in the journal with a count of the chalk suns and clouds."
+            }
+          ],
+          "method": "senses-walk",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Find a plant that wants full sun and one that wants shade, and match them to the places the class marked."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look up one plant found growing in the shade and one found in the sun."
+            }
+          ],
+          "record": "A sentence in the children's words about sun and shade, and the count of warm and cool places.",
+          "check": [
+            "Children predict “warm” or “cool” before touching and are mostly right by the end.",
+            "Children give the sun as the reason a surface is warm.",
+            "Children notice that some surfaces warm more than others in the same sunlight."
+          ],
+          "extend": "Leave one tray of water in sun and one in shade through the morning and feel both before lunch.",
+          "adapt": "A paved yard is ideal, because paving, walls and metal show the difference strongly. If cloud covers the sky, postpone, or compare a floor near a sunny window with one away from it. A pupil who cannot reach the ground touches walls, railings and benches, or holds two stones brought from sun and from shade.",
+          "safety": [
+            "Test every surface yourself first. Metal and dark paving can be hot enough to hurt; if in doubt, children use the back of the hand briefly or do not touch.",
+            "Never look at the sun. Follow the school's sun policy for hats, shade and time outside."
+          ],
+          "standards": {
+            "ngss": [
+              "K-PS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "gk-u2-l3-reading-the-chart",
+          "title": "Reading our weather chart",
+          "minutes": 30,
+          "setting": "both",
+          "when": "After the weather chart has run for at least four weeks",
+          "strand": "seasons",
+          "objective": "Pupils can count the clear, cloudy and wet days on the class chart and say which kind of weather there has been most of.",
+          "vocabulary": [
+            "count",
+            "most",
+            "fewest",
+            "pattern",
+            "chart"
+          ],
+          "materials": [
+            "The class weather chart with at least four weeks filled in",
+            "Cubes or counters in three colours",
+            "Large paper for a block graph",
+            "The class journal"
+          ],
+          "steps": [
+            {
+              "title": "Count the days",
+              "minutes": 7,
+              "text": "Indoors, look at the chart together. Give out one cube for each day: one colour for clear days, one for cloudy days, one for days with rain or snow. Children build three towers."
+            },
+            {
+              "title": "Compare",
+              "minutes": 5,
+              "text": "Stand the towers side by side. Ask “Which is tallest? Which is shortest?” Say the pattern together, for example “We had more cloudy days than clear days.” Draw round the towers on the large paper to make a block graph."
+            },
+            {
+              "title": "Go and look",
+              "minutes": 8,
+              "text": "Go out to the weather spot. Do today's observation. Then look for what the recent weather has done: puddles or cracked dry soil, wet or dusty leaves, snails and worms out after rain, insects flying in the warmth."
+            },
+            {
+              "title": "Then and now",
+              "minutes": 5,
+              "text": "Back at the chart, compare its first week with its last. Ask “Is it warmer or cooler now? Wetter or drier?” Ask what the children wore to school then and what they wear now."
+            },
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Each child tells a partner what they think tomorrow's weather will be and why. Write three predictions in the journal to check the next day."
+            }
+          ],
+          "method": "weather-log",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Compare the class's count with what the last ten years say is usual for the school's location at this time of year."
+            }
+          ],
+          "record": "The block graph, a sentence saying which weather there was most of, and three predictions for tomorrow.",
+          "check": [
+            "Children can say which tower is tallest and what that means about the weather.",
+            "Children use the chart, not memory, to answer “How many wet days?”",
+            "Predictions come with a reason drawn from the chart or from today's sky."
+          ],
+          "extend": "Repeat the count each term and keep the block graphs side by side on the wall.",
+          "adapt": "The chart work is indoors and the outdoor part needs only the weather spot, so any site will do. In severe weather, do the looking from a window. A pupil who cannot go out keeps the towers and checks the watchers' report against the chart.",
+          "safety": [
+            "Never look at the sun when checking the sky."
+          ],
+          "standards": {
+            "ngss": [
+              "K-ESS2-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gk-u3",
+      "title": "Alive or not alive?",
+      "question": "How can I tell if something is alive?",
+      "weeks": 8,
+      "summary": "Children sort what they find into living, once living and never living, and look for what living things do: move, feed, grow and change the place around them. They meet small animals and learn to handle them gently and put them back.",
+      "lessons": [
+        {
+          "slug": "gk-u3-l1-alive-or-not",
+          "title": "Living, once living, never living",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can sort things found outdoors into living, once living and never living, and give one reason for each choice.",
+          "vocabulary": [
+            "living",
+            "alive",
+            "dead",
+            "never living",
+            "grow"
+          ],
+          "materials": [
+            "Three hoops with picture labels: a green leaf, a brown leaf, a stone",
+            "A paper bag for each pair",
+            "A potted plant",
+            "The class journal"
+          ],
+          "prep": "Check the area for glass, animal mess and stinging plants. Lay the hoops where the whole class can stand round them.",
+          "steps": [
+            {
+              "title": "Three hoops",
+              "minutes": 5,
+              "text": "Hold up a stone, a brown leaf from the ground and the potted plant. Ask “Which of these is alive? Which was alive once? Which was never alive?” Put one in each hoop. Ask how the children know."
+            },
+            {
+              "title": "Find and point",
+              "minutes": 7,
+              "text": "In pairs, children walk the area and find one living thing. They do not pick it or catch it. They stand by it and point. Visit several pairs and ask “How do you know it is alive?” Collect their reasons: it grows, it moves, it has new leaves, it feeds."
+            },
+            {
+              "title": "Collect",
+              "minutes": 6,
+              "text": "Each pair collects five things from the ground that are not alive now, and brings them to the hoops."
+            },
+            {
+              "title": "Sort",
+              "minutes": 8,
+              "text": "Sort the finds into the once-living and never-living hoops. Talk about the hard ones: a twig, a shell, a seed, a handful of soil. Let the children argue it out, and put doubtful things on the line between hoops. A seed is a good puzzle: tell them it is alive and waiting."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Draw the three hoops in the class journal with three things in each. Return the finds to the ground."
+            }
+          ],
+          "method": "found-object-sort",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Show that every living thing, from mosses to birds, has a place on one wheel, and that stones and water do not."
+            },
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Look up one living thing the class pointed to."
+            }
+          ],
+          "record": "A drawing of the three hoops with three things in each, and the children's reasons for saying something is alive.",
+          "check": [
+            "Children give a reason linked to life: growing, moving, feeding, making seeds.",
+            "Children place plants in the living hoop even though plants do not walk about.",
+            "Children can explain why a brown leaf and a stone go in different hoops."
+          ],
+          "extend": "Sow a few seeds from a packet in a clear cup so the class can watch a “waiting” seed show that it is alive.",
+          "adapt": "A paved yard still has moss, lichen on walls, weeds in cracks, birds overhead and insects on warm brick. Bring a bag of fallen leaves and stones for the collecting step. In bad weather, sort a prepared tray indoors and look for living things through the window. A pupil who cannot move around the site sorts at a table and sends a partner to check a find.",
+          "safety": [
+            "Living things are pointed to, not picked or caught.",
+            "Feathers and fungi are looked at where they lie; empty shells may be collected once the adult has checked them. Wash hands afterwards.",
+            "Soil for the sort is taken by the adult from a spot checked for animal mess, not scooped up by children.",
+            "Cover cuts and grazes before handling soil, and wash hands with soap and water afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "gk-u3-l2-small-animals",
+          "title": "Small animals under things",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When the ground is damp and not frozen",
+          "strand": "lives",
+          "objective": "Pupils can find a small animal, describe how it moves, and return it unharmed to the place where it was found.",
+          "vocabulary": [
+            "minibeast",
+            "legs",
+            "crawl",
+            "gentle",
+            "shelter"
+          ],
+          "materials": [
+            "A white tray or sheet for each group",
+            "Soft paintbrushes and spoons",
+            "Clear pots",
+            "Hand lenses if there are any",
+            "The class journal"
+          ],
+          "prep": "Find three or four places beforehand: a log, a stone, a planter, a pile of leaves, the foot of a wall. Use the lists for your school to find out which local animals sting or bite, and check each place for them.",
+          "steps": [
+            {
+              "title": "How to be gentle",
+              "minutes": 5,
+              "text": "Show the tools. Say: “These animals are small and we are giants.” Practise lifting a scrap of paper with brush and spoon. Give the rules: no fingers under logs, the adult does the lifting, every animal goes home."
+            },
+            {
+              "title": "Search",
+              "minutes": 8,
+              "text": "At each place the adult lifts the log or stone, tilting it towards themselves. Children look first without touching. Use brush and spoon to move one or two animals into a tray. The adult lowers the log gently back into the same place."
+            },
+            {
+              "title": "Watch",
+              "minutes": 6,
+              "text": "Groups crouch round a tray in the shade for a few minutes. Ask “How does it move? Can you count its legs? Where is it trying to go?” Children copy the movement with a hand."
+            },
+            {
+              "title": "Home again",
+              "minutes": 4,
+              "text": "Straight after the watching, children carry each tray back and tip the animals out gently at the edge of the log or stone they came from, so that they can crawl back under. Check that every tray is empty."
+            },
+            {
+              "title": "What was it doing",
+              "minutes": 4,
+              "text": "Children move like the animal they watched, with their whole body. Ask what the animal was doing under the log: hiding, keeping damp, feeding. Say: “It is alive, so it needs things.” Keep that thought for the next unit."
+            },
+            {
+              "title": "Record",
+              "minutes": 3,
+              "text": "In the journal, draw each kind found and write where it was. Wash hands."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "See which insects, spiders and other small animals are recorded around the school before going out."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs an animal in the tray and checks a likely name on the device."
+            },
+            {
+              "href": "/species/lumbricus-terrestris",
+              "label": "Common earthworm, as an example",
+              "why": "One worked example of a small animal that lives in soil. Show its picture and read the first lines aloud."
+            }
+          ],
+          "record": "What was found, how many of each, and where: under wood, under stone, in leaves, on a wall. The children's words for how each one moved.",
+          "check": [
+            "Children use the brush and spoon, not fingers, and move slowly.",
+            "Children describe body and movement from what they see: “It has lots of legs and it curls up.”",
+            "Every animal is returned and the log is back in its place."
+          ],
+          "extend": "Leave a piece of old wood or a flat stone in a quiet corner and look under it again in a few weeks.",
+          "adapt": "With no soil at all, look in planters, along the foot of walls, in moss round drain covers, on window sills, and under a plant pot left on the ground for a week beforehand. In heavy rain, search under a covered way, or bring one tray of damp leaf litter to a table for ten minutes and then return it. A pupil who cannot kneel has a tray brought to a table or lap tray.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "Adults lift logs and stones. No bare hands go underneath.",
+            "Animals are in the tray for a few minutes only, in shade, and go back to the same spot before the class talks. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "gk-u3-l3-who-did-this",
+          "title": "Who did this?",
+          "minutes": 25,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can find a sign that a plant or animal has changed the place where it lives, and say what they think made it and why.",
+          "vocabulary": [
+            "sign",
+            "clue",
+            "change",
+            "because",
+            "home"
+          ],
+          "materials": [
+            "Chalk, or small flags made from lolly sticks and paper, to mark finds",
+            "A camera or tablet for the teacher",
+            "The class journal"
+          ],
+          "prep": "Walk the grounds and find at least five signs: a spider's web, leaves with holes, a worm cast, a root lifting paving, a plant growing through a crack, droppings under a perch, a hole in soil or wood.",
+          "steps": [
+            {
+              "title": "Be a detective",
+              "minutes": 4,
+              "text": "Show one sign you found earlier, such as a leaf with holes. Say: “I notice holes. I wonder who made them.” Explain that living things change the place they live in and leave clues behind."
+            },
+            {
+              "title": "Hunt for signs",
+              "minutes": 8,
+              "text": "In pairs, children search for clues that a living thing has been at work, and mark each with chalk or a flag. They look and point only."
+            },
+            {
+              "title": "Notice and wonder",
+              "minutes": 6,
+              "text": "Gather at three or four of the best signs, standing a few steps back from any droppings under a perch or ledge. At each, children say “I notice…” and then “I wonder…”."
+            },
+            {
+              "title": "Say why",
+              "minutes": 4,
+              "text": "Ask “What do you think did this, and what makes you think so?” Model the sentence: “I think a spider made this because spiders make webs to catch food.” Ask what the plant or animal got from the change: food, a home, room to grow."
+            },
+            {
+              "title": "Record",
+              "minutes": 3,
+              "text": "Photograph or draw three signs for the journal, with the children's “I think… because…” beside each. Collect the flags."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "insects",
+            "arachnids"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "See which small animals are recorded around the school and ask which could have made each sign."
+            },
+            {
+              "href": "/shelves/keystone",
+              "label": "The Engineers",
+              "why": "Show one picture of an animal that reshapes its whole surroundings, as a larger example of what the class found."
+            }
+          ],
+          "record": "Three signs, drawn or photographed, each with a sentence in the children's words saying what they think made it and why.",
+          "check": [
+            "Children point to something they can see as their reason, not a guess alone.",
+            "Children can say what the living thing gained: food, shelter or space.",
+            "Children include plants as well as animals among the things that change a place."
+          ],
+          "extend": "Mark one web or one cracked paving stone and look again each week to see whether it has changed.",
+          "adapt": "Paved yards are rich in these signs: roots lifting tarmac, moss in gutters, weeds splitting cracks, webs on railings, droppings below ledges. In bad weather, look from windows and under covered ways, where webs often are. A pupil who cannot move around the site studies photographs of the signs taken beforehand and chooses which the class should visit.",
+          "safety": [
+            "Droppings, webs and holes are looked at and not touched.",
+            "A nest is viewed from a distance only, and never approached when it is in use.",
+            "Wash hands afterwards.",
+            "The adult checks any hole in soil or wood for wasps, bees and ants before the hunt, and pupils keep a step back from every hole.",
+            "Know which pupils have a sting allergy, and have their emergency medicine and a first aider on the spot.",
+            "Photographs show plants, animals and fungi only, with no pupils, name labels or house fronts in the frame."
+          ],
+          "standards": {
+            "ngss": [
+              "K-ESS2-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "gk-u4",
+      "title": "What living things need",
+      "question": "What do plants and animals need to stay alive?",
+      "weeks": 8,
+      "summary": "Children watch animals to see what they need, and compare plants kept with and without light and water. They finish the year by building a model of a place that gives one local animal everything it needs.",
+      "lessons": [
+        {
+          "slug": "gk-u4-l1-what-animals-need",
+          "title": "What animals need",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can say from their own watching that animals need food, water, air and a safe place, and give an example they saw.",
+          "vocabulary": [
+            "need",
+            "food",
+            "water",
+            "shelter",
+            "safe"
+          ],
+          "materials": [
+            "Sit mats",
+            "Picture cards or beanbags in three colours for food, water and shelter, enough for one of each per child",
+            "The class journal"
+          ],
+          "prep": "Clear the game area of trip hazards. Spread the cards or beanbags over it just before the game, not before the sit.",
+          "steps": [
+            {
+              "title": "Watch",
+              "minutes": 6,
+              "text": "Go to the sitting places. Sit for three minutes with one job: watch any animal, whether a bird, an insect or a snail, and see what it is doing."
+            },
+            {
+              "title": "Share",
+              "minutes": 5,
+              "text": "Gather. Each child says what an animal was doing. Sort the answers aloud into finding food, drinking, hiding or resting, and moving about. Ask “Why does it do that?”"
+            },
+            {
+              "title": "Game: find what you need",
+              "minutes": 10,
+              "text": "Children are small animals and their mats are their homes. At the signal each collects one food, one water and one shelter card and returns home. Play again with most of the water cards taken away. Ask those without water what happens to an animal that cannot find any. Play once more with shelter taken away."
+            },
+            {
+              "title": "Talk",
+              "minutes": 5,
+              "text": "Sit together. Ask “What did every animal need?” Count the needs on fingers: food, water, air, a safe place. Ask whether the children need the same things. Ask “Did the bird and the snail want the same food?”"
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Write the list of needs in the journal, with one thing the class saw for each, such as “a bird pecking at the ground”."
+            }
+          ],
+          "method": "sit-spot",
+          "near": [
+            "birds",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Choose one bird listed for your school and find out from its sheet what it feeds on."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Do the same for one small animal the class watched."
+            }
+          ],
+          "record": "The list of what animals need, each with something the class saw outdoors.",
+          "check": [
+            "Children name food, water and shelter and link each to something they watched.",
+            "Children explain the game: with no water, the animal cannot stay.",
+            "Children notice that different animals need different kinds of food."
+          ],
+          "extend": "Put out a shallow dish of water with a stone in it where the class can see it from a window, and watch who comes.",
+          "adapt": "In a paved yard, watch whichever birds use the roofs and ledges, ants at a crack or flies on a warm wall. The game needs only open space. In bad weather, watch from a window for five minutes and play the game in a hall. A pupil who cannot run decides which need becomes scarce in each round, or collects with a partner.",
+          "safety": [
+            "Animals are watched where they are. They are not chased, and not fed by hand.",
+            "Check the sitting places and the game area before use.",
+            "A water dish put out for wildlife is emptied, scrubbed and refilled by the adult every day or two, with hands washed afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "K-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "gk-u4-l2-what-plants-need",
+          "title": "What plants need",
+          "minutes": 30,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can say from their own observations that plants need water and light, and that plants do not have to find food as animals do.",
+          "vocabulary": [
+            "plant",
+            "light",
+            "water",
+            "wilt",
+            "roots"
+          ],
+          "materials": [
+            "Four small potted plants of the same kind, such as bean or cress seedlings grown by the class",
+            "A cupboard or a closed box",
+            "A small watering can",
+            "The class journal"
+          ],
+          "prep": "One week before, with the class watching, put one plant in a dark cupboard and keep it watered, leave one on the sill without water, and keep two on the sill with water. Ask the class what they think will happen and write it down.",
+          "steps": [
+            {
+              "title": "Look at the four plants",
+              "minutes": 7,
+              "text": "Bring the plants together. In pairs, children say “I notice…” and “I wonder…”. Compare colour, how upright each plant is and how the leaves feel. The plant from the cupboard may be the tallest: it has stretched in search of light and is pale, thin and weak, so tall does not mean healthy. Read back last week's predictions."
+            },
+            {
+              "title": "What was missing",
+              "minutes": 5,
+              "text": "Ask what each poorly plant did not have. Agree: one had no light, one had no water. Ask “Did anyone feed the healthy plants?” Tell the class that a plant makes its own food in its leaves, from water and air, and needs light to do it. Animals have to find their food."
+            },
+            {
+              "title": "Look outdoors",
+              "minutes": 10,
+              "text": "Go out. Find places where plants grow well and places where none grow: under a bench, at the foot of a wall, in a crack, in a planter, under a tree. At each ask “Is there light here? Is there water? Is there room for roots?”"
+            },
+            {
+              "title": "Put it right",
+              "minutes": 4,
+              "text": "Back inside, water the dry plant and move the cupboard plant into the light. Ask what the children expect to see next week."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "In the journal draw the healthy plant and the two poorly ones, and write “Plants need water and light” in the children's words. Add one outdoor place where plants grew well and one where they did not."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Find something the class could grow next and see how much sun and water it wants."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the class plants from sowing onwards."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look up a plant found growing in a crack or on a wall."
+            }
+          ],
+          "record": "Drawings of the healthy plant and the two poorly ones, the sentence about what plants need, and two outdoor places with and without plants.",
+          "check": [
+            "Children link the pale plant to no light and the drooping plant to no water.",
+            "Children say that animals have to find food but plants do not.",
+            "Outdoors, children give light or water as a reason for where plants grow."
+          ],
+          "extend": "Check the two rescued plants each day for a week and say whether they recover.",
+          "adapt": "The outdoor step works well on paving: compare a damp shady corner, a sunny crack and bare tarmac. In bad weather, look from a window at where plants grow and where they do not. A pupil who cannot go out is in charge of watering and reports how the four plants have changed.",
+          "safety": [
+            "Use food-safe seeds from a known supplier. Seedlings grown for this lesson are not eaten.",
+            "Wash hands after handling soil."
+          ],
+          "standards": {
+            "ngss": [
+              "K-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "gk-u4-l3-place-with-everything",
+          "title": "A place with everything",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can make a simple model of a place where a chosen local animal could live, showing where it finds food, water and shelter.",
+          "vocabulary": [
+            "model",
+            "place",
+            "food",
+            "water",
+            "shelter"
+          ],
+          "materials": [
+            "A tray, or a chalk square on the ground, for each group",
+            "Fallen leaves, twigs and stones gathered by the class, and soil supplied by the adult from a checked spot or a bag of compost",
+            "A small dish or a piece of blue paper for water",
+            "A toy or drawn animal for each group",
+            "The class journal"
+          ],
+          "prep": "From the class journal, choose with the children two or three animals they have really seen this year, such as a bird, a snail and a spider. Find out what each feeds on from the sheets listed for your school.",
+          "steps": [
+            {
+              "title": "Choose an animal",
+              "minutes": 4,
+              "text": "Remind the class of the animals in the journal. Each group picks one. Ask “What does it need?” and count the needs on fingers."
+            },
+            {
+              "title": "Walk and find",
+              "minutes": 8,
+              "text": "Walk the grounds slowly, eyes first. For each animal, find a real place where it could get food, a place where it could drink and a place where it could hide. Stand at each and say why."
+            },
+            {
+              "title": "Build a model",
+              "minutes": 10,
+              "text": "Each group builds a small model of a good place for its animal, using fallen materials: leaves for cover, twigs for perches, a dish for water, something to stand for its food. They put the toy or drawn animal in it."
+            },
+            {
+              "title": "Tell the class",
+              "minutes": 5,
+              "text": "Each group shows its model and points: “Here is its food. Here is its water. Here is where it hides.” Ask whether anything is missing, and whether a different animal could live there too. Ask where a model for a plant would have to be: in the light, with water."
+            },
+            {
+              "title": "Record",
+              "minutes": 3,
+              "text": "Photograph or draw each model for the journal with the children's labels. Return the materials to the ground."
+            }
+          ],
+          "method": "senses-walk",
+          "near": [
+            "birds",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See the animals recorded around the school and choose ones the class has met."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find out what a chosen animal feeds on and where it shelters."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "Read back the year's list to choose from."
+            }
+          ],
+          "record": "A picture of each model with labels for food, water and shelter, and the animal it was built for.",
+          "check": [
+            "Each model shows food, water and shelter, and children can point to each.",
+            "Children explain why their animal lives in that sort of place: “It hides under leaves, so it needs leaves.”",
+            "Children see that different animals need different places."
+          ],
+          "extend": "Choose one real thing to add to the grounds, such as a pile of twigs in a corner or a planter of flowers, and ask another class to leave it undisturbed.",
+          "adapt": "On paving, build in trays or chalk squares with a bag of fallen leaves and twigs brought in, and choose animals that use the yard: a bird on a ledge, a spider on railings, ants at a crack. In bad weather, do the walk from windows and build indoors on trays. A pupil who cannot kneel builds at a table.",
+          "safety": [
+            "Fallen materials only. Nothing is picked from living plants.",
+            "Models are for toy or drawn animals. No live animal is put in a model.",
+            "Wash hands afterwards.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Cover cuts and grazes before handling soil, and wash hands with soap and water afterwards.",
+            "Photographs show plants, animals and fungi only, with no pupils, name labels or house fronts in the frame."
+          ],
+          "standards": {
+            "ngss": [
+              "K-ESS3-1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

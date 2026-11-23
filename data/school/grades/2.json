@@ -1,0 +1,1109 @@
+{
+  "id": "2",
+  "overview": "Grade 2 looks at where things live and why. Pupils compare the living things of different places around the school, test what a plant needs, and follow seeds and flowers to the animals that carry seeds and visit blooms. They begin to keep journal pages of their own beside the class journal, each with a date, a drawing, labels and a number.",
+  "outcomes": [
+    "By the end of the year pupils can compare two places and say which holds more kinds of living things, using their own counts.",
+    "By the end of the year pupils can link what lives in a place to what that place offers: light, water, shelter and food.",
+    "By the end of the year pupils can plan and carry out a fair test of what plants need, changing one thing at a time.",
+    "By the end of the year pupils can describe several ways seeds travel, and model how an animal can carry them.",
+    "By the end of the year pupils can watch a flower, tally its visitors, and use a model to explain how a visitor moves pollen.",
+    "By the end of the year pupils can make a journal page with the date, the weather, a labelled drawing and at least one count or measurement."
+  ],
+  "routines": [
+    {
+      "method": "sit-spot",
+      "how": "Seven minutes each week in the same place, followed by one sentence or drawing on the pupil's own page."
+    },
+    {
+      "method": "journal-page",
+      "how": "The teacher writes the date, place and weather on a board to copy, and each pupil adds a large drawing, two labels and one number."
+    },
+    {
+      "method": "tally-count",
+      "how": "A five-minute count from the same spot each fortnight, of birds or of flower visitors, is added to a chart on the wall."
+    }
+  ],
+  "units": [
+    {
+      "id": "g2-u1",
+      "title": "Different places, different lives",
+      "question": "Why do different animals and plants live in different places?",
+      "weeks": 8,
+      "summary": "Pupils compare pairs of places around the school three times over: for small animals, for plants and for birds. Each time they count, compare, and look for what one place gives that the other does not.",
+      "lessons": [
+        {
+          "slug": "g2-u1-l1-damp-and-dry",
+          "title": "Damp and dark, dry and bright",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When the ground is damp and not frozen",
+          "strand": "webs",
+          "objective": "Pupils can search two contrasting places in the same way, count the kinds of small animal in each, and say which place holds more kinds.",
+          "vocabulary": [
+            "habitat",
+            "damp",
+            "dry",
+            "shelter",
+            "kind",
+            "compare"
+          ],
+          "materials": [
+            "White trays, labelled A and B",
+            "Soft paintbrushes and spoons",
+            "Clear pots",
+            "Hand lenses if there are any",
+            "A two-column tally sheet on a clipboard",
+            "A timer"
+          ],
+          "prep": "Choose two places a short walk apart that differ clearly: a damp, shaded place such as under a log, a planter or a leaf pile, and a dry, open place such as paving in sun, a wall or short grass. Check both for animals that sting or bite.",
+          "steps": [
+            {
+              "title": "Predict",
+              "minutes": 4,
+              "text": "Visit both places without disturbing them. Pupils describe each: light or dark, damp or dry, places to hide or none. Ask “Which will have more kinds of animal? Why?” Record a show of hands."
+            },
+            {
+              "title": "Search place A",
+              "minutes": 8,
+              "text": "Search the damp place for six timed minutes. The adult does the lifting. Groups put one of each kind in the tray with brush and spoon. Tally the number of different kinds. A kind that cannot be named gets a few words of description instead. Return the animals to where they were found before leaving the place."
+            },
+            {
+              "title": "Search place B",
+              "minutes": 8,
+              "text": "Use the same method at the dry place: the same six minutes and the same number of searchers. Return the animals before leaving."
+            },
+            {
+              "title": "Compare",
+              "minutes": 6,
+              "text": "Gather round the tally sheet. Count the kinds in each column. Ask “Which place had more kinds? Were any kinds in both?” Ask what the damp place gives that the dry one does not, and why each place had to be searched for the same time."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Copy the two totals into the class journal. Each pupil draws one animal on their own page, writes where it was found and finishes the sentence “It lives there because…”. Wash hands."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "See which small animals are recorded around the school and tick the kinds the class found."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs an unnamed animal in the tray and checks a likely name on the device."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See how many kinds are recorded around the school altogether, and compare that with the class's two counts."
+            }
+          ],
+          "record": "A two-column tally of kinds in each place, with the date, the weather, the minutes searched, and a description of any kind without a name.",
+          "check": [
+            "Pupils describe how the two places differ before explaining the counts.",
+            "Pupils count kinds, not only individuals, and keep the two places separate.",
+            "Pupils give a reason linked to the place: damp, dark, food or shelter."
+          ],
+          "extend": "Search a third place, such as on leaves or on a tree trunk, and add a column.",
+          "adapt": "On paving, compare the underside of plant pots, or of a board laid down a week earlier, with the open surface of a sunny wall. In heavy rain, search under a covered way and at the foot of sheltered walls, or bring a tray of litter from each place to a table for ten minutes and then return it. A pupil who cannot kneel keeps the time and the tally, with trays brought to them.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "Adults lift logs and stones. No bare hands go underneath.",
+            "Animals are kept for a few minutes, in shade, and returned to the same spot. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS4-1"
+            ]
+          }
+        },
+        {
+          "slug": "g2-u1-l2-plants-in-hoops",
+          "title": "Counting plants in a hoop",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When plants are in leaf",
+          "strand": "kinds",
+          "objective": "Pupils can count the different kinds of plant inside a hoop in two places and compare the results.",
+          "vocabulary": [
+            "kind",
+            "count",
+            "compare",
+            "trampled",
+            "shade",
+            "habitat"
+          ],
+          "materials": [
+            "Two hoops or loops of string of the same size for each group",
+            "A recording sheet with two large circles for each group",
+            "Pencils and clipboards",
+            "Hand lenses if there are any"
+          ],
+          "prep": "Choose two places that are treated differently: mown and unmown grass, a path edge and a planted bed, a sunny crack and a shady corner. Check both for stinging and prickly plants, sharp objects and animal mess.",
+          "steps": [
+            {
+              "title": "Same or different",
+              "minutes": 5,
+              "text": "Sit round one hoop laid on the ground. Ask “How many kinds of plant are in here?” Show how to tell kinds apart by leaf shape without knowing names: “the round one”, “the grass”, “the one with jagged edges”. Nothing is picked; leaves are parted with a pencil."
+            },
+            {
+              "title": "Hoop one",
+              "minutes": 8,
+              "text": "Groups lay a hoop in the first place and count the kinds inside. In the first circle on the sheet they draw one leaf of each kind and write the total."
+            },
+            {
+              "title": "Hoop two",
+              "minutes": 8,
+              "text": "Groups do the same in the second place and fill the second circle."
+            },
+            {
+              "title": "Compare",
+              "minutes": 5,
+              "text": "Write every group's two totals on a clipboard in two columns. Ask “Which place had more kinds, for most groups? Did any kind grow in both?” Ask what is different about the two places: mowing, feet, light, water."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Stick two of the sheets in the class journal. Agree a sentence about the pattern and one “I wonder” to follow up."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Match the leaf drawings against the plants listed for your school."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs one unnamed plant from each hoop to find a likely name."
+            },
+            {
+              "href": "/species/plantago-major",
+              "label": "Broadleaf plantain, as an example",
+              "why": "One worked example of a plant that survives heavy trampling. Read why on its sheet, and check whether it is recorded near you before looking for it."
+            }
+          ],
+          "record": "Two circles for each group with a leaf drawn for each kind and a total, and a class table of totals for the two places.",
+          "check": [
+            "Pupils separate kinds by leaf shape and can say what makes two kinds different.",
+            "Pupils compare totals from the two places and describe the pattern across groups.",
+            "Pupils suggest a reason linked to how the two places differ."
+          ],
+          "extend": "Mark one hoop-sized patch with sticks, leave it unmown or untrodden, and count it again in four weeks.",
+          "adapt": "On paving, lay one hoop over cracks, at the foot of a wall, round a drain or in a planter, and the other on bare tarmac: zero is a result. Mosses count as plants here; note lichens separately. In bad weather, the teacher photographs two hoops beforehand and pupils count from the prints. A pupil who cannot kneel uses a raised planter or a tray of turf brought to the table.",
+          "safety": [
+            "Check the ground for sharp objects, stinging plants and animal mess before anyone kneels.",
+            "Nothing is picked. Wash hands afterwards.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS4-1"
+            ]
+          }
+        },
+        {
+          "slug": "g2-u1-l3-birds-by-place",
+          "title": "Who uses which place?",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can tally birds by where they are seen (ground, bushes, trees, buildings, sky) and say which places birds use most.",
+          "vocabulary": [
+            "perch",
+            "shelter",
+            "feed",
+            "tally",
+            "habitat"
+          ],
+          "materials": [
+            "A tally sheet for each pair with five rows: ground, bushes, trees, buildings and wires, sky",
+            "Clipboards and pencils",
+            "A timer",
+            "Sit mats"
+          ],
+          "prep": "Choose a counting spot with a view of as many of the five places as possible. Look at the birds listed for your school so that you can name a few.",
+          "steps": [
+            {
+              "title": "Where to look",
+              "minutes": 5,
+              "text": "From the counting spot, name the places in view: ground, bushes or low plants, trees, buildings and wires, open sky. Ask where pupils expect most birds, and why."
+            },
+            {
+              "title": "Settle",
+              "minutes": 3,
+              "text": "Sit in pairs, still and silent, for two minutes before the count begins, so that the birds return."
+            },
+            {
+              "title": "Count",
+              "minutes": 10,
+              "text": "Count for eight timed minutes. One partner watches and whispers; the other tallies. One mark for each bird, in the row for the place where it was first seen. If unsure whether it is the same bird again, do not mark it twice."
+            },
+            {
+              "title": "Add up",
+              "minutes": 6,
+              "text": "Pairs total each row. Collect the totals on one class sheet. Ask “Which place had most birds? Which had none?” Ask what the birds were doing in each place: feeding, resting, singing, passing over."
+            },
+            {
+              "title": "Why there",
+              "minutes": 6,
+              "text": "Link each place to a need: food on the ground, cover in bushes, look-out posts on roofs. Ask what one change to the grounds would bring birds to an empty place. Pupils write one sentence on their own page with today's date and weather."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Find the birds listed for your school and read where each feeds and nests."
+            },
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "The teacher enters the birds the class could name."
+            }
+          ],
+          "record": "Date, time, weather, counting spot, minutes counted, and the tally for each place. Birds that could not be named are described.",
+          "check": [
+            "Pupils keep still and tally without counting a bird twice.",
+            "Pupils read the tally to say which place was used most.",
+            "Pupils connect a place to what birds get from it."
+          ],
+          "extend": "Repeat from the same spot at the same time each fortnight and see whether the pattern holds.",
+          "adapt": "In a city yard the rows for buildings, wires and sky will fill first, which is itself a finding about habitat. In bad weather, count from a window. A count of no birds is recorded as zero and repeated another day. A pupil who cannot sit on the ground counts from a chair or a window.",
+          "safety": [
+            "Birds are watched from a distance. Do not approach a nest.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2-u2",
+      "title": "What plants need",
+      "question": "What does a plant need to grow well?",
+      "weeks": 6,
+      "summary": "Pupils look at where plants grow without help and where none grow, and turn what they notice into two questions. They test light and water with pots of seedlings, then check their result against a covered patch of plants outdoors.",
+      "lessons": [
+        {
+          "slug": "g2-u2-l1-where-plants-grow",
+          "title": "Where plants grow by themselves",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When plants are in leaf",
+          "strand": "lives",
+          "objective": "Pupils can describe the light and water at places where plants grow without help and at places where none grow, and turn what they notice into a question to test.",
+          "vocabulary": [
+            "light",
+            "shade",
+            "soil",
+            "damp",
+            "question",
+            "test"
+          ],
+          "materials": [
+            "Chalk or small flags in two colours",
+            "A stick for the adult to feel how damp the soil is",
+            "A clipboard with a table: place, light, water, plants or none",
+            "The class journal"
+          ],
+          "prep": "Walk the grounds and note four or five places where plants nobody planted are growing, and three places with none. Check walls, cracks and corners for sharp objects and stinging plants.",
+          "steps": [
+            {
+              "title": "Plant hunt",
+              "minutes": 8,
+              "text": "In pairs, pupils find plants that nobody planted: in cracks, on walls, at the edge of paths, under trees. They mark each with one colour. Then they find three places with no plants at all and mark them with the other colour."
+            },
+            {
+              "title": "Notice",
+              "minutes": 8,
+              "text": "At four of the marked places, pairs say “I notice…” about the light (full sun, part shade, deep shade), the water (damp or dry) and the room for roots. The teacher fills in the table."
+            },
+            {
+              "title": "Wonder",
+              "minutes": 5,
+              "text": "Gather and read the table aloud. Pupils say “I wonder…”. Steer towards questions that can be tested: “Do plants need light to grow?”, “Do plants need water?”"
+            },
+            {
+              "title": "Plan",
+              "minutes": 5,
+              "text": "Choose those two questions. Ask “How could we find out with pots and seeds? What must we keep the same?” Agree that only one thing will change in each test. Pupils who have seen a plant kept in a cupboard before can say what happened to it. Say that this time the class will measure, and will use more than one pot."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Write the two questions and the plan in the class journal. Pupils copy one question on to their own page and draw the place that made them ask it."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look up a plant found in a crack or on a wall and read where it usually grows."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Find fast-growing seeds that suit the school's climate now, ready for the test."
+            }
+          ],
+          "record": "The table of places with their light and water, the two questions, and the plan for testing them.",
+          "check": [
+            "Pupils describe the light and water at a place before saying why plants do or do not grow there.",
+            "Pupils ask a question that can be tested with pots and seeds.",
+            "Pupils say that only one thing should be changed at a time."
+          ],
+          "extend": "Sow the seeds for the test together, two weeks before the next lesson.",
+          "adapt": "Paving makes the contrast sharp: a crack with a plant beside a slab with none. Under a bench, a mat or a bin are good places with no light. In bad weather, look from windows, and at pot plants in bright and dim parts of the building. A pupil who cannot move around the site keeps the table.",
+          "safety": [
+            "The adult checks each place before pupils search it.",
+            "Nothing is picked. Wash hands afterwards.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g2-u2-l2-fair-test",
+          "title": "Setting up a fair test",
+          "minutes": 35,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can set up a test of whether plants need light and a test of whether they need water, changing one thing at a time, and predict the results.",
+          "vocabulary": [
+            "fair test",
+            "predict",
+            "compare",
+            "measure",
+            "seedling"
+          ],
+          "materials": [
+            "Twelve small pots or clear cups of seedlings of the same kind and size, such as beans or cress",
+            "Labels",
+            "A box or a cupboard",
+            "A small measuring cup for water",
+            "Rulers, or strips of squared paper",
+            "A results table on large paper"
+          ],
+          "prep": "Sow the seeds two weeks ahead so that the seedlings are up. Use food-safe seeds from a known supplier.",
+          "steps": [
+            {
+              "title": "The plan",
+              "minutes": 5,
+              "text": "Read back the two questions. Lay out the twelve pots. Say: “They are all the same now. What shall we change?”"
+            },
+            {
+              "title": "Light test",
+              "minutes": 8,
+              "text": "Three pots stay on a bright sill and three go into the box or cupboard. Both sets get the same water. Pupils label them and say what is different (light) and what is the same (water, pot, soil, kind of plant)."
+            },
+            {
+              "title": "Water test",
+              "minutes": 8,
+              "text": "Three more pots on the sill get one measure of water every other day. Three beside them get none. Pupils label them and say what is different and what is the same."
+            },
+            {
+              "title": "Measure and predict",
+              "minutes": 9,
+              "text": "Groups measure the height of one pot from each set, count its leaves and note its colour, and enter these in the table. Each pupil tells a partner what they predict for each set, then writes or draws one prediction."
+            },
+            {
+              "title": "Jobs",
+              "minutes": 5,
+              "text": "Agree who waters, who measures, and on which days. Explain why there are three pots in each set: one pot alone could fail for some other reason."
+            }
+          ],
+          "method": "fair-test",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Check how much sun and water the chosen plant usually wants."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the sowing date and each measuring day."
+            }
+          ],
+          "record": "A table of height, number of leaves and colour for each set on each measuring day, starting today, with the class's predictions.",
+          "check": [
+            "For each test, pupils can say the one thing that differs and what is kept the same.",
+            "Pupils make a prediction with a reason from what they saw outdoors.",
+            "Pupils measure from the soil to the tip in the same way each time."
+          ],
+          "extend": "Stand a third set of pots outdoors in a place where no plants grew, and see how it does.",
+          "adapt": "This lesson is indoors. If the school has a sheltered sunny corner outside, the lit pots can live there. A pupil who finds fine measuring difficult compares heights with a strip of paper cut to match each plant.",
+          "safety": [
+            "Use food-safe seeds from a known supplier. Seedlings grown for the test are not eaten.",
+            "Wash hands after handling soil."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g2-u2-l3-what-plants-told-us",
+          "title": "What the plants told us",
+          "minutes": 35,
+          "setting": "both",
+          "when": "Two weeks after the test was set up",
+          "strand": "lives",
+          "objective": "Pupils can use their measurements to say whether the plants needed light and water, and check the result against a covered patch of plants outdoors.",
+          "vocabulary": [
+            "results",
+            "evidence",
+            "conclusion",
+            "pale",
+            "wilt"
+          ],
+          "materials": [
+            "The results table and the twelve pots",
+            "Rulers, or strips of squared paper",
+            "A journal page or paper on a clipboard for each pupil",
+            "A board, a tray or an upturned box laid over a patch of grass or small plants one week before"
+          ],
+          "prep": "One week before, with the class, lay the board over a patch of grass or weeds, or stand an upturned pot over a plant in a crack or planter. Ask what they expect and write it down.",
+          "steps": [
+            {
+              "title": "Look",
+              "minutes": 5,
+              "text": "Line up the four sets of pots. Pupils say “I notice…”: colour, height, how upright, how many leaves."
+            },
+            {
+              "title": "Measure",
+              "minutes": 7,
+              "text": "Groups take the last measurements and complete the table. Find the tallest and the shortest set, the greenest and the palest. Plants kept in the dark are often the tallest. Explain why: a seedling without light stretches upward on the food stored in its seed, and stays thin, pale and weak. It cannot make new food, and it dies when the store runs out. So height alone does not show a healthy plant."
+            },
+            {
+              "title": "Journal page",
+              "minutes": 9,
+              "text": "Each pupil copies the date, place and weather from the board, then draws one plant from a healthy set and one from a poorly set side by side, large, with labels and their heights."
+            },
+            {
+              "title": "Check outdoors",
+              "minutes": 9,
+              "text": "Go to the covered patch. Pupils predict, then the adult lifts the cover. If an animal is sheltering there, pupils look from a step back and the cover is laid down beside it, not on it. Compare the plants beneath it with those beside it. Ask “Is it the same as our pots in the dark?” Leave the cover off and mark the patch so that it can be visited again."
+            },
+            {
+              "title": "Conclude",
+              "minutes": 5,
+              "text": "Agree the class's sentences: what the plants needed, and how the class knows. Ask whether the three pots in each set agreed with each other, and what else could explain a difference. Write the conclusion in the class journal. Move the dark and dry pots back to light and water."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the last measurements beside the sowing date."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Choose something to grow next, using what the class now knows about light and water."
+            }
+          ],
+          "record": "The finished table, a conclusion in the class's words, and each pupil's page with two labelled, measured drawings.",
+          "check": [
+            "Pupils point to measurements as their reason, not to what they expected.",
+            "Pupils explain that the dark plants and the dry plants each lacked one thing, and do not take a tall, pale plant for a healthy one.",
+            "Pupils connect the covered patch outdoors with the pots kept in the dark."
+          ],
+          "extend": "Visit the uncovered patch each week and record how long it takes to turn green again.",
+          "adapt": "On paving, cover a weed in a crack, or one of two matching potted plants set outside. In bad weather, lift the cover with a small group while the rest watch from the door, or photograph it beforehand. A pupil who cannot go out compares the photograph with the pots kept in the dark.",
+          "safety": [
+            "The adult lifts the cover, far edge first, and checks beneath it for animals that sting or bite.",
+            "Seedlings are not eaten. Wash hands after handling soil.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS2-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2-u3",
+      "title": "Seeds on the move",
+      "question": "How do seeds get to new places?",
+      "weeks": 6,
+      "summary": "Pupils collect seeds from the ground, sort them by structure and test how the wind carries some of them. They then model two ways that animals move seeds: on a hairy coat, and by burying and forgetting. Run this unit whenever seeds are about; it can change places with the next one.",
+      "lessons": [
+        {
+          "slug": "g2-u3-l1-seed-hunt",
+          "title": "Seed hunt",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When seeds and fruits are on the plants or on the ground",
+          "strand": "kinds",
+          "objective": "Pupils can collect seeds and fruits from the ground, sort them by structure, and suggest how each kind might travel.",
+          "vocabulary": [
+            "seed",
+            "fruit",
+            "wing",
+            "hook",
+            "pod",
+            "travel"
+          ],
+          "materials": [
+            "A paper bag for each pair",
+            "Trays",
+            "Hand lenses if there are any",
+            "Sticky tape",
+            "The class journal and pupils' own pages",
+            "Envelopes for keeping winged and fluffy seeds for the next lesson"
+          ],
+          "prep": "Walk the grounds to find where seeds have dropped: under trees, along fences and in dry corners. Check which local seeds and berries are poisonous or irritant and keep pupils away from those. Check for pupils with nut or seed allergies.",
+          "steps": [
+            {
+              "title": "Why move",
+              "minutes": 3,
+              "text": "Stand beside a plant with seeds. Ask “If every seed dropped straight down and grew here, what would happen?” Crowding, shade, not enough water."
+            },
+            {
+              "title": "Collect",
+              "minutes": 8,
+              "text": "Pairs collect seeds and seed cases from the ground, one or two of each kind. Seeds still on plants are looked at and left."
+            },
+            {
+              "title": "Sort",
+              "minutes": 8,
+              "text": "Groups tip their finds on to a tray and sort them without being told how, then explain the rule to another group. They sort again by structure: wings or blades, fluff or parachutes, hooks or sticky coats, hard and round, soft and fleshy, pods that split."
+            },
+            {
+              "title": "How might it travel",
+              "minutes": 7,
+              "text": "For each pile, pupils suggest a way of travelling and try it: let winged and fluffy seeds go from head height, roll round ones down a slope, press hooked ones on a sleeve. Soft, fleshy fruits are talked about and not opened: “Who might carry this away?”"
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "Tape one seed from each pile into the class journal under a heading for how it might travel. Pupils draw one seed on their own page and label the part that helps it move. Keep the winged and fluffy seeds. Wash hands."
+            }
+          ],
+          "method": "found-object-sort",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look at the seeds and fruits of plants listed for your school and match them to the class's piles."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The teacher photographs a seed case with a leaf from the same plant to find a likely name."
+            }
+          ],
+          "record": "One seed from each pile taped under a heading for how it might travel, with the date and where it was found.",
+          "check": [
+            "Pupils sort by a feature of the seed itself and can name the feature.",
+            "Pupils link a structure to a way of travelling: wing to wind, hook to fur.",
+            "Pupils test an idea by trying it, not only by saying it."
+          ],
+          "extend": "Stand a tray of damp, bare compost outdoors for four weeks and see what arrives and grows by itself. Wash hands after handling the compost.",
+          "adapt": "City streets and yards collect seeds in corners and along fences, and street trees often supply winged kinds. The adult can gather seeds from gutters and street corners beforehand, wearing gloves. If there are none, bring a mixed bag of seed cases gathered from the ground in a park. In bad weather, sort indoors and do the drop tests in a hall. A pupil who cannot bend sorts at a table.",
+          "safety": [
+            "Some seeds and berries are poisonous. Nothing goes in mouths, fleshy fruits are not opened, and hands are washed afterwards.",
+            "Collect from the ground only. Follow the school's policy for pupils with nut or seed allergies.",
+            "Pupils do not collect from gutters or drains; the adult gathers from those with gloves, or leaves them.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g2-u3-l2-how-far",
+          "title": "How far does it go?",
+          "minutes": 35,
+          "setting": "both",
+          "when": "Any time of year, using seeds kept from the seed hunt",
+          "strand": "lives",
+          "objective": "Pupils can test how winged or fluffy seeds travel, measure how far they land from the drop point, and record the results on a journal page.",
+          "vocabulary": [
+            "wind",
+            "spin",
+            "glide",
+            "distance",
+            "measure"
+          ],
+          "materials": [
+            "Winged or fluffy seeds kept from the seed hunt",
+            "Paper strips, scissors and paper clips for making spinners",
+            "Chalk",
+            "A metre stick or measuring tape",
+            "A journal page or paper on a clipboard for each pupil"
+          ],
+          "prep": "Chalk a cross as the drop point on open ground. Make one paper spinner to show: a strip cut down the middle for half its length, the two halves folded opposite ways, and a paper clip on the foot.",
+          "steps": [
+            {
+              "title": "Watch one drop",
+              "minutes": 5,
+              "text": "The adult lets a winged seed go from a raised arm above the cross. Pupils say “I notice…”. Does it spin, glide or drift? Drop a pebble beside it and compare how long each takes to land."
+            },
+            {
+              "title": "Test real seeds",
+              "minutes": 8,
+              "text": "The adult drops each kind three times. Pupils chalk where each lands and measure from the cross in paces or with the tape. They notice which way the breeze takes the seeds."
+            },
+            {
+              "title": "Make a model seed",
+              "minutes": 8,
+              "text": "Each pupil makes a paper spinner, copying the winged seed. They test it from their own raised arm, then change one thing, such as longer blades or more weight, and test again."
+            },
+            {
+              "title": "Journal page",
+              "minutes": 9,
+              "text": "Pupils copy the date, place and weather, with the wind. They draw the real seed large and label the wing or fluff. They add the numbers: how far it landed on each of three drops. They finish with one question."
+            },
+            {
+              "title": "Share",
+              "minutes": 5,
+              "text": "Ask “Which travelled furthest? What helped it?” Write the furthest distance for each kind in the class journal."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/species/acer-saccharum",
+              "label": "Sugar maple, as an example",
+              "why": "One worked example of a tree with winged seeds. Look at the pictures of its fruit and compare them with the paper spinner."
+            },
+            {
+              "href": "/species/taraxacum-officinale",
+              "label": "Dandelion, as an example",
+              "why": "One worked example of a plant whose tufted seeds are carried by the wind. Look at the pictures of its seed head."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Find an old drawing that shows a plant's seeds and compare it with the pupils' pages."
+            }
+          ],
+          "record": "Each pupil's page: a labelled drawing of one seed and the distance of three drops. The furthest distance for each kind in the class journal.",
+          "check": [
+            "Pupils measure from the same point each time and record three drops.",
+            "Pupils explain that the wing or fluff slows the drop so that moving air can carry the seed further.",
+            "Journal pages carry a date, the weather, labels and numbers."
+          ],
+          "extend": "Try the drops again on a windier day and compare the distances.",
+          "adapt": "A paved yard is ideal for chalking landing points. In rain or strong wind, drop indoors in a hall and make a breeze with a sheet of card. With no real winged seeds, use paper spinners throughout and look at pictures of the real thing. A pupil who cannot stand to drop a seed measures while a partner drops, or drops from a seated raised arm.",
+          "safety": [
+            "The adult does any drop that needs extra height. No climbing on furniture, walls or play equipment."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g2-u3-l3-carried-by-animals",
+          "title": "Carried by animals",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When seeds are on the plants",
+          "strand": "webs",
+          "objective": "Pupils can make and use a simple model to show how an animal carries seeds on its coat or buries and forgets them, and explain what the plant gains.",
+          "vocabulary": [
+            "disperse",
+            "carry",
+            "coat",
+            "bury",
+            "model"
+          ],
+          "materials": [
+            "Scraps to choose from for each group: woolly sock or glove, fleece, smooth plastic, foil",
+            "A stick and tape or pegs for each group",
+            "Twenty counters or pebbles for each group, to stand for seeds",
+            "Hand lenses if there are any",
+            "Trays",
+            "The class journal"
+          ],
+          "prep": "Find a strip of long grass, a weedy edge or a hedge bottom with seed heads, and check it for ticks, thorns, stinging plants and animal mess. In a paved yard, scatter a bag of seed heads gathered from the ground along a chalk strip. Mark out an area for the burying game.",
+          "steps": [
+            {
+              "title": "Build two animals",
+              "minutes": 7,
+              "text": "Ask “How could a seed get a ride on an animal?” Each group chooses one scrap to stand for a hairy coat and one for a smooth skin, and fixes each to a stick. They drag each in turn through the seed heads for ten steps. Pupils stay out of the plants themselves."
+            },
+            {
+              "title": "What stuck",
+              "minutes": 6,
+              "text": "On a tray, look at each scrap with a hand lens. Count the seeds on the hairy one and on the smooth one. Sort the seeds by how they hold on: hooks, barbs, stickiness, tangling. Ask what each scrap stands for."
+            },
+            {
+              "title": "The forgetful burier",
+              "minutes": 8,
+              "text": "Each group is one animal with twenty counters as seeds. It has two minutes to hide them one at a time around the marked area, on open ground or under cones. Play a different quick game for one minute. Then groups have one minute to find their own seeds. Count how many were never found."
+            },
+            {
+              "title": "What the models show",
+              "minutes": 5,
+              "text": "Ask “What happened to the seeds nobody found? Where are they now, compared with where they started?” Explain that some animals bury seeds to feed on later and miss some, which can then grow. Ask what the plant gains, what the animal gains, and how the models differ from real animals."
+            },
+            {
+              "title": "Record",
+              "minutes": 4,
+              "text": "In the class journal draw both models and write what each part stands for, with the counts. Collect every counter. Pick the seeds off the scraps over the strip they came from."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "mammals",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find a mammal or bird listed for your school that carries or buries seeds."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look for plants listed for your school with hooked or sticky seeds."
+            }
+          ],
+          "record": "Drawings of the coat model and the burying game, the counts of seeds on the hairy and smooth scraps, and the number of buried counters never found.",
+          "check": [
+            "Pupils say what each part of a model stands for.",
+            "Pupils use the counts to explain why a hairy coat carries more seeds than a smooth one.",
+            "Pupils explain how the plant benefits when a seed is carried away or forgotten."
+          ],
+          "extend": "Design a model seed from scrap materials that will cling to the woolly scrap for twenty steps, and test it.",
+          "adapt": "On paving, drag the scraps along a chalk strip scattered with seed heads brought in a bag, and play the burying game with counters under cones or cups. In bad weather, do both in a hall. A pupil who cannot run chooses the hiding places for a partner, or counts the seeds on the scraps.",
+          "safety": [
+            "Pupils do not walk through long vegetation; the scrap on a stick does. Check the strip beforehand for ticks, thorns and stinging plants.",
+            "Use counters or pebbles for the game, and count them back in. Nothing goes in mouths. Wash hands afterwards.",
+            "Counters are hidden on open ground only, not under logs or stones, in holes or in long vegetation.",
+            "Carry the stick pointing down and keep it away from faces."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS2-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g2-u4",
+      "title": "Flowers and their visitors",
+      "question": "Who visits a flower, and what does each of them get?",
+      "weeks": 6,
+      "summary": "Pupils draw a flower closely and find its pollen, then count the insects and other animals that visit a patch of flowers. They build a model visitor to show how pollen is carried from flower to flower. Run this unit whenever flowers are open; it can change places with the one before.",
+      "lessons": [
+        {
+          "slug": "g2-u4-l1-inside-a-flower",
+          "title": "Inside a flower",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When flowers are open",
+          "strand": "lives",
+          "objective": "Pupils can find and draw the petals and the pollen-bearing parts of an open flower, and describe its colour, shape and scent.",
+          "vocabulary": [
+            "petal",
+            "pollen",
+            "nectar",
+            "scent",
+            "bud"
+          ],
+          "materials": [
+            "Hand lenses if there are any",
+            "A journal page or paper on a clipboard for each pupil",
+            "Coloured pencils",
+            "A cotton bud for each pair"
+          ],
+          "prep": "Find flowers in the grounds that pupils can get close to without picking: planters, weeds, a flowering tree with low branches. Check that none is irritant or poisonous to touch. Choose flowers with few insect visitors for this close work.",
+          "steps": [
+            {
+              "title": "Look without touching",
+              "minutes": 6,
+              "text": "Pairs choose a flower. They say “I notice…”, “I wonder…” and “It reminds me of…”. They count the petals, look into the middle with a lens, and smell the flower without touching it with the nose."
+            },
+            {
+              "title": "Find the pollen",
+              "minutes": 5,
+              "text": "Pupils touch the middle of the flower gently with a cotton bud and look at the tip. Coloured dust is pollen. Pairs compare colours."
+            },
+            {
+              "title": "Journal page",
+              "minutes": 11,
+              "text": "Pupils copy the date, place and weather. They draw the flower large, from the front and from the side. They count the petals and the parts in the middle, and do not guess. They label petal, pollen, stem and bud, and give one word each for colour and scent."
+            },
+            {
+              "title": "Compare flowers",
+              "minutes": 5,
+              "text": "Pairs walk round three other pairs' flowers. They look for one that is open and flat, one that is a tube or a bell, and one made of many tiny flowers. Ask “Which would be easy for a visitor to land on? Which hides its middle?”"
+            },
+            {
+              "title": "Share",
+              "minutes": 3,
+              "text": "Collect the wonderings. Keep “Who comes to the flowers, and why?” for the next lesson. Copy one page into the class journal."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find the flowers of plants listed for your school and compare them with the pupils' drawings."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "See how botanical artists drew flowers whole and taken apart."
+            },
+            {
+              "href": "/shelves/pollinator-plant",
+              "label": "The Nectary",
+              "why": "Look at plants that are grown for the animals that visit their flowers."
+            }
+          ],
+          "record": "Each pupil's page: a flower drawn from the front and the side, with labels, a petal count, a colour and a scent word.",
+          "check": [
+            "Pupils count petals and parts and do not draw a flower from memory.",
+            "Pupils find pollen and say where on the flower it was.",
+            "Pupils describe a difference in shape between two kinds of flower."
+          ],
+          "extend": "Draw the same flower as a bud, open, and after the petals have dropped, over two or three weeks.",
+          "adapt": "Weeds in cracks, planters, window boxes and street trees give flowers in a paved yard; a pot of flowering plants bought for the purpose works too. In bad weather, or when nothing is in flower, use shop flowers or the school's pot plants indoors. A pupil who cannot crouch has a potted flowering plant at table height.",
+          "safety": [
+            "Check for pupils with pollen or sting allergies and follow their care plans.",
+            "Flowers in the grounds are not picked. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g2-u4-l2-flower-watch",
+          "title": "Flower watch",
+          "minutes": 30,
+          "setting": "outdoors",
+          "when": "When flowers are open, on a warm, dry day",
+          "strand": "webs",
+          "objective": "Pupils can watch a patch of flowers for a fixed time, tally the visitors by type, and say which patch was visited most.",
+          "vocabulary": [
+            "visitor",
+            "pollinator",
+            "nectar",
+            "tally",
+            "land"
+          ],
+          "materials": [
+            "A tally sheet for each pair with pictures: bee-like, fly-like, butterfly or moth, beetle, other",
+            "Clipboards and pencils",
+            "A timer",
+            "Sit mats"
+          ],
+          "prep": "Choose two patches of flowers of different kinds or colours where pupils can sit a long step back, in shade where possible. Check that there is no wasp or bee nest nearby. Look at the insects listed for your school.",
+          "steps": [
+            {
+              "title": "How to watch",
+              "minutes": 5,
+              "text": "Sit a long step back from the flowers, low and still. A visitor counts when it lands on a flower. Show the tally sheet. Say: “We watch. We do not touch, wave or catch.”"
+            },
+            {
+              "title": "First patch",
+              "minutes": 8,
+              "text": "Count for five timed minutes. One partner watches and whispers what lands; the other tallies. Pupils notice what each visitor does: walks over the middle, pushes inside, pokes in a long tongue."
+            },
+            {
+              "title": "Second patch",
+              "minutes": 8,
+              "text": "Move to the second patch. Count for five timed minutes in the same way."
+            },
+            {
+              "title": "Add up",
+              "minutes": 5,
+              "text": "Total each row for each patch. Ask “Which patch had more visitors? Which type came most?” Ask whether anyone saw the same visitor go from flower to flower of one kind."
+            },
+            {
+              "title": "Why they come",
+              "minutes": 4,
+              "text": "Explain that flowers offer nectar and pollen as food, and that visitors carry pollen on their bodies to the next flower. Ask who saw dust on a visitor. Enter the totals in the class journal with the date, time and weather."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "insects",
+            "butterflies"
+          ],
+          "library": [
+            {
+              "href": "/shelves/pollinator",
+              "label": "The Pollinators",
+              "why": "See the range of animals that carry pollen, and find any that match the class's tally."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Look through the insects listed for your school for the visitors the class saw."
+            },
+            {
+              "href": "/species/bombus-terrestris",
+              "label": "Buff-tailed bumblebee, as an example",
+              "why": "One worked example of a flower visitor. Look at its pictures for a hairy body and for pollen carried on it."
+            }
+          ],
+          "record": "Date, time, weather, the two patches, minutes counted, and the tally of visitors by type for each patch.",
+          "check": [
+            "Pupils stay still, a long step back, and count only visitors that land.",
+            "Pupils read the tally to compare the two patches.",
+            "Pupils say that visitors come for food and carry pollen away on their bodies."
+          ],
+          "extend": "Repeat at a different time of day or in different weather, and compare.",
+          "adapt": "A single planter, a window box or a patch of flowering weeds is enough. With only one patch, compare two five-minute counts at different times. On a cold, wet or windy day few insects fly: record the zero with the weather and try again. A pupil who cannot sit near the flowers watches a pot of flowers set on an outdoor table or sill, or through a window.",
+          "safety": [
+            "Know which pupils have sting allergies and follow their care plans. Have the school's first-aid arrangements to hand.",
+            "Sit a long step back. No one touches, swats or catches a visitor.",
+            "Do not watch at a patch with a wasp or bee nest nearby.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g2-u4-l3-be-a-pollinator",
+          "title": "Be a pollinator",
+          "minutes": 35,
+          "setting": "both",
+          "when": "When flowers are open",
+          "strand": "webs",
+          "objective": "Pupils can build and use a simple model of a flower visitor to show how pollen is carried from one flower to another.",
+          "vocabulary": [
+            "pollinate",
+            "pollen",
+            "nectar",
+            "model",
+            "carry"
+          ],
+          "materials": [
+            "Eight paper cups or cake cases for each group, as flowers",
+            "Coloured chalk dust or powder paint in two colours, as pollen",
+            "Materials for a model visitor: pipe cleaners, cotton wool, pom-poms, smooth beads, craft sticks, tape",
+            "A sticker in the bottom of each cup, as nectar",
+            "The flower-watch tally",
+            "The class journal"
+          ],
+          "prep": "Put a pinch of coloured powder in each cup: half the cups one colour, half the other. Set each group's cups out as a patch, outdoors on a still day or on trays.",
+          "steps": [
+            {
+              "title": "Look again",
+              "minutes": 6,
+              "text": "Outdoors, visit real flowers for three minutes. Watch one visitor if there is one. Pupils say “I notice…”. Where does its body touch the flower? Is it hairy or smooth? Recall the pollen on the cotton bud."
+            },
+            {
+              "title": "Build a visitor",
+              "minutes": 8,
+              "text": "Groups choose materials and build a model visitor on a stick that can reach into a cup. They decide whether a fluffy or a smooth body will carry more pollen, and say why."
+            },
+            {
+              "title": "Visit the flowers",
+              "minutes": 8,
+              "text": "Each group's visitor goes from cup to cup collecting the nectar stickers. After four cups, pupils stop and look at the visitor's body, then inside the next cups. They check whether pollen of the other colour has arrived there."
+            },
+            {
+              "title": "Fluffy against smooth",
+              "minutes": 7,
+              "text": "Groups repeat the visits with a smooth bead on a stick and compare how much powder moved. Link the result to the hairy bodies seen on real visitors."
+            },
+            {
+              "title": "Explain and record",
+              "minutes": 6,
+              "text": "Pupils explain with their model: the visitor comes for food, pollen sticks to it and rubs off on the next flower of the same kind, and that flower can then make seeds. Ask what the model leaves out. Draw one model in the class journal with arrows for the pollen's journey."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "insects",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/shelves/pollinator",
+              "label": "The Pollinators",
+              "why": "Meet the bees, moths, birds and bats that carry pollen around the world."
+            },
+            {
+              "href": "/shelves/pollinator-plant",
+              "label": "The Nectary",
+              "why": "Choose a plant the class could grow for flower visitors."
+            },
+            {
+              "href": "/species/apis-mellifera",
+              "label": "Western honey bee, as an example",
+              "why": "One worked example of a hairy-bodied visitor that feeds on nectar and pollen. Compare its pictures with the pupils' models."
+            }
+          ],
+          "record": "A drawing of one model with arrows for the pollen's journey, and the result of fluffy against smooth.",
+          "check": [
+            "Pupils show pollen moving from one cup to another on their model and say what each part stands for.",
+            "Pupils explain why a fluffy body carries more than a smooth one, using what they saw.",
+            "Pupils connect pollination to the making of seeds."
+          ],
+          "extend": "With the Garden Planner, choose and sow a flowering plant suited to the school's climate, and run a flower watch on it when it blooms.",
+          "adapt": "The model works anywhere: on paving, on trays in a hall, or on tables. If no real flowers or visitors are about, start from the flower-watch tally and a picture from the library. A pupil who cannot go out builds and tests at a table and reports the fluffy-against-smooth result to the class.",
+          "safety": [
+            "Use chalk dust or powder paint in small pinches, keep it away from faces and do not blow it. Do not use flour.",
+            "Real visitors are watched and never touched or caught.",
+            "Know which pupils have a sting allergy, and have their emergency medicine and a first aider on the spot.",
+            "Chalk dust and powder paint are used a pinch at a time, outdoors or dampened, and pupils with asthma keep back from the dust."
+          ],
+          "standards": {
+            "ngss": [
+              "2-LS2-2"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

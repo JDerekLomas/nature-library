@@ -1,0 +1,1109 @@
+{
+  "id": "8",
+  "overview": "This year is about change that cannot be seen in a single visit: populations shifting over generations, lineages over millions of years, seasons over decades, and a site over the years a school uses it. Pupils test ideas about selection with a simulation and with measurements of real populations, read anatomy and the fossil record as evidence, turn their season records into data, and finish by designing a way to monitor the school's own effect on the life around it.",
+  "outcomes": [
+    "By the end of the year pupils can explain, using proportions from a simulation and measurements from the site, how a trait that helps survival becomes more common in a population over generations.",
+    "By the end of the year pupils can use shared anatomical structures and the order of fossils in time as evidence of relationship and change, and say what each kind of evidence can and cannot show.",
+    "By the end of the year pupils can record the stages of marked plants with a yes, no or not sure protocol and work out first dates that can be compared between places and years.",
+    "By the end of the year pupils can explain how recording effort shapes open biodiversity records and allow for it when they use them.",
+    "By the end of the year pupils can use living things as indicators of a human impact and give the limits of the evidence.",
+    "By the end of the year pupils can design, test and hand on a method for monitoring one human impact on the school site, with a proposal for reducing it."
+  ],
+  "routines": [
+    {
+      "method": "phenology-check",
+      "how": "Marked plants are checked every week with a yes, no or not sure for each stage, so that every first date is known to within a week."
+    },
+    {
+      "method": "weather-log",
+      "how": "Temperature is read daily at a fixed time at the usual point and at a second thermometer in the warmest corner of the site, to feed the season lessons."
+    },
+    {
+      "method": "bird-count",
+      "how": "The fortnightly ten-minute count carries on as a complete list with the effort stated; this year pupils check each other's lists before the teacher files them."
+    }
+  ],
+  "units": [
+    {
+      "id": "g8-u1",
+      "title": "Fitted to the place",
+      "question": "How do living things come to suit the places they live in?",
+      "weeks": 7,
+      "summary": "Pupils learn to state an adaptation as a claim that could be tested, then watch selection change a population of coloured cards on two backgrounds. They finish by measuring one plant species in two places and planning the test that would show whether the difference is inherited.",
+      "lessons": [
+        {
+          "slug": "g8-u1-l1-a-claim-to-test",
+          "title": "An adaptation is a claim to test",
+          "minutes": 50,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can state an adaptation as a testable claim about survival or reproduction in a particular place, and separate inherited traits from changes made during one lifetime.",
+          "vocabulary": [
+            "adaptation",
+            "trait",
+            "inherited",
+            "survival",
+            "reproduction",
+            "testable"
+          ],
+          "materials": [
+            "Journals or clipboards and paper",
+            "Pencils and rulers",
+            "Hand lenses, and binoculars if there are any"
+          ],
+          "steps": [
+            {
+              "title": "Watch and draw",
+              "minutes": 15,
+              "text": "Each pair chooses one organism on site: a bird feeding, a crack plant, a spider at its web, a climbing plant, a lichen on a wall. They make a journal page on one structure or one behaviour, drawn large, with measurements or counts."
+            },
+            {
+              "title": "State the job",
+              "minutes": 10,
+              "text": "Pairs write what the structure does. Then they rewrite the sentence without “so that”, “in order to” or “wants”, as a comparison between individuals: for example, “Individuals with flatter leaves are more likely to survive being trodden on than individuals with upright leaves.”"
+            },
+            {
+              "title": "Inherited or acquired",
+              "minutes": 10,
+              "text": "Gather and sort the class's examples under three headings: a trait every member of the species inherits; a difference between individuals that could be inherited; a change made in one lifetime, such as a trunk leaning towards the light. Make the point that only inherited differences can be passed on."
+            },
+            {
+              "title": "What would test it",
+              "minutes": 10,
+              "text": "For their own example, pairs write the comparison that would test the claim in this place: which individuals would be compared, what would be counted, and what result would count against the claim."
+            },
+            {
+              "title": "Share",
+              "minutes": 5,
+              "text": "Three pairs read out their claims. The class judges each one: could it be tested, and does it compare individuals?"
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "birds",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Read the field marks and feeding habits of a bird listed for your school and match its structures to the way it feeds."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Find an old engraving of the same kind of structure and compare what the artist chose to show with the class's drawing."
+            }
+          ],
+          "record": "The journal page, the claim in its rewritten form, and the comparison that would test it.",
+          "check": [
+            "Pupils write claims that compare individuals and use “more likely”.",
+            "Pupils can sort an example as inherited or made in one lifetime and say how they would find out.",
+            "Pupils name a result that would count against their claim."
+          ],
+          "extend": "Choose one claim the class could test on site this year with a count or a measurement, and plan it.",
+          "adapt": "A paved yard offers town birds, crack plants, wall lichens, spiders and street trees, all with clear structures to draw. In bad weather watch from a window or work from the class's own photographs. A pupil who cannot go outside studies a bird from the window or a potted plant.",
+          "safety": [
+            "Animals are watched where they are. Nests are left alone and not approached.",
+            "Never point binoculars at or near the Sun."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g8-u1-l2-selection-two-backgrounds",
+          "title": "Selection on two backgrounds",
+          "minutes": 60,
+          "setting": "outdoors",
+          "when": "Any time of year, on a dry, still day",
+          "strand": "seasons",
+          "objective": "Pupils can run a predation simulation over four generations on two backgrounds and use the changing proportions of colour forms to explain natural selection.",
+          "vocabulary": [
+            "natural selection",
+            "variation",
+            "generation",
+            "proportion",
+            "probability"
+          ],
+          "materials": [
+            "Card squares 2 centimetres across in four colours, 100 of each: one colour close to the grass or soil, one close to the paving, two that match neither",
+            "Two marked areas about 5 metres square on different surfaces",
+            "A cup for each hunter and a timer",
+            "Results tables, calculators and graph paper"
+          ],
+          "prep": "Mark the two areas, for example one on grass and one on paving. Count out 20 cards of each colour for each area and keep the rest as the reserve for offspring.",
+          "steps": [
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Show the four colours and the two areas. Each pupil writes which colour will be commonest on each background after four generations, and why."
+            },
+            {
+              "title": "Generation one",
+              "minutes": 10,
+              "text": "Split the class into four teams, two for each area: one team hunts while the other scatters and counts. The scatterers spread the 80 cards while the hunters look away. On the signal the hunters pick up cards one at a time, the first they see each time, until the team has 40. The scatterers count the catch by colour and work out the survivors of each colour."
+            },
+            {
+              "title": "Three more generations",
+              "minutes": 20,
+              "text": "Every survivor has one offspring of its own colour: add that many cards from the reserve, which brings the total back to 80. Caught cards go back into the reserve. Scatter again and hunt again. Teams swap jobs each generation. Record the number of each colour at the start of every generation."
+            },
+            {
+              "title": "Proportions",
+              "minutes": 15,
+              "text": "Pupils turn the numbers of each colour into percentages for each generation and plot a line for each colour, with one graph for each background. They also work out, for one colour on each background, the chance that a card survived a round."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Pupils write an explanation using four ideas: the cards varied; offspring kept their parent's colour; not all survived; survival was not a matter of luck alone. Ask why the two backgrounds ended differently, and whether any single card changed colour. The population changed; no individual did."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "insects",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Look through the insects recorded around the school for one that matches its usual background and one that does not, and ask what else might protect the second."
+            },
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Find which birds listed for your school hunt by sight: they are the predators the game stands for."
+            }
+          ],
+          "record": "For each background: the table of numbers and percentages of each colour at the start of each generation, the graph, the survival chances worked out, and the written explanation.",
+          "check": [
+            "Pupils give proportions, not raw numbers, when they describe the change.",
+            "Pupils' explanations include variation, inheritance and unequal survival.",
+            "Pupils say that the population changed and that no individual card did."
+          ],
+          "extend": "Move the survivors of one background onto the other, predict what a fifth generation will show, and run it.",
+          "adapt": "Two surfaces that differ are all the lesson needs: paving and a painted court, tarmac and a shaded corner, or two patterned cloths laid on the ground. In wind or rain run it in a hall on two cloths, or on newspaper and plain paper. A pupil who cannot bend to pick up cards keeps time and the record, or hunts on a cloth laid on a table.",
+          "safety": [
+            "Count the cards out and count them back in so that none is left as litter.",
+            "Cards are picked up one at a time with no pushing. Check the surface for trip hazards first.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS4-4",
+              "MS-LS4-6"
+            ]
+          }
+        },
+        {
+          "slug": "g8-u1-l3-one-species-two-places",
+          "title": "One species, two places",
+          "minutes": 55,
+          "setting": "outdoors",
+          "when": "When low-growing plants are in leaf",
+          "strand": "lives",
+          "objective": "Pupils can measure a trait in one plant species growing in two contrasting places, compare the samples, and plan a test to tell an inherited difference from one caused by conditions.",
+          "vocabulary": [
+            "population",
+            "selection pressure",
+            "inherited",
+            "environment",
+            "mean",
+            "range"
+          ],
+          "materials": [
+            "Rulers marked in millimetres",
+            "Two tapes or marked ropes, or quadrats and number cards",
+            "Recording sheets with twenty rows for each place",
+            "Graph paper and calculators"
+          ],
+          "prep": "Find one low-growing plant species that grows both where the ground is often mown or trodden and where it is left alone. A rosette plant of paths and lawns is ideal; broadleaf plantain and dandelion are worked examples in the library.",
+          "steps": [
+            {
+              "title": "Look",
+              "minutes": 5,
+              "text": "Pupils look at one plant in each place, without picking it, and tell a partner three differences between them."
+            },
+            {
+              "title": "Measure",
+              "minutes": 20,
+              "text": "In each place groups measure twenty plants, chosen as the plant nearest to each metre mark on a tape so that nobody picks favourites. For each plant: the length of the longest leaf, the height of its tip above the ground, and the height of the flower stalk if there is one. Plants are measured where they grow."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "Pupils work out the mean and the range of each measure for each place and draw the two sets as dot plots on one axis. They describe how far the two samples overlap."
+            },
+            {
+              "title": "Two explanations",
+              "minutes": 10,
+              "text": "Put two explanations to the class. One: each plant grows differently according to its conditions, and any of them would grow tall if left alone. Two: over many generations tall individuals in the mown place were cut before they set seed, so the plants there now inherit a low form. Both things happen in nature. Pupils write what each explanation predicts if seed from both places were grown side by side."
+            },
+            {
+              "title": "Plan the test",
+              "minutes": 5,
+              "text": "Pupils write a plan in four lines: seed from both places, one tray, the same conditions, the same measurements. A difference that remains is inherited; a difference that disappears was caused by conditions."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/species/plantago-major",
+              "label": "Broadleaf plantain",
+              "why": "A worked example: a flat rosette plant of trodden ground, to compare with the species the class measured."
+            },
+            {
+              "href": "/species/taraxacum-officinale",
+              "label": "Dandelion",
+              "why": "A worked example: read how most of its seeds are clones of the parent, and consider what that means for inherited differences between two patches."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check the name of the species measured against the plants recorded around the school."
+            }
+          ],
+          "record": "The two tables of twenty plants, the means and ranges, the dot plots, the two predictions and the plan for the test.",
+          "check": [
+            "Pupils follow the choosing rule in both places.",
+            "Pupils compare the samples using mean, range and overlap.",
+            "Pupils can say what result of the growing test would support each explanation."
+          ],
+          "extend": "Carry out the test. With the school's agreement, gather ripe seed of a common weed of its own grounds, one the teacher has named and checked, from both places, sow it in one tray and measure the plants when they are grown. The sowing follows the cautions for a growing experiment.",
+          "adapt": "On a paved yard compare one crack plant species in the busiest walkway and along an untrodden wall base. If only one population exists, compare it with plants of the same kind grown in a pot. In bad weather measure from photographs taken straight down with a ruler in the frame. A pupil who cannot kneel measures the potted plants at a table, or records and calculates.",
+          "safety": [
+            "Plants are measured in place and not picked.",
+            "Check the ground for glass, sharp objects and animal mess before kneeling. Wash hands afterwards.",
+            "Seed is gathered only from a plant the teacher has identified as a common, harmless weed of the school's own grounds."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS1-5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g8-u2",
+      "title": "Evidence in bone and stone",
+      "question": "How can we know that living things have changed, when nobody was there to see it?",
+      "weeks": 7,
+      "summary": "Pupils compare a bird's wing with their own arm, pace out the history of life to scale and build a tree of relationship from the features of organisms on site. Each lesson asks what the evidence shows and where it stops.",
+      "lessons": [
+        {
+          "slug": "g8-u2-l1-one-limb-many-jobs",
+          "title": "One limb, many jobs",
+          "minutes": 50,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can compare the limbs of a bird watched on site with their own arm and with drawings of other vertebrate limbs, and explain the shared pattern of bones as evidence of common ancestry.",
+          "vocabulary": [
+            "anatomy",
+            "skeleton",
+            "homologous structure",
+            "vertebrate",
+            "common ancestor"
+          ],
+          "materials": [
+            "Journals or clipboards and pencils",
+            "Binoculars if there are any",
+            "A printed diagram of the forelimb bones of a bird, a bat, a whale and a human, as found in any biology textbook",
+            "Coloured pencils",
+            "A device showing the Plates room"
+          ],
+          "steps": [
+            {
+              "title": "Watch a wing and a leg",
+              "minutes": 15,
+              "text": "Outside, pupils watch birds for ten minutes. They draw a wing as it folds and opens and mark each place where it bends. They draw a leg and mark which way each joint bends as the bird walks or perches."
+            },
+            {
+              "title": "Feel your own arm",
+              "minutes": 5,
+              "text": "Pupils feel along their own arm: one bone in the upper arm, two in the forearm, a cluster at the wrist, then the hand and fingers. They fold the arm against the body like a wing and match shoulder, elbow and wrist to the bends they drew."
+            },
+            {
+              "title": "Compare the drawings",
+              "minutes": 15,
+              "text": "Inside, pupils take the diagram of four forelimbs and colour the matching bones the same colour in each: the one bone, the two bones, the wrist, the fingers. They search the Plates for an old engraving of a skeleton or a wing and find the same bones in it."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Ask: “A flipper, a wing and an arm do different jobs. Why would they be built from the same bones in the same order?” Pupils write an explanation: the pattern was inherited from a shared ancestor and altered in each line of descent. Set an insect's wing beside it: the same job, no shared bones, so doing the same job is not evidence of close relationship."
+            },
+            {
+              "title": "Correct the field drawing",
+              "minutes": 5,
+              "text": "Pupils go back to their drawing of the bird's leg. The joint that bends backwards is the ankle, not the knee; the knee is hidden in the feathers. They correct the labels."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "birds",
+            "mammals"
+          ],
+          "library": [
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Search for engravings of skeletons, wings and bats and compare the bones the artists drew."
+            },
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find the branch that holds birds, bats, whales and people, and the point where their lines meet."
+            }
+          ],
+          "record": "The field drawings of wing and leg with corrected labels, the coloured diagram, and the written explanation.",
+          "check": [
+            "Pupils match the three bends of the wing to shoulder, elbow and wrist.",
+            "Pupils explain the shared bones by inheritance from a common ancestor.",
+            "Pupils can say why an insect's wing and a bird's wing are not evidence of close relationship."
+          ],
+          "extend": "Choose one old engraving of an animal in the Plates room and list what in it the artist is likely to have seen for themselves and what looks copied or guessed.",
+          "adapt": "Town birds on a paved yard are good subjects, since they walk and fly at close range. With no birds in view, watch from a window at another time of day, or use a short film chosen by the teacher. In bad weather watch from the window. Nothing in the lesson needs kneeling, and a pupil who cannot go outside does the watching from indoors.",
+          "safety": [
+            "Birds are watched from a distance. They are not fed, chased or handled, and feathers found are left where they lie.",
+            "Never point binoculars at or near the Sun."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS4-2"
+            ]
+          }
+        },
+        {
+          "slug": "g8-u2-l2-deep-time-walk",
+          "title": "A walk through deep time",
+          "minutes": 55,
+          "setting": "outdoors",
+          "when": "Any time of year, on dry ground",
+          "strand": "seasons",
+          "objective": "Pupils can lay out the history of life to scale, place the first fossils of major groups on it, and describe patterns of appearance, diversity and extinction.",
+          "vocabulary": [
+            "fossil record",
+            "extinction",
+            "geological time",
+            "lineage",
+            "scale"
+          ],
+          "materials": [
+            "A long tape or trundle wheel and chalk",
+            "Cameras or tablets",
+            "Calculators",
+            "Event cards, one to a pupil or pair, each with an age in millions of years (see prep)"
+          ],
+          "prep": "Write the event cards with these rounded ages in millions of years: Earth forms about 4,550; oldest fossils of microbes about 3,500; first cells with a nucleus about 1,800; animals with hard parts become common about 540; first land plants about 470; first insects about 400; first four-limbed animals, still living in water, about 370; first seed plants about 360; first reptiles about 310; the largest mass extinction about 252; first dinosaurs about 230; first mammals about 210; first birds about 150; first flowering plants about 130; extinction of the large dinosaurs 66; our own species about 0.3. Write a second, smaller set for the living groups pupils will look for, with the age of each group's first fossils: land plants, which were small and moss-like, about 470; ferns about 360; conifers about 300; flowering plants about 130; snails about 500, in the sea; insects about 400; spiders about 300; birds about 150.",
+          "steps": [
+            {
+              "title": "Find the living",
+              "minutes": 10,
+              "text": "Groups search the site and photograph one living member of as many of these groups as they can: a moss, a fern, a conifer, a flowering plant, an insect, a spider, a snail, a bird. A name to group level is enough, with a confidence."
+            },
+            {
+              "title": "Measure the line",
+              "minutes": 10,
+              "text": "Chalk a straight line 46 metres long. One metre stands for 100 million years. Mark every 5 metres back from “today”, and every metre along the last 6 metres before “today”."
+            },
+            {
+              "title": "Place the events",
+              "minutes": 15,
+              "text": "Each pupil or pair works out where their card belongs, age in millions of years divided by 100 giving metres back from “today”, and stands on the mark. Then each group places the organisms it photographed at the first fossils of their groups."
+            },
+            {
+              "title": "Read the pattern",
+              "minutes": 15,
+              "text": "Walk the line together from the start. Ask what pupils notice: the long stretch with microbes alone; the crowd of events in the last 6 metres; the order in which groups appear; the extinctions; living groups whose first fossils lie far back. Then ask what the record cannot show: soft bodies seldom fossilise, and a first fossil gives the latest date by which a group existed, not its true beginning."
+            },
+            {
+              "title": "Record",
+              "minutes": 5,
+              "text": "Pupils draw the line to scale in their journals at 1 millimetre to 20 million years, with the events and their own finds marked."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/shelves/ancient",
+              "label": "The Old Ones",
+              "why": "Living species from lineages with very long fossil records: place each on the line."
+            },
+            {
+              "href": "/species/ginkgo-biloba",
+              "label": "Ginkgo",
+              "why": "A worked example: the last survivor of an order of trees whose fossils go back to the Permian, more than 250 million years ago, with leaves much like fossil ones."
+            },
+            {
+              "href": "/species/limulus-polyphemus",
+              "label": "Atlantic horseshoe crab",
+              "why": "A worked example: a body plan that has changed little for over 400 million years."
+            }
+          ],
+          "record": "The scale drawing of the line with the events and the class's own finds marked, and two sentences on the patterns seen.",
+          "check": [
+            "Pupils turn an age into a distance without help.",
+            "Pupils describe at least two patterns, such as the order of appearance and how late large animals and plants arrive.",
+            "Pupils say that a first fossil gives the latest date by which a group existed."
+          ],
+          "extend": "Add three species from The Old Ones shelf to the line and work out how many times longer each lineage has existed than our own species.",
+          "adapt": "A paved yard is the best place for the chalk line. If it is shorter than 46 metres, let one metre stand for 200 million years or run the line round the edge. In bad weather use a corridor, or a strip of paper 4.6 metres long at 1 millimetre to a million years. A pupil who cannot walk the line is the caller, checking each group's sum and giving its distance.",
+          "safety": [
+            "Lay the line away from gates, roads and places where vehicles move.",
+            "Living things are photographed where they are. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS4-1"
+            ]
+          }
+        },
+        {
+          "slug": "g8-u2-l3-tree-from-features",
+          "title": "A tree from shared features",
+          "minutes": 60,
+          "setting": "both",
+          "when": "When small animals are active",
+          "strand": "kinds",
+          "objective": "Pupils can build a branching diagram for six to eight organisms from the site using shared anatomical features, and compare it with the accepted tree of life.",
+          "vocabulary": [
+            "branching diagram",
+            "shared feature",
+            "ancestor",
+            "anatomy",
+            "relationship"
+          ],
+          "materials": [
+            "Trays, soft paintbrushes, pots and hand lenses",
+            "Cameras or tablets",
+            "A blank feature table for each group",
+            "Large paper and marker pens",
+            "A device showing the Wheel of Life"
+          ],
+          "prep": "Check which local small animals sting or bite. Draw the blank table: organisms down the side, features across the top.",
+          "steps": [
+            {
+              "title": "Gather observations",
+              "minutes": 15,
+              "text": "Outside, each group photographs or draws six to eight organisms from different groups: for example a moss, a flowering plant, a snail, a woodlouse, a spider, an insect, and a bird seen at a distance. Small animals are potted for a few minutes for a close look and put back. The group adds a human to its list."
+            },
+            {
+              "title": "Feature table",
+              "minutes": 15,
+              "text": "Inside, groups fill in the table with a tick or a blank for each feature: makes its own food; flowers; backbone; jointed legs with an outer skeleton; six legs; eight legs; wings; feathers. They can add features of their own that can be seen."
+            },
+            {
+              "title": "Build the tree",
+              "minutes": 15,
+              "text": "Start with the feature that splits the organisms into the two largest groups. Within each group, find the next feature that some share and others lack, and so on. Draw the result as a branching diagram, writing each feature on the branch where it first appears."
+            },
+            {
+              "title": "Compare",
+              "minutes": 10,
+              "text": "Groups find their organisms on the Wheel of Life and compare the branching. Where the two trees differ, they look for the cause. Wings are the usual one: an insect and a bird both fly, but their wings are built differently and were not inherited from a shared winged ancestor."
+            },
+            {
+              "title": "Reflect",
+              "minutes": 5,
+              "text": "Each pupil writes one sentence on why shared structures are evidence of relationship, and names one further kind of evidence scientists use, such as fossils or embryos."
+            }
+          ],
+          "method": "key",
+          "near": [
+            "minibeasts",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "The accepted branching of living things, to set beside the class's diagrams."
+            },
+            {
+              "href": "/catalogue",
+              "label": "Catalogue of All Life",
+              "why": "Follow one of the class's organisms down from kingdom to species and count the ranks passed on the way."
+            }
+          ],
+          "record": "The feature table, the branching diagram with a feature on each branch, and a note of where it differs from the Wheel and why.",
+          "check": [
+            "Pupils group by shared structures, not by where organisms live or how they move.",
+            "Each branch of the diagram carries the feature that defines it.",
+            "Pupils can explain why wings mislead in this tree."
+          ],
+          "extend": "Add a fungus and a lichen to the table and decide what new features are needed to place them.",
+          "adapt": "A paved yard supplies a moss, a crack plant, a spider, an insect, a snail or woodlouse from under a pot and a bird overhead, which is enough for the table. In bad weather build the table from the class's photographs and the species listed for your school. A pupil who cannot kneel works from photographs brought to the table and leads the building of the diagram.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "No bare hands under logs or stones. Animals are kept for minutes and returned where found. Wash hands afterwards.",
+            "Know which pupils have a sting allergy, and have their emergency medicine and a first aider on the spot.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched.",
+            "Photographs show plants, animals and fungi only, with no pupils, name labels or house fronts in the frame."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS4-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g8-u3",
+      "title": "Seasons on the move",
+      "question": "Do the seasons still arrive when they used to, and how would we find out?",
+      "weeks": 7,
+      "summary": "Pupils tighten their season watch into a protocol that gives dates another observer could reproduce. They measure how warmth shifts timing across the school site, then set their own dates beside the open records and ask what each can and cannot show.",
+      "lessons": [
+        {
+          "slug": "g8-u3-l1-yes-no-not-sure",
+          "title": "Yes, no, not sure",
+          "minutes": 50,
+          "setting": "outdoors",
+          "when": "When the marked plants are changing: buds opening, flowers out, fruit forming or leaves colouring",
+          "strand": "seasons",
+          "objective": "Pupils can record the stages of marked plants with a yes, no or not sure protocol, and explain why a recorded “no” is needed to date a first.",
+          "vocabulary": [
+            "phenology",
+            "stage",
+            "first date",
+            "protocol",
+            "observer agreement"
+          ],
+          "materials": [
+            "Six to ten marked plants, numbered on a site plan",
+            "A protocol sheet for each pupil with a one-line definition of each stage",
+            "Clipboards",
+            "The class's season sheets from earlier in the year"
+          ],
+          "prep": "Mark and number six to ten individual plants of two or three kinds so that they can be found again. Write a one-line definition for each stage on the sheet, for example “Open flowers: at least one flower open far enough for its centre to be seen”.",
+          "steps": [
+            {
+              "title": "Why definitions",
+              "minutes": 5,
+              "text": "Take the class to one marked plant and ask two pupils: “Has it come into leaf?” They will often disagree. Read out the definition on the sheet and ask again."
+            },
+            {
+              "title": "Record",
+              "minutes": 20,
+              "text": "Pairs visit each marked plant. For each stage on the sheet (leaf buds breaking, leaves, flower buds, open flowers, fruits, ripe fruits, coloured leaves, leaves dropping) each pupil circles yes, no or not sure without conferring. For each yes they estimate how much: fewer than 3, 3 to 10, 11 to 100 or more than 100."
+            },
+            {
+              "title": "Agreement",
+              "minutes": 10,
+              "text": "Partners compare sheets and work out the percentage of answers that match. Where they differ, they go back to the plant and settle it with the definition."
+            },
+            {
+              "title": "A first needs a no",
+              "minutes": 10,
+              "text": "Show a run of weekly checks: no, no, yes. The first date lies between the last no and the first yes. Then show a run with a missed week before the yes: the first date is not known. Pupils work out the window for one first from the class's own sheets."
+            },
+            {
+              "title": "File",
+              "minutes": 5,
+              "text": "One agreed sheet from each pair goes into the class record with the date and the observers' initials."
+            }
+          ],
+          "method": "phenology-check",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Check that each marked species is among the plants recorded around the school, and how often it has been recorded."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher files each week's agreed sheet so that firsts can be read off later."
+            }
+          ],
+          "record": "Each pair's agreed sheet with yes, no or not sure for every stage, the agreement score, and the window worked out for one first date.",
+          "check": [
+            "Pupils record “no” as carefully as “yes”.",
+            "Pupils settle a disagreement by going back to the definition.",
+            "Pupils give a first date as a window between two visits, not as a single day."
+          ],
+          "extend": "Exchange protocol sheets and first dates for one kind of plant with a school in another region, through the teacher, with the observers' initials removed, and compare.",
+          "adapt": "With no plants on site, mark a street tree seen through the fence, a climber on a wall, the crack plants in one numbered slab, or potted shrubs kept outside. Evergreen plants still flower and fruit, and where the year is divided into wet and dry seasons the stages follow the rains: the protocol is the same. In bad weather the check takes ten minutes and the analysis is done indoors. A pupil who cannot go outside records a plant visible from a window as an independent observer.",
+          "safety": [
+            "Look, do not pick: buds, flowers and fruits stay on the plant.",
+            "Check overhead for dead branches before standing under a tree.",
+            "Records that leave the class carry the school's name or a team name, never a pupil's name, and no location more exact than the school."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g8-u3-l2-warm-corner-cool-corner",
+          "title": "Warm corner, cool corner",
+          "minutes": 55,
+          "setting": "outdoors",
+          "when": "When plants on the site are at a changing stage, on a bright day if possible",
+          "strand": "seasons",
+          "objective": "Pupils can measure temperature at several points on the site, relate it to how far on plants of one kind are at each point, and explain what this suggests about seasons in a warming climate.",
+          "vocabulary": [
+            "microclimate",
+            "temperature",
+            "calibrate",
+            "scatter graph",
+            "timing"
+          ],
+          "materials": [
+            "Six to eight thermometers of the same type",
+            "A site plan with the measuring points marked",
+            "Rulers and recording sheets",
+            "Graph paper",
+            "The weather log, with its readings from the usual point and the warm corner"
+          ],
+          "prep": "Choose six to eight points that differ: beside a sun-facing wall, in the open, under a tree, on the shaded side of a building, over paving, over grass. Find one kind of plant that grows at or near every point, or set out identical potted plants at the points four weeks ahead.",
+          "steps": [
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Pupils mark on the site plan where they expect the warmest and the coolest points to be, and say why."
+            },
+            {
+              "title": "Calibrate",
+              "minutes": 5,
+              "text": "Stand all the thermometers together in the shade for three minutes and read them. Note how far each one differs from the others so that later readings can be corrected."
+            },
+            {
+              "title": "Measure",
+              "minutes": 20,
+              "text": "Groups go to their points. They hold the thermometer one metre above the ground in the shade of their own body for two minutes and read it. They note the surface underfoot. For the nearest plant of the chosen kind they score the stage reached, from 0 for closed buds to 5 for fruit, and measure the longest new shoot or count the open flowers."
+            },
+            {
+              "title": "Map and plot",
+              "minutes": 15,
+              "text": "Pupils write the corrected temperatures on the site plan and draw a scatter graph of shoot length or stage score against temperature."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Pupils describe the pattern and check today's readings against the weather log's two thermometers over the year. Ask: “If the whole district warmed by the difference between our two corners, what would happen to first dates?” List what else differs between the points: light, water, shelter from wind. Explain that long runs of season records are one way scientists follow the effects of a changing climate on living things."
+            }
+          ],
+          "method": "weather-log",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "A ten-year summary of the weather at the school's location: note the average coldest night and the average daily high of the hottest month, and set the class's own readings beside them."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "Look up the first dates already recorded for plants in the warm and cool parts of the site."
+            }
+          ],
+          "record": "The site plan with corrected temperatures, the table of temperature and plant stage at each point, the scatter graph and a written explanation.",
+          "check": [
+            "Pupils correct their readings using the calibration.",
+            "Pupils describe the relationship from the graph and say how strong it looks.",
+            "Pupils name another factor that differs between the points."
+          ],
+          "extend": "Mark one plant in the warmest corner and one of the same kind in the coolest, add both to the weekly season watch, and compare their first dates.",
+          "adapt": "Paved sites have strong contrasts: a sun-facing wall and tarmac against a shaded passage. Use one crack plant species or the potted plants. On an overcast or wet day the differences shrink: record them anyway and compare them with a bright day's readings from the weather log. A pupil who cannot move around the site runs the calibration, reads the fixed thermometers and plots the map.",
+          "safety": [
+            "Thermometers are spirit-filled or digital, never mercury.",
+            "Measuring points are away from roads and places where vehicles move.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS1-5"
+            ]
+          }
+        },
+        {
+          "slug": "g8-u3-l3-our-dates-world-records",
+          "title": "Our dates and the world's records",
+          "minutes": 55,
+          "setting": "both",
+          "when": "Any time of year, once the class holds at least a term of season records",
+          "strand": "seasons",
+          "objective": "Pupils can compare their own first dates with the times of year a species is recorded in the region, and explain how the number of observers, and when they go out, shapes the pattern in open records.",
+          "vocabulary": [
+            "open data",
+            "recording effort",
+            "bias",
+            "day number",
+            "trend"
+          ],
+          "materials": [
+            "Protocol sheets and clipboards for the weekly check",
+            "The class's season records, with earlier years' if the school has kept them",
+            "A device showing the Aviary for each group",
+            "A printed table of the number of open records of the chosen species in your region in each month of the year (see prep)",
+            "Graph paper"
+          ],
+          "prep": "Choose one migrant bird listed for your school, or one marked plant. The Aviary lists the birds recorded around the school in all months together, or in the present month alone, not month by month, so collect the monthly counts for your region from GBIF or iNaturalist, the open sources the library draws on, and print them as a table with the date collected.",
+          "steps": [
+            {
+              "title": "This week's check",
+              "minutes": 10,
+              "text": "Outside, pairs make the weekly season check on the marked plants with yes, no or not sure."
+            },
+            {
+              "title": "Our dates",
+              "minutes": 10,
+              "text": "Inside, groups list the first dates the class holds for three stages and turn each into a day number counted from the start of the year, so that dates can be compared and averaged. Where the season being watched runs across the new year, count from a fixed date before it begins and say which."
+            },
+            {
+              "title": "The records",
+              "minutes": 15,
+              "text": "Groups work on one migrant bird listed for your school, or one marked plant. In the Aviary they compare the full list of birds recorded around the school with the list left when the filter for the present month is switched on, and note which are missing now. For the chosen species they take the table of open records in each month of the year, collected beforehand by the teacher, and draw a bar chart. They mark the class's own first date on it. The barn swallow is a worked example of a migrant whose arrival people have noted for centuries."
+            },
+            {
+              "title": "Who made the records",
+              "minutes": 10,
+              "text": "Ask when most records are likely to be made: when more people are outdoors, when the organism is easy to notice because it is flowering or singing, and during organised counts. A peak in records is partly a peak in observers. More observers also means earlier firsts, without any change in the organism. List ways to guard against this: complete lists, fixed effort such as the class's weekly check, and comparison with a species recorded all year."
+            },
+            {
+              "title": "Conclude",
+              "minutes": 10,
+              "text": "Each pupil writes a paragraph: what the class's dates show, what the open records show, one way each could mislead, and what would be needed to say that the seasons are shifting at this school."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "birds",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "List the birds recorded around the school in all months, then switch on the filter for the present month and compare the two lists."
+            },
+            {
+              "href": "/species/hirundo-rustica",
+              "label": "Barn swallow",
+              "why": "A worked example of a migrant whose arrival has long been used to mark a change of season; compare its record counts through the year with the date the class first sees any migrant."
+            },
+            {
+              "href": "/shelves/migrant",
+              "label": "The Travellers",
+              "why": "Animals that move with the seasons; check which are among the species listed for your school."
+            }
+          ],
+          "record": "The table of first dates as day numbers, the bar chart of records through the year with the class's date marked, and the concluding paragraph.",
+          "check": [
+            "Pupils note the source and the date the figures were collected.",
+            "Pupils explain a peak in records by observers as well as by the organism.",
+            "Pupils say that the same plants, the same protocol and many years are needed to show a shift."
+          ],
+          "extend": "Write a one-page handover for next year's class: which plants are marked, the definitions used and the first dates so far.",
+          "adapt": "The outdoor part needs only one marked plant, which can be a street tree or a pot. In bad weather make the check from a window. With too few devices, the teacher prints the two Aviary lists as well. A pupil who cannot go outside checks a plant visible from the window.",
+          "safety": [
+            "Pupils look records up; they do not create accounts or submit anything. The teacher files the class's records."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g8-u4",
+      "title": "Watching our own footprint",
+      "question": "What are we doing to this place, and how would we know?",
+      "weeks": 8,
+      "summary": "Pupils show by experiment that a species list grows with the effort put into it, and learn to read open records with that in mind. They survey lichens as a gauge of the air near a road, then write and test a monitoring plan for one of the school's own impacts and hand it on to the next class.",
+      "lessons": [
+        {
+          "slug": "g8-u4-l1-more-eyes-longer-lists",
+          "title": "More eyes, longer lists",
+          "minutes": 60,
+          "setting": "both",
+          "when": "When plants are growing and small animals are active",
+          "strand": "noticing",
+          "objective": "Pupils can show by experiment that the number of species recorded rises with search effort, and use the result to read a map of open records critically.",
+          "vocabulary": [
+            "recording effort",
+            "bias",
+            "detection",
+            "species richness",
+            "open data",
+            "standardise"
+          ],
+          "materials": [
+            "A device showing the Atlas for the school's area, or a printed view of it",
+            "A site plan with four zones of equal size and similar habitat",
+            "Cameras or tablets, pots, brushes and hand lenses",
+            "Record sheets and a timer for each zone",
+            "Graph paper"
+          ],
+          "prep": "Mark four zones as alike as the site allows. Assign unequal teams: zone A two pupils for 5 minutes, zone B two pupils for 20 minutes, zone C eight pupils for 5 minutes, zone D eight pupils for 20 minutes. Pupils not searching act as timekeepers and checkers, and are posted with the pairs so that no group is smaller than three.",
+          "steps": [
+            {
+              "title": "Look at the map",
+              "minutes": 10,
+              "text": "Show the Atlas's globe of records for the whole world. Ask where the records are thickest: in the regions with most people and most recorders, and along coasts. Tell pupils that at closer range records also cluster around towns and along roads and paths. Ask: “Does more wildlife live beside a road?” Pupils write a different explanation."
+            },
+            {
+              "title": "Unequal effort",
+              "minutes": 20,
+              "text": "Outside, the four teams search their zones for their set times and record every different kind of plant and small animal, with a photograph and a letter for kinds they cannot name. Small animals are potted briefly and put back."
+            },
+            {
+              "title": "Count",
+              "minutes": 10,
+              "text": "Each team reports its species richness. Pupils work out the effort for each zone in person-minutes (10, 40, 40 and 160) and plot richness against effort."
+            },
+            {
+              "title": "A fair comparison",
+              "minutes": 10,
+              "text": "Ask which zone looks richest and whether it is. Pupils suggest how the zones could be compared fairly: equal effort everywhere, or the kinds found in the first ten person-minutes of each."
+            },
+            {
+              "title": "Back to the map",
+              "minutes": 10,
+              "text": "Pupils return to the Atlas view and write two statements the map supports and two it cannot support. Agree a rule for using open records: always ask who looked, where, when and for how long."
+            }
+          ],
+          "method": "bioblitz",
+          "near": [
+            "plants",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Look at where on the globe the records are thick and thin, and ask who was looking."
+            },
+            {
+              "href": "/catalogue",
+              "label": "Catalogue of All Life",
+              "why": "Open your country and compare the number of records behind the most-recorded bird with the number behind the most-recorded moss or spider."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest names for the lettered kinds after the search, each with a confidence."
+            }
+          ],
+          "record": "The richness and person-minutes for each zone, the graph, and the statements about what the map of records can and cannot support.",
+          "check": [
+            "Pupils state effort alongside every count.",
+            "Pupils explain a thick patch of records by observers before they explain it by wildlife.",
+            "Pupils propose a comparison that holds effort equal."
+          ],
+          "extend": "Search zone A again with eight pupils for 20 minutes and see how far its list closes on zone D.",
+          "adapt": "On a paved yard the zones can be four walls or four equal strips of paving; lichens, mosses, crack plants and wall invertebrates give enough kinds for the effect to show. In bad weather run the experiment on four identical trays of mixed seeds, beans and pasta shapes with the same unequal teams and times. A pupil who cannot search keeps time and plots the graph as results come in.",
+          "safety": [
+            "Agree boundaries and a recall signal. Pupils stay in their own zone.",
+            "Small animals are potted for minutes and returned where found. Fungi are photographed, not handled. Know which local animals and plants sting, bite or irritate.",
+            "Photographs are of organisms only. Wash hands afterwards.",
+            "All four zones are in the teacher's sight, and a timekeeper stays with each pair so that no group is smaller than three."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g8-u4-l2-lichens-and-air",
+          "title": "Lichens as a gauge of the air",
+          "minutes": 55,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Pupils can survey lichen cover and growth forms on trunks or walls at measured distances from a road, and use the pattern as evidence of an effect of traffic on living things.",
+          "vocabulary": [
+            "indicator",
+            "lichen",
+            "growth form",
+            "pollution",
+            "percentage cover"
+          ],
+          "materials": [
+            "A clear plastic sheet marked with a grid of 100 squares, each 1 centimetre across, for each group",
+            "Tape measures",
+            "Hand lenses",
+            "Cameras or tablets",
+            "Recording sheets and graph paper"
+          ],
+          "prep": "Find at least six trunks, posts or walls of similar material at different distances from the busiest road or car park, some near and some far, all inside the school boundary. Trees of one kind and similar size are best. Measure the distance of each from the kerb.",
+          "steps": [
+            {
+              "title": "Look",
+              "minutes": 5,
+              "text": "With a lens, pupils look at one patch of lichen and learn three growth forms: crusty, lying flat like paint; leafy, with lobes that lift at the edges; and bushy, tufted or hanging. They sketch each form they can find."
+            },
+            {
+              "title": "Standard sample",
+              "minutes": 25,
+              "text": "At each surface groups hold the grid at chest height on the side facing the road. They count the squares that each growth form fills by half or more, which gives its percentage cover, and count the kinds that look different. They photograph the grid in place. The height, the side and the grid are the same at every surface."
+            },
+            {
+              "title": "Table and graph",
+              "minutes": 10,
+              "text": "Pupils plot the cover of each growth form, and the number of kinds, against distance from the road."
+            },
+            {
+              "title": "Interpret",
+              "minutes": 10,
+              "text": "Give the rule of thumb: bushy lichens and many leafy ones are the most easily harmed by dirty air, and crusty ones stand the most. Then give the exception: some leafy lichens thrive on the nitrogen that traffic and farms put out. The common orange lichen is the library's worked example. Pupils describe their pattern and list what else differs between the surfaces: bark or stone, light, age, damp."
+            },
+            {
+              "title": "Improve the method",
+              "minutes": 5,
+              "text": "Each group writes two changes that would make the survey stronger, such as more surfaces, trees of one kind only, both sides of each trunk, or a repeat each year."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "fungi",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/species/xanthoria-parietina",
+              "label": "Common orange lichen",
+              "why": "A worked example of a lichen that thrives where nitrogen pollution kills more sensitive kinds; check whether anything like it grows on the surfaces nearest the road."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest a name for the commonest lichen from a close photograph. Lichens are hard to name: “group only” will often be the honest confidence."
+            }
+          ],
+          "record": "For each surface: distance from the road, what it is made of, the cover of each growth form, the number of kinds and the grid photograph; then the graph and the list of improvements.",
+          "check": [
+            "Pupils hold the grid at the same height and on the same side every time.",
+            "Pupils describe the pattern with distances and percentages.",
+            "Pupils name something other than traffic that could explain it."
+          ],
+          "extend": "Repeat the survey on the side of each trunk facing away from the road and compare the two sides.",
+          "adapt": "A paved city site is where this survey tells most: use walls, posts, kerbstones and trees at different distances from the road. Where there are no lichens at all, record the zeros, which are a result, and survey moss and the green film of algae by the same method. Lichens show up well when damp; in heavy rain work from the grid photographs. A pupil who cannot stand at the trunks counts squares from the photographs.",
+          "safety": [
+            "Stay inside the school boundary. No surface is surveyed from the roadside, and any surface near a gate, car park or road is used only if the school's own risk assessment covers it.",
+            "Lichens are looked at and photographed, not scraped or picked. Wash hands afterwards.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind.",
+            "Photographs show plants, animals and fungi only, with no pupils, name labels or house fronts in the frame."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS2-4"
+            ]
+          }
+        },
+        {
+          "slug": "g8-u4-l3-monitoring-plan",
+          "title": "A monitoring plan to hand on",
+          "minutes": 60,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Pupils can design a repeatable method for monitoring one human impact on the school site, collect the first set of data, and propose a change to reduce the impact with a way to tell whether it worked.",
+          "vocabulary": [
+            "monitoring",
+            "impact",
+            "indicator",
+            "protocol",
+            "baseline",
+            "repeatable"
+          ],
+          "materials": [
+            "The class's data from this year and earlier years: transects, lichen survey, counts, species lists",
+            "A site plan for each group",
+            "Whatever each group's method needs: quadrats, tapes, grids, tally sheets, timers",
+            "A one-page protocol template: what, where, when, how, how much effort, compared with what"
+          ],
+          "steps": [
+            {
+              "title": "Choose the impact",
+              "minutes": 10,
+              "text": "List with the class the ways the school affects the life of its site: trampling, mowing and sweeping, hard surfaces and the water that runs off them, litter, lights at night, noise, traffic at the gate. Each group picks one, starting where the class already holds some data."
+            },
+            {
+              "title": "Write the protocol",
+              "minutes": 15,
+              "text": "Groups fill in the template. What is measured: an indicator such as kinds in fixed quadrats, bare ground, lichen cover, litter items along 10 metres, or birds at the fixed point. Where: fixed points marked on the plan. When and how often. How much effort. Which similar place serves as the comparison. A stranger should be able to follow the page."
+            },
+            {
+              "title": "Baseline and test",
+              "minutes": 20,
+              "text": "Outside, each group carries out its protocol once. A second group follows the written page beside them without help. Every question the second group has to ask is a gap in the protocol, and is noted."
+            },
+            {
+              "title": "Propose",
+              "minutes": 10,
+              "text": "Groups mend the protocol, then write one change that would reduce the impact, such as a rerouted path, an unmown strip, a corner left unswept or a planted strip to slow run-off. They predict what the indicator will do if the change works, and by when."
+            },
+            {
+              "title": "Hand on",
+              "minutes": 5,
+              "text": "The protocol, the plan with its fixed points and the baseline data are filed in the class journal for next year's class to repeat."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/map",
+              "label": "Journal map",
+              "why": "Pin the fixed monitoring points so that next year's class can find them."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher files each protocol and its baseline so that the record carries on."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "The list for the wider area is the background against which change on the site is judged."
+            }
+          ],
+          "record": "For each group: the one-page protocol, the site plan with fixed points, the baseline data with date and observers' initials, and the proposal with its prediction.",
+          "check": [
+            "A second group can follow the protocol without asking questions.",
+            "The protocol fixes place, effort and timing, and names a comparison place.",
+            "The proposal states what the indicator should do if the change works."
+          ],
+          "extend": "Present the strongest proposal to the school council or the site manager, with the baseline data.",
+          "adapt": "A paved site has impacts of its own to monitor: run-off, heat, litter, lighting, and footfall on the few planted places. A baseline can be taken on any surface. In bad weather write and test the protocols indoors on the plan and take the baseline at the next dry session. A pupil who cannot go outside is the tester who reads each protocol cold and marks every point where it is unclear.",
+          "safety": [
+            "Monitoring points stay inside the school boundary and away from roads and places where vehicles move.",
+            "Any change to the site is proposed to the school, not made by pupils on their own. Litter is counted, and picked up only with gloves or tongs under the school's own rules.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking.",
+            "Every protocol can be carried out on the school site in school hours; pupils measure nothing after dark or off site."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-ESS3-3"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

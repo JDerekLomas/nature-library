@@ -1,0 +1,1105 @@
+{
+  "id": "9",
+  "overview": "This is the year students stop being handed a method and start choosing one. They learn to state a question the field can answer, to place samples without bias, to judge when they have sampled enough, and to turn counts into measures of biodiversity and population size. The final unit is a field study of their own, planned, piloted, carried out and reported by each group.",
+  "outcomes": [
+    "By the end of the year students can state a testable question about a site, with a hypothesis, a null hypothesis and named variables.",
+    "By the end of the year students can choose between random, systematic and stratified sampling, and justify the design and the sample size with a species-accumulation curve.",
+    "By the end of the year students can calculate species richness and Simpson's diversity index and say what each does and does not show.",
+    "By the end of the year students can estimate a population from sample density and from a simulated mark-recapture, and state the assumptions behind each estimate.",
+    "By the end of the year students can use graphs of their own data to explain limiting factors and carrying capacity.",
+    "By the end of the year students can compare their results with open records, allowing for recording effort and spatial bias, and report a study so that another group could repeat it."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Every field session opens a notebook page with the date, time, place, weather, names and the sampling effort (how many samples, how many minutes), so that any result could be repeated."
+    },
+    {
+      "method": "weather-log",
+      "how": "Temperature, cloud and wind are read at the start of each outdoor session and written beside the data as the conditions the sample was taken in."
+    },
+    {
+      "method": "photo-id",
+      "how": "Any kind that cannot be named in the field gets a letter, a photograph and a confidence grade, and its name is checked afterwards rather than guessed."
+    }
+  ],
+  "units": [
+    {
+      "id": "g9-u1",
+      "title": "Designing a field study",
+      "question": "What can we find out about this place by counting, and how do we count fairly?",
+      "weeks": 8,
+      "summary": "Students survey the site, turn what they notice into a testable question, and compare three ways of placing samples on the same ground. They finish by using a species-accumulation curve to decide how many samples are enough.",
+      "lessons": [
+        {
+          "slug": "g9-u1-l1-site-and-question",
+          "title": "A site and a question",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can turn an observation about the site into a testable question with a hypothesis, a null hypothesis and named variables.",
+          "vocabulary": [
+            "testable question",
+            "hypothesis",
+            "null hypothesis",
+            "independent variable",
+            "dependent variable",
+            "control variable"
+          ],
+          "materials": [
+            "An outline plan of the site for each group",
+            "Clipboards and coloured pencils",
+            "Thermometer",
+            "Sticky notes or slips of paper",
+            "A wall or board for sorting questions"
+          ],
+          "prep": "Walk the site first. Check the boundaries and hazards, and note where conditions change over a short distance: mown and unmown, sunlit and shaded, trampled and untrodden. Print an outline plan.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 10,
+              "text": "Set the boundaries and the recall signal. Tell students the task for the year: by the final unit each group will run its own study on this site. Today they are looking for differences between places that are worth explaining."
+            },
+            {
+              "title": "Reconnaissance walk",
+              "minutes": 20,
+              "text": "Groups of three walk the whole site with the plan. They shade in each habitat they can tell apart and add a key. They mark at least five places where living things change over a few steps: either side of a path edge, the sunlit and shaded sides of a wall, under a tree and beyond its canopy."
+            },
+            {
+              "title": "Notice and wonder",
+              "minutes": 10,
+              "text": "At two of the marked places each group writes three “I notice” statements and three “I wonder” questions. Only things that can be seen, counted or measured go down."
+            },
+            {
+              "title": "Sort the questions",
+              "minutes": 15,
+              "text": "Gather the wonderings and sort them into three columns: can be answered here by counting or measuring; could be answered with more time or equipment; cannot be tested. Students say why each belongs where it does. “Why do plants like this corner” cannot be tested as it stands. “Are there more kinds of plant in unmown grass than in mown grass” can."
+            },
+            {
+              "title": "Write it properly",
+              "minutes": 15,
+              "text": "Each group chooses one testable question and writes down: the independent variable (what differs between the places compared), the dependent variable (what will be counted or measured), three things to keep the same, a hypothesis with a reason for it, and the null hypothesis that there is no difference."
+            },
+            {
+              "title": "Share and challenge",
+              "minutes": 5,
+              "text": "Two groups read theirs out. The class asks each one: what exactly will you count, and what would the result look like if your hypothesis were wrong."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Open the Atlas at the school's location and note how many species of each group are recorded there, to see which groups a question could use."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Read the habitat map, quadrat and transect methods to see what kinds of question each can answer."
+            }
+          ],
+          "record": "The site plan with habitats, key, date and weather, and each group's question with its variables, hypothesis and null hypothesis.",
+          "check": [
+            "Each group's question names something that can be counted or measured in two or more defined places.",
+            "Students can say what result would lead them to keep the null hypothesis.",
+            "Students name at least two things that differ between their chosen places besides the variable they are interested in."
+          ],
+          "extend": "Students rewrite one of the untestable wonderings so that it becomes testable, and say what was lost in the rewriting.",
+          "adapt": "On a site that is all hard surface the habitats are paving cracks, wall bases, tree pits, planters, gutters and the mosses and lichens on walls. They differ in light, water and trampling as much as fields do. In heavy rain do the walk from covered ways and windows and sort the questions indoors. A student who cannot walk the site works from photographs the group takes at each marked place and leads the sorting.",
+          "safety": [
+            "Agree boundaries and a recall signal. Groups of three stay within sight of an adult.",
+            "Keep away from roads, car parks in use and any water unless the school's own risk assessment covers them.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g9-u1-l2-three-sampling-designs",
+          "title": "Three ways to place a quadrat",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "When ground plants are in leaf",
+          "strand": "noticing",
+          "objective": "Students can lay out random, systematic and stratified samples on the same ground and explain which design gives the fairest estimate for a given question.",
+          "vocabulary": [
+            "random sampling",
+            "systematic sampling",
+            "stratified sampling",
+            "bias",
+            "estimate",
+            "density"
+          ],
+          "materials": [
+            "Half-metre quadrats (frames, or four canes and string)",
+            "Two long tapes for each study area",
+            "Random number table, dice or the random number key on a calculator",
+            "Pegs or cones to mark corners",
+            "Recording sheets and calculators"
+          ],
+          "prep": "Mark out a study area of about 10 metres by 10 metres that has two visibly different parts in unequal amounts, for example one quarter shaded and three quarters open. Choose one common ground plant that students can recognise at a glance as the target to count.",
+          "steps": [
+            {
+              "title": "Why not just look",
+              "minutes": 10,
+              "text": "Stand at the area. Each student writes down, privately, a guess at how many of the target plant grow in one square metre. Collect the guesses: the spread will be wide. Then ask three students to put a quadrat down “somewhere typical”. Point out that chosen places tend to be the convenient or the interesting ones. That is bias: a sample that differs from the whole in a consistent direction. Tell students that a quadrat is never thrown. A throw is not random and it is a hazard."
+            },
+            {
+              "title": "Set up three designs",
+              "minutes": 15,
+              "text": "Lay two tapes at right angles along two edges as axes. Give each group one design and ten quadrats. Random: pairs of random numbers give the coordinates of one corner of each quadrat. Systematic: quadrats at regular intervals on a grid, for example five positions 2 metres apart along each of two lines 5 metres apart, with the first position chosen by a random number. Stratified: divide the area into its two parts, estimate what share of the area each takes, give each part that share of the ten quadrats, and place them at random within the part."
+            },
+            {
+              "title": "Sample",
+              "minutes": 30,
+              "text": "In each quadrat count the individuals of the target plant and note the number of different kinds present. Everyone uses the same rule for plants on the edge: count a plant only if it is rooted inside the frame. Where individuals cannot be told apart, record the percentage of the frame the plant covers instead, and do so in every quadrat."
+            },
+            {
+              "title": "Calculate",
+              "minutes": 15,
+              "text": "Each group works out its mean count per quadrat and converts it to a density per square metre. A half-metre quadrat covers a quarter of a square metre, so multiply the mean by four. Write every group's density on one board, sorted by design."
+            },
+            {
+              "title": "Compare the designs",
+              "minutes": 15,
+              "text": "Ask which design's groups agree most closely, and whether any random layout missed the smaller part of the area altogether. Ask what a systematic grid would do on ground with a regular pattern such as planted rows or paving joints. Build a table together: design, when to use it, what can go wrong. Random suits ground that is much the same throughout and can miss small patches by chance. Systematic is quick and covers the ground evenly and suits a gradient, but misleads if its interval matches a pattern in the ground. Stratified suits a site with distinct parts and needs a map first."
+            },
+            {
+              "title": "Decide",
+              "minutes": 5,
+              "text": "Each group returns to its question from the last lesson and writes which design it would use, with one sentence of justification."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Choose the target plant from the plants recorded around the school, and check the features that separate it from look-alikes."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Confirm the target plant from a photograph before the count begins."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The quadrat method in full, including how to place frames with random coordinates."
+            }
+          ],
+          "record": "For each group: the design, a sketch of where the ten quadrats lay, the count in each, the mean and the density per square metre. The class table comparing the three designs.",
+          "check": [
+            "Students place quadrats from coordinates or a fixed interval and do not shift a frame to a “better” spot.",
+            "Students can explain why the stratified groups gave each part of the area a share of the quadrats.",
+            "Students choose a design for their own question and give a reason tied to the site, not to convenience."
+          ],
+          "extend": "Pool every quadrat from the class into one large sample and compare its density with each group's estimate. Students say which design came closest and whether one trial is enough to judge.",
+          "adapt": "On a hard-surfaced site use a strip of paving and count plants growing in the cracks: the two parts are the trampled centre and the untrodden margin. A wall or a row of paving slabs with lichens and mosses works with a small card frame. In bad weather sample a large printed aerial photograph, or a sheet scattered with dots at two densities, using a small card frame and the same three designs. A student who cannot kneel reads out the coordinates and records, or samples a wall at chair height.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Quadrats are placed by hand and never thrown.",
+            "Wash hands afterwards.",
+            "Pegs and canes are carried point down, and every one is counted back in so that none is left in the ground."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g9-u1-l3-accumulation-curve",
+          "title": "How many samples are enough",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When ground plants are in leaf",
+          "strand": "noticing",
+          "objective": "Students can plot a species-accumulation curve from their own quadrats and use it to justify a sample size.",
+          "vocabulary": [
+            "species richness",
+            "species-accumulation curve",
+            "sampling effort",
+            "morphospecies",
+            "pilot study"
+          ],
+          "materials": [
+            "Half-metre quadrats",
+            "Two long tapes and random numbers",
+            "Recording sheet with columns for quadrat number, kinds new in this quadrat and running total",
+            "Graph paper",
+            "A device with a camera",
+            "Hand lenses"
+          ],
+          "prep": "Use the study area from the last lesson, or one with more kinds of plant if that area was very uniform.",
+          "steps": [
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "At the study area ask how many kinds of plant grow in it, and how many quadrats it would take to find most of them. Students write both predictions down."
+            },
+            {
+              "title": "Sample in order",
+              "minutes": 30,
+              "text": "Groups place quadrats at random, one at a time, and number them in the order sampled. In each they list every kind of plant present. A kind without a name gets a letter, a quick sketch and a photograph: what matters today is telling kinds apart, not naming them. After each quadrat the group writes how many kinds are new and the running total. Aim for at least twelve quadrats."
+            },
+            {
+              "title": "Plot",
+              "minutes": 15,
+              "text": "Students plot the number of quadrats along the bottom and the running total of kinds up the side. Each group draws its own line. The curve climbs steeply and then flattens."
+            },
+            {
+              "title": "Read the curve",
+              "minutes": 15,
+              "text": "Where the curve has flattened, for example where the last three quadrats added no more than one new kind between them, more sampling of the same sort adds little. A curve still climbing at the last quadrat means the sample is too small to state the richness, and the group should say so. Compare groups: the curves differ because the order of quadrats is a matter of chance. Explain that the curve never proves that everything has been found. Rare kinds, and kinds not visible at this time of year, are still missed."
+            },
+            {
+              "title": "Decide the sample size",
+              "minutes": 10,
+              "text": "Each group writes the number of quadrats it will use in its own study and the evidence for it. Point out that a richer or patchier habitat needs more quadrats, so the curve should be checked in each habitat with a pilot."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Get a first name for each lettered kind from its photograph, and record how sure the name is."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Count the plant species recorded around the school and compare with the class total. Explain the gap: a larger area, many years and many observers."
+            }
+          ],
+          "record": "The table of quadrats with new kinds and running total, the accumulation curve, and a sentence stating the chosen sample size and the reason for it.",
+          "check": [
+            "Students can point to the part of their curve that supports their sample size.",
+            "Students say that a flat curve shows the sampling has stopped finding new kinds, not that every kind has been found.",
+            "Lettered kinds are kept consistent between quadrats: the same plant has the same letter throughout."
+          ],
+          "extend": "Write each quadrat's list on a card, shuffle the cards and plot the curve again in the new order. Repeat three times to see how much the curve depends on chance.",
+          "adapt": "On hard surfaces each paving slab, each metre of wall or each tree pit is one sample, and the kinds are lichens, mosses and pavement plants. In bad weather use a tub of mixed dried beans, pasta shapes and beads with a few rare kinds among many common ones, and take spoonfuls as samples: the curve behaves in the same way. A student who cannot kneel records and plots, or sorts a tray of fallen leaves brought to a table.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g9-u2",
+      "title": "Measuring biodiversity",
+      "question": "Which part of our site holds more life, and how sure are we?",
+      "weeks": 9,
+      "summary": "Students sample two contrasting areas, describe each by its richness and evenness, and calculate Simpson's diversity index. They then set their own list beside the open records for the area and work out why the two differ.",
+      "lessons": [
+        {
+          "slug": "g9-u2-l1-richness-and-evenness",
+          "title": "Richness and evenness in two areas",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "When ground plants are in leaf",
+          "strand": "webs",
+          "objective": "Students can collect abundance data from two areas with the same sampling effort and describe each area by its species richness and its evenness.",
+          "vocabulary": [
+            "species richness",
+            "abundance",
+            "relative abundance",
+            "evenness",
+            "dominant",
+            "disturbance"
+          ],
+          "materials": [
+            "Half-metre quadrats, strung into a five-by-five grid if possible",
+            "Tapes and random numbers",
+            "Recording sheets",
+            "A device with a camera",
+            "Graph paper and calculators"
+          ],
+          "prep": "Choose two areas of similar size that differ mainly in how much they are disturbed, for example ground that is mown or walked on often and ground that is left alone. Mark their edges.",
+          "steps": [
+            {
+              "title": "Two imaginary samples",
+              "minutes": 10,
+              "text": "Write two samples on the board, each of 100 individuals of four kinds. In the first the counts are 25, 25, 25 and 25. In the second they are 97, 1, 1 and 1. Both have a richness of four. Ask which students would call more diverse, and why. Name the difference: evenness. State the question for today, which of the two areas is more diverse, and have each group write a hypothesis and a null hypothesis."
+            },
+            {
+              "title": "Agree the method",
+              "minutes": 10,
+              "text": "Groups agree the same number of quadrats in each area, using the sample size their accumulation curves supported, and random coordinates within each area. They agree what counts as one individual. Where individuals cannot be separated, as with grasses, mosses and creeping plants, they count the number of small squares of the gridded quadrat in which the kind is rooted, out of 25, and use that score as its abundance in every quadrat."
+            },
+            {
+              "title": "Sample",
+              "minutes": 40,
+              "text": "Groups sample both areas. Each kind is listed with its count or score in each quadrat. Unnamed kinds get a letter and a photograph, and the same letter is used in both areas. Stop at the halfway point to stand, drink and check the sheets."
+            },
+            {
+              "title": "Total and rank",
+              "minutes": 20,
+              "text": "For each area students add up the count for each kind across all quadrats and write the richness. They draw a bar chart for each area with the kinds in order from most to least abundant, and work out the share of all individuals that belongs to the commonest kind."
+            },
+            {
+              "title": "First reading",
+              "minutes": 10,
+              "text": "Each group describes each area in two sentences, one on richness and one on evenness. They name one thing that could explain the difference and one other difference between the areas that could explain it instead. Keep the totals: the next lesson uses them."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name the lettered kinds from photographs taken in the quadrats, with a confidence for each."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check suggested names against the plants recorded around the school."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs the kinds named with certainty so that the site list builds through the year."
+            }
+          ],
+          "record": "For each area: the number of quadrats, the total for each kind, the richness, the ranked bar chart and the share held by the commonest kind.",
+          "check": [
+            "The same number of quadrats, the same counting rule and the same edge rule are used in both areas.",
+            "Students describe the two areas using both richness and evenness, and do not treat them as the same thing.",
+            "Students name a second difference between the areas that their design did not control."
+          ],
+          "extend": "Students sample a third area that lies between the two in how much it is disturbed and predict where its richness will sit before counting.",
+          "adapt": "In a city compare the trampled centre and the untrodden edge of a paved yard, a shaded and a sunlit wall for mosses and lichens using a small card frame, or planters against tree pits. In bad weather count from photographs of quadrats taken by the teacher on a dry day. A student who cannot kneel samples raised planters or a wall at chair height, or keeps the group's record.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2"
+            ]
+          }
+        },
+        {
+          "slug": "g9-u2-l2-simpsons-index",
+          "title": "Simpson's diversity index",
+          "minutes": 60,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Students can calculate Simpson's diversity index for two samples and explain in words what the value means.",
+          "vocabulary": [
+            "Simpson's diversity index",
+            "probability",
+            "richness",
+            "evenness",
+            "disturbance"
+          ],
+          "materials": [
+            "The totals from the last lesson",
+            "For each group a bag holding 20 counters or beads: 10 of one colour, 6 of a second and 4 of a third",
+            "Calculators or a spreadsheet"
+          ],
+          "steps": [
+            {
+              "title": "The idea, with counters",
+              "minutes": 10,
+              "text": "Each group draws two counters from its bag without looking and without putting the first one back, and records whether the two are the same colour or different. They return both and repeat twenty times. Pool the class results. About two draws in three give different colours. Tell students that Simpson's index is this probability: the chance that two individuals taken at random from a sample belong to different kinds."
+            },
+            {
+              "title": "The calculation",
+              "minutes": 15,
+              "text": "Work the bag on the board. For each kind take its count, n, and multiply it by one less than itself: 10 × 9 = 90, 6 × 5 = 30, 4 × 3 = 12. Add these up: 132. Take the total number of individuals, N, and multiply it by one less than itself: 20 × 19 = 380. Divide the first by the second: 132 ÷ 380 = 0.35. Subtract from one: D = 0.65. As a formula, D = 1 − (the sum of n(n − 1) for every kind) ÷ (N(N − 1)). D is 0 when every individual is the same kind and approaches 1 when there are many kinds in even numbers. Some examination syllabuses use a different form, N(N − 1) divided by the sum of n(n − 1), which starts at 1 and rises. Check which one your syllabus uses and always write the formula beside the result."
+            },
+            {
+              "title": "Their own data",
+              "minutes": 15,
+              "text": "For each area students draw a table with columns for the kind, n, and n(n − 1), total the columns and calculate D. A partner checks the arithmetic. Groups that scored abundance in grid squares use the scores as n and say so beside the result."
+            },
+            {
+              "title": "Weigh a claim",
+              "minutes": 15,
+              "text": "Students compare the two values of D with the two richness values. Look for a group whose richer area has the lower D, and have them explain it by evenness. Then put a claim on the board: “Regular disturbance lowers the diversity of ground plants.” Each group writes whether its evidence supports the claim, what else differs between the two areas, whether the sample was large enough, and what they would expect to happen to the numbers and kinds of plant if the disturbance stopped. They say how that could be tested, for example by leaving a marked strip alone and sampling it again."
+            },
+            {
+              "title": "What the index hides",
+              "minutes": 5,
+              "text": "Point out that one number says nothing about which kinds are present. A patch of recently arrived weeds can score as high as a long-established grassland. The index is always reported with the species list and the sample size."
+            }
+          ],
+          "method": "quadrat",
+          "near": [],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Look at the plant list for the school's area and note that a list gives richness only. Students say why open records cannot supply the counts an index needs."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Reread the quadrat method and check that the counts used for the index were collected the same way in both areas."
+            }
+          ],
+          "record": "The worked table and the value of D for each area, with the formula used, the sample size and a paragraph weighing the claim about disturbance.",
+          "check": [
+            "Students can say in words what a D of 0.65 means: two individuals picked at random have about a two in three chance of being different kinds.",
+            "Students can explain how an area with more kinds can have a lower index.",
+            "Written conclusions separate what the data show from what might explain it."
+          ],
+          "extend": "Students invent two samples of 30 individuals with the same richness and as different a D as they can manage, then two with different richness and the same D.",
+          "adapt": "The lesson is run indoors. A class with no quadrat data uses a tally of the trees in the grounds by kind, or the totals from a ten-minute bird count, in the same table. Students who find the arithmetic heavy use a spreadsheet with the columns set out, but still work the bag of counters by hand first.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2",
+              "HS-LS2-6"
+            ]
+          }
+        },
+        {
+          "slug": "g9-u2-l3-site-against-records",
+          "title": "Our list against the open records",
+          "minutes": 75,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can compare their own site list with the open records for the surrounding area and explain the differences by recording effort, spatial bias and quality of evidence.",
+          "vocabulary": [
+            "occurrence record",
+            "recording effort",
+            "spatial bias",
+            "research grade",
+            "presence-only data"
+          ],
+          "materials": [
+            "Devices with cameras and the library open",
+            "Recording sheet with columns for kind, place, evidence and confidence",
+            "Pots and hand lenses for small invertebrates",
+            "A timer"
+          ],
+          "steps": [
+            {
+              "title": "Timed search",
+              "minutes": 20,
+              "text": "Outdoors. Groups each take one kind of organism: plants, birds, or insects and other small animals. For twenty minutes they record every different kind they can find anywhere inside the agreed boundaries. Each record has a photograph of the organism, or for birds a note of what was seen and heard, a place, and a confidence: certain, probable, or family only. Each group writes down its effort as the number of people multiplied by the minutes."
+            },
+            {
+              "title": "Grade the evidence",
+              "minutes": 10,
+              "text": "Indoors. For each record students ask whether a stranger could confirm it from the evidence kept. Explain how one large open source grades its records. On iNaturalist an observation is called research grade when it has a date, a location and a photograph or sound, is of a wild organism, and at least two identifiers, and more than two-thirds of all who offered a name, agree on the species. Students mark which of their own records would meet that test, with a classmate acting as the second identifier."
+            },
+            {
+              "title": "Compare with the Atlas",
+              "minutes": 20,
+              "text": "Open the Atlas at the school's location. For each group of organisms students write down the number of species in the open records and the number the class found. They list three kinds the class found that are missing from the records and three well-recorded species the class did not find."
+            },
+            {
+              "title": "Explain the gaps",
+              "minutes": 15,
+              "text": "For each gap students choose the likeliest reason. The records cover a larger area and many years. Records show where and when people looked: there are more near towns, paths and reserves, and far more for birds and butterflies than for flies, mosses or soil animals. The time of year and the time of day differ. A name may be wrong. Planted and captive organisms are left out of many sources. Look at the Atlas's globe of records for the whole world: the density follows the regions with most people and most recorders. A blank area means that no one has recorded there. It does not mean that nothing lives there."
+            },
+            {
+              "title": "Write",
+              "minutes": 10,
+              "text": "Each student writes a paragraph saying what the open records can show about the site, what only the class's own structured sampling can show, such as abundance or an absence backed by known effort, and one way each could mislead."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "birds",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Species recorded around the school, one group at a time, and the density of records across the world."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "First names for the photographs from the timed search. The photograph stays on the device."
+            },
+            {
+              "href": "/catalogue",
+              "label": "Catalogue of All Life",
+              "why": "Page through the species of one group recorded in the whole country, most-recorded first, and see how far down the list the class's finds sit."
+            }
+          ],
+          "record": "The class list from the timed search with evidence and confidence for each record, the comparison table against the Atlas with its date, and each student's paragraph.",
+          "check": [
+            "Students state the effort behind their own list and recognise that the effort behind the open records is unknown.",
+            "Students explain a blank area on the map as a lack of recording, not a lack of life.",
+            "Students can say which of their own records another person could confirm, and why the rest fail."
+          ],
+          "extend": "Compare the Atlas lists for a city park and for an equal area of remote country in the same region. Students explain why the park may show more species, and what would be needed to compare the two fairly.",
+          "adapt": "A timed search works on any site: street trees, pavement plants, town birds and spiders on railings all count. A city school will often have more open records around it than a rural one, and that difference is itself evidence of recording effort. In bad weather search from windows and covered ways for birds and use photographs from earlier lessons for the rest. A student who cannot go outside acts as second identifier and grades the evidence.",
+          "safety": [
+            "Photographs are of organisms only. No student creates an account or uploads a record: records stay in the class journal kept by the teacher.",
+            "Small invertebrates are held briefly in a pot and returned where found. Know which local animals sting or bite and leave those alone.",
+            "Wash hands afterwards.",
+            "Students working out of the teacher's sight stay in pairs or threes inside agreed edges, with a set time to be back and a way to call the teacher.",
+            "No bare hands under logs or stones, or into holes.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g9-u3",
+      "title": "Populations and their limits",
+      "question": "How many are there, and what stops there being more?",
+      "weeks": 8,
+      "summary": "Students estimate population size two ways: by mark-recapture, simulated with beans, and by scaling up sample density for a plant along a gradient. They use field data and a crowding experiment to explain limiting factors and carrying capacity.",
+      "lessons": [
+        {
+          "slug": "g9-u3-l1-mark-recapture-beans",
+          "title": "Mark and recapture, with beans",
+          "minutes": 60,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Students can estimate the size of a population from a simulated mark-recapture using the Lincoln-Petersen method and state the assumptions the estimate depends on.",
+          "vocabulary": [
+            "mark-recapture",
+            "Lincoln-Petersen estimate",
+            "closed population",
+            "assumption",
+            "sampling error"
+          ],
+          "materials": [
+            "For each group an opaque bag or tub holding between 200 and 400 dried beans of one colour",
+            "About 80 dried beans of a contrasting colour for each group",
+            "A small cup as a scoop, holding no more than about 60 beans",
+            "A tray",
+            "Calculators"
+          ],
+          "prep": "Count the beans into each bag and keep the true numbers hidden. Give the bags different totals.",
+          "steps": [
+            {
+              "title": "The problem",
+              "minutes": 5,
+              "text": "Animals that move cannot be counted in quadrats. Explain that mark-recapture on real animals is done by trained and licensed workers. In this lesson beans stand in for animals. No live animal is caught or marked."
+            },
+            {
+              "title": "First capture and mark",
+              "minutes": 10,
+              "text": "Each group takes one scoop from its bag and counts it. This is the first sample, M. They mark the catch by swapping each bean for one of the contrasting colour, put the marked beans into the bag and mix thoroughly. Mixing stands in for marked animals spreading back through the population."
+            },
+            {
+              "title": "Second capture and estimate",
+              "minutes": 10,
+              "text": "Groups take a second scoop. They count the total caught, C, and how many of those are marked, R. The estimate of the population is M multiplied by C, divided by R. Give the reasoning: the share of marked beans in the second sample, R ÷ C, should match the share of marked beans in the whole bag, M ÷ N. Work one example on the board: 40 marked, a second sample of 50 of which 10 are marked, gives 40 × 50 ÷ 10 = 200."
+            },
+            {
+              "title": "Repeat and check",
+              "minutes": 15,
+              "text": "Groups return the second sample, mix, and repeat the second capture five times, calculating an estimate each time and then the mean and the range. Reveal the true numbers. Groups work out how far their mean was from the truth as a percentage. Ask which groups came closest and what they had in common. Larger samples and more recaptures give steadier estimates. With very few recaptures the estimate swings widely, and with none the formula cannot be used."
+            },
+            {
+              "title": "Break the assumptions",
+              "minutes": 15,
+              "text": "Each group tests one way the method can fail and predicts first which way the estimate will move. Lost marks: swap ten marked beans back to unmarked before the second sample. Arrivals: add fifty unmarked beans. No mixing: leave the marked beans on top and scoop from the top. Groups report the new estimate against the true number. Lost marks push the estimate up. After arrivals it follows the new total, so it overstates the population that was first marked. Scooping from unmixed beans pulls it down."
+            },
+            {
+              "title": "The list of assumptions",
+              "minutes": 5,
+              "text": "Students write the assumptions down. The population is closed between the two samples, with no births, deaths or movement in or out. Marks are not lost and do not change an animal's chance of surviving. Marked animals mix fully with the rest. Every animal is equally likely to be caught. For one animal from the species listed for your school, students say which assumption would be hardest to meet."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "mammals",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Choose an animal recorded around the school and read how it lives, to judge which assumption of mark-recapture it would break."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Note that the number of records of a species in the area is not an estimate of its population, and say why."
+            }
+          ],
+          "record": "The table of M, C and R for each trial, the estimates with their mean and range, the percentage error once the true number is known, and the list of assumptions with the result of the broken one.",
+          "check": [
+            "Students can give the estimate in words and explain it as two equal proportions.",
+            "Students predict correctly which way a lost mark or an arrival moves the estimate, and say why.",
+            "Students treat a single estimate as uncertain and quote a range."
+          ],
+          "extend": "Students try Chapman's version of the estimate, (M + 1) × (C + 1) ÷ (R + 1), minus 1, on their trials with the fewest recaptures and compare it with the simple estimate and the true number. The simple formula tends to overestimate when recaptures are few, and Chapman's version corrects for this.",
+          "adapt": "The lesson is run indoors and can be done on trays at an outdoor bench on a dry day. Beans are never scattered on the ground. Large beads or buttons suit students who find small beans hard to handle. For a student with a visual impairment, mark with beans of a different size or texture rather than a different colour.",
+          "safety": [
+            "Dried beans are for counting only and go back in the bag. Raw beans of some kinds are harmful if swallowed.",
+            "No live animal is caught, marked or handled."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g9-u3-l2-density-along-gradient",
+          "title": "Density along a gradient",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "When ground plants are in leaf",
+          "strand": "webs",
+          "objective": "Students can estimate the population of a common plant from its sample density and use scatter graphs to identify a likely limiting factor.",
+          "vocabulary": [
+            "population density",
+            "limiting factor",
+            "abiotic factor",
+            "belt transect",
+            "correlation",
+            "carrying capacity"
+          ],
+          "materials": [
+            "A long tape",
+            "Half-metre quadrats",
+            "A light meter, or a light-meter app on a school device",
+            "A thin cane marked in centimetres to press into the soil as a measure of how compacted it is",
+            "Recording sheets, graph paper and calculators"
+          ],
+          "prep": "Choose a line of 15 to 30 metres that crosses a clear change: from open ground into the shade of a tree or building, or from the worn centre of a path to its untrodden margin, on a path closed to others for the session, never a route used by vehicles. With the class choose one common plant, from the plants listed for your school, that grows along most of the line and is easy to recognise.",
+          "steps": [
+            {
+              "title": "Question and prediction",
+              "minutes": 10,
+              "text": "State the question: does the density of the chosen plant change along the line, and with which condition does it change. Groups sketch the graph they expect and write the null hypothesis."
+            },
+            {
+              "title": "Lay out and sample",
+              "minutes": 35,
+              "text": "Lay the tape across the change. Groups place a quadrat every two metres, always on the same side of the tape. At each station they count the individuals of the chosen plant and measure two conditions: light at ground level, and how far the cane goes into the soil under a steady push of one hand. All the light readings are taken within a few minutes of one another, because light changes as cloud passes."
+            },
+            {
+              "title": "Estimate the population",
+              "minutes": 15,
+              "text": "Students work out the mean count per quadrat and multiply by four to get the density per square metre. They measure the length and width of the patch the line runs through and multiply density by area to estimate the population. This assumes that the line is typical of the whole patch, which one line across a gradient cannot guarantee, and students say so. To see how uncertain this is, they repeat the calculation using only the odd-numbered stations and then only the even-numbered ones, and compare the two answers."
+            },
+            {
+              "title": "Graph",
+              "minutes": 15,
+              "text": "Students draw a bar chart of count against distance along the line, and a scatter graph of count against each measured condition. They describe each scatter graph: rising, falling, a peak in the middle, or no pattern."
+            },
+            {
+              "title": "Limiting factors",
+              "minutes": 15,
+              "text": "Ask which measured condition follows the plant's density most closely. Explain that a population is held down by whichever need is in shortest supply at that place. Make the caution explicit: light, trampling and dampness often change together along one line, so a tidy graph does not show the cause. Students name factors that were not measured, such as competition from taller plants, grazing, mowing height or nutrients, and suggest a further sample that would separate two of them, for example shaded ground that is not walked on. Link to carrying capacity: the highest densities on the line show roughly what the best conditions on this site can support, and elsewhere something holds the population below that."
+            }
+          ],
+          "method": "transect",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Confirm the chosen plant among those recorded around the school and read which conditions its sheet says it tolerates."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Check from a photograph that the plant counted at the two ends of the line is the same species."
+            }
+          ],
+          "record": "The table of distance, count, light and soil reading at each station, the density and population estimate with the odd and even comparison, the bar chart and both scatter graphs.",
+          "check": [
+            "Students can say how a count in ten quadrats became an estimate for the whole patch, and how uncertain that estimate is.",
+            "Students name the likely limiting factor and give one reason why the graph alone does not prove it.",
+            "Students use the term carrying capacity for what the conditions can support, not for the number counted on the day."
+          ],
+          "extend": "Students find the same plant in a second place where only one of the two conditions changes, sample it, and say whether the result strengthens or weakens their first conclusion.",
+          "adapt": "In a city run the line from the centre of a worn path to the base of a wall and count plants growing in the paving cracks, or record the cover of lichen on a row of tree trunks or on a wall as it passes from sunlit to shaded. The count can be made in light rain, with the light readings taken on a dry day. A student who cannot kneel takes the light readings and keeps the record, or the line is set along a raised bed.",
+          "safety": [
+            "Keep the line away from roads, steep banks and water.",
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Canes are carried point down and pressed into the soil with one hand only.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS2-1",
+              "HS-LS2-2"
+            ]
+          }
+        },
+        {
+          "slug": "g9-u3-l3-carrying-capacity",
+          "title": "Crowding and carrying capacity",
+          "minutes": 75,
+          "setting": "both",
+          "when": "Three weeks after the class sows its pots",
+          "strand": "lives",
+          "objective": "Students can use data from a crowding experiment and a field count to explain carrying capacity and density-dependent limits on a population.",
+          "vocabulary": [
+            "carrying capacity",
+            "density-dependent factor",
+            "density-independent factor",
+            "competition",
+            "logistic growth"
+          ],
+          "materials": [
+            "Pots of seedlings sown at five densities three weeks earlier",
+            "Rulers",
+            "Scissors and a balance reading to 0.1 gram, if there is one",
+            "A small card frame or quadrat",
+            "Graph paper and calculators"
+          ],
+          "prep": "Three weeks before, students sow a fast-growing seed such as cress, mustard or radish in identical pots at five densities, for example 2, 5, 10, 25 and 50 seeds, with three pots of each. Compost, water and light are kept the same for every pot. Classes that grew crowded pots in Grade 7 compared single plants; this time the measure that matters is the total yield of each pot.",
+          "steps": [
+            {
+              "title": "Measure the pots",
+              "minutes": 20,
+              "text": "For each pot students count the surviving plants and measure the height of five of them, or all if there are fewer. They note leaf colour and the number of true leaves. With a balance, they cut the shoots at soil level and weigh all the shoots from the pot together, then divide by the number of plants to get the mean mass of one plant."
+            },
+            {
+              "title": "Graph",
+              "minutes": 15,
+              "text": "Students draw two graphs against the number of seeds sown. The first is the mean mass, or mean height, of one plant: it drops as the pots get more crowded. The second is the total mass of plant in the pot: it usually rises and then levels off. Explain that the level it reaches is the carrying capacity of the pot for this plant under these conditions. If the line is still rising at the highest density, the pots have not yet reached their limit, and students say so. The supply of light, water and nutrients sets the total, however many seeds start."
+            },
+            {
+              "title": "Field check",
+              "minutes": 20,
+              "text": "Outdoors. Students find a place where seedlings of one kind are crowded together, such as beneath a parent tree, in a paving crack or on a patch of bare soil, and a place where older plants of the same kind are growing. With the card frame they count individuals per frame in each and estimate their typical height. They look for signs of what removes seedlings: shade, drying out, trampling, being grazed. Nothing is pulled up."
+            },
+            {
+              "title": "Model",
+              "minutes": 10,
+              "text": "Sketch the S-shaped curve of a population growing where resources are limited: slow at first, then fast, then levelling off at the carrying capacity. Students mark where growth is fastest, at about half the carrying capacity. They add two things to the sketch: where the level would move if each pot had twice the compost and water, and what a density-independent event such as a flood, a drought, a hard frost or a mowing does to the curve whatever the crowding."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Each student writes an explanation that uses both sets of data: what limited the populations in the pots, what shows that the limit depended on density, and what is likely to limit the plant counted along the gradient in the last lesson."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Find a quick-germinating plant suited to the school's climate for the crowding pots."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the pots from sowing to measuring so that the dates and conditions are on record."
+            }
+          ],
+          "record": "The table for each pot (seeds sown, survivors, mean height, total mass and mean mass), both graphs, the field counts of seedlings and older plants, and the written explanation.",
+          "check": [
+            "Students read the carrying capacity from where the total-mass graph levels off, and say what sets it.",
+            "Students can give one density-dependent and one density-independent factor acting on a plant on the site.",
+            "Explanations use numbers from the pots and from the field count, not general statements."
+          ],
+          "extend": "Students predict and then test what happens to the carrying capacity of a pot when one resource is doubled and the others are left as they were.",
+          "adapt": "The pots need only a windowsill. In a city the field check uses seedlings in gutters, paving cracks, tree pits or planters. In bad weather do the field check from photographs taken on a dry day, or from a tray of self-sown seedlings brought to the bench and put back afterwards. Without a balance, use height and leaf number for each plant, and the number of survivors multiplied by mean height in place of total mass.",
+          "safety": [
+            "Use seed from a known supplier. Seedlings grown for this experiment are not eaten.",
+            "Scissors are used at the bench only. Wash hands after handling compost and after the field check.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS2-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g9-u4",
+      "title": "Your own field study",
+      "question": "Can we answer our own question about this place well enough for someone else to check it?",
+      "weeks": 9,
+      "summary": "Each group plans, pilots and carries out the study it has been preparing all year. Groups report what they found and how far it can be trusted, and the class proposes one change to the site with a plan for monitoring it.",
+      "lessons": [
+        {
+          "slug": "g9-u4-l1-plan-and-pilot",
+          "title": "Plan, review and pilot",
+          "minutes": 75,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can write a study plan that another group could carry out, and revise it after peer review and a pilot sample.",
+          "vocabulary": [
+            "protocol",
+            "pilot study",
+            "replicate",
+            "confounding variable",
+            "risk assessment"
+          ],
+          "materials": [
+            "A one-page planning sheet for each group",
+            "The site plan from the first unit",
+            "Quadrats, tapes, timers, pots, hand lenses and light meter, as each plan needs",
+            "Blank data tables"
+          ],
+          "prep": "Decide which methods the school's risk assessment allows and give groups that list: quadrats, a belt transect, a timed count of insects visiting flowers without catching them, a ten-minute bird count, or a small-animal search with a fixed effort.",
+          "steps": [
+            {
+              "title": "Write the plan",
+              "minutes": 20,
+              "text": "Groups of three or four fill one page. It states the question, the hypothesis and the null hypothesis. It names the independent variable and defines the places or conditions compared. It names the dependent variable: richness, Simpson's index, the density of one species, the number of insect visits or the number of birds. It gives the sampling design with a reason, the sample size with the evidence for it, what is kept the same, the equipment, a blank data table, and the risks with how each is managed."
+            },
+            {
+              "title": "Peer review",
+              "minutes": 15,
+              "text": "Groups swap plans. Reviewers answer three questions in writing: could we carry this out from the page alone; what else differs between the places compared besides the independent variable; is the sample large enough to show the expected difference. Authors revise."
+            },
+            {
+              "title": "Pilot",
+              "minutes": 25,
+              "text": "Outdoors. Each group takes two or three samples exactly as its plan says and times one of them. They write down everything that did not work: individuals that cannot be told apart, kinds that cannot be separated, an area too small for the number of quadrats planned."
+            },
+            {
+              "title": "Revise and sign off",
+              "minutes": 15,
+              "text": "Groups amend the plan. From the timing they work out how many samples fit into the fieldwork session and adjust the sample size, noting the change. They mark their sample points on the site plan. Check each risk section and sign the plan off, or return it with the one thing that must change."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The full method for each technique a group may choose, to cite in the plan."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See which species of the chosen group are recorded around the school, so the data table can be prepared."
+            }
+          ],
+          "record": "Each group's signed plan with the reviewers' comments, the pilot data and a note of every change made after the pilot.",
+          "check": [
+            "A different group can say exactly what the authors will do, where and how many times, from the plan alone.",
+            "The sample size is justified by an accumulation curve, a pilot or the time available, and the reason is written down.",
+            "Each plan names at least one confounding variable and says how it will be controlled or reported."
+          ],
+          "extend": "Groups add a second, smaller question that the same data could answer at no extra cost in fieldwork.",
+          "adapt": "Every method on the list has a hard-surface version: paving cracks, walls, tree pits and planters for quadrats, and town birds for counts. If the pilot is rained off, groups rehearse the method on photographs or on a marked area indoors and pilot at the start of the fieldwork session. A student who cannot kneel or walk the site takes the group's planning and recording role, or the group chooses a method worked from a fixed point such as a bird count or a flower watch.",
+          "safety": [
+            "Each plan carries its own risk section, checked by the teacher before the pilot.",
+            "Methods near water, roads or heights are used only if the school's own risk assessment covers them.",
+            "Animals are watched where they are. Only small invertebrates may be held briefly in a pot, and they are returned where found.",
+            "Work stays inside the agreed boundaries, in groups of at least three, within sight of an adult.",
+            "Know which students have a sting allergy, and have their emergency medicine and a first aider on the spot."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g9-u4-l2-fieldwork",
+          "title": "Fieldwork",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "In the conditions the group's plan calls for",
+          "strand": "webs",
+          "objective": "Students can carry out their planned sampling consistently and keep a complete, dated field record.",
+          "vocabulary": [
+            "raw data",
+            "metadata",
+            "anomaly",
+            "replicate"
+          ],
+          "materials": [
+            "Each group's signed plan and data tables",
+            "The equipment listed in each plan",
+            "Thermometer",
+            "Devices with cameras",
+            "Clipboards and pencils"
+          ],
+          "steps": [
+            {
+              "title": "Check",
+              "minutes": 10,
+              "text": "Each group reads its plan through, checks its equipment against the list, and writes the date, time, weather, temperature, the group's name and each member's role at the top of the data sheet. Restate the boundaries and the recall signal."
+            },
+            {
+              "title": "First half",
+              "minutes": 30,
+              "text": "Groups work to their plans. Move between groups without directing them. When asked what to do, ask what the plan says. Any departure from the plan is written down at the time with the reason."
+            },
+            {
+              "title": "Midpoint check",
+              "minutes": 10,
+              "text": "Groups stop. They count the samples completed and check that the sheet is legible and that no cell is blank: a count of none is written as 0. They photograph any kind that still has only a letter."
+            },
+            {
+              "title": "Second half",
+              "minutes": 30,
+              "text": "Groups complete their samples. A group that finishes early repeats its first two samples to see how closely the counts agree."
+            },
+            {
+              "title": "Close",
+              "minutes": 10,
+              "text": "Animals are returned, equipment is counted back in and hands are washed. Each group writes three lines: what went to plan, what did not, and any result that looks odd. Tell students that an odd result is kept and explained. It is not removed because it is inconvenient."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "First names for lettered kinds from photographs, on the device. Open it once beforehand where there is a signal, so that the model is downloaded; after that it needs none."
+            },
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "Groups counting birds can tap the count on a school device, with the birds recorded around the school listed ready."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs species named with certainty, so the study adds to the site list."
+            }
+          ],
+          "record": "Each group's complete raw data sheet with its date, time, weather and group name, notes of any departure from the plan, and photographs of unnamed kinds.",
+          "check": [
+            "Groups follow their written method without prompting and note every change to it.",
+            "Data sheets are complete, with zeros written in and units stated.",
+            "Students can say what they would do differently and why, before seeing the results."
+          ],
+          "extend": "Groups with a second session repeat the whole sample on another day or at another time of day and compare the two.",
+          "adapt": "The session runs on any site, since each plan was written for the ground the school has. In heavy rain or strong wind postpone counts of flying insects and birds, which are not comparable in poor weather, and let quadrat groups continue under cover if they can. A student who cannot go outside keeps the master data sheet, entering counts called or brought in by the group, and checks them at the midpoint.",
+          "safety": [
+            "Work stays inside the agreed boundaries, in groups of at least three, within sight of an adult.",
+            "The cautions in each group's own risk section apply.",
+            "Wash hands afterwards.",
+            "Know which students have a sting allergy, and have their emergency medicine and a first aider on the spot."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g9-u4-l3-findings-and-proposal",
+          "title": "Findings and a proposal",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can analyse their data, state a conclusion with its limits, and design a change to the site, with a monitoring plan, that would reduce the effect of people's use on its biodiversity.",
+          "vocabulary": [
+            "conclusion",
+            "evaluation",
+            "reliability",
+            "criteria",
+            "constraint",
+            "monitoring"
+          ],
+          "materials": [
+            "Each group's raw data and plan",
+            "Calculators or a spreadsheet",
+            "Graph paper",
+            "The site plan",
+            "A device with the library open"
+          ],
+          "steps": [
+            {
+              "title": "Analyse",
+              "minutes": 25,
+              "text": "Groups calculate the measures named in their plans: means and ranges, richness, and Simpson's index where they have counts. They draw the graph that fits the question: bars with the range marked for a comparison of two places, a scatter graph for a gradient."
+            },
+            {
+              "title": "Conclude and evaluate",
+              "minutes": 15,
+              "text": "Each group states whether the evidence supports its hypothesis or whether the null hypothesis stands. With small samples they say whether the ranges of the two sets overlap. They list the limits of the study: sample size, a single date, how sure the names are, and confounding variables. They compare their species list with the Atlas for the area and note the difference in effort."
+            },
+            {
+              "title": "Present",
+              "minutes": 25,
+              "text": "Each group has three minutes: the question, the method in one sentence, one graph, the conclusion and the study's main weakness. The audience asks one question about the evidence after each talk."
+            },
+            {
+              "title": "Design a change",
+              "minutes": 20,
+              "text": "From the combined findings the class identifies one way in which people's use of the site lowers its biodiversity: how often it is mown, trampling, paving, night lighting, or the clearing of leaf litter and dead wood. Each group designs one change. The design states the criteria for success and how they would be measured, the constraints of cost, safety, the caretaker's time and other uses of the space, and a monitoring plan that uses the group's own method before and after, or beside an untreated strip. Groups compare designs against the criteria and the class refines one to put to the school."
+            },
+            {
+              "title": "Hand over",
+              "minutes": 5,
+              "text": "Plans, raw data, graphs and reports are filed together so that next year's class can repeat the studies and extend the record."
+            }
+          ],
+          "method": "data-study",
+          "near": [],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Set the group's species list beside the records for the surrounding area and note what the comparison can and cannot show."
+            },
+            {
+              "href": "/shelves/pollinator-plant",
+              "label": "The Nectary",
+              "why": "If the proposal involves planting, see which plants are worth growing for flower-visiting insects."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Check which of those plants suit the school's climate before proposing them."
+            }
+          ],
+          "record": "Each group's report (question, method, results, graph, conclusion and evaluation) and the class proposal with its criteria, constraints and monitoring plan.",
+          "check": [
+            "Conclusions go no further than the data, and name the study's main weakness without being asked.",
+            "Students can say what result from the monitoring would show that the proposed change had not worked.",
+            "The proposal weighs at least two constraints against its expected benefit."
+          ],
+          "extend": "With the school's agreement the class carries out the proposal on a small marked area and takes the first monitoring sample, leaving the method for the next class to repeat. Any digging, planting or use of tools for this is done under the school's own risk assessment.",
+          "adapt": "The lesson is run indoors. On a hard-surfaced site the proposal may be a planter, an unswept corner where leaf litter is left, a climbing plant on a fence or a change to night lighting, and the monitoring method is the same as on any other site. Groups whose fieldwork was cut short pool their data with a group that used the same method and report on the combined sample, saying so.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2",
+              "HS-LS2-7"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

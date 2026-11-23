@@ -1,0 +1,1089 @@
+{
+  "id": "3",
+  "overview": "Grade 3 follows living things through their lives. Pupils start their own dated field journals, grow a plant from seed, compare offspring with their parents and with each other, and watch animals that live in groups. They also learn to read two kinds of record that reach beyond today: the weather log and the fossil.",
+  "outcomes": [
+    "By the end of the year pupils can make a field journal page that carries the date, the place and the weather, with a labelled drawing, words and numbers.",
+    "By the end of the year pupils can draw the life cycle of a flowering plant and of a small animal found at school, and name what all life cycles share.",
+    "By the end of the year pupils can measure and plot the differences among offspring of one parent, and tell an inherited trait from one shaped by where a living thing grew.",
+    "By the end of the year pupils can show weeks of weather records as a bar graph and describe how the climate of their own place differs from another region's.",
+    "By the end of the year pupils can use their own counts to argue that living in a group helps some animals survive.",
+    "By the end of the year pupils can say what a fossil shows about a living thing and its surroundings long ago, and what it cannot show."
+  ],
+  "routines": [
+    {
+      "method": "weather-log",
+      "how": "Two pupils read the thermometer, sky, wind and rain gauge at the same place and time each week and add a line to the wall chart, which Unit 3 turns into graphs."
+    },
+    {
+      "method": "journal-page",
+      "how": "Every outdoor lesson begins by writing the date, the place and the weather across the top of a new page before anything else is drawn."
+    },
+    {
+      "method": "sit-spot",
+      "how": "Once a fortnight each pupil sits silently for eight minutes in the same spot and writes one line on what has changed since last time."
+    }
+  ],
+  "units": [
+    {
+      "id": "g3-u1",
+      "title": "From seed to seed",
+      "question": "Does every living thing start small, grow up and have young of its own?",
+      "weeks": 8,
+      "summary": "Pupils set up their field journals, grow a bean from seed and search for small animals at different stages of life. They find that life cycles look very different but all include a beginning, growth, reproduction and death.",
+      "lessons": [
+        {
+          "slug": "g3-u1-l1-first-journal-page",
+          "title": "The first journal page",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can make a dated journal page about one plant using a labelled drawing, words and numbers, and say with evidence which stage of life the plant is in.",
+          "vocabulary": [
+            "field journal",
+            "observation",
+            "label",
+            "life stage",
+            "seedling"
+          ],
+          "materials": [
+            "A journal, or a clipboard and paper, for each pupil",
+            "Pencils and rulers",
+            "Hand lenses if the school has them",
+            "A card showing the page header: date, place, weather"
+          ],
+          "prep": "Walk the grounds and find plants at more than one stage of life: seedlings, plants in flower, plants with seed, dead stems. Weeds in paving cracks count.",
+          "steps": [
+            {
+              "title": "Set up the page",
+              "minutes": 5,
+              "text": "Before going out, pupils write the date, the place and the weather across the top of the page. Tell them every page this year starts this way, so that a reader years from now knows when and where it was made. Name the three ways a naturalist records: pictures, words and numbers."
+            },
+            {
+              "title": "Choose a plant",
+              "minutes": 5,
+              "text": "Outside, agree the edges of the area. Each pair chooses one plant growing within it. The plant stays where it is; nothing is picked."
+            },
+            {
+              "title": "Draw, label, count",
+              "minutes": 15,
+              "text": "Pupils draw the plant large, as it is, not as they expect it to be. They label the parts they can see with ruled lines. They add at least three numbers: height in centimetres, number of leaves, number of flowers or seed heads. They finish with one sentence beginning “I notice” and one beginning “I wonder”."
+            },
+            {
+              "title": "Which stage of life",
+              "minutes": 10,
+              "text": "Gather the class. Ask: “Is your plant just starting, fully grown, making seeds, or dying? What did you see that tells you?” Pupils line up from youngest plant to oldest and each pair gives its evidence."
+            },
+            {
+              "title": "Read each other's pages",
+              "minutes": 10,
+              "text": "Pairs swap journals. Ask: “Could a stranger find this plant from this page?” Each pupil adds one thing their partner says is missing. From the pupils' evidence, sketch a circle on a large sheet of paper: seed, seedling, grown plant, flower, seed, with death as the way out of the circle. Keep the sheet for the next lesson."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find one of the plants listed for your school and see whether its sheet shows flower, fruit and seed."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The field journal page, step by step, to show on the board before going out."
+            }
+          ],
+          "record": "One pupil page copied into the class journal, with a list of the life stages found in the grounds today.",
+          "check": [
+            "Every page has the date, the place and the weather written before the drawing.",
+            "Drawings show what was there: the leaf count on the page matches the plant.",
+            "Pupils give evidence for a life stage, such as “it has seed heads, so it has finished flowering”."
+          ],
+          "extend": "Return to the same plant in two weeks and make a second page beside the first.",
+          "adapt": "With no green space, use weeds in paving cracks, moss on a wall, a street tree seen through the fence or pot plants at different stages. In heavy rain bring three pot plants at different stages indoors. A pupil who cannot go outside or kneel draws a pot plant at a table, or a plant seen from a window while a partner fetches the measurements.",
+          "safety": [
+            "Check the area for thorny, stinging or irritant plants and point them out before pupils choose.",
+            "Wash hands on return.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u1-l2-bean-diary",
+          "title": "A bean diary",
+          "minutes": 45,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can sow a seed, set up a growth diary with fixed measuring days, and predict the stages the plant will pass through from seed to new seed.",
+          "vocabulary": [
+            "germinate",
+            "seedling",
+            "root",
+            "shoot",
+            "life cycle"
+          ],
+          "materials": [
+            "Dried bean or pea seeds from a food-safe supplier, two for each pupil and some spare",
+            "Clear cups",
+            "Paper towel and potting compost",
+            "Labels, rulers and hand lenses",
+            "A diary table for each pair and a large copy for the wall"
+          ],
+          "prep": "Soak a third of the seeds overnight. Sow a few cups one week early so that pupils can see a root and shoot today.",
+          "steps": [
+            {
+              "title": "Look at the seed",
+              "minutes": 8,
+              "text": "Each pair has one dry seed and one soaked seed. They measure both, draw them side by side and write what has changed. Open a soaked seed for each table and let pupils find the tiny plant inside with a hand lens."
+            },
+            {
+              "title": "Sow",
+              "minutes": 12,
+              "text": "Each pair wedges one seed between damp paper towel and the wall of a clear cup, so the root can be watched, and sows a second in compost. They label both with their table name or initials and today's date."
+            },
+            {
+              "title": "Predict",
+              "minutes": 8,
+              "text": "Ask: “What will come out first? Which way will it go?” Pupils draw the life cycle circle from last lesson with empty boxes for each stage and sketch their prediction in the first two."
+            },
+            {
+              "title": "Set up the diary",
+              "minutes": 10,
+              "text": "Pupils rule a table: date, days since sowing, height in millimetres, number of leaves, and a tick for each stage reached (seed swollen, root, shoot, first leaves, flower bud, flower, pod, dry seed). Agree two fixed days a week for measuring and write them on the wall copy."
+            },
+            {
+              "title": "Where the seed came from",
+              "minutes": 7,
+              "text": "Show the cups sown a week ago. Ask: “Where did the seed in your cup come from?” Draw out that it grew in a pod on a parent plant, so the diary will end where it began. Pupils write one sentence on what a seed needed before it would start, using the dry and soaked seeds as evidence."
+            }
+          ],
+          "method": "phenology-check",
+          "near": [],
+          "library": [
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the sowing date and each stage, so the class can count the days between them."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Check when beans or peas can go outdoors in the school's climate, so that some plants can be grown on to flower and pod."
+            }
+          ],
+          "record": "The sowing date and the wall diary, with one cup photographed from the same place on each measuring day.",
+          "check": [
+            "Predictions are drawn as a cycle that returns to seed, not as a line that stops at the grown plant.",
+            "Pupils measure from the same point each time, from the compost surface to the tip of the shoot.",
+            "Pupils can say what a seed needs to begin growing, pointing to the soaked and dry seeds."
+          ],
+          "extend": "Grow some plants on in a large pot or bed until the pods dry, and keep the seeds for next year's class to sow.",
+          "adapt": "The whole lesson is indoors and needs only a windowsill or a tray near any window. Pupils who find small seeds hard to grip use the largest beans and work with a partner. The diary can be kept by a pupil who is away from outdoor lessons.",
+          "safety": [
+            "Use food-safe seeds from a known supplier. Dried beans are not put in mouths, and nothing grown in the cups is eaten.",
+            "Wash hands after handling compost.",
+            "Photographs show plants, animals and fungi only, with no pupils, name labels or house fronts in the frame."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS1-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u1-l3-young-and-old",
+          "title": "Small animals, young and old",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When small animals are active: mild, damp days are best",
+          "strand": "lives",
+          "objective": "Pupils can find small animals at different stages of life, record where each was found, and draw a life cycle that shows a beginning, growth, reproduction and death.",
+          "vocabulary": [
+            "egg",
+            "larva",
+            "pupa",
+            "adult",
+            "life cycle",
+            "nymph"
+          ],
+          "materials": [
+            "White trays or sheets",
+            "Soft paintbrushes and spoons",
+            "Clear pots with air holes",
+            "Hand lenses",
+            "Journals and pencils"
+          ],
+          "prep": "Find out which local small animals sting or bite. Choose two or three places to search: under a log or planter, in dead leaves, on the undersides of leaves, along the base of a wall.",
+          "steps": [
+            {
+              "title": "Header and rules",
+              "minutes": 5,
+              "text": "Pupils write the date, place and weather. Go through the rules: lift a log towards you and lower it back in the same place; move animals with brush and spoon, never fingers; every animal goes back where it was found. Eggs, cocoons and pupae are looked at where they are and never moved."
+            },
+            {
+              "title": "Search",
+              "minutes": 13,
+              "text": "In threes, pupils search the chosen places with a tray. Ask them to look for more than adults: clusters of eggs, grubs and caterpillars, cases and cocoons, and small versions of the adults nearby. Each find is tallied by stage and by place and put back at once. Each group keeps one animal only, in a pot in the shade, for the drawing."
+            },
+            {
+              "title": "Look closely",
+              "minutes": 10,
+              "text": "Each pupil draws one animal in a pot: number of legs, length in millimetres, where it was found. They write whether they think it is young or adult and what makes them think so."
+            },
+            {
+              "title": "Return",
+              "minutes": 3,
+              "text": "The animals that were drawn are returned to the exact place they came from. Trays and pots are checked."
+            },
+            {
+              "title": "Build the cycle",
+              "minutes": 14,
+              "text": "Show the seven-spot ladybird sheet as a worked example of an animal whose young look nothing like the adult: egg, larva, pupa, adult. Tell the class that many small animals do not have these four stages. Snails, woodlice and spiders hatch as small versions of the adult and grow. Grasshoppers and bugs hatch as nymphs, like the adult but without wings, and have no pupa. Pupils draw a cycle for their own animal, checking its stages on a library sheet. They put a star on each stage they saw themselves and an S on each stage taken from a source. Ask: “What is the same in this circle and the bean's circle?”"
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Look up the insects listed for your school and read how each one begins its life."
+            },
+            {
+              "href": "/species/coccinella-septempunctata",
+              "label": "Seven-spot ladybird",
+              "why": "A worked example of a life in four stages, to compare with whatever the class finds."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Check a photograph of an animal in the tray when nobody can name it."
+            }
+          ],
+          "record": "A tally of what was found by stage (eggs, young, adults) and by place, with one life cycle drawing.",
+          "check": [
+            "Pupils mark which stages they saw and which came from a source.",
+            "Pupils can name what every life cycle has in common: a beginning, growth, reproduction and death.",
+            "Every animal is back where it was found before the class leaves."
+          ],
+          "extend": "Keep a list on the wall of the first date each kind of young animal is seen at school this year.",
+          "adapt": "With no green space, search under planters, along the base of walls, around weeds in cracks, and look at spider webs on fences without touching them. In bad weather use the library sheets for three animals listed for your school and draw their cycles from those. A pupil who cannot go outside or kneel has a tray brought to a bench or table and observes animals in a pot.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone. Hairy caterpillars are not touched.",
+            "No bare hands under logs or stones. Wash hands afterwards.",
+            "All but one animal for each group go back as soon as they are tallied. That one is kept for the ten minutes of drawing, in shade, and returned."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS1-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-u2",
+      "title": "Alike but not the same",
+      "question": "Why do young ones look like their parents, but never exactly the same?",
+      "weeks": 7,
+      "summary": "Pupils measure the differences among seeds from one parent, test how surroundings change the way a plant grows, and play a hunting game that shows why a small difference can matter. They learn to separate what is inherited from what is shaped by a place.",
+      "lessons": [
+        {
+          "slug": "g3-u2-l1-seeds-one-parent",
+          "title": "Seeds from one parent",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "When plants are dropping seeds, pods or cones; with shop-bought pods, any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can measure ten seeds, or ten fruits with one seed in each, from one parent plant, show the lengths on a line plot, and describe what the offspring share and how they vary.",
+          "vocabulary": [
+            "trait",
+            "inherit",
+            "variation",
+            "offspring",
+            "line plot"
+          ],
+          "materials": [
+            "Paper bags or trays",
+            "Rulers marked in millimetres",
+            "Journals",
+            "Sticky notes or squared paper for a class line plot"
+          ],
+          "prep": "Find a tree, shrub or weed with seeds, nuts, winged fruits or pods lying beneath it, and look for its seedlings nearby. A seed, or a fruit with one seed inside it, holds one young plant. A pod or a cone is part of the parent and holds many seeds, so pupils measure the seeds from inside it and not the pod or cone. If nothing is seeding, buy pea or bean pods: one pod holds the offspring of one parent.",
+          "steps": [
+            {
+              "title": "Header and question",
+              "minutes": 5,
+              "text": "Pupils write the date, place and weather. Hold up two seeds from the same plant. Ask: “These have the same parent. Will they be exactly alike?” Take a show of hands."
+            },
+            {
+              "title": "Collect",
+              "minutes": 10,
+              "text": "Under the parent plant each pair gathers ten seeds, or ten fruits with one seed in each, that have already dropped. They also pick up one dropped leaf and sketch its outline, as a record of the parent."
+            },
+            {
+              "title": "Sort and measure",
+              "minutes": 10,
+              "text": "Pairs line their ten up from shortest to longest and measure each to the nearest millimetre in a table. They write two lists: what all ten share (shape, wing or no wing, pattern) and what varies (length, shade, marks)."
+            },
+            {
+              "title": "Line plot",
+              "minutes": 10,
+              "text": "Each pair adds its ten lengths to a class line plot. Ask: “Which length is most common? What are the shortest and the longest? Is any seed a long way from the rest?”"
+            },
+            {
+              "title": "Parents and young",
+              "minutes": 10,
+              "text": "Look for seedlings or young plants near the parent and compare their leaves with the leaf sketch. Explain that offspring inherit traits such as leaf shape from their parents. Say that the seeds also differ because some were better fed on the parent than others, and that the next lesson looks at what surroundings can do. Pupils finish two sentences: “The young are like the parent because…” and “Brothers and sisters differ in…”"
+            }
+          ],
+          "method": "found-object-sort",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Find the parent among the plants listed for your school and read how it spreads its seeds."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name the parent plant from a photograph of its leaf or bark."
+            }
+          ],
+          "record": "The class line plot, photographed, with the two lists of shared and varying traits.",
+          "check": [
+            "Pupils measure from end to end with the ruler's zero at the edge of the seed.",
+            "Pupils describe the line plot in numbers: the most common length and the range.",
+            "Pupils name at least one trait the offspring share with the parent and one way the offspring differ from each other."
+          ],
+          "extend": "Sow ten seeds from one parent in labelled pots and measure the seedlings after three weeks. Seedlings from one parent that differ in height or leaf shape are a truer picture of how brothers and sisters vary than the seeds were, because a seed's size also depends on how well the parent fed it.",
+          "adapt": "With no seeding plants, open shop-bought pea or bean pods at tables, or use one large seed head. In bad weather sort a bag of dropped seeds gathered beforehand. A pupil who cannot go outside or kneel is given a tray of seeds and a leaf from the parent to work from.",
+          "safety": [
+            "Collect only what has already dropped. Some seeds and pods are poisonous: nothing goes in mouths, and hands are washed afterwards.",
+            "Check the class allergy list before bringing in any nuts, peas or beans. Shop-bought pods used here are equipment and are not eaten.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u2-l2-same-seeds",
+          "title": "Same seeds, different lives",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can measure one kind of plant growing in two different places, set up a fair test with seeds from one packet, and explain how surroundings can change the way a plant grows.",
+          "vocabulary": [
+            "environment",
+            "fair test",
+            "variable",
+            "inherited",
+            "stunted"
+          ],
+          "materials": [
+            "Fast-growing seeds from one packet, such as cress, radish or beans",
+            "Six small pots for each group",
+            "Potting compost, labels and a measuring cup",
+            "Rulers and journals"
+          ],
+          "prep": "Find one kind of common plant that grows in two contrasting spots in the grounds: a trodden path edge and a sheltered corner, or a sunny bed and deep shade.",
+          "steps": [
+            {
+              "title": "One kind, two places",
+              "minutes": 12,
+              "text": "Outside, pupils write the header. In pairs they measure the height and the longest leaf of three plants of the same kind in each of the two places, without picking them, and record the numbers in a two-column table."
+            },
+            {
+              "title": "Why the difference",
+              "minutes": 5,
+              "text": "Ask: “These are the same kind of plant. Why are the ones over here smaller?” Collect ideas on a clipboard: less water, less light, feet, thin soil, crowding. Do not settle it. Say that a test will."
+            },
+            {
+              "title": "Plan the test",
+              "minutes": 9,
+              "text": "Indoors, recall what pupils may know from earlier years: a plant with no light or no water cannot live. Today's question is different: does having more or less of something change the way a plant grows? Show the seed packet. The seeds are one kind and are shared out by chance, so a clear difference between two sets of pots will come from the surroundings and not from the seeds. The class chooses one thing from its outdoor list to change: bright light against shade, a full measure of water against half a measure, or a few seeds in a pot against many. List what must stay the same: pot, compost, kind of seed, and everything about the place except the one thing chosen. Each group will have three pots for each condition."
+            },
+            {
+              "title": "Set up",
+              "minutes": 11,
+              "text": "Groups sow the pots, with the same number of seeds in each unless crowding is being tested. They label the pots with the date and the condition, and put them in place."
+            },
+            {
+              "title": "Predict and plan the measuring",
+              "minutes": 8,
+              "text": "Pupils write a prediction with a reason. They rule a table for the two measuring days each week: height, number of leaves, colour. Fix the day, two to three weeks ahead, when the two sets will be compared and graphed."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "See what the school's climate will grow and how much light and water those plants are said to need."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "The teacher logs the sowing and the measurements for each condition."
+            }
+          ],
+          "record": "The outdoor table, the test plan, and later the measurements with a bar graph of final heights.",
+          "check": [
+            "Pupils can name the one thing being changed and three things kept the same.",
+            "Pupils explain the outdoor difference as a possibility with evidence, not as a fact.",
+            "After the results, pupils say that the seeds were alike, so the difference came from the surroundings."
+          ],
+          "extend": "When the results are in, each pupil writes one trait a plant inherits, such as leaf shape, and one that its surroundings changed, such as height.",
+          "adapt": "With no green space, compare weeds in paving cracks with the same kind growing in a planter, or two pot plants of one kind kept in different places for a fortnight beforehand. In bad weather start from those pot plants. A pupil who cannot go outside or kneel measures the pot plants and keeps the group's table.",
+          "safety": [
+            "Check for stinging or irritant plants before pupils measure outdoors.",
+            "Use seeds from a known supplier. Nothing grown in the test is eaten. Wash hands after handling compost.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS3-2"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u2-l3-hidden-in-plain-sight",
+          "title": "Hidden in plain sight",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can tally the results of a hunting game and use the numbers to explain how a difference in colour can help some individuals survive.",
+          "vocabulary": [
+            "camouflage",
+            "predator",
+            "prey",
+            "survive",
+            "advantage",
+            "variation"
+          ],
+          "materials": [
+            "One hundred short pieces of wool or paper strip in five colours, twenty of each, with one colour close to the ground's own",
+            "Cones or rope to mark two areas",
+            "A timer",
+            "Tally sheets and squared paper"
+          ],
+          "prep": "Mark two areas about ten paces square on different surfaces, such as grass and paving. Scatter fifty strips in each, ten of every colour. Keep a note of the numbers.",
+          "steps": [
+            {
+              "title": "Header and story",
+              "minutes": 5,
+              "text": "Pupils write the date, place and weather. Explain the model: the strips are caterpillars of one kind that happen to vary in colour, and the pupils are birds that hunt by sight."
+            },
+            {
+              "title": "First hunt",
+              "minutes": 8,
+              "text": "In relay teams, each “bird” walks quickly into the first area, takes the first caterpillar it sees and brings it back. Stop after two minutes. Teams tally what they caught by colour."
+            },
+            {
+              "title": "Count the survivors",
+              "minutes": 7,
+              "text": "For each colour, pupils subtract the number caught from the ten that were put out and fill in a survivors table."
+            },
+            {
+              "title": "Second hunt",
+              "minutes": 8,
+              "text": "Repeat in the second area, on the other surface, and tally again."
+            },
+            {
+              "title": "Explain",
+              "minutes": 12,
+              "text": "Pupils draw a bar graph of survivors by colour for each surface. Ask: “Which colour would leave the most young here? Would it be the same colour over there?” Each pupil writes a claim with numbers from the table as evidence."
+            },
+            {
+              "title": "Clear up",
+              "minutes": 5,
+              "text": "Every strip is found and counted back in, so that none is left as litter."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Look through the insects listed for your school and sort them into hard to see and easy to see."
+            },
+            {
+              "href": "/species/phyllium-philippinicum",
+              "label": "Philippine leaf insect",
+              "why": "A worked example of camouflage: an insect shaped and coloured like a leaf."
+            }
+          ],
+          "record": "The tally and survivors tables, the two bar graphs and one agreed class sentence.",
+          "check": [
+            "Explanations use numbers from the table, not just “it was hard to see”.",
+            "Pupils say that the advantage depends on the background.",
+            "Pupils describe the caterpillars as one kind with differences among individuals."
+          ],
+          "extend": "At the next sit spot, look for a real animal that is hard to see and draw it against its background.",
+          "adapt": "A paved yard is as good as grass: the surviving colour changes with the surface, which is the point. In bad weather scatter paper dots on patterned cloth or newspaper on tables. A pupil who cannot run or bend is the timekeeper and tally keeper, or hunts on the tabletop version.",
+          "safety": [
+            "Check both areas for glass and animal mess first, and use dry, level ground for the relay.",
+            "Count all strips back in at the end."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS4-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-u3",
+      "title": "Weather, climate and the turning year",
+      "question": "Is today's weather what we should expect here, and which living things are ready for it?",
+      "weeks": 6,
+      "summary": "Pupils turn their own weather log into graphs, begin a season watch on plants they will follow all year, and compare the climate of their place with two others. They learn that weather is what happens today and climate is what a place can expect.",
+      "lessons": [
+        {
+          "slug": "g3-u3-l1-reading-weather-log",
+          "title": "What our weather log says",
+          "minutes": 45,
+          "setting": "both",
+          "when": "After at least four weeks of weather records",
+          "strand": "seasons",
+          "objective": "Pupils can take a weather reading, show the class log as a bar graph and a pictograph, and describe the typical weather of the past weeks.",
+          "vocabulary": [
+            "temperature",
+            "precipitation",
+            "typical",
+            "bar graph",
+            "pictograph"
+          ],
+          "materials": [
+            "The class weather log",
+            "An outdoor thermometer",
+            "A rain gauge made from a straight-sided clear plastic jar, and a ruler",
+            "Squared paper and coloured pencils"
+          ],
+          "steps": [
+            {
+              "title": "Today's reading",
+              "minutes": 8,
+              "text": "Outside, at the usual place and time, the class takes the reading together: cloud (clear, some, covered), rain or none, wind (still, leaves moving, branches moving), temperature in the shade, depth of water in the rain gauge. Two pupils write it on the log."
+            },
+            {
+              "title": "Read back",
+              "minutes": 7,
+              "text": "Indoors, read the log aloud week by week. Pupils note the highest and the lowest temperature and count the dry days and the wet days."
+            },
+            {
+              "title": "Graph",
+              "minutes": 15,
+              "text": "Half the class draws a bar graph of temperature, one bar for each reading. The other half draws a pictograph of the sky, one symbol for each reading. Insist on a title, labelled axes and a key."
+            },
+            {
+              "title": "Describe",
+              "minutes": 10,
+              "text": "Pairs swap graphs and write three sentences from their partner's: “In these weeks it was usually…”, “The warmest reading was…”, “It rained on … out of … days.” Introduce the word typical. Ask: “Was today typical or unusual?”"
+            },
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Each pupil predicts next week's reading and writes it on a slip to be checked. Ask what they expect the graph to look like in half a year, and why."
+            }
+          ],
+          "method": "weather-log",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Enter the school's location to see ten years of its weather and judge whether the class's weeks look typical."
+            }
+          ],
+          "record": "Today's reading, the two kinds of graph, and the class's three sentences on typical weather.",
+          "check": [
+            "Graphs have a title, labelled axes or a key, and bars of the right height.",
+            "Pupils use the word typical for what happened most often, not for the most extreme reading.",
+            "Pupils read the thermometer at eye level and in the shade."
+          ],
+          "extend": "Keep the bar graph on the wall and add a bar every week to the end of the year, so the change of season shows.",
+          "adapt": "A paved yard is all this lesson needs. In a storm read a thermometer fixed outside a window and judge cloud and wind through the glass. A pupil who cannot go outside is the log keeper and takes the window reading for comparison.",
+          "safety": [
+            "Take the reading from a window if there is lightning or dangerous wind.",
+            "The weather station is placed where an adult can see the pupils who read it, away from roads and water."
+          ],
+          "standards": {
+            "ngss": [
+              "3-ESS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u3-l2-season-watch",
+          "title": "The season watch begins",
+          "minutes": 40,
+          "setting": "outdoors",
+          "when": "Any time of year; repeated every two weeks",
+          "strand": "seasons",
+          "objective": "Pupils can record the stage of a chosen tree or patch on a tick sheet, find the same plant again, and use the weather log to predict what it will do next.",
+          "vocabulary": [
+            "bud",
+            "stage",
+            "season",
+            "record",
+            "predict"
+          ],
+          "materials": [
+            "A tick sheet with the stages: buds closed, buds opening, new leaves, full leaf, flowers, fruit or seed, leaves changing colour, leaves dropping, bare",
+            "Tags or string to mark each plant",
+            "A plan of the grounds",
+            "A camera if there is one",
+            "Journals"
+          ],
+          "prep": "Choose three or four plants or patches that will be there all year: at least one tree if possible, one shrub or climber and one patch of ground. If the class followed one tree in an earlier year, include it. Mark a standing spot for the photograph of each. Check each chosen plant for thorns and irritant sap before pupils tag it.",
+          "steps": [
+            {
+              "title": "Header",
+              "minutes": 5,
+              "text": "Pupils write the date and place, and copy the weather from today's line of the log."
+            },
+            {
+              "title": "Meet the plants",
+              "minutes": 10,
+              "text": "Each group is given one plant or patch. They mark it on the plan, tag it and describe in words how to find it again. One photograph is taken from the marked standing spot."
+            },
+            {
+              "title": "Tick and draw",
+              "minutes": 12,
+              "text": "Groups tick each stage they can see today and write none, some or most beside it. Each pupil draws one twig tip, or a hand's width of the patch, with labels and one measurement."
+            },
+            {
+              "title": "Who else is here",
+              "minutes": 5,
+              "text": "Two minutes of stillness beside the plant. Pupils record any insects on it, birds in it and song heard from it."
+            },
+            {
+              "title": "Link to the weather",
+              "minutes": 8,
+              "text": "Gather. Ask: “What has the weather been doing these past weeks? What do you think your plant will look like in two weeks?” Pupils write the prediction with a reason. Fix the weekday for the repeat visits."
+            }
+          ],
+          "method": "phenology-check",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Search for your place and see at which times of year the plants listed for your school are most often recorded."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Read the sheet for the class's chosen plant and note when it is said to flower and fruit."
+            }
+          ],
+          "record": "A dated row on the tick sheet for each plant, the fixed-point photograph and the predictions.",
+          "check": [
+            "Pupils tick only what they can see today, not what they expect.",
+            "Predictions give a reason drawn from the weather log.",
+            "Each group can lead another group to its plant from the written directions."
+          ],
+          "extend": "Add a column for the first date each stage is seen, to hand on to next year's class for comparison.",
+          "adapt": "With no green space, watch a street tree visible from the yard, a planter, a potted shrub kept outdoors or the moss and weeds on one stretch of wall. Where the year turns on wet and dry times rather than warm and cold, use the same sheet and record when new leaves and flowers come: in many places they follow the rain, but some trees flower or come into leaf in the dry time. In heavy rain tick from a doorway or window. A pupil who cannot go outside is given the tree nearest a window and keeps its sheet all year.",
+          "safety": [
+            "Check overhead for dead branches before working beneath a tree.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g3-u3-l3-climates-compared",
+          "title": "Our climate and two others",
+          "minutes": 45,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Pupils can combine weather records and species lists to describe how the climate of their own place differs from two other regions, and argue whether a living thing from one could survive in another.",
+          "vocabulary": [
+            "climate",
+            "weather",
+            "region",
+            "rainfall",
+            "habitat"
+          ],
+          "materials": [
+            "A device and a screen the class can see",
+            "The class weather graphs",
+            "A world map or globe",
+            "A table for each pair: place; warmest and coolest times; wettest and driest times; three living things recorded there"
+          ],
+          "prep": "Choose two contrasting places: one much drier or wetter than the school, one much hotter or colder, and if possible one on the other side of the equator. Look all three up in the Garden Planner beforehand.",
+          "steps": [
+            {
+              "title": "Weather or climate",
+              "minutes": 7,
+              "text": "Point to the class graph. Say: “Weather is what we get today. Climate is what a place can expect, worked out from many years.” Pupils sort six spoken statements into weather or climate by standing or sitting."
+            },
+            {
+              "title": "Our place",
+              "minutes": 10,
+              "text": "Enter the school's location in the Garden Planner. Read the ten years of weather together. Tell the class that scientists describe a climate from thirty years or more; ten years is enough to show the pattern. Pupils fill in the first row: which part of the year is warmest, which is coolest, when most rain comes and when least."
+            },
+            {
+              "title": "Two other places",
+              "minutes": 13,
+              "text": "Repeat for the two chosen places, marking each on the map. Pupils fill in rows two and three. Ask them to look for a place whose warmest time comes when the school's is coolest, and to find it on the globe."
+            },
+            {
+              "title": "Who lives there",
+              "minutes": 10,
+              "text": "Open the Atlas at each place and list three plants or animals recorded there. Show the saguaro sheet as a worked example of a plant built for a dry climate. Ask: “Could it live here? Would it survive well, badly or not at all? What would it lack?” Pairs argue the case for one living thing from their table."
+            },
+            {
+              "title": "Write",
+              "minutes": 5,
+              "text": "Each pupil writes two sentences: one comparing the school's climate with another place, and one saying why a named living thing suits its own climate."
+            }
+          ],
+          "method": "weather-log",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Ten years of weather for any location: enter the school, then the two places chosen for comparison."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Tap each place on the globe to see what has been recorded living there."
+            },
+            {
+              "href": "/species/carnegiea-gigantea",
+              "label": "Saguaro",
+              "why": "A worked example of a plant suited to a dry climate, to test against the school's own weather."
+            }
+          ],
+          "record": "The three-row climate table and the marked map.",
+          "check": [
+            "Pupils use climate for the long pattern and weather for a single day.",
+            "Comparisons use figures or times of year from the table.",
+            "Arguments about survival name a need, such as water or warmth, and say whether the place meets it."
+          ],
+          "extend": "The teacher writes to a school in one of the two places and the classes exchange a month of weather readings. Readings carry the school's name only, not pupils' names.",
+          "adapt": "The lesson is indoors and seated. Without devices, print the three weather tables and the species lists beforehand. Pupils with low vision work from enlarged tables and a tactile globe if the school has one.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "3-ESS2-2",
+              "3-LS4-3"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g3-u4",
+      "title": "Together, and long ago",
+      "question": "Why do some animals stay together, and how do we know what lived here long before us?",
+      "weeks": 6,
+      "summary": "Pupils make their first timed bird count and test in a game whether a group spots danger sooner than one animal alone. They end the year by reading traces and fossils as evidence of lives no one saw.",
+      "lessons": [
+        {
+          "slug": "g3-u4-l1-flock-or-alone",
+          "title": "Flock, pair or alone",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year; early in the school day is best",
+          "strand": "lives",
+          "objective": "Pupils can carry out a ten-minute stationary bird count, record the largest group of each kind, and suggest with evidence how being in a group helps.",
+          "vocabulary": [
+            "flock",
+            "stationary count",
+            "species",
+            "tally",
+            "behaviour"
+          ],
+          "materials": [
+            "Clipboards and tally sheets",
+            "Pictures of the birds listed for your school",
+            "A timer",
+            "Binoculars if there are any"
+          ],
+          "prep": "Print the birds listed for your school from the lesson page. Choose a count point with a wide view of sky, roofs or trees, and use the same point every time.",
+          "steps": [
+            {
+              "title": "Before going out",
+              "minutes": 7,
+              "text": "Pupils write the header. Look together at the five most likely birds on the school's list. Teach the rule that stops double counting: for each kind, write the largest number seen at one moment."
+            },
+            {
+              "title": "Settle",
+              "minutes": 5,
+              "text": "Walk to the count point. Stand still and silent for two minutes before the timer starts."
+            },
+            {
+              "title": "Count",
+              "minutes": 10,
+              "text": "Count for exactly ten minutes. In pairs, one pupil watches and one records, swapping at five minutes. Birds only heard get an H, birds only flying over get an F, and birds nobody can name get a short description."
+            },
+            {
+              "title": "Group sizes",
+              "minutes": 8,
+              "text": "For each kind, pupils circle alone, pair or group, and write what the birds were doing: feeding, flying, perching, calling."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Gather. Ask: “Which birds were in groups? What might a bird gain from the others? What might it lose?” Pupils write a claim using the count: for example, that the birds feeding on open ground were in groups, and what that suggests."
+            },
+            {
+              "title": "Log",
+              "minutes": 5,
+              "text": "The teacher enters the count in the class journal and states whether the list is complete."
+            }
+          ],
+          "method": "bird-count",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "The teacher logs the stationary count with the local birds one tap away."
+            },
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Field marks and songs for the birds listed for your school, to study before the count."
+            },
+            {
+              "href": "/species/columba-livia",
+              "label": "Rock dove (feral pigeon)",
+              "why": "A worked example of a flocking bird; check whether it is on your school's list before using it."
+            }
+          ],
+          "record": "Date, start time, weather, count point, and the highest count and group size for each kind, with a note of whether the list is complete.",
+          "check": [
+            "Pupils record the largest number seen at one moment, not a running total.",
+            "Unnamed birds are still counted, with a description.",
+            "Claims about groups point to something on the count sheet."
+          ],
+          "extend": "Repeat the count at the same point and time each week and watch whether group sizes change with the weather.",
+          "adapt": "A paved yard still has birds on roofs, on wires and overhead. If none appears in ten minutes, record zero, which is a true result, and count again another day. In bad weather count from one window. A pupil who cannot go outside counts from a window at the same time and the two lists are compared.",
+          "safety": [
+            "Never point binoculars towards the sun.",
+            "Never look at the Sun when watching the sky, with or without sunglasses."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u4-l2-many-eyes",
+          "title": "Many eyes",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can collect results from a simulation and use them to argue that animals feeding in a group notice danger sooner than an animal feeding alone.",
+          "vocabulary": [
+            "predator",
+            "prey",
+            "lookout",
+            "simulation",
+            "evidence"
+          ],
+          "materials": [
+            "About sixty counters as “food”",
+            "Cones to mark a feeding area and a start line twenty paces away",
+            "A timer",
+            "A results table on a clipboard"
+          ],
+          "prep": "Mark the feeding area and the predator's start line. Scatter the counters in the feeding area.",
+          "steps": [
+            {
+              "title": "Start from the count",
+              "minutes": 5,
+              "text": "Pupils write the header. Recall which birds were in groups last lesson. Say that today's game tests one idea about why."
+            },
+            {
+              "title": "Learn the game",
+              "minutes": 7,
+              "text": "Feeders crouch in the feeding area and pick up counters one at a time with their heads down. They may look up whenever they choose, but cannot pick up food while looking. A predator walks silently from the start line and must freeze whenever a feeder is looking at it. A feeder who sees it moving calls “Alarm” and the round ends. Play one practice round."
+            },
+            {
+              "title": "One alone",
+              "minutes": 8,
+              "text": "Three rounds with a single feeder and a new predator each time. Record how many paces the predator still had to go when the alarm came, and how many counters the feeder collected."
+            },
+            {
+              "title": "Three, then eight",
+              "minutes": 12,
+              "text": "Three rounds with three feeders, then three with eight. Record the same two numbers, giving food as counters for each feeder."
+            },
+            {
+              "title": "Results",
+              "minutes": 8,
+              "text": "For each group size pupils put the three distances in order and take the middle one. They draw a bar graph: group size against how far away the predator was caught."
+            },
+            {
+              "title": "Argue",
+              "minutes": 5,
+              "text": "Each pupil completes: “Animals in a group … because our results show …” Ask: “What does a real animal lose by feeding in a group?” Note the limits of the game: real predators do not freeze."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/species/apis-mellifera",
+              "label": "Western honey bee",
+              "why": "A worked example of an animal that cannot survive outside its group; read what the members do for one another."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Find other animals that live in herds, packs, shoals or colonies and note what each group is for."
+            }
+          ],
+          "record": "The results table and bar graph, with the class's argument and one stated limit of the game.",
+          "check": [
+            "Arguments quote distances from the table.",
+            "Pupils can name one cost of group living, such as sharing food.",
+            "Pupils say one way the game differs from real animals."
+          ],
+          "extend": "During the next bird count, time how long one feeding bird keeps its head down, alone and in a group.",
+          "adapt": "Any hard surface will do, or a hall in bad weather. A pupil who cannot run or crouch is the judge who rules on whether the predator was moving, the timekeeper, or a feeder seated at a tray of counters.",
+          "safety": [
+            "Use level ground cleared of glass and mess. The predator walks and does not run.",
+            "Collect every counter afterwards. Counters are not put in mouths."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS2-1"
+            ]
+          }
+        },
+        {
+          "slug": "g3-u4-l3-what-stone-remembers",
+          "title": "What stone remembers",
+          "minutes": 45,
+          "setting": "both",
+          "when": "Any time of year; soft mud after rain helps",
+          "strand": "seasons",
+          "objective": "Pupils can make and read an impression, and use pictures of fossils to say what kind of living thing left each one, what kind of place it lived in, and what cannot be known.",
+          "vocabulary": [
+            "fossil",
+            "impression",
+            "trace",
+            "evidence",
+            "extinct"
+          ],
+          "materials": [
+            "Modelling clay or salt dough",
+            "A tray of dropped leaves, twigs, cones and empty shells gathered beforehand",
+            "A set of fossil pictures for each group: a shell, a fish, a fern leaf, a footprint, a tooth",
+            "Hand lenses and journals"
+          ],
+          "prep": "Print fossil pictures from a museum's open collection, or borrow real fossils if the school has any. Walk the grounds for traces: prints in mud, leaf prints in old concrete, snail trails, shells in building stone.",
+          "steps": [
+            {
+              "title": "Traces outdoors",
+              "minutes": 9,
+              "text": "Pupils write the header, then search the grounds for marks left by living things: footprints in mud, leaf shapes printed in concrete, trails, chewed leaves, shells in stone or gravel. Each pupil sketches one. Ask: “What made it? How long will it last?”"
+            },
+            {
+              "title": "Make an impression",
+              "minutes": 9,
+              "text": "Each pair presses one item from the tray into clay, lifts it out and hides the item. Pairs swap clay."
+            },
+            {
+              "title": "Read the impression",
+              "minutes": 7,
+              "text": "Using “I notice” and “I wonder”, each pair works out what made the other's impression and how big it was. Then ask what this clay does not show: colour, smell, sound, soft parts, the rest of the plant or animal."
+            },
+            {
+              "title": "Read real fossils",
+              "minutes": 15,
+              "text": "Say what a fossil is: the remains or the shape of a once-living thing, or a trace it left, kept in rock that formed from mud or sand over a very long time. The clay shows how a shape is taken, not how long it takes. Groups study the fossil pictures. For each they decide: what kind of living thing, whether it lived in water or on land, and whether anything alive today looks like it. Use the word extinct for a kind that has none left alive. Ask what the tooth suggests about food and what the footprint suggests about movement. Give the key case: a sea shell fossil found on a hilltop far from any coast. Ask: “What does that tell us about that place long ago?” Show the ginkgo sheet as a worked example of a living tree whose leaves closely match very old fossil leaves."
+            },
+            {
+              "title": "Write",
+              "minutes": 5,
+              "text": "Pupils complete two sentences: “A fossil can tell us…” and “A fossil cannot tell us…”"
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [],
+          "library": [
+            {
+              "href": "/shelves/ancient",
+              "label": "The Old Ones",
+              "why": "Living things whose close relatives are known as fossils: choose one and compare it with a fossil picture."
+            },
+            {
+              "href": "/species/ginkgo-biloba",
+              "label": "Ginkgo",
+              "why": "A worked example: compare the living leaf with a picture of a fossil one."
+            },
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find where the living relatives of the class's fossils sit among other living things."
+            }
+          ],
+          "record": "One trace sketch, a photograph of a clay impression beside the item that made it, and the two finished sentences.",
+          "check": [
+            "Pupils separate what they can see in the impression from what they are guessing.",
+            "Pupils use the kind of fossil to say whether a place was once under water.",
+            "Pupils name at least two things a fossil rarely or never shows, such as colour and sound."
+          ],
+          "extend": "Leave one clay impression outdoors in the weather and keep one indoors. Compare them after a week and discuss why fossils are rare.",
+          "adapt": "With no green space, look at paving, steps and walls, which hold good traces; some building stones, limestones especially, contain fossil shells. In bad weather begin with the clay and look for traces on a dry day. A pupil who cannot go outside studies the tray and photographs of traces taken by the teacher.",
+          "safety": [
+            "Use only material that has already dropped. Droppings are looked at and not touched.",
+            "Wash hands after the search and after using clay."
+          ],
+          "standards": {
+            "ngss": [
+              "3-LS4-1"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

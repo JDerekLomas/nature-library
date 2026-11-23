@@ -1,0 +1,1094 @@
+{
+  "id": "12",
+  "overview": "The final year is one piece of work. Each student carries an independent field study from a question of their own to a written paper and a talk for a public audience, and contributes properly documented records along the way. The twelve lessons are the supervision points of that project, not twelve topics: between them students are in the field, collecting data over several weeks, always with a partner, on a site the school has approved and risk-assessed. The year closes with the ethics of fieldwork and of publishing where sensitive species live.",
+  "outcomes": [
+    "By the end of the year students can frame an answerable question from their own observations and write a proposal that fixes the method, the sampling and the planned analysis before data are collected.",
+    "By the end of the year students can pilot a method, revise it with reasons, and then collect data to a fixed protocol over several weeks with a field notebook another person could follow.",
+    "By the end of the year students can document a biological record to the standard a recording scheme expects, with stated uncertainty in the name and the place, and explain what an open data licence permits.",
+    "By the end of the year students can analyse their data as planned, report the size of an effect with its uncertainty, and state what the evidence does and does not support.",
+    "By the end of the year students can write a paper in the conventional sections, review a peer's work and respond to review, and present their findings to a non-specialist audience.",
+    "By the end of the year students can reduce the harm their own fieldwork does, and can decide and justify how precisely the location of a sensitive species should be published."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Every site visit gets a dated field notebook page with time, place, weather, observers and anything unusual, written at the site before leaving."
+    },
+    {
+      "method": "weather-log",
+      "how": "Temperature, cloud, wind and recent rain are recorded at the start of every data session, so that conditions can be considered in the analysis."
+    },
+    {
+      "method": "photo-id",
+      "how": "Every organism named in the study is backed by a photograph and a stated confidence, and checked records go to the teacher for the class journal."
+    }
+  ],
+  "units": [
+    {
+      "id": "g12-u1",
+      "title": "A question and a plan",
+      "question": "What do I want to find out, and how could I find it out fairly?",
+      "weeks": 8,
+      "summary": "Each student finds a question on the ground, writes a proposal and has its method reviewed by peers. A pilot at the site tests whether the method works, how long it takes and how many samples are needed before the protocol is fixed.",
+      "lessons": [
+        {
+          "slug": "g12-u1-l1-finding-a-question",
+          "title": "From noticing to a question",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can turn their own observations of a site into three candidate research questions and choose one that can be answered with the time, access and equipment they have.",
+          "vocabulary": [
+            "research question",
+            "variable",
+            "hypothesis",
+            "feasibility",
+            "scope"
+          ],
+          "materials": [
+            "Field notebooks",
+            "Plan of the site",
+            "Hand lenses and binoculars",
+            "Devices with the library open",
+            "Question-screening sheet"
+          ],
+          "prep": "Agree which sites students may use: the school grounds, or another place the school has approved and risk-assessed. Set out the year's timetable with its deadlines for the proposal, the pilot, the end of data collection, the draft paper and the talk.",
+          "steps": [
+            {
+              "title": "Frame the year",
+              "minutes": 10,
+              "text": "Explain what each student will produce: a study of their own, from proposal to paper and public talk, with records contributed on the way. Give the rules that do not change: approved sites only, always within sight of a partner, and no harm to what is studied."
+            },
+            {
+              "title": "Reconnaissance",
+              "minutes": 35,
+              "text": "Students walk the site slowly with a notebook. For fifteen minutes they write only 'I notice': patterns, differences between two places, things that change along a line, organisms present in one spot and absent from another. Then they write 'I wonder' until they have at least ten questions, unedited."
+            },
+            {
+              "title": "Sort",
+              "minutes": 15,
+              "text": "Students sort their questions into four piles: can be answered by counting or measuring here; needs a comparison between two places or times; needs longer than the project allows; cannot be answered by observation. They choose three from the first two piles."
+            },
+            {
+              "title": "Screen",
+              "minutes": 20,
+              "text": "For each of the three, students fill a line of the screening sheet: what would be measured, on what, how many times, compared with what, how long one session would take, and whether it would disturb anything. They check the Atlas for what is already recorded at the site, so that the question concerns something present in workable numbers."
+            },
+            {
+              "title": "Commit",
+              "minutes": 10,
+              "text": "Each student writes the chosen question as a comparison or a relationship between named variables, with a hypothesis and the reason for it. A partner tries to misread it. The student rewrites until the partner cannot."
+            }
+          ],
+          "method": "notice-wonder",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See what is already recorded at and around the site before settling on a question."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Look through the field methods and find one that could answer each candidate question."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "Read the records earlier classes made on the same site."
+            }
+          ],
+          "record": "Notebook pages of noticings and questions, the screening sheet for three candidates, and the chosen question with its hypothesis and reason.",
+          "check": [
+            "The chosen question names what will be measured and what it will be compared with.",
+            "Students can say why they rejected their other two candidates.",
+            "The hypothesis comes with a reason, drawn from an observation or a source."
+          ],
+          "extend": "Read two short published field studies on a similar question and note how each stated its question in a single sentence.",
+          "adapt": "With no green space, questions can be asked of street trees, walls, pavement plants, birds seen from a window, or the open records for the district. In bad weather the walk moves to covered edges of the site and is finished on a second visit. A student who cannot go outside builds a question around a window watch, a fixed camera, or open records paired with a partner's ground data.",
+          "safety": [
+            "Students work only on sites the school has approved, within sight of a partner and with an agreed return time.",
+            "Studies observe. No organism is collected, handled or harmed, and a question that would need it is redirected.",
+            "Students working out of the teacher's sight stay in pairs or threes inside agreed edges, with a set time to be back and a way to call the teacher.",
+            "Never point binoculars at or near the Sun.",
+            "A fixed camera is placed only with the school's permission, pointed where people do not pass, and any image of a person is deleted at once."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u1-l2-proposal-review",
+          "title": "The proposal and its method review",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can write a one-page proposal that fixes the question, variables, sampling design, planned analysis, risks and ethics before any data are collected, and can review a peer's method and respond to review of their own.",
+          "vocabulary": [
+            "independent variable",
+            "dependent variable",
+            "replication",
+            "sampling design",
+            "confounding variable",
+            "risk assessment"
+          ],
+          "materials": [
+            "Proposal template with headings for question and hypothesis, background, variables, sampling units and their placing and number, what is recorded at each, the planned graph and comparison, risks, ethics and permissions, who knows where I am and when I will check in, emergency contact, landowner's permission, parent or carer informed, and timetable",
+            "A one-page guide to choosing a statistical test",
+            "Review form",
+            "Devices with the library open",
+            "Each student's notebook from the reconnaissance"
+          ],
+          "steps": [
+            {
+              "title": "Background",
+              "minutes": 15,
+              "text": "Starting from their own reconnaissance notes, students use the Atlas and species sheets to find what is recorded at or near the site for the organisms involved, and how often. They write two sentences of background with the source and the date it was read."
+            },
+            {
+              "title": "Draft",
+              "minutes": 30,
+              "text": "Students complete the template. Insist on three things. Sampling units are placed by a rule, random or systematic, never by choice. The number of replicates is stated. The analysis is named now, as the graph to be drawn, the comparison to be made and the test from the one-page guide that fits them, so that it cannot be chosen later to suit the result."
+            },
+            {
+              "title": "Method review",
+              "minutes": 25,
+              "text": "In panels of three, each proposal is read by two reviewers. For the first ten minutes they write and do not speak. The form asks: could I carry this out from what is written; what else could explain the expected result; is the sampling fair; is it safe and harmless, and never done alone; can it be finished in the time."
+            },
+            {
+              "title": "Respond",
+              "minutes": 15,
+              "text": "Each author writes a response to every point raised: the change made, or the reason for making none. The response is attached to the proposal."
+            },
+            {
+              "title": "Sign-off",
+              "minutes": 5,
+              "text": "The teacher reads the risk and ethics sections of each proposal and either approves it for a pilot or returns it with what has to change. Where a proposal counts or questions people, it must say that people who are interviewed or surveyed give their consent, and that no names are recorded."
+            }
+          ],
+          "method": "data-study",
+          "near": [],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Find what is recorded at the site for the organisms in the study, to write the background."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Check the standard steps of the chosen field method while writing the sampling design."
+            },
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Open the sheet for each species the study depends on."
+            }
+          ],
+          "record": "The proposal, the two written reviews, the author's response, and the teacher's signed approval or list of required changes.",
+          "check": [
+            "Proposals state how sampling units are placed and how many there will be.",
+            "The planned graph, comparison and test are named before any data exist.",
+            "Reviews are specific enough to act on, and responses answer each point."
+          ],
+          "extend": "Students add a paragraph on what result would count against their hypothesis.",
+          "adapt": "The lesson is indoors and is not affected by weather. A student without a device writes the background from printed species sheets and a printed list of records for the site.",
+          "safety": [
+            "The teacher checks and signs the risk assessment in every proposal before any fieldwork. Water, roads, heights, tools, working alone and working outside school hours each need the school's own assessment.",
+            "A proposal that involves collecting, handling or disturbing animals, or picking plants, is revised before approval.",
+            "Each student's site, route, times and check-in arrangement are agreed with the teacher in a written risk assessment before any independent fieldwork begins.",
+            "Fieldwork away from school or outside lesson time is done with a partner or an adult and with a parent's knowledge; no student surveys alone, near water, beside roads or after dark."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u1-l3-the-pilot",
+          "title": "The pilot",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can run their method once at small scale, measure how long it takes and how variable the results are, and revise the protocol with reasons before fixing it.",
+          "vocabulary": [
+            "pilot study",
+            "protocol",
+            "precision",
+            "observer error",
+            "running mean"
+          ],
+          "materials": [
+            "Each student's approved proposal",
+            "The field equipment the method needs, such as quadrats, tapes, timers or binoculars",
+            "Draft data sheets",
+            "Stopwatch",
+            "Graph paper or a device"
+          ],
+          "prep": "Check that every proposal is signed off. Pair students so that each has a partner whose study is on the same site.",
+          "steps": [
+            {
+              "title": "Set up",
+              "minutes": 10,
+              "text": "Each student lays out the method at the site exactly as written. The partner holds the proposal and notes every point where what is done differs from what is written."
+            },
+            {
+              "title": "Run",
+              "minutes": 35,
+              "text": "Students collect a small set of data: about five sampling units, or two timed counts. They time each one. They record on the draft data sheet and note anything the sheet had no column for."
+            },
+            {
+              "title": "Repeat",
+              "minutes": 15,
+              "text": "The partner repeats one sampling unit independently, working from the written method alone. The two results are compared. The difference is a first measure of observer error."
+            },
+            {
+              "title": "Enough samples",
+              "minutes": 20,
+              "text": "Students plot the running mean, or the running total of species, against the number of units sampled, and judge how many units are needed before the line settles. They multiply by the time per unit and check the answer against the sessions available. If it does not fit, they narrow the question; they do not cut the replicates."
+            },
+            {
+              "title": "Fix the protocol",
+              "minutes": 10,
+              "text": "Students write each change with its reason, then date the final protocol and data sheet. From now on any departure from it goes in a deviations log. Pilot data are kept, and are added to the main data only if the method did not change."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Compare the method as run with the standard steps for it."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Test whether the organisms in the study can be named reliably from photographs taken at the site."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs anything identified with certainty during the pilot."
+            }
+          ],
+          "record": "The pilot data sheet, the timings, the partner's repeat with the difference, the running-mean plot, the list of changes with reasons, and the dated final protocol.",
+          "check": [
+            "Students can say how many sampling units they need and how they know.",
+            "Each change to the method has a written reason from the pilot.",
+            "The protocol is dated and could be followed by someone else."
+          ],
+          "extend": "Work out how many sessions would be needed to halve the uncertainty, and say whether it would be worth it.",
+          "adapt": "With no green space, the pilot runs on whatever the study uses: a length of wall, a row of street trees, a window watch. In bad weather the pilot is postponed if the weather would change the result, and that decision is itself written into the protocol. A student who cannot go outside pilots the indoor part of the method and directs a partner by the written protocol for the rest.",
+          "safety": [
+            "The approved risk assessment is carried to the site and followed. Students stay within sight of their partner.",
+            "Check the ground before kneeling. Nothing is collected, and anything moved, such as a log or stone, is put back as it was.",
+            "No bare hands under logs or stones, or into holes."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g12-u2",
+      "title": "In the field",
+      "question": "How do I collect data, and records, that someone else could trust?",
+      "weeks": 10,
+      "summary": "Students collect data to their fixed protocol over several weeks. The three lessons check the first full session and the field notebook, set the standard for a documented record, and review the data and the fieldwork's own footprint at the half-way point.",
+      "lessons": [
+        {
+          "slug": "g12-u2-l1-first-data-session",
+          "title": "The first full session and the field notebook",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can carry out a full data session to their fixed protocol and keep a field notebook and data sheets complete enough for someone else to reconstruct the session.",
+          "vocabulary": [
+            "raw data",
+            "metadata",
+            "data sheet",
+            "transcription",
+            "deviations log"
+          ],
+          "materials": [
+            "The dated protocol and printed data sheets",
+            "Field notebooks and pencils",
+            "The equipment each method needs",
+            "Thermometer",
+            "A device for photographing data sheets and for the spreadsheet"
+          ],
+          "steps": [
+            {
+              "title": "Header",
+              "minutes": 10,
+              "text": "Before any data are taken, each student writes the header: date, start time, site, temperature, cloud, wind and recent rain, the observers, and the version of the protocol."
+            },
+            {
+              "title": "Collect",
+              "minutes": 45,
+              "text": "Students work their protocol. The teacher goes round and checks four things: units are placed by the rule; a zero is written as a zero and not left blank; an uncertain name is recorded as uncertain, with a photograph; and nothing is rubbed out, with a line through an error and the correction beside it."
+            },
+            {
+              "title": "Close out at the site",
+              "minutes": 10,
+              "text": "Before leaving, students check that every sampling unit is accounted for, write the finish time, and note anything unusual: mowing, disturbance, a predator, other people. They photograph the completed data sheet."
+            },
+            {
+              "title": "Transcribe",
+              "minutes": 15,
+              "text": "The same day, students type the data into a spreadsheet: one row for each observation or sampling unit, one column for each variable, units in the column heading, no merged cells. A partner reads ten rows back against the paper sheet."
+            },
+            {
+              "title": "Plan the run",
+              "minutes": 10,
+              "text": "Each student fixes the calendar of sessions for the coming weeks, at the same time of day and in similar conditions where the study needs it, and writes down what will be done about a missed session. Every session has a named partner and falls within the times and places the signed risk assessment covers. A parent or carer has the calendar, and a named adult at school is told when each session outside lesson time starts and ends; a missed check-in is followed up."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs the session's confirmed records with date and place."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Check an uncertain name from the photograph taken at the site."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "See what each standard method says should be recorded at every visit."
+            }
+          ],
+          "record": "The notebook page with its header, the completed paper data sheet and its photograph, the spreadsheet, and the calendar of sessions.",
+          "check": [
+            "Headers are complete before the first datum is written.",
+            "Zeros, uncertain names and corrections are all visible on the sheet.",
+            "The spreadsheet has one row per observation and matches the paper."
+          ],
+          "extend": "Keep a second copy of the spreadsheet in another place and note in the notebook where it is.",
+          "adapt": "With no green space, the session runs wherever the study is set, such as a wall, a street or a window. In weather that would change the result, the session is postponed and the reason logged; otherwise it goes ahead and the conditions are recorded. A student who cannot go outside keeps the notebook and spreadsheet for a partner's session and collects the indoor part of the data.",
+          "safety": [
+            "The approved risk assessment applies at every session. Students stay within sight of a partner and keep to the agreed return time.",
+            "Photographs are of organisms and data sheets only.",
+            "Fieldwork away from school or outside lesson time is done with a partner or an adult and with a parent's knowledge; no student surveys alone, near water, beside roads or after dark.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u2-l2-records-worth-sharing",
+          "title": "Records someone else can use",
+          "minutes": 75,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Students can document a biological record to the standard a recording scheme expects, stating what, where, when, by whom and on what evidence, with the uncertainty in the name and the location, and can explain what a data licence permits.",
+          "vocabulary": [
+            "occurrence record",
+            "voucher photograph",
+            "coordinate uncertainty",
+            "verification",
+            "licence",
+            "attribution"
+          ],
+          "materials": [
+            "Devices with a camera",
+            "Plan or map of the site with a scale",
+            "Record form with fields for name, confidence, date, place, uncertainty in metres, observer and identifier as initials, evidence, and wild or planted",
+            "A one-page summary of the three Creative Commons licences used for open biodiversity data"
+          ],
+          "steps": [
+            {
+              "title": "What a record needs",
+              "minutes": 10,
+              "text": "Set out the four essentials: what, where, when and who. Shared data systems add three more: the kind of evidence, such as a sighting, a photograph or a specimen; how far out the location could be, in metres; and who made the identification. A record without these cannot be checked or combined with others."
+            },
+            {
+              "title": "Vouchers",
+              "minutes": 25,
+              "text": "Outdoors, each student documents five organisms from their study site. Photographs show the features that separate the species from its look-alikes, with a scale. The place is taken from the plan or a device, with an honest uncertainty. Planted trees and garden plants are marked as planted, because recording them as wild corrupts a distribution map."
+            },
+            {
+              "title": "Name and verify",
+              "minutes": 15,
+              "text": "Students take a first suggestion from the Identification Desk, check it against the species sheet and the organisms listed for your school, and give a confidence. A partner then acts as verifier and agrees, disagrees, or moves the name up to genus or family. Explain that community recording platforms work the same way: a record counts as research quality only when it has a date, a place and evidence, is of a wild organism, and independent identifiers agree on the species."
+            },
+            {
+              "title": "Licences",
+              "minutes": 15,
+              "text": "Explain that the global biodiversity data network accepts records under three licences: one that waives all conditions, one that requires credit, and one that requires credit and bars commercial use. Photographs can carry a different licence from the record. Students work out what each would allow a researcher, a field-guide publisher and another school to do. With the teacher, the class decides which licence its records will carry. Where a licence requires credit, the credit goes to the school or the class, not to a named student."
+            },
+            {
+              "title": "Enter",
+              "minutes": 10,
+              "text": "The teacher enters the verified records in the class journal, without map coordinates. Each student keeps a copy in their own data set, with the record's number."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Get a first suggestion for each voucher photograph, on the device."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher enters each verified record with its date, place and confidence."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See the open records for the area that the class's records would sit alongside."
+            }
+          ],
+          "record": "Five complete record forms for each student with voucher photographs, the verifier's decision on each, and the class's choice of licence with its reason.",
+          "check": [
+            "Every record states an uncertainty for the place and a confidence for the name.",
+            "Students mark planted and cultivated organisms as such.",
+            "Students can say what each licence allows and requires."
+          ],
+          "extend": "Find one species on the Atlas's list for the district that looks doubtful, such as one recorded only once or far from its usual range, and list what evidence would be needed to check it.",
+          "adapt": "With no green space, vouchers are made of street trees, wall plants, insects at a window or birds from a fixed point. In bad weather, or for a student who cannot go outside, the forms are completed from photographs taken at an earlier session, with the uncertainty of the place widened to match.",
+          "safety": [
+            "Records are entered by the teacher in the class journal, or through an account the school holds. No student is asked to create an account. Shared records are credited to the school, with the school as observer, and carry no student's name or initials.",
+            "A record of a threatened or collectable species is flagged to the teacher. Its exact location is not shared until the class has decided, in the final lesson, how precisely it should be published.",
+            "Photographs show organisms only, never people. A location is that of the organism, never of a student's home.",
+            "Animals are photographed where they are and not caught or handled.",
+            "Initials stay on the class copy and are removed from any record that leaves the school."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u2-l3-midpoint-and-footprint",
+          "title": "Mid-point review: the data so far and our footprint",
+          "minutes": 90,
+          "setting": "both",
+          "when": "Half-way through data collection",
+          "strand": "people",
+          "objective": "Students can check a partial data set for errors and adequacy without changing the question, and can assess and reduce the effect of their own fieldwork on the site and the organisms studied.",
+          "vocabulary": [
+            "data cleaning",
+            "outlier",
+            "disturbance",
+            "observer effect",
+            "fieldwork ethics"
+          ],
+          "materials": [
+            "Each student's spreadsheet, paper data sheets and notebook",
+            "Devices",
+            "A clean plan of the site for each student",
+            "Coloured pencils"
+          ],
+          "steps": [
+            {
+              "title": "Data check",
+              "minutes": 20,
+              "text": "Students sort and scan each column of their own data for impossible values, empty cells and names spelled two ways. Each oddity is checked against the paper sheet and the notebook. A correction is logged with its reason. A value is never changed because it looks wrong."
+            },
+            {
+              "title": "Plot so far",
+              "minutes": 15,
+              "text": "Students draw the planned graph with the data to date and update the running mean. The purpose is to check for errors and to see whether the sampling is adequate. They do not test the hypothesis yet and do not change the question to follow a pattern: looking early and stopping when the result pleases is a known source of false findings."
+            },
+            {
+              "title": "Footprint walk",
+              "minutes": 25,
+              "text": "Outdoors, each student walks their study area and maps their own effect on a clean plan: paths worn, plants flattened around sampling points, markers left out, animals that leave or change behaviour as the observer arrives, and attention drawn to nests or uncommon plants."
+            },
+            {
+              "title": "Field ethics",
+              "minutes": 20,
+              "text": "Indoors, set out the working principles of ethical fieldwork: the welfare of the organism and its habitat comes before the data; have permission; use the least disturbing method that answers the question; leave no trace; report honestly, including any harm done. Each student writes the changes they will make, and whether their own disturbance could be biasing the data."
+            },
+            {
+              "title": "Supervision note",
+              "minutes": 10,
+              "text": "Each student writes a one-paragraph progress report: sessions done and remaining, deviations, problems, and help needed. The teacher reads and initials it."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/map",
+              "label": "Journal map",
+              "why": "See where the class's records lie on the site and where fieldwork has been concentrated."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "Check the records logged so far against each student's own data."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Reread the care notes for the method in use."
+            }
+          ],
+          "record": "The log of corrections, the graph to date, the footprint map, the written changes to reduce disturbance, and the initialled progress report.",
+          "check": [
+            "Corrections are logged with a reason traced to the paper record.",
+            "Students resist drawing a conclusion from half the data and can say why.",
+            "Each student names one effect of their own presence and one change to reduce it."
+          ],
+          "extend": "Estimate how the study's results would differ if the animals or plants nearest the observer's path were left out.",
+          "adapt": "With no green space, the footprint walk covers whatever the study uses, including any effect on other people using the space. In bad weather the walk is done at the next session and the data check fills the lesson. A student who cannot go outside maps the footprint from a partner's photographs of each sampling point.",
+          "safety": [
+            "If a nest, roost or den is found, students move away and do not go back to check it. The teacher is told where it is; it is not marked on the ground.",
+            "The approved risk assessment applies to the walk as to any session."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g12-u3",
+      "title": "What the data say",
+      "question": "What do my data show, how sure can I be, and could someone else repeat it?",
+      "weeks": 8,
+      "summary": "With collection closed, students describe their data, go back to the site to examine anything odd, and carry out the analysis they planned. A partner then repeats part of the study from the written methods alone, as a test of whether the work can be repeated.",
+      "lessons": [
+        {
+          "slug": "g12-u3-l1-look-before-testing",
+          "title": "Look before you test",
+          "minutes": 90,
+          "setting": "both",
+          "when": "When data collection has closed",
+          "strand": "webs",
+          "objective": "Students can summarise their complete data set with suitable graphs and descriptive statistics, and can investigate outliers and anomalies against their field notes and the site itself.",
+          "vocabulary": [
+            "distribution",
+            "median",
+            "standard deviation",
+            "outlier",
+            "diversity index"
+          ],
+          "materials": [
+            "Each student's complete spreadsheet, data sheets and notebook",
+            "Devices or graph paper",
+            "Printed copies of each student's main graph to take outside",
+            "Clipboards"
+          ],
+          "steps": [
+            {
+              "title": "Freeze",
+              "minutes": 10,
+              "text": "Data collection is closed. Each student saves a dated copy of the raw data that will not be altered, and does all further work on a second copy."
+            },
+            {
+              "title": "Describe",
+              "minutes": 25,
+              "text": "For each variable students give the number of observations, the mean or median, and the spread. They draw the graph named in the proposal: for a comparison of groups, a plot that shows every point as well as the centre; for a relationship, a scatter plot; for a community, the number of species and a diversity index for each sample. Axes carry units."
+            },
+            {
+              "title": "Question the oddities",
+              "minutes": 15,
+              "text": "Students mark outliers, gaps and anything unexpected on the printed graph. For each they go to the notebook for that date and look for weather, disturbance or a note that bears on it."
+            },
+            {
+              "title": "Back to the site",
+              "minutes": 25,
+              "text": "Outdoors, students take the graph to the sampling units that gave odd values and look for something on the ground that could account for them: shade, drainage, trampling, an edge. They record what they see as an observation, not as the explanation. A value is removed only for a documented error in recording, never for being inconvenient."
+            },
+            {
+              "title": "First statement",
+              "minutes": 15,
+              "text": "Each student writes a plain description of the pattern in two or three sentences, with numbers, and without claiming a cause."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Compare the species and numbers found with what is recorded for the wider area."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Check what the method's standard record should contain before summarising it."
+            }
+          ],
+          "record": "The frozen raw data file, the table of descriptive statistics, the main graph with oddities marked, the site notes on each oddity, and the written description of the pattern.",
+          "check": [
+            "Graphs show the spread of the data and not only the averages.",
+            "Students can account for each outlier from the record, or say that they cannot.",
+            "Descriptions state what was found, with numbers, and stop short of cause."
+          ],
+          "extend": "Draw the same data a second way and say which graph is the more honest picture of it.",
+          "adapt": "With no green space, the return visit goes to wherever the sampling units were. In bad weather, or for a student who cannot go outside, the oddities are examined from the fixed-point photographs and notebook pages for those units.",
+          "safety": [
+            "The return to the site follows the approved risk assessment, in pairs."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u3-l2-how-sure",
+          "title": "How sure can I be?",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "When data collection has closed",
+          "strand": "webs",
+          "objective": "Students can carry out the statistical comparison named in their proposal, report the size of an effect with its uncertainty, and state what their evidence does and does not support, including other explanations.",
+          "vocabulary": [
+            "null hypothesis",
+            "p-value",
+            "effect size",
+            "confidence interval",
+            "correlation",
+            "exploratory analysis"
+          ],
+          "materials": [
+            "Each student's working data file, graph and proposal",
+            "Devices with a spreadsheet, or calculators and worked templates for each test",
+            "A one-page guide to choosing a test"
+          ],
+          "steps": [
+            {
+              "title": "As planned",
+              "minutes": 10,
+              "text": "Students begin from their own graph and proposal and carry out the analysis they named there. The guide covers the common cases: two groups of measurements, a t-test where the values in each group are roughly bell-shaped, or the Mann-Whitney U test where they are skewed or are scores or ranks; counts in categories, a chi-squared test on the counts themselves; two measured variables, Spearman's rank correlation. Any analysis added later is labelled exploratory."
+            },
+            {
+              "title": "Compute",
+              "minutes": 30,
+              "text": "Students run the test by spreadsheet or by hand with the template. They report the test statistic, the sample sizes and the p-value, and beside them the size of the difference or the strength of the relationship, with a confidence interval or at least the spread. A rough 95 per cent interval for a mean is two standard errors either side of it; the standard error is the standard deviation divided by the square root of the sample size. With a small sample the true interval is somewhat wider than this."
+            },
+            {
+              "title": "Interpret",
+              "minutes": 20,
+              "text": "Teach what the p-value is: how often a difference at least this large would turn up from sampling variation alone if there were no real difference. It is not the probability that the hypothesis is true. A small sample that shows 'no significant difference' has not shown that there is none. A correlation from a survey does not show cause. Every test in the guide assumes that the sampling units are independent: ten counts at one point are not ten samples of the site."
+            },
+            {
+              "title": "Revise the explanation",
+              "minutes": 20,
+              "text": "Students set the result against their hypothesis and rewrite their explanation in the light of it. They list at least two other explanations for the pattern and say what observation would tell them apart. Where they can, they compare their result with the open records or with a published study."
+            },
+            {
+              "title": "Limits",
+              "minutes": 10,
+              "text": "Each student draws up a table of limits: each source of error or bias, the direction it probably pushed the result, and what was done about it."
+            }
+          ],
+          "method": "data-study",
+          "near": [],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Set the study's result beside the open records for the same organisms in the wider area."
+            },
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Check each species sheet for range, habitat and timing that might explain the pattern."
+            }
+          ],
+          "record": "The test with its statistic, sample sizes and p-value, the effect size with its uncertainty, the revised explanation with alternatives, and the table of limits.",
+          "check": [
+            "Students report how big the effect is, not only whether it is significant.",
+            "Students can say in their own words what their p-value means and does not mean.",
+            "Explanations are revised where the data require it, and alternatives are taken seriously."
+          ],
+          "extend": "Work out roughly how many more samples would have been needed to detect a difference half the size of the one found.",
+          "adapt": "The lesson is indoors and is not affected by weather. A student without a spreadsheet uses the hand template and a calculator.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2"
+            ]
+          }
+        },
+        {
+          "slug": "g12-u3-l3-can-it-be-repeated",
+          "title": "Can someone else repeat it?",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "In conditions like those of the data sessions",
+          "strand": "noticing",
+          "objective": "Students can write a methods section complete enough for a peer to repeat part of the study in the field, and can use the comparison of results to judge how repeatable their method is.",
+          "vocabulary": [
+            "replication",
+            "repeatability",
+            "methods section",
+            "ambiguity",
+            "peer review"
+          ],
+          "materials": [
+            "Each student's draft methods section, written as what was done and including deviations",
+            "The equipment each method needs",
+            "Blank data sheets",
+            "Reviewer's report form"
+          ],
+          "prep": "Students bring a written methods section to the lesson. It is not the proposal: it says what was actually done. Pair each author with a partner who has not worked on the same question.",
+          "steps": [
+            {
+              "title": "Hand over",
+              "minutes": 5,
+              "text": "Each author gives the methods section and the equipment to the partner, and from then on says nothing."
+            },
+            {
+              "title": "Replicate",
+              "minutes": 30,
+              "text": "The partner goes to the author's site and repeats two sampling units, or one timed count, from the written text alone, whatever the method is: quadrat, transect, point count or timed watch. The partner marks every place in the text where they had to guess. The author watches and makes notes without helping. Then they swap roles if time allows, or the second study is done at the next session."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "The partner's results are set beside the author's for the same units. Together they sort each difference: a different observer, a different day, or an instruction that could be read two ways."
+            },
+            {
+              "title": "Review",
+              "minutes": 15,
+              "text": "The partner writes a short reviewer's report on the methods: what was missing, what was ambiguous, and whether the repeat came within the spread the author found."
+            },
+            {
+              "title": "Revise",
+              "minutes": 10,
+              "text": "The author revises the methods section and adds a line on repeatability to the table of limits."
+            }
+          ],
+          "method": "transect",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Compare the written methods with the standard description of the same technique."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "The partner checks names independently from their own photographs."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher logs any new confirmed records from the repeat."
+            }
+          ],
+          "record": "The partner's data sheet for the repeated units, the methods section marked where guesses were needed, the reviewer's report, and the revised methods section.",
+          "check": [
+            "Authors stay silent and let the text stand or fail without their help.",
+            "Students can say which differences come from the method and which from the day or the observer.",
+            "The revised methods section closes every gap the partner marked."
+          ],
+          "extend": "Ask a student from another class, who has seen none of the work, to read the revised methods and explain back what they would do.",
+          "adapt": "With no green space, the repeat happens wherever the study was done. In weather unlike that of the data sessions, postpone, and use the time for the partner to walk through the method on paper and mark ambiguities. A student who cannot go outside reviews the written methods against the author's photographs of each step.",
+          "safety": [
+            "The partner follows the author's approved risk assessment as well as the written method, and both stay within sight of each other.",
+            "The repeat causes no more disturbance than a normal session; nothing is collected."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g12-u4",
+      "title": "Making it public",
+      "question": "How do I tell other people what I found, and what should I hold back?",
+      "weeks": 8,
+      "summary": "Students write up the study as a paper, review each other's drafts and revise. They present it to a public audience at the site, then prepare their records and data for sharing, decide how precisely sensitive locations should be published, and leave the site as they found it.",
+      "lessons": [
+        {
+          "slug": "g12-u4-l1-paper-and-review",
+          "title": "The paper and its peer review",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "When each student has a full draft",
+          "strand": "noticing",
+          "objective": "Students can draft a scientific paper in the conventional sections, review a peer's draft against stated criteria, and revise their own in response.",
+          "vocabulary": [
+            "abstract",
+            "results",
+            "discussion",
+            "citation",
+            "peer review",
+            "revision"
+          ],
+          "materials": [
+            "Each student's full draft, built from their own field data, graphs and methods section",
+            "Two review forms for each student",
+            "A one-page guide to the sections of a paper"
+          ],
+          "prep": "Collect drafts two days before the lesson and give each to two reviewers, with the author's name removed if the class is large enough for that to work.",
+          "steps": [
+            {
+              "title": "The form",
+              "minutes": 15,
+              "text": "Go through what each section is for. The title states the question or the finding. The abstract gives the question, the method, the main result with numbers and the conclusion in under 200 words. The introduction says what is known and what is asked. The methods say what was done, in enough detail to repeat. The results say what was found, with figures and statistics and no interpretation. The discussion says what it means, with limits, other explanations and what should be done next. References, the data and acknowledgements follow. Give one test: every claim in the discussion points to a result, and every result to a method."
+            },
+            {
+              "title": "Review",
+              "minutes": 30,
+              "text": "Each student reviews two drafts in writing. The form asks for a summary of what the paper claims in the reviewer's own words; whether each claim is supported by the data shown; whether each figure can be read without the text; whether the limits are acknowledged; and numbered, specific requests. Reviews are about the paper, not the person."
+            },
+            {
+              "title": "Read the reviews",
+              "minutes": 10,
+              "text": "Authors read both reviews in silence and sort each point into one of three: will change, will explain better, or disagree, with a reason."
+            },
+            {
+              "title": "Revise",
+              "minutes": 25,
+              "text": "Authors start on the largest issue. Alongside the revision they write a response to reviewers that lists each point and what was done about it."
+            },
+            {
+              "title": "Integrity check",
+              "minutes": 10,
+              "text": "Each author checks five things: their own observations are distinguished from what sources say; every source is cited; any help received is acknowledged in line with school policy; the data table is attached; and no sensitive location is given precisely."
+            }
+          ],
+          "method": "species-account",
+          "near": [],
+          "library": [
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Check and cite the species sheets used for background and for the discussion."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Cite the open records for the area, with the date they were read."
+            }
+          ],
+          "record": "The draft, the two reviews received, the response to reviewers, and the revised paper.",
+          "check": [
+            "Results and discussion are kept apart, and each claim can be traced to a result.",
+            "Reviews give specific, numbered requests the author can act on.",
+            "The response to reviewers answers every point, including those the author rejects."
+          ],
+          "extend": "Students write a 100-word plain-language summary to stand at the head of the paper.",
+          "adapt": "The lesson is indoors and is not affected by weather. A student who writes with difficulty may give the methods and results as annotated figures and tables, and dictate the discussion.",
+          "safety": [],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u4-l2-talk-at-the-site",
+          "title": "The talk: telling the public, at the site",
+          "minutes": 90,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can present their study to a non-specialist audience in five minutes, at the place it was done where possible, with one clear message, one figure and an honest statement of how sure they are.",
+          "vocabulary": [
+            "audience",
+            "key message",
+            "jargon",
+            "figure",
+            "uncertainty"
+          ],
+          "materials": [
+            "Each student's revised paper and main graph",
+            "Card and markers for one large figure each",
+            "Plan of the site with a route and a stop for each speaker",
+            "Timer"
+          ],
+          "prep": "Invite an audience from outside the class: another year group, staff, families, or a local natural history or conservation group. Plan a route round the site with a stop for each speaker, and a room to use if the walk cannot go ahead.",
+          "steps": [
+            {
+              "title": "One message",
+              "minutes": 15,
+              "text": "Each student writes their finding in one sentence that a twelve-year-old would follow, then one more on why it matters. They go through their notes and define or remove every technical term."
+            },
+            {
+              "title": "Build",
+              "minutes": 20,
+              "text": "Each student makes one figure that can be read from three metres, with axes labelled in plain words. The talk has five parts: what I wondered, what I did, what I found, how sure I am, and what I would do next."
+            },
+            {
+              "title": "Rehearse",
+              "minutes": 20,
+              "text": "Outdoors, in threes at their stops, students give the talk to time, pointing to the place where the work was done. Listeners give one thing to keep and one to change. Each speaker practises answering a question honestly when the answer is 'I do not know' or 'my data cannot show that'."
+            },
+            {
+              "title": "The walk",
+              "minutes": 30,
+              "text": "The audience walks the route. Each student speaks at their stop for five minutes and takes two questions. With a large class the walk is run as a separate event, and this step becomes a second rehearsal."
+            },
+            {
+              "title": "Close",
+              "minutes": 5,
+              "text": "Each student notes the hardest question they were asked, to be answered in the paper's discussion."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/map",
+              "label": "Journal map",
+              "why": "Show the audience where the class's records lie on the site."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Set the study in context by showing what is recorded in the wider area."
+            }
+          ],
+          "record": "The one-sentence message, the figure, the plan of the route, and each student's note of the hardest question.",
+          "check": [
+            "The audience can repeat a speaker's main finding afterwards.",
+            "Speakers state how sure they are and do not overclaim.",
+            "Speakers answer a question they cannot settle by saying so."
+          ],
+          "extend": "Turn the talk into a single-page poster to be left on a school noticeboard, with the figure and the one-sentence message.",
+          "adapt": "With no green space, or in bad weather, the talks are given indoors beside the plan of the site and photographs of each stop. A student who cannot go outside speaks from the indoor fallback, or records the talk to be played at the stop. A student who finds speaking to a group very difficult may present to a small panel.",
+          "safety": [
+            "The audience is not led to nests, dens, roosts or uncommon plants, and speakers do not say exactly where they are.",
+            "No photographs of students are taken or published. Visitors are told so at the start.",
+            "The group keeps to paths, and the school's visitor policy applies.",
+            "Visitors are asked not to film, record or photograph students, and any programme, poster or announcement gives first names at most.",
+            "A member of staff stays with each group of visitors, and no student is left alone with a visitor."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g12-u4-l3-records-and-locations",
+          "title": "Records, locations and leaving the site",
+          "minutes": 90,
+          "setting": "both",
+          "when": "At the end of the project",
+          "strand": "people",
+          "objective": "Students can prepare their records and data set for sharing with full documentation and a licence, decide and justify how precisely each location should be published, and leave the study site as they found it.",
+          "vocabulary": [
+            "sensitive species",
+            "generalised location",
+            "obscured coordinates",
+            "open data",
+            "documentation",
+            "stewardship"
+          ],
+          "materials": [
+            "Each student's records and final data set",
+            "Devices with the library open",
+            "A criteria grid for location decisions",
+            "Bags for collecting markers and string",
+            "Camera for final fixed-point photographs"
+          ],
+          "prep": "Find out whether your country or region publishes a list of species whose locations are treated as sensitive, and have it to hand. Tell families once, in writing, that class records are shared with the recording scheme the school has chosen, under the school's name.",
+          "steps": [
+            {
+              "title": "Clear the site",
+              "minutes": 20,
+              "text": "Outdoors, students remove every marker, flag, peg and length of string, take a final photograph from each fixed point, and note the condition of the site against their first visit. Each writes a line of thanks to the landowner or site manager, to be sent by the teacher, signed by the class, with a summary of the findings."
+            },
+            {
+              "title": "Sensitivity screen",
+              "minutes": 20,
+              "text": "Indoors, for each species in their records, students check the IUCN category on its sheet, if one is shown; whether it is the kind of organism that is collected, traded, persecuted or easily disturbed at a breeding site; and whether a regional list flags it. They mark any record that could lead someone to do harm."
+            },
+            {
+              "title": "The trade-off",
+              "minutes": 20,
+              "text": "Set out both sides. Exact, open locations serve science, planning and conservation; they can also serve collectors, poachers and crowds. Describe current practice. One large community platform automatically blurs the public coordinates of threatened species to a random point within a square roughly twenty kilometres across, and lets an observer blur or hide any record. Guidance for publishers to the global biodiversity data network is to generalise a sensitive location, for example to a grid square, in preference to withholding the record, to state what was done, and to keep the exact data where a researcher with good reason can ask for it. Students score the options for each marked record on the grid: risk to the organism, value of precision, the landowner's wishes, and the say of local or Indigenous communities over knowledge of their land."
+            },
+            {
+              "title": "Decide and document",
+              "minutes": 20,
+              "text": "Each student finalises the data set: a description saying who collected it (the school and the class, not named students), where in general terms, when and how, with every column and unit defined and the licence stated; records with their location uncertainty; and a note on any record whose location has been generalised. The teacher stores the set and passes checked records to the recording scheme the school has chosen."
+            },
+            {
+              "title": "Reflect",
+              "minutes": 10,
+              "text": "Each student writes about one decision during the year where the interest of the organisms and the interest of the study pulled apart, and what they did."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Check whether any species in the records is listed as threatened."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher holds the class's final checked records here."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See how the Atlas presents open records for the district: a list of species with a count for an area, not a pin for each record."
+            }
+          ],
+          "record": "The documented data set with its licence, the scored grid and decision for each sensitive record, the final site photographs, and the written reflection.",
+          "check": [
+            "Students justify the precision chosen for each sensitive record against the criteria, and do not simply hide or publish everything.",
+            "The data set can be understood from its own description, without the author present.",
+            "No marker is left on the site."
+          ],
+          "extend": "Through the teacher, offer a one-page summary of the study, credited to the school and with locations generalised where needed, to the site's owner and to a local recording group.",
+          "adapt": "With no green space, clearing the site means removing anything left at the study location and returning it to how it was. In bad weather the site is cleared at the next opportunity and the lesson begins with the sensitivity screen. A student who cannot go outside checks the final photographs against those from the first visit.",
+          "safety": [
+            "Records are submitted by the teacher or through an account the school holds. No student is asked to create an account, and no record gives a student's home.",
+            "Exact locations of sensitive species are not shared in class displays, talks or online, whatever is decided for the data set.",
+            "The approved risk assessment applies to the final site visit.",
+            "Anything sent to a person outside the school goes through the teacher and under the school's name."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-ETS1-3"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1128 @@
+{
+  "id": "10",
+  "overview": "Students look again at the organisms on their own site and ask two questions about each: what is it related to, and why does it live here. They build cladograms from characters they can see and test them against the accepted tree, find homology and analogy in living specimens, measure variation in one population and model selection on it. The year ends with open records, used to study ranges, islands and the origin of new species.",
+  "outcomes": [
+    "By the end of the year students can score observable characters in a table, build a cladogram from them with an outgroup, and read a cladogram correctly.",
+    "By the end of the year students can compare their own cladogram with the accepted tree and explain the differences by convergence and by evidence beyond visible characters.",
+    "By the end of the year students can tell homologous from analogous structures in organisms they have observed and set out several lines of evidence for common ancestry.",
+    "By the end of the year students can measure a trait across a population, describe its distribution with a histogram, mean and standard deviation, and discuss inherited and environmental causes.",
+    "By the end of the year students can explain natural selection from the results of a simulation, naming the conditions it depends on.",
+    "By the end of the year students can use open records to describe where a species lives, compare islands with continents, and state what a range map does and does not show."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Each field session produces one drawing from life with the counted and measured features labelled, since characters are only as good as the looking behind them."
+    },
+    {
+      "method": "photo-id",
+      "how": "Every organism used in a lesson is named with a confidence grade and then placed on the Wheel, so its relatives are known before it is discussed."
+    },
+    {
+      "method": "data-study",
+      "how": "Each unit ends by checking the class's own finding against open records, with the source and date written down and one way the records could mislead."
+    }
+  ],
+  "units": [
+    {
+      "id": "g10-u1",
+      "title": "Reading relatedness",
+      "question": "How can we tell which living things here are each other's closest relatives?",
+      "weeks": 8,
+      "summary": "Students score the visible characters of organisms found on site and build a cladogram from them. They then compare it with the accepted tree and go back outside to find out why the two differ.",
+      "lessons": [
+        {
+          "slug": "g10-u1-l1-character-table",
+          "title": "Characters you can see",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When plants are in leaf and small animals are active",
+          "strand": "kinds",
+          "objective": "Students can score at least seven observable characters for seven or more organisms found on site and enter them in a character table.",
+          "vocabulary": [
+            "character",
+            "character state",
+            "morphology",
+            "taxon",
+            "character table"
+          ],
+          "materials": [
+            "Blank character tables on clipboards",
+            "Hand lenses",
+            "White trays, soft paintbrushes and clear pots",
+            "Devices with cameras",
+            "Journals and pencils"
+          ],
+          "prep": "Walk the site and note where the widest spread of organisms can be found: a moss, a fern if there is one, a conifer, a grass, several flowering plants, and places to search for small animals.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 10,
+              "text": "Explain that a character is a feature that can be scored in the same way on every organism: present or absent, or one of a few states. Show a blank table with organisms down the side and characters across the top. Size and colour make poor characters because they change with age and conditions. Split the class into plant teams and animal teams."
+            },
+            {
+              "title": "Find the organisms",
+              "minutes": 20,
+              "text": "Plant teams find at least seven different plants covering as wide a spread as the site offers: a moss, a fern, a conifer, a grass and several different flowering plants, one of them a tree. Animal teams use the minibeast search to find at least six different small animals, and add a bird watched from a distance as the seventh. Where venomous snakes, spiders or scorpions live, only the adult turns logs and stones. Each organism is photographed."
+            },
+            {
+              "title": "Score the characters",
+              "minutes": 30,
+              "text": "Teams score each organism where it is, with a hand lens. Plant teams score: veins in the leaves; a stiff upright stem; seeds or cones present, as against spores; flowers; seeds enclosed in a fruit; leaf veins parallel or netted; a woody stem. Animal teams score: a backbone; jointed legs; the number of pairs of legs; antennae as none, one pair or two pairs; wings; a body in visible segments; a shell. They write 1 for present, 0 for absent and a question mark where the feature could not be seen. Tell students that a question mark is an honest entry."
+            },
+            {
+              "title": "Draw one",
+              "minutes": 10,
+              "text": "Each student draws one of the team's organisms large on a journal page and labels the characters that were scored."
+            },
+            {
+              "title": "Check the table",
+              "minutes": 5,
+              "text": "Teams that scored the same organisms compare tables. Disagreements are settled by going back to look, not by a vote."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name each organism from its photograph, with a confidence, so that it can be looked up later."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check plant names against the plants recorded around the school."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Check the small animals against the insects, spiders and others recorded around the school."
+            }
+          ],
+          "record": "Each team's character table with the date and place, the photographs, and one labelled drawing from each student.",
+          "check": [
+            "Characters are scored from the organism in front of the student, with question marks where a feature was not seen.",
+            "Students can say why leaf size or body colour was not used as a character.",
+            "Two teams scoring the same organism reach the same entries, or can say which observation they disagree on."
+          ],
+          "extend": "Teams add two characters of their own choosing and say what makes each one clear enough to score.",
+          "adapt": "A city site has wall mosses, pavement plants, grass in cracks, street and yard trees, planted conifers and potted ferns, and for animals spiders, woodlice under planters, snails, ants, flies and town birds. In bad weather score potted plants, fallen cones and twigs, photographs from an earlier visit, and a tray of leaf litter brought to the bench and returned afterwards. A student who cannot kneel scores organisms brought to a table in pots or on photographs.",
+          "safety": [
+            "Know which local animals sting or bite and which plants irritate before going out, and leave those alone.",
+            "Small animals are moved with a brush, held briefly in a pot and returned where found. Birds are watched from a distance.",
+            "Nothing is picked from a living plant. Fungi are looked at and photographed, not handled. Wash hands afterwards.",
+            "No bare hands under logs or stones, or into holes.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g10-u1-l2-build-cladogram",
+          "title": "Building a cladogram",
+          "minutes": 75,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Students can construct a cladogram from their character table using shared derived characters and an outgroup, and read it as a set of nested groups.",
+          "vocabulary": [
+            "cladogram",
+            "clade",
+            "shared derived character",
+            "outgroup",
+            "node",
+            "parsimony"
+          ],
+          "materials": [
+            "The character tables and photographs from the last lesson",
+            "Sticky notes or card strips with the organisms' names",
+            "Large sheets of paper and marker pens"
+          ],
+          "steps": [
+            {
+              "title": "Choose the outgroup",
+              "minutes": 10,
+              "text": "Each team needs an outgroup: a relative known, from evidence outside the table, to have branched off before the rest. Plant teams take the moss, which lies outside the plants with veins. Animal teams take a worm or a snail, which lie outside the arthropods; the bird lies further out again and joins the tree at its base. An outgroup usually lacks most of the scored characters, but that is a check and not the reason for choosing it. The state found in the outgroup is treated as the starting state. A state shared by some of the other organisms but not by the outgroup is a derived state. Make clear that the outgroup is not an ancestor and is not primitive. It is a living relative whose line branched off earlier."
+            },
+            {
+              "title": "Nest the groups",
+              "minutes": 20,
+              "text": "For each derived character teams count how many organisms have it. On large paper they draw a ring round all the organisms that share the most widespread character, then a ring inside it for the next, and so on, moving the sticky notes into place. The plant teams will find rings within rings: veins, then seeds, then flowers."
+            },
+            {
+              "title": "Turn rings into branches",
+              "minutes": 15,
+              "text": "Each ring becomes a branch point, or node, on a tree. Teams write each character on the branch just below the node where it first appears. Two organisms that share a character found in no other are placed as each other's closest relatives. Each ring is a clade: a branch with everything that grows from it."
+            },
+            {
+              "title": "Conflict and parsimony",
+              "minutes": 15,
+              "text": "Teams look for a character that does not fit the nesting, such as wings in both an insect and a bird, or a woody stem in a conifer and in some flowering plants. They draw both possible arrangements and count how many separate changes each one needs. They keep the tree that needs fewest changes and mark the misfit character as having arisen, or been lost, more than once. Name the rule: parsimony."
+            },
+            {
+              "title": "Read the tree",
+              "minutes": 15,
+              "text": "Practise reading. Swap the two branches at any node and show that the relationships have not changed. Every tip is alive today, so no tip is the ancestor of another. How closely two organisms are related is read from their most recent shared node, not from how near they sit along the top. Each team writes three true statements and one false statement about its tree for another team to sort."
+            }
+          ],
+          "method": "key",
+          "near": [],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "At the end of the lesson find the outgroup on the wheel and check that it sits outside the branch that holds the team's other organisms."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "Compare this with making a key: a key splits by any convenient feature, while a cladogram groups only by shared derived ones."
+            }
+          ],
+          "record": "Each team's cladogram with the characters marked on its branches, the outgroup named, and a note of any character that had to arise twice.",
+          "check": [
+            "Students group organisms by characters they share, not by overall likeness or by where they were found.",
+            "Students can point to the most recent shared node of any two organisms on their tree.",
+            "Students reject statements such as “the moss is the ancestor of the tree” and can say why."
+          ],
+          "extend": "Teams remove one character from the table and rebuild the tree to see which branches depended on it.",
+          "adapt": "The lesson is run indoors. Card strips moved on a desk replace drawing for students who find drawing hard. A class whose outdoor lesson was rained off builds the tree from another class's table or from a table scored from photographs.",
+          "safety": [],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g10-u1-l3-accepted-tree",
+          "title": "Our tree and the accepted tree",
+          "minutes": 75,
+          "setting": "both",
+          "when": "When plants are in leaf and small animals are active",
+          "strand": "kinds",
+          "objective": "Students can compare their cladogram with the accepted classification, find where the two differ, and explain the difference by convergence and by evidence beyond visible characters.",
+          "vocabulary": [
+            "classification",
+            "lineage",
+            "convergence",
+            "molecular evidence",
+            "revision"
+          ],
+          "materials": [
+            "Each team's cladogram and character table",
+            "Devices with the library open",
+            "Hand lenses, trays and pots",
+            "Paper for redrawing"
+          ],
+          "steps": [
+            {
+              "title": "Look up the lineages",
+              "minutes": 20,
+              "text": "Indoors. For each organism teams find its place on the Wheel and write its lineage from kingdom down to family. They draw the accepted branching for their set of organisms by grouping those that share the most levels."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "Teams lay the two trees side by side, tick each grouping that agrees and mark each that differs. Animal teams often find that an animal they placed with the insects belongs elsewhere. Plant teams often find that a character such as a woody stem has grouped plants that are not close relatives."
+            },
+            {
+              "title": "Look again",
+              "minutes": 20,
+              "text": "Outdoors. Teams go back to the organisms in the disputed groupings and search for characters that support the accepted tree and were not scored the first time: the exact number of pairs of legs, a second pair of antennae, the number of parts in a flower, the number of seed leaves on a seedling, how the leaves are arranged on the stem. They add these to the table."
+            },
+            {
+              "title": "Why the accepted tree differs",
+              "minutes": 15,
+              "text": "Indoors. Explain that the accepted tree rests on far more characters than a class can score: internal anatomy, development, fossils and DNA sequences, which supply thousands of characters for each organism. Similar features can arise separately in unrelated lines, which is convergence, and close relatives can look very unlike. As one worked example from the library's sheets, the Atlantic horseshoe crab has a shell and lives in the sea, yet it is more closely related to spiders and scorpions than to crabs."
+            },
+            {
+              "title": "Revise",
+              "minutes": 5,
+              "text": "Teams redraw their tree with the changes and write beside each change the evidence that prompted it."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Open each organism's branch from its sheet, or step in from the centre of the wheel, which has no search box, and read off the branches it sits within."
+            },
+            {
+              "href": "/catalogue",
+              "label": "Catalogue of All Life",
+              "why": "Browse down from the kingdom to confirm the lineage of any organism that is hard to find on the wheel."
+            },
+            {
+              "href": "/species/limulus-polyphemus",
+              "label": "Atlantic horseshoe crab",
+              "why": "A worked example of an animal whose appearance suggests one group and whose ancestry places it in another."
+            }
+          ],
+          "record": "The accepted tree for the team's organisms, the two trees compared, the added characters, and the revised cladogram with the reason for each change.",
+          "check": [
+            "Students can name one grouping where their tree and the accepted tree disagree and the character that misled them.",
+            "Students find at least one overlooked character on the living organism that supports the accepted grouping.",
+            "Students explain a revision as the result of more evidence, not as a mistake to hide."
+          ],
+          "extend": "Students find a pair of organisms on the Wheel that look alike and sit far apart, and a pair that look unlike and sit close together, and say which characters would mislead a classifier.",
+          "adapt": "Any site that supplied the first lesson supplies this one. In bad weather the second look is made from the first lesson's photographs, from potted plants, or from a tray of leaf litter brought in and returned afterwards. A student who cannot go outside takes the lead on the lineage look-up and directs the team's second look by listing the characters to check.",
+          "safety": [
+            "Small animals are held briefly in a pot and returned where found. Leave alone any that sting or bite.",
+            "Nothing is picked from a living plant. Wash hands afterwards.",
+            "No bare hands under logs or stones, or into holes.",
+            "Frogs, toads, newts, lizards, snakes, birds and mammals are watched, not touched."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g10-u2",
+      "title": "Homology and analogy",
+      "question": "Why are such different living things built from the same parts?",
+      "weeks": 8,
+      "summary": "Students find one structure doing many jobs, and one job done by many structures, in the plants and animals on site. They bring these observations together with anatomy, fossils and DNA as lines of evidence for common ancestry.",
+      "lessons": [
+        {
+          "slug": "g10-u2-l1-homology-hunt",
+          "title": "One structure, many jobs",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When plants are in leaf or in bud",
+          "strand": "lives",
+          "objective": "Students can identify homologous structures in organisms on site and explain how position and make-up show a shared origin despite different functions.",
+          "vocabulary": [
+            "homology",
+            "homologous structure",
+            "modification",
+            "common ancestor",
+            "node",
+            "axil"
+          ],
+          "materials": [
+            "Hand lenses",
+            "Journals and pencils",
+            "Clear pots and soft paintbrushes",
+            "A bulb such as an onion from the school kitchen or garden, cut in half by the teacher",
+            "Binoculars if there are any"
+          ],
+          "prep": "Find beforehand a plant with clear buds above its leaf stalks, a flower large enough to see its parts, a climbing or spiny plant if the site has one, and a place where birds can be watched.",
+          "steps": [
+            {
+              "title": "Start with a leaf",
+              "minutes": 10,
+              "text": "Outdoors, at any broad-leaved plant. Students find a node, the leaf that grows from it, and the bud in the angle just above the leaf stalk, the axil. Give the rule for the session: a leaf, however altered, sits at a node with a bud above it, and a branch grows from a bud in an axil."
+            },
+            {
+              "title": "Hunt in plants",
+              "minutes": 25,
+              "text": "Pairs find and draw structures that are leaves doing another job and test each one with the rule, where a node and a bud can be seen: bud scales, the green and coloured parts of a flower set in rings, spines, tendrils, the small leaves beneath a flower head, seed leaves on a seedling, and the fleshy storage layers of the cut bulb. They also look for a look-alike that fails the rule: a thorn growing from an axil is a branch, and a prickle that sits anywhere on the surface of a stem is neither leaf nor branch. Structures are drawn where they grow; nothing is pulled off or opened up."
+            },
+            {
+              "title": "Hunt in animals",
+              "minutes": 20,
+              "text": "Students watch insects and other small animals where they are, or briefly in a pot, and compare legs used for walking, jumping, digging or grasping: the same sections in the same order, in different proportions. They watch a bird fold its wing and find the three joints, matching them to the shoulder, elbow and wrist of their own arm."
+            },
+            {
+              "title": "Explain",
+              "minutes": 15,
+              "text": "Gather. For each pair of structures students state what is the same (the parts, their order and their position) and what differs (the job). Put the explanation that fits these facts: the structure was inherited from a common ancestor and modified in each line. Ask why separate origins would not be expected to produce the same parts in the same order for jobs as different as walking and flying."
+            },
+            {
+              "title": "Record",
+              "minutes": 5,
+              "text": "Each student finishes one journal page showing two homologous structures side by side, with the matching parts labelled alike."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Find historical plates of a bird skeleton and a bat skeleton and match the bones of the wing in each. The room has no whale or human skeleton."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look up a climbing or spiny plant recorded around the school and find out which part forms its tendril or spine."
+            }
+          ],
+          "record": "A journal page with two homologous structures drawn side by side and labelled, and a list of each modified leaf found with the evidence that it is a leaf.",
+          "check": [
+            "Students use position and make-up, not appearance or job, to decide that two structures are homologous.",
+            "Students can show on a plant why a given spine or tendril is, or is not, a leaf.",
+            "Students explain homology by descent from a common ancestor with modification."
+          ],
+          "extend": "Students look at a flower with many petals grown for show and find stamens that are partly petal, as evidence that one flower part can be turned into another.",
+          "adapt": "Street trees have buds and bud scales all year, any planter has flowers when in bloom, fences carry climbers, and town birds show the wing joints well. In bad weather work indoors from potted plants, fallen twigs with buds, the cut bulb and video of a bird folding its wing. A student who cannot go outside does the plant hunt on potted plants and twigs at a table.",
+          "safety": [
+            "Spines, thorns and prickles are looked at, not gripped. Know which local plants sting or irritate and leave those alone.",
+            "Small animals are held briefly in a pot and returned where found. Birds are watched from a distance.",
+            "The bulb is cut by the teacher and is not eaten. Wash hands afterwards.",
+            "Never point binoculars at or near the Sun.",
+            "Nothing is picked from a living plant.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS4-1"
+            ]
+          }
+        },
+        {
+          "slug": "g10-u2-l2-analogy-and-convergence",
+          "title": "One job, many structures",
+          "minutes": 75,
+          "setting": "both",
+          "when": "When insects are flying",
+          "strand": "lives",
+          "objective": "Students can tell analogous from homologous structures and explain convergence as similar demands acting on unrelated lineages.",
+          "vocabulary": [
+            "analogy",
+            "analogous structure",
+            "convergent evolution",
+            "selection pressure",
+            "function"
+          ],
+          "materials": [
+            "Journals and pencils",
+            "Binoculars if there are any",
+            "Devices with the library open",
+            "A set of cards naming ten pairs of structures from this lesson and the last"
+          ],
+          "prep": "Find where climbing or scrambling plants grow on the site, and a spot with flowers or open sky where flying animals can be watched.",
+          "steps": [
+            {
+              "title": "Watch the flyers",
+              "minutes": 20,
+              "text": "Outdoors. Students sit still for ten minutes and watch anything that flies. For each animal they note what the wing appears to be made of (feathers on a limb, or a thin sheet with veins and no bones), how many wings there are and how they beat. Gather and compare: a bird's wing and an insect's wing do the same job with a different make-up and a different origin. They are analogous."
+            },
+            {
+              "title": "Find the climbers",
+              "minutes": 20,
+              "text": "Students find plants that climb or scramble on fences, walls or other plants. For each they work out how it holds on: a twining stem, tendrils, hooks or prickles, clinging roots or sticky pads. Using the rule from the last lesson they decide which part of the plant each device is made from. Several unrelated plants reach the light without building a trunk, each with a different part."
+            },
+            {
+              "title": "Test with the tree",
+              "minutes": 15,
+              "text": "Indoors. For each pair of similar structures students check on the Wheel how far apart the two organisms sit. Where a feature appears on two distant branches and the relatives in between lack it, separate origins are the simpler explanation. As a worked example from the library's sheets, the hummingbird hawk-moth and the ruby-throated hummingbird both hover at flowers and drink nectar through a long narrow mouthpart or bill, and one is an insect and the other a bird. Then give a case where the answer depends on the level: the wing of a bird and the wing of a bat are homologous as forelimbs and analogous as wings."
+            },
+            {
+              "title": "Sort",
+              "minutes": 15,
+              "text": "Groups sort the ten cards into homologous, analogous, or both depending on the level, and write a reason on each."
+            },
+            {
+              "title": "Define",
+              "minutes": 5,
+              "text": "Each student writes a one-sentence definition of homology and of analogy in their own words, with an example of each seen on site."
+            }
+          ],
+          "method": "sit-spot",
+          "near": [
+            "birds",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "See how far apart two organisms with a similar structure sit on the tree."
+            },
+            {
+              "href": "/species/macroglossum-stellatarum",
+              "label": "Hummingbird hawk-moth",
+              "why": "A worked example of an insect that feeds on the wing at flowers."
+            },
+            {
+              "href": "/species/archilochus-colubris",
+              "label": "Ruby-throated hummingbird",
+              "why": "A worked example of a bird that feeds in the same way, to set beside the moth."
+            }
+          ],
+          "record": "Notes on each flyer and each climber with what its structure is made from, the sorted cards with reasons, and the two definitions.",
+          "check": [
+            "Students ask what a structure is made from and where it sits before deciding whether a likeness shows relatedness.",
+            "Students can explain why similar ways of life can produce similar structures in unrelated organisms.",
+            "Students can give a case that is homologous at one level and analogous at another."
+          ],
+          "extend": "Students search the library for two unrelated plants of dry places that both store water in swollen stems, and say which features are convergent.",
+          "adapt": "Town birds and flies give the flyers on any site, and fences and walls usually carry a climber. If the site has no climbers, use a climbing houseplant or photographs. In bad weather watch flyers from a window and work on climbers from photographs taken on a dry day. A student who cannot go outside does the watch from a window.",
+          "safety": [
+            "Sitting places stay within sight of an adult. Check the ground before sitting.",
+            "Flying animals are watched, not caught. Hooks and prickles are looked at, not gripped.",
+            "Never point binoculars at or near the Sun.",
+            "Know which local climbing plants irritate the skin, and work out how each one holds on by looking, not touching.",
+            "Know which students have a sting allergy, and have their emergency medicine and a first aider on the spot.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g10-u2-l3-lines-of-evidence",
+          "title": "Lines of evidence",
+          "minutes": 60,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Students can communicate how at least three independent lines of evidence support the common ancestry of a group of organisms they have observed.",
+          "vocabulary": [
+            "comparative anatomy",
+            "fossil record",
+            "molecular evidence",
+            "independent evidence",
+            "common ancestry"
+          ],
+          "materials": [
+            "Students' drawings and cladograms from this unit and the last",
+            "Printed copies of historical plates of vertebrate skeletons",
+            "Coloured pencils",
+            "Devices with the library open"
+          ],
+          "prep": "From the Plates room print skeletons of three or four vertebrates with different forelimbs, for example a bird, a bat, a turtle and a crocodile. The room has no whale or human skeleton: take those from a textbook diagram if they are wanted.",
+          "steps": [
+            {
+              "title": "Start from their own pages",
+              "minutes": 10,
+              "text": "Each group chooses one set of organisms it has observed on site, such as the birds, the insects or the flowering plants, and lays out its drawings and its cladogram. The group writes a claim to defend: that the members of the set share a common ancestor."
+            },
+            {
+              "title": "Anatomy",
+              "minutes": 15,
+              "text": "The plates do not name the bones, so students find them for themselves and colour the matching ones in each forelimb: one upper bone, two lower bones, wrist bones and digits. Classes that coloured a labelled diagram of these limbs in Grade 8 add one further vertebrate limb found in the Plates and predict its bones before looking. They note that the same bones occur in the same order in a limb used for flying, walking, swimming or grasping. Plant groups do the same with the rings of parts in two different flowers they drew."
+            },
+            {
+              "title": "Fossils and old lineages",
+              "minutes": 10,
+              "text": "Groups read one sheet from The Old Ones shelf. As a worked example, the coelacanth carries its fins on fleshy lobes with bones inside, a pattern shared with the limbs of four-legged animals. Explain what fossils add: an order in time, showing which structures appear first and which later."
+            },
+            {
+              "title": "Molecules",
+              "minutes": 10,
+              "text": "Explain that the tree was first drawn from anatomy. DNA sequences, compared independently and much later, gave largely the same branching. That agreement between separate lines of evidence is the strength of the case. Where the lines disagreed, as students saw in the last unit, the tree was revised."
+            },
+            {
+              "title": "Communicate",
+              "minutes": 15,
+              "text": "Each group produces a one-page brief: the claim, three lines of evidence with one specific example for each, at least one of them from the group's own observation, and one finding that would count against the claim if it were ever made."
+            }
+          ],
+          "method": "species-account",
+          "near": [],
+          "library": [
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Historical engravings of skeletons, many drawn before the idea of common descent was published, to compare bone for bone."
+            },
+            {
+              "href": "/shelves/ancient",
+              "label": "The Old Ones",
+              "why": "Read the sheet of one lineage that has changed little over a very long time."
+            },
+            {
+              "href": "/species/latimeria-chalumnae",
+              "label": "West Indian Ocean coelacanth",
+              "why": "A worked example of a living fish with limb-like fins."
+            }
+          ],
+          "record": "The coloured plates and each group's one-page brief with its claim, three lines of evidence and their sources.",
+          "check": [
+            "Briefs keep apart what the group observed for itself and what it took from sources, and name the sources.",
+            "Students can explain why agreement between anatomy and DNA counts for more than either alone.",
+            "Each group can state a finding that would count against its claim."
+          ],
+          "extend": "Groups exchange briefs and write a short review that tests whether each line of evidence is truly independent of the others.",
+          "adapt": "The lesson is run indoors. A group with few drawings of its own uses the class's photographs from earlier lessons as its observed evidence. Students who find extended writing hard present the brief as a labelled diagram and explain it aloud.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "HS-LS4-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g10-u3",
+      "title": "Variation and selection",
+      "question": "Why are no two plants of one kind quite alike, and does it matter which ones survive?",
+      "weeks": 9,
+      "summary": "Students measure one trait across many individuals of a common plant, compare two environments, and work out how to tell inherited differences from environmental ones. A simulation with counted pieces then shows selection changing a population over generations.",
+      "lessons": [
+        {
+          "slug": "g10-u3-l1-measuring-variation",
+          "title": "Measuring variation in one population",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "When a common plant is in leaf or in flower",
+          "strand": "kinds",
+          "objective": "Students can measure a trait in many individuals of one species and describe its distribution with a histogram, a mean, a range and a standard deviation.",
+          "vocabulary": [
+            "variation",
+            "continuous variation",
+            "distribution",
+            "mean",
+            "standard deviation",
+            "sample"
+          ],
+          "materials": [
+            "Rulers marked in millimetres",
+            "Tapes and random numbers",
+            "Recording sheets",
+            "Graph paper",
+            "Calculators with a standard deviation key, or a spreadsheet"
+          ],
+          "prep": "With the class choose one plant, from the plants listed for your school, that has at least a hundred individuals on the site. It must not be one that stings, irritates or is poisonous. Choose a trait that can be measured without picking anything: the length of the longest leaf, the height of the flower stalk or the number of flower heads.",
+          "steps": [
+            {
+              "title": "Define the measurement",
+              "minutes": 10,
+              "text": "Write the exact method on the board: which leaf, from which point to which point, held gently flat against the ruler, to the nearest millimetre, one measurement for each plant, and what counts as one plant. Two students measure the same five plants separately and compare. Any differences are measurement error. Tighten the method until they agree."
+            },
+            {
+              "title": "Sample",
+              "minutes": 35,
+              "text": "Pairs choose plants by random coordinates, taking the plant nearest to each point. They do not choose plants that catch the eye, which are the large ones. Each pair measures at least fifteen plants, so that the class has a hundred or more. For each plant they also note where it grows, for example in mown or unmown ground, or in sun or shade. Plants are measured where they stand and nothing is picked."
+            },
+            {
+              "title": "Histogram",
+              "minutes": 20,
+              "text": "Pool the measurements. Students choose eight to ten equal class intervals, tally the measurements into them and draw the histogram. They describe its shape: one hump or two, even on both sides or stretched to one side."
+            },
+            {
+              "title": "Statistics",
+              "minutes": 15,
+              "text": "Students find the mean and the range, and the standard deviation with a calculator or spreadsheet. Give its meaning in words: the typical distance of a measurement from the mean. In a bell-shaped distribution about two-thirds of individuals lie within one standard deviation either side of the mean. Students count how many of their plants do, and compare."
+            },
+            {
+              "title": "Sources of variation",
+              "minutes": 10,
+              "text": "Students list what could make two plants of one species differ: inherited differences, age, light, water, soil, trampling, mowing or grazing. They mark each as inherited or environmental. Point out that today's data cannot separate the two. That is the problem for the next lesson."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Confirm the species among the plants recorded around the school and compare the size range on its sheet with the class's range."
+            },
+            {
+              "href": "/species/plantago-major",
+              "label": "Broadleaf plantain",
+              "why": "A worked example of a plant, common on trodden ground in many countries, whose leaf size varies widely. Use whichever plant is listed for your school."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Check from photographs that the smallest and largest plants measured are the same species."
+            }
+          ],
+          "record": "The written method, the pooled table of measurements with where each plant grew, the histogram, and the mean, range and standard deviation with the sample size.",
+          "check": [
+            "Every pair measures the same part in the same way, and plants are chosen by coordinates.",
+            "Students describe the population by its distribution, not by a single typical plant.",
+            "Students can say in words what the standard deviation of their sample means."
+          ],
+          "extend": "Students measure a second trait on the same plants and draw a scatter graph to see whether the two vary together.",
+          "adapt": "In a city measure a pavement plant along a length of kerb or wall base. Where there is no such plant, measure fallen leaves, seeds or winged fruits gathered from the ground beneath several trees of one kind, taking fallen material only. In bad weather measure fallen material collected beforehand, or seedlings in trays the school has grown. A student who cannot kneel measures fallen material at a table or plants in a raised bed.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Nothing is picked from a living plant. Wash hands afterwards.",
+            "Choose a plant that is known to be harmless to handle, since every student will hold its leaves.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS3-3"
+            ]
+          }
+        },
+        {
+          "slug": "g10-u3-l2-two-environments",
+          "title": "One species, two environments",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When a common plant is in leaf or in flower",
+          "strand": "lives",
+          "objective": "Students can compare the distribution of a trait between two environments and design a test that would separate inherited from environmental causes.",
+          "vocabulary": [
+            "phenotype",
+            "genotype",
+            "plasticity",
+            "heritable",
+            "selection pressure",
+            "common garden experiment"
+          ],
+          "materials": [
+            "The class data from the last lesson",
+            "Rulers, tapes and random numbers",
+            "Graph paper and calculators or a spreadsheet",
+            "Planning sheets"
+          ],
+          "steps": [
+            {
+              "title": "Split the data",
+              "minutes": 10,
+              "text": "This lesson returns to the Grade 8 comparison of one species in two places, now with whole distributions in place of means and ranges. Students separate last lesson's measurements by where each plant grew, for example mown and unmown ground. They count how many plants they have from each place. Fewer than thirty in either means more are needed today."
+            },
+            {
+              "title": "Top up the sample",
+              "minutes": 25,
+              "text": "Outdoors. Pairs bring both samples to at least thirty plants with the same written method. They add a second trait that is likely to matter where the ground is mown or trodden: whether the leaves lie flat or stand upright, or the height of the tallest flower stalk."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "Students draw the two histograms on the same axes and work out the mean and standard deviation for each. They say how far the distributions overlap and put the difference as a proportion: what percentage of plants in each place had leaves shorter than a chosen length."
+            },
+            {
+              "title": "Two explanations",
+              "minutes": 15,
+              "text": "Set out two explanations. In the first, the conditions change how each plant grows, so plants with the same genes turn out differently. That is plasticity. In the second, the two places hold genetically different plants, because mowing or trampling removes tall plants before they set seed and leaves those that inherit a low habit. That is selection. Both happen in nature. Ask what each predicts if seed from both places is grown side by side in identical pots. Under the first the offspring look alike. Under the second they keep the difference."
+            },
+            {
+              "title": "Design the test",
+              "minutes": 10,
+              "text": "Groups design that common garden experiment on a planning sheet: where the seed comes from, how many pots, what is kept the same, what is measured and when, and what result would support each explanation. The design is carried out only with a plant the school grows or with seed that has already been shed."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Read the sheet for the plant measured and note whether it is described as variable in form."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Check whether the plant chosen for a common garden experiment will grow in pots in the school's climate."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "If the experiment is run, the teacher logs each pot from sowing with its seed source."
+            }
+          ],
+          "record": "The two histograms on shared axes, the mean and standard deviation for each place, the two explanations with their predictions, and the design for the common garden experiment.",
+          "check": [
+            "Students compare distributions and their overlap, not just two means.",
+            "Students can state what each explanation predicts for offspring grown in the same conditions.",
+            "Students do not claim that a difference between two places is inherited on the field data alone."
+          ],
+          "extend": "Students compare leaves from the sunlit and shaded sides of one hedge or tree, measured in place. Since it is one individual, any difference must be environmental.",
+          "adapt": "In a city compare the worn centre of a paved yard with the base of its walls, or the sunlit and shaded sides of a building. Where one species is scarce, use the sunlit and shaded sides of a single hedge, which shows plasticity on its own. In bad weather work from fallen leaves gathered beforehand from two contrasting trees of one kind, labelled by place. A student who cannot kneel measures at a raised bed or a table.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Nothing is picked from a living plant. Wash hands afterwards.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS3-3"
+            ]
+          }
+        },
+        {
+          "slug": "g10-u3-l3-selection-simulation",
+          "title": "Selection you can count",
+          "minutes": 90,
+          "setting": "both",
+          "when": "On a dry day with little wind",
+          "strand": "seasons",
+          "objective": "Students can use data from a simulation to explain how variation, inheritance, overproduction and unequal survival change the proportions of a trait over generations.",
+          "vocabulary": [
+            "natural selection",
+            "adaptation",
+            "fitness",
+            "generation",
+            "heritable variation"
+          ],
+          "materials": [
+            "For each group 100 short lengths of wool or strips of paper, 25 in each of four colours, with about 150 spares in the same colours",
+            "String and pegs to mark a square two metres on a side",
+            "A timer",
+            "Tally sheets",
+            "A bag for collecting every piece",
+            "Graph paper"
+          ],
+          "prep": "Choose two different backgrounds on the site, for example grass and bare ground or tarmac, not a car park or any surface vehicles use. Pick colours so that one or two are hard to see on each background.",
+          "steps": [
+            {
+              "title": "Set up",
+              "minutes": 10,
+              "text": "Outdoors. Each group marks a two-metre square on its background. One student scatters the 100 pieces evenly while the others look away. The group records the background and the starting number of each colour. One group in the class runs the control: its 100 pieces stay in a bag, and in each generation half are drawn out unseen."
+            },
+            {
+              "title": "First hunt",
+              "minutes": 10,
+              "text": "The hunters have a short fixed time, about twenty seconds, to pick up pieces one at a time, taking the first one they see each time. Adjust the time so that about half the pieces are taken. The group counts the captured pieces by colour and subtracts to find the survivors of each colour."
+            },
+            {
+              "title": "Reproduce and repeat",
+              "minutes": 30,
+              "text": "Each survivor leaves one offspring of its own colour: the group adds one spare piece of the same colour for every survivor, which brings the population back to about 100. Captured pieces go back into the spares. This step stands for inheritance. They record the number of each colour at the start of the new generation and hunt again for the same time. Groups run four or five generations."
+            },
+            {
+              "title": "Clear up and count back",
+              "minutes": 10,
+              "text": "Every piece is picked up and counted against the tally. Nothing is left on the ground."
+            },
+            {
+              "title": "Graph and compare",
+              "minutes": 15,
+              "text": "Indoors. Students draw a line graph of the proportion of each colour against generation. Groups that used different backgrounds compare graphs and say which colour increased where. They set the control group's graph beside their own: its proportions drift by chance, in no consistent direction."
+            },
+            {
+              "title": "Explain",
+              "minutes": 15,
+              "text": "Each student writes an explanation that names four conditions and points to each in the simulation: more offspring are produced than survive; individuals vary; the variation is inherited; and survival depends on the trait in that environment. Define fitness here: the number of surviving offspring an individual leaves compared with others in the population, not its strength, size or speed. Then discuss the limits of the model. Real inheritance involves two parents. Mutation supplies new variants, and no new colour appeared here. Selection acts only on the variation already present. A change of background reverses the advantage. Link back to the plants measured in mown and unmown ground."
+            }
+          ],
+          "method": "simulation",
+          "near": [
+            "insects",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "Among the animals recorded around the school, find one coloured to match its background and one coloured to stand out, and suggest what selects for each."
+            },
+            {
+              "href": "/species/phyllium-philippinicum",
+              "label": "Philippine leaf insect",
+              "why": "A worked example of how far selection by predators that hunt by sight can shape an animal's appearance."
+            }
+          ],
+          "record": "The table of each colour's number at the start of every generation, the line graph of proportions, the comparison between backgrounds, and each student's written explanation.",
+          "check": [
+            "Students describe the change as a shift in proportions across generations, not as individuals changing colour.",
+            "Students can point to the step in the simulation that stands for each of the four conditions.",
+            "Students name at least one way in which the model differs from selection in a real population."
+          ],
+          "extend": "After three generations groups move the surviving population to the other background and run three more, predicting the graph first.",
+          "adapt": "A city yard gives two backgrounds in tarmac and a painted court or a patterned surface. In wind or rain run it indoors with paper discs from a hole punch on two patterned cloths, or on newspaper and plain paper. A student with colour-vision deficiency can hunt, with the group noting which colours that hunter takes least, or can keep the tally. A student who cannot kneel uses the tabletop version.",
+          "safety": [
+            "Pieces are counted out and counted back so that none is left as litter. Do not use beads or plastic outdoors.",
+            "One hunter at a time reaches into the square, and there is no running.",
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling or sitting.",
+            "Wash hands with soap and water afterwards, and always before eating or drinking."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS4-2",
+              "HS-LS4-3",
+              "HS-LS4-4"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g10-u4",
+      "title": "Why species live where they do",
+      "question": "Why does this live here and not everywhere, and why do islands have species found nowhere else?",
+      "weeks": 9,
+      "summary": "Students learn to read maps of occurrence records critically, starting from species found on site. They test the idea of islands on patches in the school grounds and then with open records for islands and continents, and connect isolation to the origin and loss of species.",
+      "lessons": [
+        {
+          "slug": "g10-u4-l1-reading-range-maps",
+          "title": "What a range map shows",
+          "minutes": 75,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Students can read a map of occurrence records for a species found on site and state what it shows about the species' distribution and what it cannot show.",
+          "vocabulary": [
+            "range",
+            "distribution",
+            "occurrence record",
+            "native",
+            "introduced",
+            "recording effort"
+          ],
+          "materials": [
+            "Devices with cameras and the library open",
+            "Outline maps of the world on paper",
+            "Coloured pencils",
+            "Journals"
+          ],
+          "steps": [
+            {
+              "title": "Record five",
+              "minutes": 20,
+              "text": "Outdoors. Each group finds five organisms from at least three different groups, for example two plants, a bird and two small animals. They photograph each one, or for a bird note what was seen and heard, and name it with a confidence: certain, probable, or family only."
+            },
+            {
+              "title": "Find their maps",
+              "minutes": 15,
+              "text": "Indoors. For each species named with confidence, students open its page in the library and look at where it has been recorded, then view the same group in the Atlas at the scale of the whole world. They sketch the pattern of records for two of their species on an outline map."
+            },
+            {
+              "title": "What the marks are",
+              "minutes": 15,
+              "text": "Explain that each mark is a place where someone recorded the species on some date. Records gather where observers live and travel: towns, roads, coasts and reserves, and countries with many recorders. Remote land and open sea are thinly covered. A range drawn as a smooth shaded area is a specialist's judgement of the outer limit. Inside it the species is missing from unsuitable ground, and the shading says nothing about how many there are. Records can also include strays, escapes, places where the species no longer lives, and wrong names."
+            },
+            {
+              "title": "Native or introduced",
+              "minutes": 15,
+              "text": "For each of the five, students decide from its sheet whether the school lies in the native range or in a range the species reached with people's help. Many common town species are now recorded across the world for that reason. As worked examples from the library's sheets, the rock dove and the common starling are both recorded far beyond their native ranges because people carried them. Students check the same question for the species listed for their school."
+            },
+            {
+              "title": "Two lists",
+              "minutes": 10,
+              "text": "Each group takes one of its species and writes two columns, with at least four entries in each: what the map shows, and what the map does not show."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "birds",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "View the density of records for a whole group across the world, and see how it follows the regions with most people and most recorders, and the coasts."
+            },
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Open the page for each species found on site and look at its range and its records."
+            },
+            {
+              "href": "/species/columba-livia",
+              "label": "Rock dove (feral pigeon)",
+              "why": "A worked example of a species whose present records extend far beyond its native range."
+            }
+          ],
+          "record": "The five records with evidence and confidence, two sketched maps with their source and date, the native or introduced status of each species, and the two lists.",
+          "check": [
+            "Students describe a mark on the map as a record made by a person, not as an animal or plant.",
+            "Students can give two reasons why a species may be present where the map is blank.",
+            "Students separate a species' native range from the places where it is now recorded."
+          ],
+          "extend": "In the Aviary students list the birds recorded around the school in all months, then switch on the filter for the present month. They pick one migrant that is on the full list only and say what its map of records does not show about where it is now.",
+          "adapt": "Any site supplies five organisms: a street tree, a pavement plant, a town bird, a spider and a snail will do, and widely introduced species make the native range question sharper. In bad weather use photographs from earlier lessons for the five records. A student who cannot go outside names the group's photographs and leads the map work.",
+          "safety": [
+            "Photographs are of organisms only. No student creates an account or uploads a record.",
+            "Small animals are held briefly in a pot and returned where found. Wash hands afterwards.",
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "No bare hands under logs or stones, or into holes."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g10-u4-l2-habitat-islands",
+          "title": "Islands in the school grounds",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When ground plants are in leaf",
+          "strand": "webs",
+          "objective": "Students can measure species richness in habitat patches of different size and isolation and describe the relationship between area and number of species.",
+          "vocabulary": [
+            "habitat patch",
+            "species-area relationship",
+            "isolation",
+            "colonisation",
+            "local extinction",
+            "fragmentation"
+          ],
+          "materials": [
+            "Tapes or trundle wheel",
+            "The site plan",
+            "Recording sheets",
+            "Hand lenses",
+            "A device with a camera",
+            "Graph paper"
+          ],
+          "prep": "Find eight to twelve separate patches of one kind of habitat that differ in size: planters, beds, tree pits, strips of grass between paths, or patches of rough ground. Number them on the site plan.",
+          "steps": [
+            {
+              "title": "Patches as islands",
+              "minutes": 10,
+              "text": "Put the idea to the class: to a plant or a snail, a planter surrounded by tarmac is an island. Students predict how the area of a patch will affect the number of kinds living in it, and how its distance from the nearest large green area will."
+            },
+            {
+              "title": "Measure",
+              "minutes": 35,
+              "text": "Groups take two or three patches each. For every patch they record its area in square metres from its length and width, its distance from the nearest large patch, and the number of kinds of plant growing there that were not planted. They search the whole patch, give unnamed kinds a letter and a photograph, and write down the minutes spent searching. Distances across a road or a car park in use are read from the site plan, not measured on the ground."
+            },
+            {
+              "title": "Plot",
+              "minutes": 15,
+              "text": "The class plots the number of kinds against area for all patches on one graph, with near and far patches in two colours. The points climb steeply at first and then more and more slowly. The curve flattens but does not usually reach a ceiling."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Build the explanation with the class. A larger patch holds more individuals and more variety of conditions, so each kind is less likely to die out there. A nearer patch is reached more often by seeds and animals. The number of kinds in a patch is a balance between arrival and loss."
+            },
+            {
+              "title": "Carry it up",
+              "minutes": 5,
+              "text": "Students list larger places where the same reasoning applies: true islands, lakes, mountain tops, and reserves surrounded by farmland or town. The next lesson tests it with open records."
+            }
+          ],
+          "method": "habitat-map",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "First names for lettered kinds, so the same plant is not counted as two kinds in different patches."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Compare the species recorded in a park or reserve near the school with those recorded in the built-up area around it, allowing for recording effort."
+            }
+          ],
+          "record": "The table of patches with area, distance, number of kinds and minutes searched, the site plan with the patches numbered, and the graph of kinds against area.",
+          "check": [
+            "Students describe the shape of the graph and do not simply say that bigger patches have more.",
+            "Students explain the number of kinds as a balance between arrival and loss.",
+            "Students point out that large patches take longer to search fully and say how that could affect the count."
+          ],
+          "extend": "Students replot the graph with both axes on a logarithmic scale and see whether the points lie closer to a straight line.",
+          "adapt": "This lesson suits a hard-surfaced site, where planters, tree pits and paving joints are already islands. On open rural ground use isolated trees or clumps of scrub in a field, or the lichens and mosses on separate boulders, fence posts or tree trunks. In bad weather count the lichens and mosses on separate paving slabs or wall panels under cover. A student who cannot kneel surveys raised planters or tree trunks at chair height.",
+          "safety": [
+            "Patches beside roads or car parks in use are left out unless the school's own risk assessment covers them.",
+            "Check for glass, sharp objects, stinging plants and animal mess before searching. Wash hands afterwards.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards.",
+            "Nothing is picked from a living plant."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2"
+            ]
+          }
+        },
+        {
+          "slug": "g10-u4-l3-islands-and-continents",
+          "title": "Islands, continents and new species",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "seasons",
+          "objective": "Students can use open records to compare islands with continental areas and evaluate the claim that isolation gives rise to new species and leaves them exposed when conditions change.",
+          "vocabulary": [
+            "endemic",
+            "speciation",
+            "geographic isolation",
+            "biogeography",
+            "extinction"
+          ],
+          "materials": [
+            "The graph from the last lesson",
+            "Devices with the library open",
+            "A reference giving the land area of countries",
+            "Graph paper or a spreadsheet"
+          ],
+          "steps": [
+            {
+              "title": "From patches to islands",
+              "minutes": 10,
+              "text": "Return to the graph of patches. State today's question: do real islands hold fewer species than mainland areas of the same size, and what else is different about what lives on them. Each group chooses one group of organisms to follow: birds, mammals, reptiles or amphibians."
+            },
+            {
+              "title": "Collect the counts",
+              "minutes": 25,
+              "text": "In the Atlas groups search for ten countries or territories in turn, choose their group of organisms, and write down the number of species recorded within each boundary: five island nations of different sizes and five mainland countries of different sizes, one of them their own. They look up each land area and write down the source and the date for every figure."
+            },
+            {
+              "title": "Plot and question",
+              "minutes": 15,
+              "text": "Students plot species against area with islands and mainland countries in two colours and describe what they see. Then they test the figures. The counts come from one community recording platform and are of species ever recorded there, so they include strays and introduced species. They depend on recording effort, and well-studied countries have fuller lists. Countries near the equator hold more species than those near the poles, so like should be compared with like."
+            },
+            {
+              "title": "Endemics and new species",
+              "minutes": 20,
+              "text": "Remote islands tend to have few species and a high share found nowhere else. As worked examples from the library's sheets, groups read one of the ring-tailed lemur, the tuatara, the North Island brown kiwi or the Galápagos giant tortoises, and find its nearest relatives and where they live on the Wheel. Build the explanation: a few colonists arrive; the sea cuts them off from the parent population; selection under new conditions, and chance, make the two populations diverge until they can no longer interbreed. Mountain ranges, rivers and deserts isolate populations on continents in the same way."
+            },
+            {
+              "title": "Evaluate a claim",
+              "minutes": 15,
+              "text": "Put the claim: when conditions change, island species are more likely to die out than continental ones, while a few adaptable species increase everywhere. Groups gather evidence from The Vanishing shelf, counting how many of the listed species are confined to islands, and from the widely introduced species of the first lesson of this unit. They then judge the evidence: the shelf is a selection and not a sample, and a count is not a rate. Each group rates the claim as well supported, partly supported or not shown by this evidence, and says what data would settle it."
+            },
+            {
+              "title": "Close the year",
+              "minutes": 5,
+              "text": "Each student takes one organism from the school site and writes three sentences that place it on the tree, by its lineage, and on the map, by its range and whether it is native where the school stands."
+            }
+          ],
+          "method": "data-study",
+          "near": [],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Search each country, choose one group of organisms and read the number of species recorded within its boundary."
+            },
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find the nearest relatives of an island species and see where they live."
+            },
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Count how many of the threatened species on the shelf live only on islands."
+            }
+          ],
+          "record": "The table of ten countries with area, species count, source and date, the graph, an explanation of how one island species arose, and the group's rating of the claim with its reasons.",
+          "check": [
+            "Students name at least two reasons why a country's species count may not reflect what lives there.",
+            "Students explain speciation as isolation followed by divergence, using a named example.",
+            "Students judge the claim by the quality of the evidence and say what is missing."
+          ],
+          "extend": "Students repeat the comparison for a second group of organisms that disperses differently, such as birds against reptiles, and explain any difference between the two graphs.",
+          "adapt": "The lesson is run indoors and needs only the library and a list of land areas. With few devices, the class collects the counts together on one screen and groups work on paper. Students in an island nation and students in a large mainland country reach the same reasoning from opposite ends, and each should include their own country among the ten.",
+          "safety": [],
+          "standards": {
+            "ngss": [
+              "HS-LS2-2",
+              "HS-LS4-5"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

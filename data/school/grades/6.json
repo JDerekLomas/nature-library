@@ -1,0 +1,1063 @@
+{
+  "id": "6",
+  "overview": "This is the year pupils move from noticing to measuring. They learn to sample a habitat so that the answer does not depend on where they chose to look, to put a name on what they find and say how sure they are, to measure the differences between individuals of one species, and to judge whether a record could be used by someone who was not there. The same few methods are repeated through the year so that results can be compared.",
+  "outcomes": [
+    "By the end of the year pupils can place quadrats at random and explain why chosen spots give a biased answer.",
+    "By the end of the year pupils can work out species richness and a mean count per quadrat, and show how conditions and living things change together along a transect.",
+    "By the end of the year pupils can photograph an organism for identification, check a suggested name, and state a confidence: certain, probable or group only.",
+    "By the end of the year pupils can make and test a key, and place a find in its group on the tree of life from its body structures.",
+    "By the end of the year pupils can measure variation within one species, draw a histogram of it, and say what evidence would show whether a difference is inherited, caused by conditions, or both.",
+    "By the end of the year pupils can write a record that states what, where, when, who, how many and on what evidence, and can explain what a complete list with stated effort adds."
+  ],
+  "routines": [
+    {
+      "method": "weather-log",
+      "how": "A pair reads the thermometer, cloud and wind at the same place and time on a fixed weekday, and the reading is copied onto every field sheet used that week."
+    },
+    {
+      "method": "phenology-check",
+      "how": "Each group marks one plant and ticks its stages on a fixed weekday every fortnight, writing the date of each first so that the dates can be compared in later years."
+    },
+    {
+      "method": "bird-count",
+      "how": "Once a fortnight a rota of four pupils, in sight of an adult, makes a ten-minute count from the same point and files a complete list, with a zero written when nothing is seen."
+    }
+  ],
+  "units": [
+    {
+      "id": "g6-u1",
+      "title": "A fair sample",
+      "question": "How can we find out what lives here without counting every single thing?",
+      "weeks": 7,
+      "summary": "Pupils compare chosen and random quadrats, find out how many samples are enough, and run a transect across a change in the ground. They finish able to give an estimate, say what it rests on, and say how it could be wrong.",
+      "lessons": [
+        {
+          "slug": "g6-u1-l1-chosen-or-random",
+          "title": "Chosen spots and random spots",
+          "minutes": 50,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can place quadrats using random coordinates and explain, from their own two sets of results, why choosing where to look gives a biased estimate.",
+          "vocabulary": [
+            "sample",
+            "quadrat",
+            "random",
+            "bias",
+            "estimate"
+          ],
+          "materials": [
+            "Quadrats: half-metre square frames, or four sticks and string, one for each group of three",
+            "Two 10 metre tapes or marked ropes",
+            "A bag of cards numbered 0 to 9 for each group, or a random number table",
+            "Clipboards and recording sheets",
+            "Chalk for hard surfaces"
+          ],
+          "prep": "Choose an area about 10 metres by 10 metres holding something that can be counted as individuals: one common plant in grass, or plants growing in paving cracks. Lay the two tapes along two edges as axes.",
+          "steps": [
+            {
+              "title": "Look and guess",
+              "minutes": 5,
+              "text": "Stand at the edge of the area and name the plant to be counted. Say: “How many of these are in the whole square? Write down a number. Nobody is wrong yet.” Collect the lowest and highest guesses on a clipboard."
+            },
+            {
+              "title": "Chosen quadrats",
+              "minutes": 10,
+              "text": "Each group puts its quadrat down in three places it thinks are typical of the area and counts the plant in each. A plant counts if it is rooted inside the frame. Record the three counts."
+            },
+            {
+              "title": "Random quadrats",
+              "minutes": 15,
+              "text": "Each group draws two cards, putting the first back before drawing the second. The first number is metres along one tape, the second is metres along the other. Walk to that point and put the bottom left corner of the frame on it, however empty it looks. Never throw the frame. Count three random quadrats and record every count, including zeros."
+            },
+            {
+              "title": "Scale up",
+              "minutes": 10,
+              "text": "Groups work out the mean count for each method. Four half-metre quadrats cover one square metre, so the estimate for the whole area is the mean multiplied by four and then by the area in square metres. Write every group's two estimates in a class table."
+            },
+            {
+              "title": "Compare",
+              "minutes": 10,
+              "text": "Ask which column of estimates is higher and which is more spread out. Chosen spots usually give the higher figure, because eyes go to where the plants are. Give this its name: bias, a method that leans one way. Pool all the random counts for the class estimate, and ask what would make it better still."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Look for the plant the class counted among the plants recorded around the school and check its name."
+            },
+            {
+              "href": "/school/toolkit",
+              "label": "Observation toolkit",
+              "why": "The quadrat method in full, to print for each group."
+            }
+          ],
+          "record": "A table of every group's counts by both methods, the two class estimates, and one sentence on which estimate the class trusts more and why.",
+          "check": [
+            "Pupils place the frame where the numbers say, even when the spot looks empty.",
+            "Pupils can say why zeros are recorded and included in the mean.",
+            "Pupils use the word bias for a method that leans one way, not for a slip in counting."
+          ],
+          "extend": "If the area is small enough, count every individual as a class and see which estimate came closer.",
+          "adapt": "On a paved yard count plants in cracks, moss cushions or lichen patches, using paving slabs as ready-made quadrats: number the rows and columns and draw cards to pick slabs. In bad weather scatter 200 paper dots unevenly on the hall floor and sample those. A pupil who cannot kneel draws the cards, directs where the frame goes and keeps the record.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u1-l2-how-many-enough",
+          "title": "How many quadrats are enough?",
+          "minutes": 55,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can plot the running total of kinds found against the number of quadrats sampled and use the curve to decide whether sampling was enough.",
+          "vocabulary": [
+            "species richness",
+            "running total",
+            "sampling effort",
+            "mean"
+          ],
+          "materials": [
+            "Quadrats, tapes and number cards as in the last lesson",
+            "Recording sheets with a row for each quadrat",
+            "A camera or tablet for each group",
+            "A large sheet at a base point for the class reference list of lettered kinds",
+            "Graph paper"
+          ],
+          "prep": "Use the same area as the last lesson, or one like it, with the tapes laid as axes. Pin up the blank reference sheet where every group can reach it.",
+          "steps": [
+            {
+              "title": "The question",
+              "minutes": 5,
+              "text": "Say: “Last time each group took three quadrats. Was that enough to find every kind of plant living here? How could we tell?” Take two or three ideas and leave the question open."
+            },
+            {
+              "title": "Sample",
+              "minutes": 20,
+              "text": "Each group places five random quadrats and lists every kind of plant in each. A kind without a name gets a letter. The first group to find a new kind photographs it, shows it at the base point and is given the next letter, so the whole class uses the same letters. Mosses and grasses count as kinds too."
+            },
+            {
+              "title": "Running total",
+              "minutes": 15,
+              "text": "At the base point, take the quadrats in the order they were sampled, group by group. For each one, ask how many kinds it added that had not been seen before. Build a table of quadrat number against total kinds so far, and have every pupil plot it as a line graph."
+            },
+            {
+              "title": "Read the curve",
+              "minutes": 10,
+              "text": "The line climbs steeply and then flattens. Where it has flattened, more quadrats would add little. If it is still climbing, the class has not sampled enough and says so. The total number of kinds is the species richness of the area: write it as “at least” that number."
+            },
+            {
+              "title": "Put names on two",
+              "minutes": 5,
+              "text": "Run the photographs of two lettered kinds through the Identification Desk. Write each suggested name beside its letter with a confidence: certain, probable or group only."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Suggest names for the lettered kinds from photographs taken in the quadrat."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check each suggested name against the plants recorded around the school."
+            }
+          ],
+          "record": "The class table of kinds in each quadrat, the graph of the running total, and the species richness with the number of quadrats it rests on.",
+          "check": [
+            "Pupils count kinds, not individuals, when asked for richness.",
+            "Pupils can point to where the curve flattens and say what that means for the sampling.",
+            "Pupils say “at least” when they give the richness."
+          ],
+          "extend": "Repeat in a second, different area (mown and unmown, or sunny and shaded) with the same number of quadrats and compare the two curves.",
+          "adapt": "On a paved yard use single slabs, or one-metre lengths of wall base or kerb, as the sample units and record crack plants, mosses and lichens of different form. In bad weather give each group a bag of mixed dried beans, seeds and pasta shapes as the habitat and take level spoonfuls as samples. A pupil who cannot kneel keeps the reference sheet and the running total.",
+          "safety": [
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling.",
+            "Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u1-l3-line-across-change",
+          "title": "A line across a change",
+          "minutes": 60,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Pupils can run a transect across a visible change, with a quadrat at each station, record the kinds present and one measured resource, and describe with numbers how the two change together.",
+          "vocabulary": [
+            "transect",
+            "station",
+            "interval",
+            "resource",
+            "percentage cover"
+          ],
+          "materials": [
+            "A tape or marked rope 10 to 20 metres long, with pegs or weights",
+            "Quadrats",
+            "Recording sheets with a row for each station",
+            "A light meter or thermometer if there is one",
+            "Rulers and graph paper"
+          ],
+          "prep": "Find a line that crosses a change in something plants need: from open ground to under a tree, from the middle of the yard to the foot of a wall, or from a dry bank to a damp hollow. Peg the tape down. Groups work along the same line, or along parallel lines a metre apart.",
+          "steps": [
+            {
+              "title": "Predict",
+              "minutes": 5,
+              "text": "Stand at one end of the tape. Say: “What do plants need that changes as we walk along this line? What will happen to the plants?” Each pupil draws a quick sketch graph of what they expect."
+            },
+            {
+              "title": "Set the stations",
+              "minutes": 5,
+              "text": "Mark a station every metre, or every two metres on a long line. Share the stations out so that every one is covered and two are sampled twice by different groups as a check."
+            },
+            {
+              "title": "Record",
+              "minutes": 25,
+              "text": "At each station place the quadrat touching the tape, always on the same side. Record the number of kinds, the percentage of bare ground to the nearest ten, and the height of the tallest plant. Then record one resource: light as full sun, part shade or shade, or a meter reading; or soil dampness as dry, damp or wet to the touch."
+            },
+            {
+              "title": "Plot",
+              "minutes": 15,
+              "text": "Pupils draw two line graphs, one above the other, with distance along the tape on both horizontal axes. The top graph shows number of kinds and plant height. The bottom graph shows the resource."
+            },
+            {
+              "title": "Describe and explain",
+              "minutes": 10,
+              "text": "Each pupil writes one sentence describing the pattern with numbers and distances, then one suggesting a cause. Ask what else changes along the line that was not measured. Make the point that two things changing together is a clue to a cause, not proof of it."
+            }
+          ],
+          "method": "transect",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Compare the kinds found on the line with the plants recorded in the wider area around the school."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name the commonest plant at each end of the line from a photograph, with a confidence."
+            }
+          ],
+          "record": "The station table, the two graphs on a shared distance axis, and a sentence describing the pattern with numbers.",
+          "check": [
+            "Pupils place the quadrat the same way at every station.",
+            "Pupils describe the pattern using distances and numbers, not “more” and “less” alone.",
+            "Pupils offer a second possible cause without being asked."
+          ],
+          "extend": "Run a second line across the same kind of change somewhere else. If the pattern repeats, the explanation is stronger.",
+          "adapt": "On a paved yard run the line from the open centre to the foot of a shaded wall, or outwards from a drain or downpipe, and record moss, lichen and crack plants slab by slab. In bad weather pupils plot and explain a transect from station photographs taken by the teacher beforehand. A pupil who cannot kneel reads the tape and the meter, or keeps the record.",
+          "safety": [
+            "Keep the line away from roads, steep banks and water.",
+            "Check the ground for glass, sharp objects, stinging plants and animal mess before kneeling. Wash hands afterwards.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind.",
+            "In hot sun work in short spells, with hats, water and shade."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS2-1"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-u2",
+      "title": "Naming and sorting",
+      "question": "What is it, how sure am I, and what is it related to?",
+      "weeks": 7,
+      "summary": "Pupils learn to take photographs that an identification can rest on and to state how sure the name is. They build and test their own keys, then sort small animals by body plan and find where each group sits on the tree of life.",
+      "lessons": [
+        {
+          "slug": "g6-u2-l1-photo-for-id",
+          "title": "A photograph that can be checked",
+          "minutes": 50,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can take a set of photographs showing the features needed to identify an organism, and give its name with a stated confidence and the evidence for it.",
+          "vocabulary": [
+            "field mark",
+            "look-alike",
+            "confidence",
+            "evidence",
+            "range"
+          ],
+          "materials": [
+            "A tablet or camera for each group",
+            "A ruler or coin to show scale",
+            "Record slips with spaces for name, confidence and what was checked",
+            "Two photographs of one plant taken beforehand: one distant and blurred, one a clear set of whole plant, leaf and flower with a scale"
+          ],
+          "steps": [
+            {
+              "title": "Two photographs",
+              "minutes": 5,
+              "text": "Show the blurred photograph and the clear set side by side. Say: “Which of these could a stranger put a name to? What does the good one show that the other does not?” List the answers: in focus, fills the frame, more than one part, a scale."
+            },
+            {
+              "title": "Photograph",
+              "minutes": 15,
+              "text": "Outside, each group chooses two organisms: one plant and one of anything else, such as a lichen, a tree, an insect or a spider. For each they take the whole organism, then the parts that separate species (leaf above and below, flower, bark, the animal from above and from the side), with a ruler or coin beside it where that is possible. Animals are photographed where they are."
+            },
+            {
+              "title": "Suggest",
+              "minutes": 10,
+              "text": "Run the best photograph of each through the Identification Desk. Pupils write down the first three suggestions, not only the top one."
+            },
+            {
+              "title": "Check",
+              "minutes": 15,
+              "text": "For each suggestion pupils ask three things. Is it among the species listed for your school, or recorded in the region at all? Do the features on its sheet match the photographs? Is there a look-alike that has not been ruled out? Then they choose a confidence: certain if every feature matches and look-alikes are ruled out, probable if one doubt remains, group only if the evidence stops at a family or genus."
+            },
+            {
+              "title": "Defend",
+              "minutes": 5,
+              "text": "Each group reads out one record: the name, the confidence and what was checked. The class can challenge it. A group that lowers its confidence after a challenge has done well."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants",
+            "insects"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Photo identification that runs on the device; treat each answer as a suggestion to be checked."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See whether the suggested species has been recorded around the school. A name with no records nearby needs stronger evidence."
+            }
+          ],
+          "record": "For each organism: the best photograph, the name, the confidence and the features checked. “Group only” is a good entry; a guess written as certain is not.",
+          "check": [
+            "Pupils photograph more than one part and include a scale.",
+            "Pupils treat the suggested name as something to test and can say what they checked.",
+            "Pupils choose “group only” when the evidence stops there."
+          ],
+          "extend": "Give another group the photographs alone and see whether they reach the same name and the same confidence.",
+          "adapt": "A paved yard has enough subjects: crack plants, moss, lichen on walls, a street tree, a spider in a corner. In bad weather photograph through a window, or work on potted plants and a tray of fallen leaves, seeds and bark brought inside. A pupil who cannot go outside runs the checking desk, receiving each group's photographs and testing the claim.",
+          "safety": [
+            "Photographs are of plants, animals and fungi only, never of pupils.",
+            "A photo match is never a reason to touch or handle something. Fungi are photographed, not picked."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u2-l2-make-a-key",
+          "title": "Make a key, then break it",
+          "minutes": 55,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "kinds",
+          "objective": "Pupils can write a branching key that separates eight local specimens by features that can be seen or measured, and improve it after another group has tested it.",
+          "vocabulary": [
+            "key",
+            "feature",
+            "couplet",
+            "reliable feature"
+          ],
+          "materials": [
+            "Trays or paper bags for fallen material",
+            "Large sheets of paper and marker pens",
+            "Rulers and hand lenses",
+            "A camera for groups working from photographs"
+          ],
+          "steps": [
+            {
+              "title": "Collect",
+              "minutes": 10,
+              "text": "Outside, each group gathers eight different specimens of one type: fallen leaves, fallen seeds and fruits, or fallen twigs. Only material already on the ground is taken. Groups with nothing to gather photograph eight different crack plants, mosses or lichens instead."
+            },
+            {
+              "title": "First split",
+              "minutes": 10,
+              "text": "Lay the eight out. Find one question with a yes or no answer that splits them into two groups. Vague words are not allowed: “big” fails, “longer than 5 centimetres” passes; “pretty edge” fails, “edge with teeth” passes."
+            },
+            {
+              "title": "Finish the key",
+              "minutes": 15,
+              "text": "Split each group again with a new question until every specimen stands alone. Write the questions as numbered pairs, each answer leading to another pair or to a name. Specimens without a name get a letter."
+            },
+            {
+              "title": "Break it",
+              "minutes": 10,
+              "text": "Groups swap keys. The makers hand over a fresh example of one of their eight kinds: a different individual, smaller, older or damaged. The testers run it through the key and note the question at which it goes wrong, if it does."
+            },
+            {
+              "title": "Mend it",
+              "minutes": 10,
+              "text": "Makers rewrite the question that failed. Ask the class which features held from one individual to the next (leaf edge, vein pattern, how leaves sit on the twig) and which did not (size, colour, anything damaged). A good identification feature is one that varies little within a kind."
+            }
+          ],
+          "method": "key",
+          "near": [
+            "trees",
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Compare the splits in the class's keys with the way the same plants are grouped by relationship."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Put names on the ends of the key, each with a confidence."
+            }
+          ],
+          "record": "The mended key, with a note of the question that failed and why.",
+          "check": [
+            "Every question can be answered yes or no by someone who has not seen the specimens before.",
+            "Pupils replace size and colour with features that hold between individuals.",
+            "Pupils test another group's key honestly and report the exact question that failed."
+          ],
+          "extend": "Add two new specimens to the key without rewriting it from the start.",
+          "adapt": "With no trees on site, key out eight crack plants from photographs, or eight kinds of seed from a mixed bag bought for the lesson. In bad weather use specimens gathered dry the day before. Once the specimens are on a table nothing in the lesson needs kneeling or going outside.",
+          "safety": [
+            "Fallen material only. Find out which local plants irritate the skin and leave those out.",
+            "Wash hands afterwards.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u2-l3-body-plans",
+          "title": "Body plans and branches",
+          "minutes": 60,
+          "setting": "both",
+          "when": "When small animals are active: mild, damp weather is best",
+          "strand": "kinds",
+          "objective": "Pupils can sort the small animals they find into major groups by body plan, and explain why shared structures are used to place an animal on a branch of the tree of life.",
+          "vocabulary": [
+            "classification",
+            "body plan",
+            "segment",
+            "arthropod",
+            "common ancestor"
+          ],
+          "materials": [
+            "White trays, soft paintbrushes and spoons",
+            "Clear pots with air holes, one animal to a pot",
+            "Hand lenses",
+            "A sorting sheet with columns for legs, body sections, wings and shell",
+            "A camera or tablet for each group",
+            "A device showing the Wheel of Life"
+          ],
+          "prep": "Find the places on site where small animals shelter: under logs, stones and plant pots, in leaf litter, along wall bases. Check which local animals sting or bite.",
+          "steps": [
+            {
+              "title": "Search",
+              "minutes": 15,
+              "text": "Groups search under logs, stones and pots, in litter and on walls and stems. Lift a log towards you, look, and lower it back in place. Move animals with a brush and spoon, one to a pot, and note where each was found."
+            },
+            {
+              "title": "Look and count",
+              "minutes": 10,
+              "text": "With a lens, pupils count legs, body sections, antennae and wings for each animal and fill in the sorting sheet. They photograph each one in its pot from above and from the side."
+            },
+            {
+              "title": "Return",
+              "minutes": 5,
+              "text": "Every animal goes back to the spot where it was found. Logs and stones are checked to see that they sit as they did."
+            },
+            {
+              "title": "Group",
+              "minutes": 15,
+              "text": "Back at a table, pupils sort their sheets and photographs by body plan: no legs and a soft body, with or without a shell; no legs and a body of many rings; six legs and three body sections; eight legs; fourteen legs; many legs. Find each group on the Wheel of Life and see which of them share one large branch."
+            },
+            {
+              "title": "Explain",
+              "minutes": 15,
+              "text": "Ask: “A woodlouse shares its log with a snail and a beetle. Which of the two is it more closely related to, and how can we tell?” Pupils write an answer. Draw out that jointed legs and an outer skeleton are shared by every animal on the arthropod branch, inherited from a common ancestor, and that the snail has neither. Living in the same place is not evidence of relationship. Add that within the arthropods the woodlouse sits with the crabs and shrimps, not with the insects: it has seven pairs of legs and two pairs of antennae, one pair too small to see with a lens. Each group then draws its finds as a branching diagram."
+            }
+          ],
+          "method": "minibeast-search",
+          "near": [
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find each group the class met and see which share a branch."
+            },
+            {
+              "href": "/bestiary",
+              "label": "Bestiary",
+              "why": "The insects, spiders and other small animals recorded around the school, to check likely names against."
+            }
+          ],
+          "record": "A table of the groups found with the number of kinds in each, and a branching diagram showing which groups share a branch and the structure that puts them there.",
+          "check": [
+            "Pupils count legs and body sections before they name a group.",
+            "Pupils can give the shared structure that defines each branch.",
+            "Animals are returned to the place they were found."
+          ],
+          "extend": "Add the plants and fungi found so far this year to the diagram and find the point on the Wheel where all the class's finds meet.",
+          "adapt": "On a paved yard search wall bases, drain edges, the undersides of plant pots and benches, and any litter caught in corners; a stack of damp cardboard left out for two weeks draws more. In bad weather sort from the class's earlier photographs and from the small animals listed for your school. A pupil who cannot kneel works at a raised tray where finds are brought, and leads the sorting.",
+          "safety": [
+            "Know which local animals sting or bite before going out, and leave those alone.",
+            "No bare hands under logs or stones. Lift towards you and lower gently.",
+            "Animals are kept for minutes, in shade, and returned where found. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS4-2"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-u3",
+      "title": "No two alike",
+      "question": "Why are no two exactly the same, even when they are the same kind?",
+      "weeks": 7,
+      "summary": "Pupils measure variation within one species as a spread of sizes and as a count of distinct forms. A growing experiment then separates differences that are inherited from differences caused by conditions.",
+      "lessons": [
+        {
+          "slug": "g6-u3-l1-thirty-leaves",
+          "title": "Thirty leaves of one kind",
+          "minutes": 50,
+          "setting": "outdoors",
+          "when": "When trees or shrubs are in leaf, or fallen leaves lie on the ground",
+          "strand": "lives",
+          "objective": "Pupils can measure one feature in thirty individuals of one species, draw a histogram, and describe the spread using the range and the most common class.",
+          "vocabulary": [
+            "variation",
+            "range",
+            "histogram",
+            "frequency",
+            "continuous variation"
+          ],
+          "materials": [
+            "Rulers marked in millimetres",
+            "Recording sheets with thirty rows",
+            "Graph paper",
+            "One tree, hedge or planted bed of a single kind with many leaves in reach, or the fallen leaves beneath a single tree"
+          ],
+          "prep": "Choose one species with plenty of leaves in reach or on the ground. Decide what length means (from the base of the blade to the tip, leaving out the stalk) and draw it on a card to take outside.",
+          "steps": [
+            {
+              "title": "Notice",
+              "minutes": 5,
+              "text": "Each pupil looks closely at two leaves of the chosen plant. Say: “These are the same kind. Are they the same? Tell your partner three differences.”"
+            },
+            {
+              "title": "Agree the rule",
+              "minutes": 5,
+              "text": "Show the card: blade length to the nearest millimetre. Agree how leaves are chosen so that nobody picks favourites: every third leaf along a branch, measured in place, or the thirty fallen leaves nearest to a marker. Torn leaves are left out."
+            },
+            {
+              "title": "Measure",
+              "minutes": 15,
+              "text": "Pairs measure thirty leaves, one measuring and one writing, swapping halfway. Leaves on the plant are measured where they grow and are not pulled off."
+            },
+            {
+              "title": "Histogram",
+              "minutes": 15,
+              "text": "Pupils group the lengths into classes 10 millimetres wide, adjusting the width if that gives fewer than five or more than ten classes. They tally the number in each class and draw the histogram."
+            },
+            {
+              "title": "Describe",
+              "minutes": 10,
+              "text": "Each pair writes the range and the most common class, and describes the shape: most leaves near the middle, few at the ends. Then ask: “Every leaf on one tree was built from the same instructions. What else could make them differ?” List the ideas: light, position, age, water. Keep the list for the growing experiment."
+            }
+          ],
+          "method": "tree-study",
+          "near": [
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Name the plant from a leaf and bark photograph, with a confidence."
+            },
+            {
+              "href": "/shelves/tree",
+              "label": "The Grove",
+              "why": "Read the sheet for a tree of the same kind, if there is one, and note what it says about the leaves."
+            }
+          ],
+          "record": "The table of thirty measurements, the histogram, the range and the most common class, with the species name and the confidence in it.",
+          "check": [
+            "Pupils follow the choosing rule and do not select the largest or neatest leaves.",
+            "Histogram bars touch and the classes are of equal width.",
+            "Pupils describe the spread with the range and the most common class, not with a single “average leaf”."
+          ],
+          "extend": "Measure thirty leaves on the sunny side and thirty on the shaded side of the same plant, in place, and draw the two histograms on one axis.",
+          "adapt": "With no tree on site, measure fallen leaves gathered by the teacher from under one street tree, the leaflets of a large potted plant, or thirty large seeds from one packet. In bad weather measure leaves gathered dry the day before. The measuring is done at a table or standing, so nothing needs kneeling.",
+          "safety": [
+            "Leaves are measured in place or taken from the ground. Nothing is picked unless it is a common plant the school grows.",
+            "Check that the chosen plant does not irritate the skin. Wash hands afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u3-l2-counting-the-forms",
+          "title": "Counting the forms",
+          "minutes": 45,
+          "setting": "outdoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can tally the distinct forms within one wild species, give each as a percentage, and tell differences between individuals apart from differences between species.",
+          "vocabulary": [
+            "form",
+            "trait",
+            "discontinuous variation",
+            "percentage",
+            "inherited"
+          ],
+          "materials": [
+            "Clipboards and tally sheets with empty boxes for forms",
+            "A timer",
+            "Binoculars if there are any"
+          ],
+          "prep": "Pick a species seen in numbers around the school that shows clear forms: birds of one kind with different plumage patterns, snails with banded and plain shells, or a planted flower with two or more colours. Town pigeons are a worked example: the library's sheet for the rock dove describes the wild bird that city flocks descend from.",
+          "steps": [
+            {
+              "title": "Watch",
+              "minutes": 10,
+              "text": "Pupils watch the chosen species for five minutes without writing. Then, in pairs, they agree which forms can be told apart from where they stand, and give each a short name and a sketch."
+            },
+            {
+              "title": "Agree the forms",
+              "minutes": 5,
+              "text": "The class settles on one list of forms so that everyone's tallies can be added together. Add a box marked “other” for individuals that fit none."
+            },
+            {
+              "title": "Tally",
+              "minutes": 15,
+              "text": "For ten minutes, at a signal every two minutes, each pair counts how many of each form are in view at that moment. This gives five scans. Animals are watched where they are; snails are counted where they sit."
+            },
+            {
+              "title": "Percentages",
+              "minutes": 10,
+              "text": "Pairs take the scan with the most individuals, turn each form's count into a percentage and draw a bar chart. Compare between pairs: where two pairs disagree, ask whether they were sorting the forms the same way."
+            },
+            {
+              "title": "One species or several",
+              "minutes": 5,
+              "text": "Ask: “How do we know these are forms of one species and not several species?” Draw out the evidence: they feed and flock together, they pair with each other, and the young of one form can have parents of another. This is why an identification cannot rest on colour alone."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "birds",
+            "molluscs"
+          ],
+          "library": [
+            {
+              "href": "/species/columba-livia",
+              "label": "Rock dove (feral pigeon)",
+              "why": "A worked example: read about the wild bird that town flocks descend from, then compare it with the forms the class tallied."
+            },
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Look through the birds listed for your school for one that gathers in numbers and shows more than one plumage."
+            }
+          ],
+          "record": "The agreed list of forms with sketches, the tally for each scan, the percentages, and the date, time, place and minutes counted.",
+          "check": [
+            "Pupils use the agreed forms and put doubtful individuals in “other” instead of forcing them into a box.",
+            "Pupils can give one piece of evidence that the forms belong to one species.",
+            "Pupils state the number of individuals the percentages are based on."
+          ],
+          "extend": "Repeat the tally at a second place in the school grounds, or a few weeks later, and compare the percentages.",
+          "adapt": "A paved city yard suits this lesson well, since flocking town birds are often very variable. If no animal is present in numbers, tally colour forms in a planter of one kind of flower, or shell forms from the class's own photographs. In bad weather count from a window. A pupil who cannot go outside counts from the window as a second observer, which gives a check on agreement.",
+          "safety": [
+            "Animals are watched where they are. They are not fed, chased or handled.",
+            "Never point binoculars at or near the Sun."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u3-l3-same-packet",
+          "title": "Same packet, different start",
+          "minutes": 50,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Pupils can measure seedlings from a fair test with two varieties and two light levels, and explain from the results how inheritance and conditions both affect growth.",
+          "vocabulary": [
+            "fair test",
+            "variable",
+            "variety",
+            "inherited",
+            "environment",
+            "mean"
+          ],
+          "materials": [
+            "Twelve pots of seedlings sown three weeks earlier (see prep)",
+            "Rulers marked in millimetres",
+            "Results tables and graph paper",
+            "The list of ideas kept from the thirty leaves lesson"
+          ],
+          "prep": "Three weeks before, pupils sow two varieties of one fast-growing, food-safe plant, such as a tall and a dwarf variety of the same bean or pea. Each variety goes into six labelled pots, three seeds to a pot, with the same compost and the same water: three on a bright sill and three in a shaded place in the same room.",
+          "steps": [
+            {
+              "title": "Recall the design",
+              "minutes": 5,
+              "text": "Put the four sets of pots side by side. Ask: “What did we change? What did we keep the same? Why three pots of each and not one?” Pupils write the two things that were changed and three that were kept the same."
+            },
+            {
+              "title": "Measure",
+              "minutes": 15,
+              "text": "Groups measure every seedling: height from the compost to the tip in millimetres, number of leaves, and leaf colour as dark, mid or pale. They record pot by pot."
+            },
+            {
+              "title": "Means and ranges",
+              "minutes": 10,
+              "text": "Pupils work out the mean height and the range for each of the four sets: each variety in light and each in shade."
+            },
+            {
+              "title": "Graph",
+              "minutes": 10,
+              "text": "Pupils draw a bar chart of the four means and mark the range on each bar as a vertical line."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Pupils answer three questions in writing. Same variety, different light: what does that difference show? Same light, different variety: what does that show? Same pot, same variety, same light, and still not identical: why? Seedlings in shade are often taller, thinner and paler, not shorter. Take the result as it comes and ask what it means for the plant."
+            }
+          ],
+          "method": "fair-test",
+          "near": [],
+          "library": [
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "See what the school's climate will grow and choose a plant for repeating the test outdoors."
+            },
+            {
+              "href": "/me/garden",
+              "label": "Garden record",
+              "why": "Log the sowing date and the measurements for each pot so that the growth can be graphed."
+            }
+          ],
+          "record": "The design, the table of measurements, the four means with their ranges, the bar chart and a three-sentence explanation.",
+          "check": [
+            "Pupils name the two variables changed and at least three kept the same.",
+            "Pupils put the difference between light levels down to conditions and the difference between varieties down to inheritance, and say that most features show both.",
+            "Pupils compare means and mention the range; they do not compare only the tallest plants."
+          ],
+          "extend": "Move half the shaded pots to the bright sill and measure again a week later. A change in growth after the move is further evidence for the effect of conditions.",
+          "adapt": "This lesson needs only a window sill. Where there is no bright sill, a desk lamp on a timer lights the bright set. A pupil who missed the sowing can still measure and analyse. If growing is not possible, use sun and shade leaf measurements from the first lesson of the unit as the data.",
+          "safety": [
+            "Use food-safe seeds from a known supplier. Seedlings from the test are composted, not eaten.",
+            "Wash hands after handling compost."
+          ],
+          "standards": {
+            "ngss": [
+              "MS-LS1-5"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "g6-u4",
+      "title": "A record you can trust",
+      "question": "Would someone who was not there believe what we wrote down?",
+      "weeks": 8,
+      "summary": "Pupils work out what a record needs before another person can use it, and test their own records on each other. They learn why a complete list with stated effort is worth more than a list of highlights, and end the year with a bioblitz of the school site.",
+      "lessons": [
+        {
+          "slug": "g6-u4-l1-what-where-when",
+          "title": "What, where, when, who",
+          "minutes": 50,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "noticing",
+          "objective": "Pupils can write a field record that carries the species, place, date, observer, count and evidence, and can judge another pupil's record against the same list.",
+          "vocabulary": [
+            "record",
+            "evidence",
+            "observer",
+            "verify",
+            "precise"
+          ],
+          "materials": [
+            "Six sample records written on cards by the teacher, from very poor to complete",
+            "Record slips",
+            "A plan of the site with a grid or numbered points",
+            "Cameras or tablets",
+            "Clipboards"
+          ],
+          "prep": "Write the six sample cards. One should say only that a nice bird was seen at school; one should be complete, with a name and confidence, a grid square, the date and time, initials, a count and a note of the photograph taken.",
+          "steps": [
+            {
+              "title": "Audit",
+              "minutes": 10,
+              "text": "Groups put the six sample cards in order from least to most useful and say what each one lacks. Build the class checklist from their answers: what, with a confidence; where, closely enough to walk back to; when, as a date and a time; who; how many; and the evidence."
+            },
+            {
+              "title": "Make five records",
+              "minutes": 20,
+              "text": "Outside, pairs make records of five different organisms, each one to the checklist. The place is a grid square or numbered point on the site plan, with a few words such as “north side of the trunk, at knee height”. Evidence is a photograph of the organism or a labelled drawing."
+            },
+            {
+              "title": "Swap and verify",
+              "minutes": 10,
+              "text": "Pairs swap slips and try to find each organism from the written record alone. They mark each slip: found or not found, name agreed or doubted."
+            },
+            {
+              "title": "Mend",
+              "minutes": 5,
+              "text": "Pairs rewrite any record that failed, while the detail is still fresh."
+            },
+            {
+              "title": "File",
+              "minutes": 5,
+              "text": "Each pair chooses its best record for the class journal, which the teacher keeps. Point out that the place in every record is the school site, with observers shown by initials."
+            }
+          ],
+          "method": "journal-page",
+          "near": [
+            "plants",
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher files the verified records so that the year's list builds up."
+            },
+            {
+              "href": "/me/map",
+              "label": "Journal map",
+              "why": "See the class's records as pins on the site and check that each sits where its record says."
+            }
+          ],
+          "record": "Five records from each pair, each marked verified or not by another pair, and the class checklist for a good record.",
+          "check": [
+            "Every record carries date, time, place, initials, count and evidence without a reminder.",
+            "Pupils give a place that another pair can walk to.",
+            "Pupils write a confidence where they are unsure and do not leave a doubtful record out."
+          ],
+          "extend": "Audit three entries made in the class journal earlier in the year and bring them up to standard where the missing details are still known.",
+          "adapt": "Any yard gives five organisms: a crack plant, a moss, a lichen, a tree, a bird overhead. In bad weather make records from the window and of indoor plants, and verify by swapping seats. A pupil who cannot go outside verifies records made within view of the window, or audits the sample cards in more depth.",
+          "safety": [
+            "Records give the school site as the place. No pupil's full name, home or photograph goes into any record."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u4-l2-complete-list",
+          "title": "The whole list, and the zeros",
+          "minutes": 50,
+          "setting": "outdoors",
+          "when": "Any time of year; birds are most active early in the school day",
+          "strand": "noticing",
+          "objective": "Pupils can make a ten-minute stationary count, report a complete list with the effort stated, and explain what a complete list shows that a list of highlights cannot.",
+          "vocabulary": [
+            "complete list",
+            "effort",
+            "stationary count",
+            "not detected",
+            "absence"
+          ],
+          "materials": [
+            "Clipboards and count sheets with a header for date, start time, minutes, point, observers and weather",
+            "Timers",
+            "Binoculars if there are any",
+            "Two made-up lists for the same yard and day: one of two notable birds, one of every kind with numbers and effort"
+          ],
+          "prep": "Choose a count point for each group of four, well apart or facing different ways, all in sight of the adult.",
+          "steps": [
+            {
+              "title": "Two lists",
+              "minutes": 5,
+              "text": "Show the two made-up lists. Ask: “Which list tells you whether the commonest bird was there that day? Which one lets you say a bird was looked for and not seen?” Name the second a complete list."
+            },
+            {
+              "title": "Settle",
+              "minutes": 5,
+              "text": "Groups go to their points and stand still and quiet for two minutes before the count begins."
+            },
+            {
+              "title": "Count",
+              "minutes": 10,
+              "text": "For exactly ten minutes each group records every species seen or heard and the largest number in view at one moment. Birds only heard and birds only flying over are marked as such. A bird that cannot be named is still written down with a description, for example “small brown bird, 2”."
+            },
+            {
+              "title": "Report",
+              "minutes": 10,
+              "text": "Each group fills in the header: date, start time, minutes, point, number of observers, weather. They tick “complete list” only if every bird they could identify was written down, the common ones included."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "Back together, compare the lists. Which species did every group record, and which only one? If a bird listed for your school appears on no sheet, the honest wording is “not detected in ten minutes from these points”, not “not here”. Add today's totals to the graph of species per count from the fortnightly routine."
+            },
+            {
+              "title": "Why effort is stated",
+              "minutes": 5,
+              "text": "Ask what would happen to the list if one group had counted for thirty minutes, or with eight people. Counts can be compared only when the effort is the same or is known."
+            }
+          ],
+          "method": "bird-count",
+          "near": [
+            "birds"
+          ],
+          "library": [
+            {
+              "href": "/me/birding/outing",
+              "label": "Outing counter",
+              "why": "The teacher's device keeps the tally, with the birds recorded around the school listed ready."
+            },
+            {
+              "href": "/aviary",
+              "label": "Aviary",
+              "why": "Field marks, songs and look-alikes for the birds listed for your school."
+            }
+          ],
+          "record": "Each group's complete list with its header filled in, and the class graph of species per count.",
+          "check": [
+            "Pupils record the common birds as carefully as the unusual ones.",
+            "Pupils state minutes, observers and point with every count.",
+            "Pupils say “not detected” where they once said “not there”."
+          ],
+          "extend": "Count from the same point at a different time of day and compare the two complete lists.",
+          "adapt": "A paved yard still has birds overhead, on roofs and on wires; count those. If birds are very few, count for the full ten minutes anyway and file the short list: a complete list of two species is a real result. In bad weather count from a window with a wide view. A pupil who cannot stand for ten minutes counts seated, or keeps the time and the written list.",
+          "safety": [
+            "Count points are away from roads and gates and within the adult's sight."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g6-u4-l3-schoolyard-bioblitz",
+          "title": "The schoolyard bioblitz",
+          "minutes": 60,
+          "setting": "outdoors",
+          "when": "When plants are growing and small animals are active",
+          "strand": "kinds",
+          "objective": "Pupils can contribute verified records to a timed species count of the school site, and report the total by group with the confidence of each name.",
+          "vocabulary": [
+            "bioblitz",
+            "species list",
+            "verified",
+            "species richness",
+            "effort"
+          ],
+          "materials": [
+            "A site plan divided into zones",
+            "Cameras or tablets, one for each team",
+            "Trays, pots, brushes and hand lenses",
+            "Record slips",
+            "A tally board at a base table",
+            "A device at the base table open at the Identification Desk"
+          ],
+          "prep": "Divide the site plan into zones of similar size and give each to a team of three or four. Set up the base table and agree a recall signal. Choose two verifiers for each group of organisms from among the pupils.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 5,
+              "text": "Give the rules. Every different kind counts. Each needs a photograph, a zone and a record slip to the class checklist, with a confidence on the name. Every zone is searched for the same 25 minutes."
+            },
+            {
+              "title": "Search",
+              "minutes": 25,
+              "text": "Teams search their zones for plants, trees, mosses and lichens, small animals, birds seen or heard, and fungi. Small animals are potted for a photograph and put back. Fungi are photographed where they grow. Webs, galls and feathers are recorded and left in place."
+            },
+            {
+              "title": "Base table",
+              "minutes": 15,
+              "text": "Teams bring their slips to the base table. Verifiers check each slip against its photograph, merge duplicates and lower the confidence where the photograph does not show the feature. A “group only” record counts as a kind only if it is clearly different from the others in its group."
+            },
+            {
+              "title": "Totals",
+              "minutes": 10,
+              "text": "Tally the kinds by group on the board and add them for the species richness of the site. Pupils draw a bar chart by group and note how many names are certain, probable and group only."
+            },
+            {
+              "title": "What was missed",
+              "minutes": 5,
+              "text": "Set the class totals beside the numbers of species listed for your school in each group. Ask: “Which groups did we hardly find? Is that because they are not here, or because of when and how we looked?”"
+            }
+          ],
+          "method": "bioblitz",
+          "near": [
+            "plants",
+            "minibeasts"
+          ],
+          "library": [
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Everything recorded around the school, group by group: set the class's totals beside it and look for the gaps."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "First suggestions for names at the base table, to be checked by the verifiers."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher files the verified list so that next year's count can be compared with it."
+            }
+          ],
+          "record": "The species list for the site with the date, zone, finder's initials and confidence for each entry, and the totals by group.",
+          "check": [
+            "Slips reach the base table complete, with a photograph and a zone.",
+            "Verifiers lower a confidence when the photograph does not show the feature.",
+            "Pupils give reasons other than absence for the groups that were hardly found."
+          ],
+          "extend": "Hold the bioblitz again next year at the same stage of the year with the same search time and compare the totals. If a city-wide or national count runs near the school, the teacher can submit the class's verified records to it.",
+          "adapt": "A fully paved site still gives a list: wall and pavement lichens, mosses, crack plants, planters, street trees overhanging the fence, spiders and insects on walls, birds overhead. A zone can be a single wall. In light rain search under cover and along sheltered wall bases; in heavy rain postpone. A pupil who cannot move around the site is a verifier at the base table, which is the most demanding job.",
+          "safety": [
+            "Agree boundaries and a recall signal. Teams of at least three stay in their own zone.",
+            "Small animals are potted for minutes and returned where found. Fungi are photographed, not handled. Know which local animals and plants sting, bite or irritate.",
+            "Photographs are of organisms only. Wash hands afterwards.",
+            "Slips carry finders' initials only and stay in the class journal. If the teacher passes records to a wider count, it is through an account the school holds, without the finders' initials, and the exact place of any threatened or collectable species is left out."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    }
+  ]
+}

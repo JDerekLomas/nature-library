@@ -1,0 +1,1149 @@
+{
+  "id": "11",
+  "overview": "This year uses the plants growing around the school as the way in to the long relationship between people and plants. Students survey the local flora and its recorded uses, follow a few wild grasses and tubers to the crops that feed the world, read a herbal of 1597 as a historical source, grade the modern evidence for a traditional remedy, and end with a conservation case in which a wild medicinal plant is worth more dug up than left growing. Medicinal and poisonous plants are studied as history and as an exercise in evidence throughout: nothing is prepared, tasted, applied or recommended.",
+  "outcomes": [
+    "By the end of the year students can produce a checked plant list for a site, with a stated confidence for every name, and compile the recorded uses of those plants with the part used, the tradition and the source.",
+    "By the end of the year students can explain domestication as selection by farmers, support the explanation with their own measurements, and show how few species supply most of the world's food.",
+    "By the end of the year students can read a chapter of an early modern herbal as a historical source and separate what the author observed from what he was told and what he believed.",
+    "By the end of the year students can grade the evidence for one claim about a plant remedy, and explain why long use, laboratory results and clinical trials are different kinds of support, and why evidence of benefit is not evidence of safety.",
+    "By the end of the year students can explain toxicity in terms of dose, and say why the amount of an active compound in a wild plant cannot be judged by eye.",
+    "By the end of the year students can use the IUCN Red List categories, model the effect of harvesting on a slow-growing plant, and weigh competing proposals for its management against stated criteria."
+  ],
+  "routines": [
+    {
+      "method": "journal-page",
+      "how": "Each student keeps a field journal all year; every plant studied gets a dated page drawn from life before any source is opened."
+    },
+    {
+      "method": "source-reading",
+      "how": "Once a fortnight the class reads one short chapter from the Herball Room and marks its claims as seen, told or believed."
+    },
+    {
+      "method": "evidence-review",
+      "how": "Any claim about a plant's use that comes up in class is written on the board exactly and given a grade before discussion moves on."
+    }
+  ],
+  "units": [
+    {
+      "id": "g11-u1",
+      "title": "A flora and its uses",
+      "question": "Which plants grow around us, and what have people used them for?",
+      "weeks": 7,
+      "summary": "Students make a checked list of the plants on the school site, then compile what the library records of their uses as food, medicine, material and meaning. They finish by asking whose knowledge has been written down, whose has not, and how plant knowledge should be credited.",
+      "lessons": [
+        {
+          "slug": "g11-u1-l1-school-flora",
+          "title": "A flora of the school grounds",
+          "minutes": 90,
+          "setting": "outdoors",
+          "when": "When most plants are in leaf",
+          "strand": "kinds",
+          "objective": "Students can survey a site zone by zone and produce a plant list in which every name carries a stated confidence and the evidence it rests on.",
+          "vocabulary": [
+            "flora",
+            "voucher photograph",
+            "confidence",
+            "self-sown",
+            "diagnostic character"
+          ],
+          "materials": [
+            "Plan of the site divided into zones",
+            "Devices with a camera",
+            "Clipboards and record sheets",
+            "Hand lenses",
+            "A ruler or coin for scale in photographs"
+          ],
+          "prep": "Divide the site plan into as many zones as there are pairs. Read the list of plants recorded around your school and note any that irritate skin or are poisonous.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 10,
+              "text": "Set the aim: a plant list for the site that someone else could rely on. Explain that the rest of the unit attaches recorded uses to these names, and that a use recorded against the wrong plant is worse than no record. Identity comes first. Give each pair a zone."
+            },
+            {
+              "title": "Survey",
+              "minutes": 40,
+              "text": "Pairs record every different plant in their zone: trees, shrubs, herbs, grasses, climbers and ferns. For each, photograph the whole plant, a leaf from both sides, the flower or fruit if present, and the bark of trees, with a scale. Note the zone, the habitat, and whether the plant was planted or is self-sown. Nothing is picked."
+            },
+            {
+              "title": "Name",
+              "minutes": 20,
+              "text": "Back at a table or under cover, pairs run their photographs through the Identification Desk and treat each answer as a suggestion. They check it against the plants listed for your school and against the species sheet, then write the name with a confidence: certain, probable, or genus or family only."
+            },
+            {
+              "title": "Cross-check",
+              "minutes": 15,
+              "text": "Pairs swap five records and try to overturn each other's names, saying which feature in the photographs supports or contradicts each one. Names that cannot be defended are moved down to genus or family."
+            },
+            {
+              "title": "Close",
+              "minutes": 5,
+              "text": "Merge the sheets into one class flora. Count the species at each level of confidence. Ask what the survey is likely to have missed: plants not in flower, grasses, anything small or out of reach."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Get a first suggestion for each plant from its photographs, on the device."
+            },
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Check each suggested name against the plants recorded around the school."
+            },
+            {
+              "href": "/me/journal",
+              "label": "Class journal",
+              "why": "The teacher enters the confirmed records so the class flora is kept in one place."
+            }
+          ],
+          "record": "The class flora: for each plant the name, the confidence, the zone, the habitat, whether planted or self-sown, the date and the photograph numbers. The teacher enters confirmed records in the class journal.",
+          "check": [
+            "Students give a confidence for every name and can point to the feature it rests on.",
+            "Students leave a doubtful plant at genus or family instead of forcing a species name.",
+            "Records distinguish planted from self-sown plants."
+          ],
+          "extend": "Repeat one zone at a different time of year and add the plants that were not visible on the first visit.",
+          "adapt": "With no green space, survey street trees, planters, walls and pavement cracks inside the school boundary, or work from the plants listed for your school with photographs supplied by the teacher. In bad weather survey from covered walkways and photograph within reach. A student who cannot go outside runs the naming desk indoors and checks records as they come in.",
+          "safety": [
+            "Know which plants on the school's list sting, irritate skin or are poisonous before going out. These are photographed, not touched.",
+            "Nothing is picked and nothing is tasted. A photo match is never a reason to handle or eat a plant, and no plant is prepared, applied or recommended as a food or a remedy.",
+            "Photographs are of plants only. Wash hands afterwards.",
+            "The flora is kept in the class journal by the teacher. If a threatened or collectable plant is found, its exact position is not published or shared outside the class.",
+            "Students working out of the teacher's sight stay in pairs or threes inside agreed edges, with a set time to be back and a way to call the teacher.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g11-u1-l2-recorded-uses",
+          "title": "Recorded uses: food, medicine, material, meaning",
+          "minutes": 90,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can compile the recorded uses of plants from the class flora, giving the part used, the tradition and the source for each, and can tell a record that a plant was used from evidence that the use works.",
+          "vocabulary": [
+            "ethnobotany",
+            "recorded use",
+            "plant part",
+            "tradition",
+            "source",
+            "materia medica"
+          ],
+          "materials": [
+            "The class flora from the previous lesson",
+            "Field journals",
+            "Devices with the library open",
+            "Use-record sheet with columns for plant, part, category of use, people or tradition, source, and evidence grade where one is given"
+          ],
+          "prep": "Check which plants on the class flora have a species sheet or an Apothecary entry, so that every pair has at least two plants with recorded uses. If few do, add plants from the list for your school.",
+          "steps": [
+            {
+              "title": "Back to the plants",
+              "minutes": 20,
+              "text": "Outdoors, each pair revisits two plants from the class flora whose names are certain or probable. They make a journal page of the parts that identify the plant: bark, leaf, flower, fruit, and the base of the stem as seen above ground. They note any plant nearby that could be mistaken for it. Nothing is picked or dug."
+            },
+            {
+              "title": "Search",
+              "minutes": 25,
+              "text": "Indoors, pairs look up each plant on its species sheet, on the Shelves and in the Apothecary. For every use they fill one line of the sheet: the part, the category (food, medicine, material such as fibre, dye or timber, meaning or ceremony, poison), the people or tradition, and the source. The preparations section is not read out or copied."
+            },
+            {
+              "title": "Sort the claims",
+              "minutes": 20,
+              "text": "For each line students mark what kind of statement it is. 'People used it for this' is a statement about people. 'It does this' is a statement about the plant, and needs evidence. Where the Apothecary grades a use, they copy the grade. Model this with the Apothecary entry for St John's wort, as an example only: its use on wounds is graded traditional, its use for depression is graded strong, and the same entry carries major warnings about drug interactions. Say plainly that the grade describes trials, that it is not advice, and that the same entry's interaction warnings are the reason no one should take it without a doctor or pharmacist."
+            },
+            {
+              "title": "Class table",
+              "minutes": 15,
+              "text": "Pool the lines into one table of species against categories of use. Count how many surveyed species have any recorded use, which category is commonest, and which plants appear in several."
+            },
+            {
+              "title": "Close",
+              "minutes": 10,
+              "text": "Each student writes two sentences on the difference between 'recorded as used' and 'shown to work', with one example from the table. Restate the rule for the year: the table is a record to study, and nothing on it is tried."
+            }
+          ],
+          "method": "species-account",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/shelves",
+              "label": "Shelves",
+              "why": "Find which of your plants sit on the Medicine Cabinet, the Granary, the Weaver's Shelf, the Sacred Grove or the Poison Garden."
+            },
+            {
+              "href": "/apothecary",
+              "label": "Apothecary",
+              "why": "Read each recorded medicinal use with its evidence grade, cautions and sources."
+            },
+            {
+              "href": "/species/hypericum-perforatum",
+              "label": "St John's wort (worked example)",
+              "why": "Open the sheet and follow it to the Apothecary entry: one plant with a traditional use, a well-tested use and serious cautions."
+            }
+          ],
+          "record": "The class use table with a source for every line, and each student's two journal pages.",
+          "check": [
+            "Every line names the plant part and a source, not just the plant.",
+            "Students say 'recorded as used for' and do not say 'good for' or 'cures'.",
+            "Students can pick out a line where the use is recorded but ungraded or graded traditional, and say what that does and does not tell them."
+          ],
+          "extend": "Add a column for the language and name under which each tradition knew the plant, from the sheet's list of other names.",
+          "adapt": "With no green space, make the journal pages from the previous lesson's photographs or from herbs and pot plants the school grows. In bad weather do the same and run the whole lesson indoors. A student who cannot go outside works from a partner's photographs.",
+          "safety": [
+            "The uses are recorded knowledge to study. No plant is prepared, tasted, applied to the skin or recommended to anyone, in school or at home.",
+            "Plants on the Poison Garden shelf are looked at and not touched.",
+            "No one is asked about their own health or medicines.",
+            "Students record the use, the tradition and the source only; preparations and amounts are not copied down.",
+            "A grade describes the evidence from trials and is not advice; nobody starts, stops or swaps a medicine because of it.",
+            "A student with a question about their own health is pointed to a doctor, a pharmacist or the school nurse."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g11-u1-l3-whose-knowledge",
+          "title": "Whose knowledge, and how good is the record",
+          "minutes": 75,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can analyse the class use table, identify gaps and bias in what has been written down, and state rules for crediting plant knowledge and asking consent for it.",
+          "vocabulary": [
+            "bias",
+            "documentation",
+            "oral knowledge",
+            "prior informed consent",
+            "benefit-sharing",
+            "attribution"
+          ],
+          "materials": [
+            "The class use table",
+            "Devices with the library open",
+            "Spreadsheet or tally sheets",
+            "Large paper for a class code"
+          ],
+          "steps": [
+            {
+              "title": "Count",
+              "minutes": 15,
+              "text": "From the class's own table, students work out the proportion of surveyed species with any recorded use, and the proportion in each category. They split the figures by planted and self-sown, and by native and introduced where the sheet gives a native range."
+            },
+            {
+              "title": "Compare",
+              "minutes": 15,
+              "text": "Students take twenty plants at random from the list for your school and find the proportion with a recorded use in the library. They compare it with the class's site. One published suggestion to test: that common weedy plants of disturbed ground are well represented among recorded medicinal plants."
+            },
+            {
+              "title": "Who wrote it down",
+              "minutes": 20,
+              "text": "For ten lines of the table, students list the tradition and the kind of source, then tally them. Discuss which traditions appear often and which never. Written pharmacopoeias and printed herbals are easy to cite. The knowledge of local and Indigenous peoples was often passed on by word of mouth, recorded by outsiders, or recorded without the names of those who held it. The absence of a record is not the absence of a use."
+            },
+            {
+              "title": "Credit and consent",
+              "minutes": 15,
+              "text": "Introduce the principles now expected in ethnobotany and set out in the Nagoya Protocol: knowledge is asked for with prior informed consent, credited to the community that holds it, and any benefit is shared on terms agreed with them. Groups draft a five-line class code for any future work that involves asking people about plants."
+            },
+            {
+              "title": "Write",
+              "minutes": 10,
+              "text": "Each student writes a paragraph stating what the survey shows, one way it could mislead, and one thing the class could only find out by asking permission."
+            }
+          ],
+          "method": "data-study",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herbarium",
+              "label": "Herbarium",
+              "why": "Take a random sample from the plants recorded around the school."
+            },
+            {
+              "href": "/apothecary",
+              "label": "Apothecary",
+              "why": "Browse the remedies by tradition and see which traditions are well documented."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "See how many plant species are recorded in the wider district, and remember that the list shows where observers have been and what they chose to record."
+            }
+          ],
+          "record": "The summary figures with the date and the sample used, the tally of traditions and source types, the class code, and each student's paragraph.",
+          "check": [
+            "Students state proportions with the sample size, not bare percentages.",
+            "Students can name one group whose knowledge is likely to be missing from the record and say why.",
+            "The class code includes consent, credit and the right to say no."
+          ],
+          "extend": "Invite an adult the school knows, such as a gardener, grower or elder, to talk about plants they know, having agreed beforehand what may be written down and how they wish to be credited.",
+          "adapt": "The lesson is indoors and is not affected by weather. A class without devices works from a printed copy of the use table and twenty printed species sheets.",
+          "safety": [
+            "Students are not asked to report remedies used in their own homes or anything about their own health. Offering a plant name from a home language is voluntary.",
+            "Recorded uses are studied and never tried. No plant or remedy is prepared, tasted, applied or recommended, in school or at home.",
+            "A visiting speaker is asked beforehand to talk about plants and not to bring, prepare or recommend any remedy or wild food."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g11-u2",
+      "title": "Wild and tamed: the plants that feed us",
+      "question": "How did a few wild plants come to feed almost everyone?",
+      "weeks": 6,
+      "summary": "Students measure the difference between wild and cultivated seed for themselves and explain it as selection by farmers. They trace everyday food to a handful of staple species and their places of origin, then look for the wild relatives of crops growing near the school.",
+      "lessons": [
+        {
+          "slug": "g11-u2-l1-wild-and-tamed",
+          "title": "Wild seed, tamed seed",
+          "minutes": 90,
+          "setting": "both",
+          "when": "When grasses near the school carry ripe seed",
+          "strand": "lives",
+          "objective": "Students can measure seed size in a wild grass and in a cereal, describe each distribution with a mean and a spread, and explain which of the differences selection by farmers can account for.",
+          "vocabulary": [
+            "domestication",
+            "artificial selection",
+            "shattering",
+            "dormancy",
+            "variation",
+            "standard deviation"
+          ],
+          "materials": [
+            "Ripe seed heads of a common grass from the school's own grounds",
+            "Whole cereal grain sold as food and not pearled, rolled or polished, so that it can still germinate: wheat, barley, oats, sorghum, millet or brown rice",
+            "Rulers with millimetre marks, or callipers",
+            "Hand lenses",
+            "White paper or trays",
+            "Dishes, paper towel and labels",
+            "Calculators or a spreadsheet, and graph paper"
+          ],
+          "prep": "Find a patch of the school's grass that has been left to seed and agree with the site manager that seed heads may be cut from it. Buy whole grain sold as food, not garden seed, which may carry a chemical dressing. Sprout a pinch of it a week ahead: some grain sold as food, hulled oats above all, is damaged in processing and will not germinate.",
+          "steps": [
+            {
+              "title": "Seed outside",
+              "minutes": 20,
+              "text": "Outdoors, pairs find grasses in seed. They hold a white sheet under a seed head and tap it once, then count the seeds that drop. They note how the plant sheds its seed and how far a seed might travel. Each pair takes one seed head from the agreed patch, or picks up fallen ones."
+            },
+            {
+              "title": "Measure",
+              "minutes": 25,
+              "text": "Indoors, each pair measures the length of thirty seeds of the wild grass and thirty grains of one cereal to the nearest half millimetre, laid along a ruler under a lens. They tabulate every value."
+            },
+            {
+              "title": "Describe",
+              "minutes": 20,
+              "text": "Students calculate the mean, range and standard deviation for each sample and draw the two histograms on the same axis. They compare both the size and the spread, and say which sample is more uniform."
+            },
+            {
+              "title": "Germination test",
+              "minutes": 15,
+              "text": "Pairs set up three dishes of twenty seeds for each kind on damp paper, labelled, in the same light and warmth. They predict which will germinate sooner and more evenly. Counts are made daily for ten days as a class routine. A dish that goes mouldy is discarded at once, unopened if it is covered."
+            },
+            {
+              "title": "Explain",
+              "minutes": 10,
+              "text": "Introduce the set of traits that farming selects for: seed that stays on the plant until it is harvested, larger grain, quick and even germination, and ripening all at once. Students link each trait to something measured or set up today. Use the library's maize sheet as an example: it was bred from a wild grass with small hard seeds, and its kernels no longer drop free of the cob, so the plant cannot sow itself. Be clear about the limit of today's comparison: the school's grass is not the ancestor of the cereal, so part of the difference is simply a difference between two species. The fair comparison is between a crop and its own wild ancestor, which the maize sheet gives."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/shelves/staple",
+              "label": "The Granary",
+              "why": "Open the sheets on the shelf to read where, and for most crops when, each staple was first domesticated."
+            },
+            {
+              "href": "/species/zea-mays",
+              "label": "Maize (worked example)",
+              "why": "Compare the crop with its wild ancestor as one example of what selection by farmers changed."
+            },
+            {
+              "href": "/species/triticum-aestivum",
+              "label": "Bread wheat (worked example)",
+              "why": "See a second example, a crop formed from three wild grasses."
+            }
+          ],
+          "record": "The table of sixty measurements, the two histograms with mean and standard deviation, the tap-test counts, and the germination counts by day.",
+          "check": [
+            "Students compare the two samples using the mean and the spread, not single large or small seeds.",
+            "Students explain each difference by what farmers harvested and sowed again, not by what the plant needed or wanted.",
+            "Students can say why seed that drops when ripe suits a wild plant and not a farmer."
+          ],
+          "extend": "Add a third sample, such as a seed mix sold for wild birds, and place it between the wild grass and the cereal on the same axis. Check the label for nuts against the class's allergy list, and handle it as non-food.",
+          "adapt": "With no grass in seed or no green space, use an untreated grass or wild-flower seed mix from a garden supplier, or seed heads saved and dried from an earlier date, and do the tap test at a table. In bad weather collect the heads beforehand. A student who cannot kneel or go outside does the tap test on a seed head brought indoors.",
+          "safety": [
+            "Grain and seed used in the lesson are not eaten, and nothing collected outdoors is tasted.",
+            "Check for grass-pollen allergy and asthma. Affected students handle the bought grain only.",
+            "Use grain sold as food, never treated garden seed. Wash hands afterwards.",
+            "Where ticks occur, cover legs for work in long grass or leaf litter, and check skin and clothes afterwards."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS3-3"
+            ]
+          }
+        },
+        {
+          "slug": "g11-u2-l2-handful-of-staples",
+          "title": "The handful that feed the world",
+          "minutes": 75,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can trace everyday foods to their source species, show how few species supply most food energy, and explain with evidence why farming began where the wild ancestors of crops grew.",
+          "vocabulary": [
+            "staple crop",
+            "centre of origin",
+            "wild ancestor",
+            "crop diversity",
+            "food security"
+          ],
+          "materials": [
+            "Ingredient lists from ten to fifteen packaged foods, or the school menu for a week",
+            "World outline map for each pair",
+            "Devices with the library open",
+            "Tally sheet or spreadsheet"
+          ],
+          "prep": "Collect empty, clean food packaging over the previous week, or print the school menu with its ingredients.",
+          "steps": [
+            {
+              "title": "Audit",
+              "minutes": 15,
+              "text": "Pairs take three labels or one day's menu. They list every ingredient that comes from a plant and trace it to a species: flour, starch, syrup, sugar and vegetable oil each come from a named crop. They add their species to a class tally."
+            },
+            {
+              "title": "Count",
+              "minutes": 15,
+              "text": "Rank the species by how often they appear, and find how many account for half the tally. Set this beside the global picture reported by the Food and Agriculture Organization: rice, maize and wheat alone supply nearly 60 per cent of the calories and protein people get from plants, and only 150 to 200 plant species are used for food on any scale, out of the thousands that can be eaten."
+            },
+            {
+              "title": "Map",
+              "minutes": 20,
+              "text": "For each crop on the Granary shelf, students open its sheet, read where it was first domesticated and mark the place on the world map. Where a sheet gives only a native region, they mark it with a question mark. The shelf also holds a few animals and a yeast, which are left out. They look for clusters and name the regions where farming began independently."
+            },
+            {
+              "title": "Explain",
+              "minutes": 15,
+              "text": "Students write an explanation, using at least three crops as evidence, of why farming arose where it did: each region had wild grasses, pulses or tubers that stored well, with soil and water to grow them, and the crops later travelled with people. The library's potato sheet is one example, domesticated in the high Andes and carried round the world."
+            },
+            {
+              "title": "Risk",
+              "minutes": 10,
+              "text": "Discuss the cost of depending on few species and few varieties. The potato sheet gives an example: a country reliant on a few varieties lost its crop to one disease. Each student writes one sentence on why variety within and between crops is a safeguard."
+            }
+          ],
+          "method": "data-study",
+          "near": [],
+          "library": [
+            {
+              "href": "/shelves/staple",
+              "label": "The Granary",
+              "why": "Open each crop's sheet to find where it was first domesticated, to plot on the map."
+            },
+            {
+              "href": "/species/solanum-tuberosum",
+              "label": "Potato (worked example)",
+              "why": "Read one crop's origin, spread and the famine that followed dependence on a few varieties."
+            },
+            {
+              "href": "/grow",
+              "label": "Garden Planner",
+              "why": "Look in the kitchen garden bed for any staple crops the school's own climate would grow."
+            }
+          ],
+          "record": "The class tally of source species, the ranked list, the map of origins, and each student's written explanation.",
+          "check": [
+            "Students trace processed ingredients such as starch, syrup and oil back to a species.",
+            "Explanations cite named crops and places as evidence and do not rest on a single case.",
+            "Students can state one risk of relying on very few crops."
+          ],
+          "extend": "Read the Herball Room's chapter on 'Turkie corne' and note what its author of 1597 thought maize was worth as food, as a first look at how a confident source can be wrong.",
+          "adapt": "The lesson is indoors and is not affected by weather. Without packaging, use the school menu or a printed set of ingredient lists.",
+          "safety": [
+            "Packaging is used for its labels only. No food is opened or eaten in the lesson, and the school's allergen policy applies to anything brought in."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-ESS3-1"
+            ]
+          }
+        },
+        {
+          "slug": "g11-u2-l3-crop-wild-relatives",
+          "title": "Wild relatives on the doorstep",
+          "minutes": 75,
+          "setting": "outdoors",
+          "when": "When plants are in flower or fruit",
+          "strand": "kinds",
+          "objective": "Students can find wild or self-sown plants near the school that share a family with a food crop, show the characters they share, and explain why the wild relatives of crops are worth conserving.",
+          "vocabulary": [
+            "crop wild relative",
+            "plant family",
+            "gene pool",
+            "seed bank",
+            "resistance"
+          ],
+          "materials": [
+            "The class flora",
+            "Family character cards made by the teacher for the grass, pea, cabbage, nightshade, carrot and daisy families",
+            "Hand lenses",
+            "Devices with a camera",
+            "Field journals"
+          ],
+          "prep": "From the class flora and the plants listed for your school, mark those that belong to the same family as a major crop. Note which of them are poisonous: the carrot and nightshade families both include deadly plants.",
+          "steps": [
+            {
+              "title": "Brief",
+              "minutes": 10,
+              "text": "Explain that every crop has wild cousins. Show the family cards: the floret of a grass, the flower and pod of the pea family, the four-petalled cross of the cabbage family, the umbrella-shaped flower heads of the carrot family. State the rule plainly: looking like a food plant says nothing about whether a wild plant is safe."
+            },
+            {
+              "title": "Search",
+              "minutes": 30,
+              "text": "Pairs find and photograph at least three wild or self-sown plants that belong to a crop family. For each they record in the journal the characters they can see that place it in that family, with a labelled sketch of the flower or fruit. Plants are examined where they grow; those the teacher has marked as poisonous or irritant are examined without touching."
+            },
+            {
+              "title": "Check",
+              "minutes": 15,
+              "text": "Pairs confirm the family with the Identification Desk and the Wheel of Life, then find which crops share the family or the genus."
+            },
+            {
+              "title": "Why it matters",
+              "minutes": 15,
+              "text": "Explain that breeders have repeatedly gone back to wild relatives for resistance to disease, drought and pests, and that these plants are conserved in two ways that work together: as seed in seed banks, where breeders can reach them, and alive in the wild, where the loss of a population is the loss of its genes. Each pair writes a short account of one relative: the crop it is related to, where it grows on the site, and what would be lost if such plants disappeared."
+            },
+            {
+              "title": "Close",
+              "minutes": 5,
+              "text": "Add a column to the class flora headed 'relative of' and fill it in for the plants found today."
+            }
+          ],
+          "method": "photo-id",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/wheel",
+              "label": "Wheel of Life",
+              "why": "Find the family and genus of a wild plant and see which crops sit on the same branch."
+            },
+            {
+              "href": "/identify",
+              "label": "Identification Desk",
+              "why": "Check the family of each plant photographed."
+            },
+            {
+              "href": "/shelves/staple",
+              "label": "The Granary",
+              "why": "Look up the crops that turn out to be related to plants on the site."
+            }
+          ],
+          "record": "Journal pages for three plants with the family characters labelled, the pair's written account of one crop wild relative, and the new column in the class flora.",
+          "check": [
+            "Students place a plant in a family by pointing to flower or fruit characters, not by general resemblance.",
+            "Students can give one reason a breeder might need a wild relative.",
+            "Students state unprompted that a wild relative of a crop is not for eating."
+          ],
+          "extend": "Use the Atlas to see whether wild relatives of one staple crop are recorded in your country, and whether any of them is listed as threatened.",
+          "adapt": "With no green space, pavement cracks, wall bases and planters usually hold grasses and small weeds of the cabbage, pea and daisy families. In bad weather, or for a student who cannot go outside, work from the photographs taken for the class flora.",
+          "safety": [
+            "No wild plant is tasted, however closely it resembles a crop. The carrot and nightshade families include deadly species; the library's poison hemlock sheet is an example. Nothing is prepared, applied or recommended as a food or a remedy.",
+            "Photograph and sketch. Do not pick. Wash hands afterwards.",
+            "Plants of the carrot and nightshade families are looked at and photographed without being touched: some have sap that blisters skin in sunlight, and some are deadly."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g11-u3",
+      "title": "Old books, modern evidence",
+      "question": "How do we know whether a plant remedy works, and whether it is safe?",
+      "weeks": 8,
+      "summary": "Students read a chapter of Gerard's Herball of 1597 as a historical source and sort its claims into what he saw, what he was told and what he believed. They then grade the modern evidence for one traditional remedy and study toxicity as a matter of dose. This unit is about reading evidence; nothing is prepared or tried.",
+      "lessons": [
+        {
+          "slug": "g11-u3-l1-reading-gerard",
+          "title": "Reading Gerard: seen, told or believed",
+          "minutes": 90,
+          "setting": "both",
+          "when": "When plants are in leaf or flower",
+          "strand": "people",
+          "objective": "Students can describe a living plant under the headings of a herbal chapter of 1597, then read the chapter as a historical source and classify its claims as the author's observation, a report from others, or belief.",
+          "vocabulary": [
+            "herbal",
+            "primary source",
+            "hearsay",
+            "authority",
+            "humours",
+            "virtues"
+          ],
+          "materials": [
+            "A living plant on the site that the Herball also describes, or a close relative of one",
+            "Printed copies of the chapter from the Herball Room",
+            "Three coloured pencils each",
+            "Field journals",
+            "The modern species sheet for the same plant"
+          ],
+          "prep": "Choose a chapter from the Herball Room for a plant, or the near relative of a plant, on the class flora; common wayside plants, grasses and garden herbs often have one. If there is no match, use the chapter on St John's wort or on Mandrake as the library's worked example and do the outdoor description on any plant in flower.",
+          "steps": [
+            {
+              "title": "Describe first",
+              "minutes": 25,
+              "text": "Outdoors, before seeing the chapter, students write their own entry for the plant under four of Gerard's headings: the description, the place, the time, the names. They write only what they can see or already know. They leave out the heading for virtues."
+            },
+            {
+              "title": "Read",
+              "minutes": 15,
+              "text": "Indoors, hand out the chapter. Read the description aloud in its own spelling. Students put it into modern English and set it beside their own, noting what he saw that they missed and what they saw that he left out."
+            },
+            {
+              "title": "Mark the claims",
+              "minutes": 25,
+              "text": "Students go through the whole chapter with three colours: seen by the author, where he says he has grown, found or tried something himself; reported from others, where he cites ancient writers or says a thing 'is reported'; and belief or theory, such as a plant being hot and dry in a given degree. Use the Mandrake chapter as an example: Gerard dismisses the tales of a root shaped like a man because he had dug up and replanted many himself, yet he passes on the medical claims of the ancients untested."
+            },
+            {
+              "title": "Check",
+              "minutes": 15,
+              "text": "Students check three claims against the modern species sheet: one from the description, one from the place or time, one from the virtues. They note that his 'time' gives months for southern England, so a reader elsewhere has to translate it."
+            },
+            {
+              "title": "Judge the source",
+              "minutes": 10,
+              "text": "Each student writes a short judgement: where this author is a reliable witness, where he is not, and why a careful observer still passed on errors. Tell them that much of the text and most of the woodcuts were taken from earlier continental herbals, so 'the author' is often several people."
+            }
+          ],
+          "method": "source-reading",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/herball",
+              "label": "Gerard's Herball, 1597",
+              "why": "Choose and print the chapter, and read it beside the image of the printed page."
+            },
+            {
+              "href": "/plates",
+              "label": "Plates",
+              "why": "Find a historical woodcut of the same plant and compare it with the living one."
+            },
+            {
+              "href": "/search",
+              "label": "Search the library",
+              "why": "Open the modern sheet for the plant to check three of the chapter's claims."
+            }
+          ],
+          "record": "The student's own description, the chapter with its claims marked in three colours, the three checks against the modern sheet, and the written judgement of the source.",
+          "check": [
+            "Students can point to the words in the text that show a claim is the author's own observation or a report.",
+            "Students treat the humoral 'temperature' as a theory of the time, not as an observation.",
+            "Judgements credit the author where he observed well and do not dismiss the whole source."
+          ],
+          "extend": "Compare the same plant in the Herball and in the Apothecary, and list which of the old uses appear today with any grade above traditional.",
+          "adapt": "With no green space, describe a pot herb or a cut stem of a plant the school grows. In bad weather, or for a student who cannot go outside, the first step is done from a photograph taken for the class flora, still before the chapter is seen.",
+          "safety": [
+            "The remedies in the Herball are read as history. Nothing from it is prepared, tasted, applied, tried or recommended, in school or at home.",
+            "The plant is described where it grows and is not picked."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g11-u3-l2-grading-a-remedy",
+          "title": "Grading one remedy",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can state one claim about a traditional plant remedy exactly, sort the support for it into tradition, laboratory results and clinical trials, explain what each kind can and cannot show, and defend an evidence grade.",
+          "vocabulary": [
+            "clinical trial",
+            "placebo",
+            "randomised",
+            "in vitro",
+            "systematic review",
+            "interaction"
+          ],
+          "materials": [
+            "One Apothecary entry for each pair, printed with the evidence grades covered and the preparations section (form, how, amount) removed",
+            "The pair's own journal page and use-record for that plant from the first unit",
+            "Evidence table sheet with columns for long use, laboratory studies, trials in people and reviews of trials",
+            "The entry's list of sources"
+          ],
+          "prep": "List the plants on the class flora that have an Apothecary entry and give one to each pair, making sure the set includes a range of grades and at least one use graded 'against'. If the flora offers too few, add entries from the Medicine Cabinet shelf.",
+          "steps": [
+            {
+              "title": "Start from the plant",
+              "minutes": 10,
+              "text": "Each pair takes out its own field page and use-record for the plant. From the entry they choose one use and write the claim exactly: which plant, which part, in what form the source records it (for example leaf, or root extract), without amounts, for what condition, in whom."
+            },
+            {
+              "title": "Three kinds of support",
+              "minutes": 20,
+              "text": "Teach the distinctions. Long use shows that people valued a plant and that sudden, obvious harm would probably have been noticed; it cannot separate the remedy from recovery that would have happened anyway. Work on cells or animals shows that a compound can act; it does not show that a preparation swallowed by a person reaches the right place at a safe dose. Trials in people, with random allocation, a comparison group and blinding, test the remedy itself, and reviews pool the trials. Use the library's goldenseal entry as an example: laboratory results for one of its compounds may not apply to the root, because little of the compound is absorbed."
+            },
+            {
+              "title": "Build the table",
+              "minutes": 25,
+              "text": "Pairs read the summary and sources for their chosen use and place each piece of support in a column of the evidence table. For trials they note how many, how large, and compared with what."
+            },
+            {
+              "title": "Grade",
+              "minutes": 15,
+              "text": "Pairs assign one of the library's five grades: strong, moderate, limited, traditional, or against. They then uncover the library's grade. Where the two differ, they argue the case from the table and decide whether to change."
+            },
+            {
+              "title": "Benefit is not safety",
+              "minutes": 15,
+              "text": "Pairs read the entry's safety section: interactions, pregnancy, children, toxicity. Show the St John's wort entry as an example: a use graded strong sits on the same sheet as a rating of significant risk. Each pair adds a caution line to its table and states what study would change its grade."
+            },
+            {
+              "title": "Close",
+              "minutes": 5,
+              "text": "Each pair reads out its claim and the grade of the evidence in one sentence of the form 'the evidence that ... is graded ...' that the class could check against the entry."
+            }
+          ],
+          "method": "evidence-review",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/apothecary",
+              "label": "Apothecary",
+              "why": "Open the entry for the pair's plant and read each use with its sources and cautions."
+            },
+            {
+              "href": "/species/hypericum-perforatum",
+              "label": "St John's wort (worked example)",
+              "why": "See an example where the evidence for benefit and the risk of harm are both high."
+            },
+            {
+              "href": "/shelves/medicinal",
+              "label": "The Medicine Cabinet",
+              "why": "Choose an entry if the class flora does not supply enough plants."
+            }
+          ],
+          "record": "For each pair: the claim written exactly, the evidence table, the grade given and the library's grade, the caution line, and the study that would change the grade.",
+          "check": [
+            "Claims name the plant part and the condition and are not written as 'this plant is good for you'.",
+            "Students can explain why a result in a dish or an animal does not show that a remedy works in a person.",
+            "Students keep the question 'does it work' apart from the question 'is it safe'."
+          ],
+          "extend": "Find a use in the Apothecary graded 'against' and write a paragraph on how a remedy can stay popular after good trials have found no benefit.",
+          "adapt": "The lesson is indoors and is not affected by weather. Without devices, the teacher prints one entry per pair with its sources, again without the preparations section. A student who missed the first unit works from a partner's field page.",
+          "safety": [
+            "This is an exercise in reading evidence. No remedy is prepared, tasted, taken, applied or recommended, and a grade is not advice.",
+            "No student is asked about their own health, their medicines or remedies used at home. A personal health question goes to a doctor or pharmacist, not to the class.",
+            "A pair's closing sentence states the grade of the evidence, never that a remedy works or is safe to use."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g11-u3-l3-dose-and-poison",
+          "title": "The dose and the poison",
+          "minutes": 90,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "lives",
+          "objective": "Students can map the poisonous plants recorded on the site without touching them, set up a dose-response experiment with a harmless model, and explain why a narrow margin between an effective and a harmful dose makes a potent plant dangerous to use.",
+          "vocabulary": [
+            "toxin",
+            "dose-response",
+            "threshold",
+            "safety margin",
+            "look-alike"
+          ],
+          "materials": [
+            "The class flora and a site plan for each pair",
+            "Cress or mustard seed sold for sprouting",
+            "Table salt, a balance, measuring cylinders and water",
+            "Six dishes for each group, paper towel and labels",
+            "Devices with the library open"
+          ],
+          "prep": "Mark on the class flora every plant that sits on the Poison Garden or Locked Case shelf, or whose sheet gives its edibility as toxic or deadly. Make up salt solutions of 0, 2, 5, 10, 20 and 40 grams per litre, or have students make them. Check with pastoral staff whether the topic of poisoning is difficult for any student in the class. Run the salt series once yourself before the lesson: where the effect shows depends on the seed used, and root length usually shows it at lower strengths than germination does.",
+          "steps": [
+            {
+              "title": "Poison audit",
+              "minutes": 20,
+              "text": "Outdoors, with the marked flora, pairs locate each poisonous plant on the site from at least a step away and mark it on the plan, with the part the sheet records as toxic. There is no contact. If the flora has none, they audit ornamental planting, since many garden plants are poisonous."
+            },
+            {
+              "title": "Read the sheets",
+              "minutes": 15,
+              "text": "Indoors, for two plants from the audit, students record which parts are poisonous, which toxin, what it does, and which harmless plants it is confused with. Add the library's foxglove sheet as an example of a plant that is both deadly and the source of a heart medicine."
+            },
+            {
+              "title": "A model experiment",
+              "minutes": 25,
+              "text": "Groups set up a dose-response test with a substance that is harmless in ordinary amounts: salt. They put twenty seeds in each of six dishes on paper wetted with the same volume of each solution, cover and label them, and keep them together. They sketch the curve they predict for germination against concentration."
+            },
+            {
+              "title": "The margin",
+              "minutes": 20,
+              "text": "Draw two curves on one axis: benefit against dose, and harm against dose. The gap between them is the safety margin. For foxglove, the example sheet records that the gap is very small and that the physician who introduced it spent ten years on careful dosing. Explain that the amount of an active compound in a wild plant varies with the part, the plant's age and where it grew, so a measure of leaf is not a measure of the compound. Students write why this makes home use of a potent plant dangerous even when a medicine derived from it is well tested."
+            },
+            {
+              "title": "Close",
+              "minutes": 10,
+              "text": "Agree who counts germinated seeds on the third and fifth days and measures root length. State what the finished curve will show: a dose with no visible effect, a dose that harms, and a threshold between."
+            }
+          ],
+          "method": "fair-test",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/shelves/toxic",
+              "label": "The Poison Garden",
+              "why": "Check which plants on the class flora are recorded as poisonous, and which part."
+            },
+            {
+              "href": "/shelves/deadly",
+              "label": "The Locked Case",
+              "why": "Find any plant around the school that can kill, and its look-alikes."
+            },
+            {
+              "href": "/species/digitalis-purpurea",
+              "label": "Foxglove (worked example)",
+              "why": "Read one example of a plant where the healing dose and the deadly dose lie close together."
+            }
+          ],
+          "record": "The site plan marked with poisonous plants and the toxic part of each, the notes from two sheets, the germination counts and root lengths for each concentration, and the dose-response graph when the counts are complete.",
+          "check": [
+            "Students speak of dose and margin and do not sort substances into 'poisonous' and 'safe'.",
+            "Students can explain why the strength of a wild plant cannot be judged by eye or by weight.",
+            "The audit was carried out without anyone touching a marked plant."
+          ],
+          "extend": "Read the cassava sheet as an example of a staple food that is poisonous until processed, and note who worked out the processing.",
+          "adapt": "With no green space, audit indoor and ornamental plants in and around the building from a distance, or work from the list of plants for your school. In bad weather, or for a student who cannot go outside, do the audit from the photographs taken for the class flora.",
+          "safety": [
+            "Poisonous plants are located and photographed from a step away. They are not touched, picked, smelled closely or tasted, and no plant material is brought indoors.",
+            "The model experiment uses table salt and food-safe seed only. No extract of any plant is made and the seedlings are not eaten. No plant or remedy is prepared, tasted, applied or recommended.",
+            "Give a copy of the marked plan to the site manager. Do not remove plants without advice. Wash hands after the audit.",
+            "The marked plans are collected by the teacher at the end, and are not displayed, photographed or taken home."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        }
+      ]
+    },
+    {
+      "id": "g11-u4",
+      "title": "Who decides? A plant under pressure",
+      "question": "When a wild plant is worth money as medicine, who decides how much can be taken?",
+      "weeks": 7,
+      "summary": "Students learn what an IUCN Red List category rests on by counting a plant population themselves, then model what harvesting does to a slow-growing species. The year ends with a hearing on one over-harvested medicinal plant, in which conservation, livelihoods and customary use have to be weighed against each other.",
+      "lessons": [
+        {
+          "slug": "g11-u4-l1-red-list-count",
+          "title": "How rare is rare? Counting for the Red List",
+          "minutes": 90,
+          "setting": "both",
+          "when": "When the chosen plant is easy to recognise",
+          "strand": "seasons",
+          "objective": "Students can estimate the number of mature individuals and the area occupied by one plant population on the site, and use the IUCN Red List categories and criteria to say what evidence a threat category rests on.",
+          "vocabulary": [
+            "Red List",
+            "mature individual",
+            "population decline",
+            "threatened",
+            "Vulnerable",
+            "Data Deficient"
+          ],
+          "materials": [
+            "Quadrats, long tapes and a random number table",
+            "Site plan for each group",
+            "Record sheets",
+            "A one-page summary of the Red List categories and criteria",
+            "Devices with the library open"
+          ],
+          "prep": "Choose one common, distinct plant on the site that grows as separate countable individuals. Prepare the summary page from the IUCN's own published categories and criteria.",
+          "steps": [
+            {
+              "title": "The question",
+              "minutes": 10,
+              "text": "Set out the categories in order: Extinct, Extinct in the Wild, Critically Endangered, Endangered, Vulnerable, Near Threatened, Least Concern, with Data Deficient and Not Evaluated outside the scale. The three in the middle are the threatened categories. A species is placed by measured things: how many mature individuals there are, how fast the number is going down, and how small the range is. Today the class measures those things for one common plant, to learn what the numbers cost to collect."
+            },
+            {
+              "title": "Count",
+              "minutes": 35,
+              "text": "Outdoors, groups map the patches of the chosen plant on the site plan and measure the area occupied. They place at least ten quadrats at random within the patches and count individuals, separating mature plants, those flowering, fruiting or of flowering size, from young ones. They scale up to an estimate of mature individuals for the site and give a range, not a single figure."
+            },
+            {
+              "title": "Apply the criteria",
+              "minutes": 20,
+              "text": "Indoors, give two of the thresholds. Under the criterion for decline, where the cause has not stopped or is not understood, a reduction of at least 30 per cent over ten years or three generations, whichever is the longer, qualifies a species as Vulnerable, 50 per cent as Endangered and 80 per cent as Critically Endangered. Where the cause is understood, reversible and has stopped, the thresholds are higher: 50, 70 and 90 per cent. Under the criterion for very small populations, fewer than 1,000 mature individuals can qualify as Vulnerable. Students list what they would still need in order to apply the first, and say how uncertain their own estimate is. Make clear that the criteria apply to a whole species or region, not to one site."
+            },
+            {
+              "title": "Read real assessments",
+              "minutes": 15,
+              "text": "Students look up the category of ten plants from the list for your school and three from the Vanishing shelf. Many sheets show no category at all: students write “none shown” and do not read it as safe. For each threatened one they note the cause given and sort it: a change in conditions, such as loss of habitat or a shifting climate, or direct taking. The library's goldenseal sheet is an example of the second: listed as Vulnerable, with digging of the root for the herbal trade as a cause."
+            },
+            {
+              "title": "Close",
+              "minutes": 10,
+              "text": "Each student writes why 'Not Evaluated' and 'Data Deficient' do not mean safe, and what kind of evidence would move a species from one category to another."
+            }
+          ],
+          "method": "quadrat",
+          "near": [
+            "plants"
+          ],
+          "library": [
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Read the category and the stated causes of decline for plants the IUCN lists as threatened."
+            },
+            {
+              "href": "/species/hydrastis-canadensis",
+              "label": "Goldenseal (worked example)",
+              "why": "See one example of a medicinal plant listed as Vulnerable through over-harvest."
+            },
+            {
+              "href": "/atlas",
+              "label": "Atlas",
+              "why": "Open the plants recorded around the school and check the category on each sheet, where one is shown."
+            }
+          ],
+          "record": "The site plan with patches mapped, the quadrat counts of mature and young plants, the population estimate with its range, and a table of the looked-up species with category and stated cause.",
+          "check": [
+            "Students give their population estimate as a range and can say where the uncertainty comes from.",
+            "Students can name the measurements a threat category depends on.",
+            "Students do not treat an unassessed species as a safe one."
+          ],
+          "extend": "Repeat the count in a later year with the same quadrat method and work out the percentage change, which is the figure the decline criterion needs.",
+          "adapt": "With no green space, count a pavement or wall plant along a measured length inside the school boundary, or count street trees by size. In bad weather, or for a student who cannot kneel or go outside, count from overhead photographs of the quadrats taken beforehand.",
+          "safety": [
+            "Check the ground for sharp objects, stinging plants and animal mess before kneeling.",
+            "Plants are counted where they grow. Nothing is picked or dug.",
+            "Medicinal plants appear here as conservation cases. No plant or remedy is prepared, tasted, applied or recommended.",
+            "If a threatened or collectable plant grows on the site, its exact position stays in the class journal and is not published."
+          ],
+          "standards": {
+            "ngss": []
+          }
+        },
+        {
+          "slug": "g11-u4-l2-harvest-model",
+          "title": "How much can be taken? A harvest model",
+          "minutes": 90,
+          "setting": "both",
+          "when": "Any time of year",
+          "strand": "webs",
+          "objective": "Students can record the size-class structure of a plant population on the site, build a spreadsheet model of a harvested population, and use it to test which harvest rules a slow-growing plant can sustain.",
+          "vocabulary": [
+            "size class",
+            "recruitment",
+            "sustainable yield",
+            "carrying capacity",
+            "quota",
+            "simulation"
+          ],
+          "materials": [
+            "Tapes, rulers or callipers",
+            "Tally sheets",
+            "The class use table from the first unit",
+            "Devices with a spreadsheet",
+            "A printed outline of the model for groups who need it"
+          ],
+          "prep": "Choose a common tree or long-lived plant on the site that has young and old individuals in view. Build the model once yourself so that you can help with formulas.",
+          "steps": [
+            {
+              "title": "Size classes",
+              "minutes": 25,
+              "text": "Outdoors, groups tally every individual of the chosen species in a set area into three classes, seedling, juvenile and adult, by stem width or height. They draw the bar chart. Explain how to read it: a population with few young plants is not replacing itself, however many adults it has."
+            },
+            {
+              "title": "Which part is taken",
+              "minutes": 10,
+              "text": "Indoors, students sort the medicinal lines of the class use table by the part harvested: leaf, flower, fruit, bark, root or whole plant. Taking the root or the whole plant kills it; stripping bark often does; taking leaves or fruit may not. A slow-growing plant dug for its root is in the worst position. The library's Asian ginseng sheet is an example, listed there as Critically Endangered."
+            },
+            {
+              "title": "Build the model",
+              "minutes": 25,
+              "text": "Groups build a spreadsheet in which next year's population is this year's, plus growth that slows as the population nears the carrying capacity, minus the harvest: N + rN(1 − N ÷ K) − H, and never less than zero. They start at a carrying capacity of 1,000 and run fifty years with a fixed yearly quota of 50 plants, once for a slow plant growing at 5 per cent a year and once for a fast one at 50 per cent. They graph both. The fast plant settles near 890; the slow one is gone in about 25 years."
+            },
+            {
+              "title": "Test solutions",
+              "minutes": 20,
+              "text": "Groups revise the model to test management rules: a lower quota; a harvest that takes a fixed share and not a fixed number; no harvest below a set population; rest years; and replacing part of the demand with cultivated plants. For each they record whether the population stays above half the carrying capacity for fifty years, and the total yield to the harvesters."
+            },
+            {
+              "title": "Limits",
+              "minutes": 10,
+              "text": "Students list what the model leaves out: illegal digging, bad years, the price rising as the plant becomes scarce, the years a plant needs to mature. Explain that under Appendix II of the international convention on trade in endangered species, an exporting country has to show that the trade is not harming the species before it issues permits."
+            }
+          ],
+          "method": "tally-count",
+          "near": [
+            "plants",
+            "trees"
+          ],
+          "library": [
+            {
+              "href": "/species/panax-ginseng",
+              "label": "Asian ginseng (worked example)",
+              "why": "Read one example of a slow-growing root dug from the wild almost to extinction."
+            },
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Find other threatened plants and note which part of each is harvested."
+            },
+            {
+              "href": "/apothecary",
+              "label": "Apothecary",
+              "why": "Check the parts used for the medicinal plants on the class use table."
+            }
+          ],
+          "record": "The size-class tally and bar chart, the spreadsheet with its graphs, and a table of each harvest rule tested with the population after fifty years and the total yield.",
+          "check": [
+            "Students read a size-class chart for recruitment and not just for total numbers.",
+            "Students can explain why the same quota is sustained by the fast plant and collapses the slow one.",
+            "Students state at least two things their model leaves out."
+          ],
+          "extend": "Add random good and bad years to the growth rate and see how often a quota that looked safe on average ends in collapse.",
+          "adapt": "With no green space, tally street trees by trunk width, or use a size-class data set supplied by the teacher. In bad weather, or for a student who cannot go outside, tally from photographs with a scale. A class without spreadsheets runs ten years of the model by calculator in a table.",
+          "safety": [
+            "Plants are measured where they grow. Nothing is dug, cut or stripped.",
+            "The harvest exists on the spreadsheet only. No plant is harvested, and no plant or remedy is prepared, tasted, applied or recommended.",
+            "Check overhead for dead branches before working under trees, and stay out from under them in a strong wind."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-ESS3-3",
+              "HS-LS4-6"
+            ]
+          }
+        },
+        {
+          "slug": "g11-u4-l3-who-decides",
+          "title": "Who decides? A hearing",
+          "minutes": 90,
+          "setting": "indoors",
+          "when": "Any time of year",
+          "strand": "people",
+          "objective": "Students can evaluate competing proposals for managing a wild-harvested medicinal plant against agreed criteria, weighing the survival of the species, livelihoods, customary use and cost, and can justify and refine a decision.",
+          "vocabulary": [
+            "trade-off",
+            "stakeholder",
+            "criteria",
+            "certification",
+            "cultivation",
+            "customary rights"
+          ],
+          "materials": [
+            "A case file for each group: the species sheet with its IUCN category, the Apothecary entry for the use that drives demand, printed without the preparations section, and the class's model results",
+            "Role cards",
+            "A criteria grid for each student"
+          ],
+          "prep": "Choose the case: a threatened medicinal plant from the Vanishing shelf, for which goldenseal and Asian ginseng are the library's examples, or a wild-harvested plant of your own region if it is listed for your school and well documented. Write role cards for wild harvesters whose income depends on the plant, a community with customary use of it, a conservation agency, a company that buys it, growers who propose to cultivate it, and a regulator.",
+          "steps": [
+            {
+              "title": "Evidence in",
+              "minutes": 15,
+              "text": "Groups read the case file and note three things: the plant's category and the stated cause of decline; how strong the evidence is for the use that drives demand, which may be no more than traditional; and what the class's model says about a fixed quota for a slow-growing plant."
+            },
+            {
+              "title": "Proposals",
+              "minutes": 15,
+              "text": "Put five options on the board: a ban on wild harvest; a quota with permits; certified sustainable wild collection, with limits on what is taken, fair pay and traceability; cultivation to replace wild supply; and management by the local community under its customary rights. Each role group prepares a two-minute position."
+            },
+            {
+              "title": "Hearing",
+              "minutes": 25,
+              "text": "Each role group speaks in turn and takes questions from a panel of three students. The teacher chairs and keeps time. Speakers have to cite the case file or the model for any claim about the plant."
+            },
+            {
+              "title": "Weigh",
+              "minutes": 20,
+              "text": "Out of role, the class agrees its criteria and their order of importance: survival of the species in the wild, the harvesters' income, respect for customary use, cost and ease of enforcement, and the risk of pushing the trade out of sight. Each student scores the five options on the grid and writes a decision, with the strongest objection to it."
+            },
+            {
+              "title": "Refine",
+              "minutes": 10,
+              "text": "Students improve their chosen option to answer its strongest objection: for example a quota checked by size-class counts, or a ban paired with cultivated supply and income for harvesters during the change."
+            },
+            {
+              "title": "Close",
+              "minutes": 5,
+              "text": "Ask who had no voice in the room. List who decides in practice: national law, international agreements, the owners of the land, and the buyers."
+            }
+          ],
+          "method": "evidence-review",
+          "near": [],
+          "library": [
+            {
+              "href": "/shelves/endangered",
+              "label": "The Vanishing",
+              "why": "Choose the case species and read its category and causes of decline."
+            },
+            {
+              "href": "/species/hydrastis-canadensis",
+              "label": "Goldenseal (worked example)",
+              "why": "Use one documented case of over-harvest and trade controls to build the case file."
+            },
+            {
+              "href": "/apothecary",
+              "label": "Apothecary",
+              "why": "Check how well supported the use is that creates the demand."
+            }
+          ],
+          "record": "Each student's criteria grid with scores, the written decision with its strongest objection, and the refined proposal.",
+          "check": [
+            "Students score options against stated criteria and can say which criterion decided their choice.",
+            "Decisions name who bears the cost, not only what happens to the plant.",
+            "Students support claims about the plant from the case file or the model."
+          ],
+          "extend": "Write a one-page briefing for a real decision-maker of the student's choice, setting out the recommended option and its main trade-off. If it is sent, the teacher sends it, in the school's name, without the student's full name or contact details.",
+          "adapt": "The lesson is indoors and is not affected by weather. A student who prefers not to speak in role acts as clerk to the panel, recording the criteria and the scores.",
+          "safety": [
+            "The case concerns trade in a medicinal plant. No plant or remedy is prepared, tasted, applied, used or recommended.",
+            "Role cards describe positions, not real named people or communities.",
+            "Apothecary entries are printed with the preparation and amount lines removed, and no dose or method of preparation is copied into notes.",
+            "Anything sent to a person outside the school goes through the teacher and under the school's name."
+          ],
+          "standards": {
+            "ngss": [
+              "HS-LS2-7",
+              "HS-ETS1-3"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
