@@ -1,0 +1,28 @@
+# The Nature Library: the parts of the Supabase project's settings that are kept in the repo.
+# Only what is declared here is ever pushed (`supabase config push`); everything else on the project is left alone.
+# Preview first with `supabase config diff` (read-only).
+project_id = "gsatvuoprpnewjsdascf"
+
+# The sign-in emails, in the library's own name and voice. Each carries a link (opens the journal on that device)
+# and a code (for the app on a phone's home screen, where a link would open in the browser instead).
+[auth.email.template.magic_link]
+subject = "Your sign-in link for The Nature Library"
+content_path = "./supabase/templates/magic_link.html"
+
+# a reader's very first sign-in is sent with this template, not the one above
+[auth.email.template.confirmation]
+subject = "Welcome to The Nature Library: confirm your email"
+content_path = "./supabase/templates/confirmation.html"
+
+# The sender. Without this block the emails come from Supabase's shared mailer ("Supabase Auth"), which sends two an hour
+# and only to members of the Supabase project, so readers do not receive them at all. To switch on:
+#   1. create a Resend account, add the domain thenaturelibrary.org and the DNS records it lists (at name.com)
+#   2. export RESEND_API_KEY=... in the shell, uncomment the block, and run `supabase config push`
+# [auth.email.smtp]
+# enabled = true
+# host = "smtp.resend.com"
+# port = 465
+# user = "resend"
+# pass = "env(RESEND_API_KEY)"
+# admin_email = "journal@thenaturelibrary.org"
+# sender_name = "The Nature Library"

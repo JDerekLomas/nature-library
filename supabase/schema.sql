@@ -136,8 +136,8 @@ alter table public.activity enable row level security;
 
 drop policy if exists "own profile" on public.profiles;
 create policy "own profile" on public.profiles for all using (auth.uid() = id) with check (auth.uid() = id);
+-- no table-level policy for public profiles: a row holds the reader's home place. Public fields go through public_profile().
 drop policy if exists "public profiles" on public.profiles;
-create policy "public profiles" on public.profiles for select using (is_public);
 
 do $$ declare t text; begin
   foreach t in array array['outings','dives','sightings','garden_plants','activity'] loop
@@ -156,6 +156,14 @@ language sql stable security definer set search_path = public as $$
   group by s.inat_id, case when s.inat_id is null then s.sci end
 $$;
 
+create or replace function public.public_profile(p_handle text)
+returns table (display_name text, handle text, avatar_url text, bio text, created_at timestamptz)
+language sql stable security definer set search_path = public as $$
+  select p.display_name, p.handle, p.avatar_url, p.bio, p.created_at
+  from profiles p
+  where p.handle = p_handle and p.is_public
+$$;
+
 create or replace function public.public_counts(p_handle text)
 returns table (dives bigint, outings bigint, plants bigint)
 language sql stable security definer set search_path = public as $$
@@ -167,12 +175,30 @@ $$;
 
 grant execute on function public.public_collection(text) to anon, authenticated;
 grant execute on function public.public_counts(text) to anon, authenticated;
+grant execute on function public.public_profile(text) to anon, authenticated;
+
+-- ---------- leaving: a reader deletes their own account (everything of theirs cascades from auth.users) ----------
+create or replace function public.delete_my_account() returns void
+language plpgsql security definer set search_path = public as $$
+begin
+  if auth.uid() is null then
+    raise exception 'not signed in';
+  end if;
+  delete from auth.users where id = auth.uid();
+end $$;
+revoke all on function public.delete_my_account() from public, anon;
+grant execute on function public.delete_my_account() to authenticated;
 
 -- ---------- readers' own photographs ----------
-insert into storage.buckets (id, name, public) values ('sightings', 'sightings', true) on conflict (id) do nothing;
+insert into storage.buckets (id, name, public, file_size_limit, allowed_mime_types)
+values ('sightings', 'sightings', true, 8 * 1024 * 1024, array['image/jpeg', 'image/png', 'image/webp'])
+on conflict (id) do update set file_size_limit = excluded.file_size_limit, allowed_mime_types = excluded.allowed_mime_types;
 drop policy if exists "upload own photos" on storage.objects;
 create policy "upload own photos" on storage.objects for insert to authenticated
   with check (bucket_id = 'sightings' and (storage.foldername(name))[1] = auth.uid()::text);
+drop policy if exists "read own photos" on storage.objects;
+create policy "read own photos" on storage.objects for select to authenticated
+  using (bucket_id = 'sightings' and (storage.foldername(name))[1] = auth.uid()::text);
 drop policy if exists "delete own photos" on storage.objects;
 create policy "delete own photos" on storage.objects for delete to authenticated
   using (bucket_id = 'sightings' and (storage.foldername(name))[1] = auth.uid()::text);

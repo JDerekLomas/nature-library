@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light" />
+    <title>The Nature Library</title>
+  </head>
+  <body style="margin:0;padding:0;background:#ede7d7;">
+    <div style="display:none;max-height:0;overflow:hidden;opacity:0;">Your sign-in link and code for The Nature Library.</div>
+    <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#ede7d7;">
+      <tr>
+        <td align="center" style="padding:32px 16px;">
+          <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:520px;background:#f6f1e4;border:1px solid #1b1d16;">
+            <tr>
+              <td style="padding:28px 32px 8px 32px;font-family:Georgia,'Times New Roman',serif;color:#1b1d16;">
+                <p style="margin:0;font-size:22px;line-height:1.2;">The Nature Library</p>
+                <p style="margin:6px 0 0 0;font-family:'Courier New',monospace;font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#45463a;">Every living thing</p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:8px 32px 0 32px;"><div style="border-top:3px double #1b1d16;font-size:0;line-height:0;">&nbsp;</div></td>
+            </tr>
+            <tr>
+              <td style="padding:24px 32px 8px 32px;font-family:Georgia,'Times New Roman',serif;color:#1b1d16;">
+                <h1 style="margin:0 0 12px 0;font-size:26px;line-height:1.2;font-weight:normal;">Open your field journal</h1>
+                <p style="margin:0 0 22px 0;font-size:16px;line-height:1.55;color:#45463a;">Here is the sign-in you asked for. The button opens your journal on this device.</p>
+                <table role="presentation" cellpadding="0" cellspacing="0">
+                  <tr>
+                    <td style="background:#2e4a32;">
+                      <a href="{{ .RedirectTo }}&token_hash={{ .TokenHash }}&type=email" style="display:inline-block;padding:14px 26px;font-family:Georgia,'Times New Roman',serif;font-size:17px;color:#f6f1e4;text-decoration:none;">Sign in to The Nature Library</a>
+                    </td>
+                  </tr>
+                </table>
+                <p style="margin:26px 0 8px 0;font-size:15px;line-height:1.55;color:#45463a;">Using the app from your phone&rsquo;s home screen? Type this code there instead:</p>
+                <p style="margin:0 0 6px 0;font-family:'Courier New',monospace;font-size:28px;letter-spacing:6px;color:#1b1d16;">{{ .Token }}</p>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:18px 32px 28px 32px;font-family:Georgia,'Times New Roman',serif;">
+                <p style="margin:0;padding-top:16px;border-top:1px solid #c9bb92;font-size:13px;line-height:1.55;color:#6b6a58;">The link and the code work once and expire in an hour. If you did not ask to sign in, you can ignore this email: nobody can open your journal without it.</p>
+              </td>
+            </tr>
+          </table>
+          <p style="margin:16px 0 0 0;font-family:Georgia,'Times New Roman',serif;font-size:12px;color:#6b6a58;">
+            <a href="https://thenaturelibrary.org" style="color:#6b6a58;">thenaturelibrary.org</a>
+          </p>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
