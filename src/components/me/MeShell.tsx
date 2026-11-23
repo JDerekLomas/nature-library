@@ -5,21 +5,21 @@ import { usePathname } from "next/navigation";
 import type { User } from "@supabase/supabase-js";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp } from "@/i18n/config";
-import { ACCOUNTS_ON } from "@/lib/me/supabase";
-import { useProfile, useTally, useUser, type Profile } from "@/lib/me/session";
-import type { SightingRow, Tally } from "@/lib/me/naturalist";
+import { useEffect, useState } from "react";
+import { ACCOUNTS_ON, sessionUid } from "@/lib/me/supabase";
+import { useProfile, useTally, useUser, type FullTally, type Profile } from "@/lib/me/session";
 
 export interface Me {
   user: User;
   profile: Profile | null;
   reloadProfile: () => Promise<void>;
-  tally: (Tally & { rows: SightingRow[]; saved: number }) | null;
+  tally: FullTally | null;
   reload: () => Promise<void>;
 }
 
-const TABS = ["overview", "collection", "map", "journal", "birding", "dives", "garden", "saved", "settings"] as const;
+const TABS = ["overview", "collection", "map", "journal", "birding", "dives", "garden", "saved", "offline", "settings"] as const;
 const HREF: Record<(typeof TABS)[number], string> = {
-  overview: "/me", collection: "/me/collection", map: "/me/map", journal: "/me/journal", saved: "/me/saved", birding: "/me/birding", dives: "/me/dives", garden: "/me/garden", settings: "/me/settings",
+  overview: "/me", collection: "/me/collection", map: "/me/map", journal: "/me/journal", saved: "/me/saved", birding: "/me/birding", dives: "/me/dives", garden: "/me/garden", offline: "/me/offline", settings: "/me/settings",
 };
 
 /** Frame for every page of the reader's journal: the sign-in gate and the tab bar. */
@@ -30,6 +30,14 @@ export default function MeShell({ children }: { children: (me: Me) => React.Reac
   const user = useUser();
   const [profile, reloadProfile] = useProfile(user);
   const [tally, reload] = useTally(user);
+
+  // there is signal but the journal could not be read: most likely the sign-in has lapsed on this device
+  const [lapsed, setLapsed] = useState(false);
+  const fromDevice = !!tally?.offline;
+  useEffect(() => {
+    if (!fromDevice || navigator.onLine === false) return setLapsed(false);
+    sessionUid().then((id) => setLapsed(!id));
+  }, [fromDevice]);
 
   const bare = path.replace(/^\/(es)(?=\/|$)/, "") || "/";
   const active = TABS.slice().reverse().find((k) => bare === HREF[k] || (k !== "overview" && bare.startsWith(HREF[k])));
@@ -69,9 +77,20 @@ export default function MeShell({ children }: { children: (me: Me) => React.Reac
             }`}
           >
             {t.tabs[k]}
+            {k === "offline" && tally && tally.pending > 0 && <span className="ml-1.5 inline-block min-w-[1.25rem] text-center text-[0.7rem] bg-moss text-paper rounded-full px-1">{tally.pending}</span>}
           </Link>
         ))}
       </nav>
+      {tally?.offline && (
+        <p className="mt-4 text-sm text-ink-2 border-l-2 border-ochre pl-3">
+          {t.loadError}{" "}
+          {lapsed && (
+            <Link href={`${lp(lang, "/signin")}?next=${encodeURIComponent(path)}`} className="underline text-ink">
+              {t.signInAgain}
+            </Link>
+          )}
+        </p>
+      )}
       <div className="pt-8 pb-10">{children({ user, profile, reloadProfile, tally, reload })}</div>
     </div>
   );

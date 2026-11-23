@@ -2,27 +2,15 @@
 
 /* eslint-disable @next/next/no-img-element */
 import { useEffect, useMemo, useRef, useState } from "react";
-import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp } from "@/i18n/config";
-import { useUser, uploadPhoto } from "@/lib/me/session";
-import { addSightings, locate, localNow, type Reward as R, type Taxon } from "@/lib/me/actions";
+import { useUser } from "@/lib/me/session";
+import { localNow, newEntryId, record, type Reward as R, type Taxon } from "@/lib/me/actions";
+import { reverseName } from "@/lib/places";
+import PlaceField from "@/components/near/PlaceField";
 import TaxonPicker from "./TaxonPicker";
 import Reward from "./Reward";
-
-const MapView = dynamic(() => import("./MapView"), { ssr: false });
-
-/** Place name for a point, in the reader's language. */
-async function placeName(lat: number, lon: number, lang: string) {
-  try {
-    const r = await fetch(`https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lon}&localityLanguage=${lang}`);
-    const j = await r.json();
-    return [j.locality || j.city, j.principalSubdivision, j.countryName].filter(Boolean).join(", ");
-  } catch {
-    return "";
-  }
-}
 
 /**
  * One find, photograph first: the photo's own location and time fill the form (then the photo is re-saved without them),
@@ -40,7 +28,9 @@ export default function SightingForm({
   onClose?: () => void;
 }) {
   const lang = useLang();
-  const t = useT().me;
+  const T = useT();
+  const t = T.me;
+  const useNear = T.near;
   const c = t.camera;
   const user = useUser();
   const fileInput = useRef<HTMLInputElement>(null);
@@ -52,10 +42,12 @@ export default function SightingForm({
   const [notes, setNotes] = useState("");
   const [file, setFile] = useState<Blob | null>(photo ?? null);
   const [exifNote, setExifNote] = useState<string | null>(null);
-  const [showMap, setShowMap] = useState(false);
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [done, setDone] = useState<R[] | null>(null);
+  const [queued, setQueued] = useState(false);
+  const [badPhoto, setBadPhoto] = useState(false);
+  const entryId = useRef(newEntryId()); // one id per find: pressing Save again after a failure cannot log it twice
   const preview = useMemo(() => (file ? URL.createObjectURL(file) : null), [file]);
   useEffect(() => () => void (preview && URL.revokeObjectURL(preview)), [preview]);
 
@@ -74,7 +66,7 @@ export default function SightingForm({
       if (typeof x?.latitude === "number" && typeof x?.longitude === "number") {
         const p = { lat: +x.latitude.toFixed(4), lon: +x.longitude.toFixed(4) };
         setGeo(p);
-        const name = await placeName(p.lat, p.lon, lang);
+        const name = await reverseName(p.lat, p.lon, lang);
         if (name) setPlace((cur) => cur || name);
         notes.unshift(c.located(name));
       } else notes.push(c.noGps);
@@ -90,22 +82,10 @@ export default function SightingForm({
 
   const pick = async (f: File | undefined | null) => {
     if (!f) return;
+    setBadPhoto(false);
+    setErr(null);
     setFile(f);
     readPhoto(f);
-  };
-
-  const here = async () => {
-    try {
-      const p = await locate();
-      setGeo({ lat: p.lat, lon: p.lon });
-      if (p.place && !place) setPlace(p.place);
-    } catch {}
-  };
-
-  const pinned = async (p: { lat: number; lon: number }) => {
-    setGeo(p);
-    const name = await placeName(p.lat, p.lon, lang);
-    if (name) setPlace(name);
   };
 
   const save = async (e: React.FormEvent) => {
@@ -115,13 +95,23 @@ export default function SightingForm({
     setBusy(true);
     setErr(null);
     try {
-      const photo_url = file ? await uploadPhoto(file, user.id) : null;
-      const r = await addSightings([
-        { taxon, seen_at: new Date(when).toISOString(), place, lat: geo?.lat, lon: geo?.lon, count: count ? Number(count) : null, notes, photo_url, source },
-      ]);
-      setDone(r);
+      const seen = new Date(when);
+      const r = await record({
+        id: entryId.current,
+        kind: "sighting",
+        title: taxon.common ?? taxon.sci,
+        photo: file,
+        sightings: [{ taxon, seen_at: (isNaN(+seen) ? new Date() : seen).toISOString(), place, lat: geo?.lat, lon: geo?.lon, count: count ? Number(count) : null, notes, source }],
+      });
+      setQueued(r.queued);
+      setDone(r.rewards);
     } catch (e) {
-      setErr((e as Error).message);
+      const m = (e as Error).message;
+      // a photograph the browser cannot read must not hold the sighting hostage
+      if (file && /unreadable|encode|load failed/i.test(m)) {
+        setBadPhoto(true);
+        setErr(c.badPhoto);
+      } else setErr(m);
     } finally {
       setBusy(false);
     }
@@ -131,10 +121,13 @@ export default function SightingForm({
     return (
       <div>
         <Reward rewards={done} />
+        {queued && <p className="text-sm text-moss mt-3">{useNear.offline.queued}</p>}
         <div className="mt-5 flex gap-3">
           <button
             className="btn"
             onClick={() => {
+              entryId.current = newEntryId();
+              setQueued(false);
               setDone(null);
               setTaxon(given);
               setCount("");
@@ -155,7 +148,7 @@ export default function SightingForm({
     );
 
   return (
-    <form onSubmit={save} className="grid gap-5">
+    <form onSubmit={save} className="grid grid-cols-1 gap-5">
       {/* the photograph */}
       <div>
         <input ref={fileInput} type="file" accept="image/*,.heic,.heif" className="hidden" onChange={(e) => pick(e.target.files?.[0])} />
@@ -165,6 +158,18 @@ export default function SightingForm({
             <div className="min-w-0">
               <button type="button" onClick={() => fileInput.current?.click()} className="link-ink text-sm">
                 {c.retake}
+              </button>
+              <button
+                type="button"
+                onClick={() => {
+                  setFile(null);
+                  setExifNote(null);
+                  setBadPhoto(false);
+                  setErr(null);
+                }}
+                className={`link-ink text-sm ml-4 ${badPhoto ? "text-stamp" : "text-ink-2"}`}
+              >
+                {c.remove}
               </button>
               {exifNote && <p className="text-sm text-moss mt-2 leading-snug">{exifNote}</p>}
               <p className="text-xs text-ink-2 mt-2 leading-snug">{c.stripped}</p>
@@ -189,7 +194,11 @@ export default function SightingForm({
       {!given && (
         <div className="field">
           <span>{c.whatIsIt}</span>
-          <TaxonPicker onPick={setTaxon} placeholder={t.form.speciesPh} />
+          <TaxonPicker
+            onPick={setTaxon}
+            placeholder={t.form.speciesPh}
+            onFreeText={(name) => setTaxon({ inat_id: null, sci: name, common: null, grp: "other", img: null, observations: null, iucn: null })}
+          />
           <Link href={lp(lang, "/identify")} className="text-xs link-ink mt-1.5 inline-block normal-case tracking-normal font-serif text-ink-2">
             {c.unsure}
           </Link>
@@ -216,29 +225,7 @@ export default function SightingForm({
       </div>
 
       {/* where */}
-      <div className="field">
-        <span>{t.form.where}</span>
-        <div className="flex gap-2">
-          <input value={place} onChange={(e) => setPlace(e.target.value)} placeholder={t.form.wherePh} className="flex-1 min-w-0" />
-          <button type="button" onClick={here} className="btn !px-3 shrink-0 !text-sm" aria-label={t.form.here} title={t.form.here}>
-            ⌖ <span className="hidden sm:inline">{t.form.here}</span>
-          </button>
-          <button type="button" onClick={() => setShowMap((s) => !s)} className={`btn !px-3 shrink-0 !text-sm ${geo ? "!border-moss text-moss" : ""}`}>
-            {geo ? "✓" : "◎"} <span className="hidden sm:inline">{showMap ? c.hideMap : c.showMap}</span>
-          </button>
-        </div>
-        {showMap && (
-          <div className="mt-2">
-            <MapView pick={geo} onPick={pinned} height={260} />
-            <small className="block text-xs text-ink-2 mt-1 normal-case tracking-normal font-serif">{c.pin}</small>
-          </div>
-        )}
-        {geo && !showMap && (
-          <small className="block text-xs text-moss mt-1 normal-case tracking-normal font-serif">
-            {geo.lat.toFixed(3)}, {geo.lon.toFixed(3)}
-          </small>
-        )}
-      </div>
+      <PlaceField label={t.form.where} place={place} geo={geo} onPlace={setPlace} onGeo={setGeo} placeholder={t.form.wherePh} />
 
       <label className="field">
         <span>{t.form.notes}</span>

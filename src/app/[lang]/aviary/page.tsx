@@ -1,9 +1,9 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { CODEX, codexIn } from "@/lib/codex";
+import { CODEX_IDS, codexIn } from "@/lib/codex";
 import SpecimenCard from "@/components/SpecimenCard";
 import { toCard } from "@/lib/cards";
-import BirdsNear from "./BirdsNear";
+import LifeNear from "@/components/near/LifeNear";
 import { BIRD_COUNT } from "@/lib/birds";
 import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
@@ -23,7 +23,6 @@ export default async function Aviary({ params, searchParams }: { params: Promise
   const shown = r ? birds.filter((b) => b.regions?.includes(r)) : birds;
   const orderOf = (b: (typeof birds)[number]) => b.animal?.order ?? b.ancestors?.find((a) => a.rank === "order")?.name ?? "Other";
   const orders = [...new Set(shown.map(orderOf))].sort((a, b) => (a === "Passeriformes" ? -1 : b === "Passeriformes" ? 1 : a.localeCompare(b)));
-  const codexIds = Object.fromEntries(CODEX.filter((e) => e.inatId).map((e) => [e.inatId!, e.slug]));
 
   return (
     <div className="mx-auto max-w-[1320px] px-4 sm:px-6 pt-10">
@@ -41,7 +40,7 @@ export default async function Aviary({ params, searchParams }: { params: Promise
         <span className="label text-ink-2 hidden sm:block">eBird / Clements</span>
       </Link>
       <div className="mt-8">
-        <BirdsNear codex={codexIds} />
+        <LifeNear room="aviary" codex={CODEX_IDS} night sounds byMonth radius={25} />
       </div>
 
       <div className="double-rule mt-12 pt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">

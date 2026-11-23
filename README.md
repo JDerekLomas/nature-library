@@ -19,6 +19,29 @@ A library of living things, built as a sister to the [Source Library](https://so
 | Garden Planner | `/grow` | Reads ten years of local weather (Open-Meteo ERA5) to find your hardiness zone, then lists the codex plants you can grow. |
 | Corrections | `/about/corrections` | Every statement changed when the codex was fact-checked, with its source. |
 
+Every field room (Aviary, Aquarium, Bestiary, Herbarium) has an "around a place" panel: search a town, reef, reserve or dive site, use the device's position or pin a map, and see the species recorded there, group by group (`src/components/near`, `src/lib/near.ts`, `src/lib/places.ts`). The same panel sits inside the dive log and the birding outing, where a tap adds the species to the entry.
+
+## Field journal, offline and the phone app
+
+The signed-in area (`/me`) keeps a journal of sightings, birding outings, a dive log and a garden (Supabase; schema in `supabase/schema.sql`, later changes in `supabase/00N_*.sql`).
+
+- **Installable.** The site is a web app (`src/app/manifest.ts`, `public/sw.js`): on an iPhone, Safari → Share → Add to Home Screen. Sign in there with the code from the email (a link would open in Safari, which does not share its storage with the home-screen app).
+- **iPhone app.** `ios-app/` holds the native shell for the App Store (Capacitor); see its README. Its screens are this site's, including the tab bar shown in app mode (`src/components/offline/AppBar.tsx`).
+- **Works with no signal.** Entries are written with an id made on the device and go through an outbox (`src/lib/offline/outbox.ts`): sent at once when there is a connection, otherwise kept in IndexedDB and sent on the next launch or when the connection returns. Retries cannot duplicate an entry.
+- **Field packs.** `/me/offline` downloads the species lists for a place, with pictures, so the guides and the species picker work offline.
+- **Maps.** Leaflet with OpenStreetMap tiles (set `NEXT_PUBLIC_MAP_TILES` and `NEXT_PUBLIC_MAP_ATTRIBUTION` to use another provider). Tiles are kept as they are viewed; OpenStreetMap does not allow bulk downloads, so with no signal the map falls back to coastlines the site carries itself (`public/offline/land-50m.json`).
+- **Sign-in emails.** Templates are in `supabase/templates`; `supabase/config.toml` declares them and the (commented) custom SMTP sender. Preview with `supabase config diff`, apply with `supabase config push`. The Supabase project is shared with other sites, so its email templates are too.
+- **Google sign-in** uses Google's own button on the site when `NEXT_PUBLIC_GOOGLE_CLIENT_ID` is set (and the site's origins are listed under "Authorized JavaScript origins" for that client); otherwise the redirect flow.
+
+## The Nature Library School
+
+`/school` is a nature curriculum from Kindergarten to Grade 12 (13 years, 156 lesson plans, 25 field methods) and a portal for the schools that use it.
+
+- **Curriculum.** `data/school/framework.json` (strands, age bands, each year's theme), `data/school/methods.json` (the observation toolkit) and one file per year in `data/school/grades/`. The format and the writing rules are in `data/school/SCHEMA.md`. `node scripts/build-school.mjs` validates every lesson (structure, links into the library, safety and season wording) and writes `data/school.built.json`, which the pages read.
+- **Place-neutral.** Lessons name no fixed species. Each lesson page lists what is recorded around the school from the same location panel the rooms use, so the curriculum works in any country.
+- **Portal** (`/school/portal`, `src/components/school`). A teacher registers an institution, creates classes, keeps each class's journal and ticks off lessons. Younger pupils have no accounts and appear only as labels the teacher types; older students can join a class with its code. Tables and access rules are in `supabase/004_school.sql`.
+- **Testing the access rules.** The SQL files can be run in a local Postgres (PGlite) with stand-ins for Supabase's `auth` and `storage` schemas and exercised as different users; that is how the row-level-security rules were checked before being applied.
+
 Species pages:
 
 - `/species/[slug]`: hand-edited codex sheets (~790).

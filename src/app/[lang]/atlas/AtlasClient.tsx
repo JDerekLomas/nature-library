@@ -5,7 +5,8 @@ import Link from "next/link";
 import Globe from "@/components/Globe";
 import { atlasTree, pathTo } from "@/lib/atlas-tree";
 import { useLang, useT } from "@/i18n/LangProvider";
-import { lp, LOCALE, type Lang } from "@/i18n/config";
+import { lp, LOCALE } from "@/i18n/config";
+import { fmtCoord as fmt, radiusFor, searchPlaces, type PlaceHit as Hit } from "@/lib/places";
 
 interface SpeciesCount {
   count: number;
@@ -25,19 +26,6 @@ interface Where {
   kind?: string;
 }
 
-interface Hit {
-  label: string;
-  sub: string;
-  lon: number;
-  lat: number;
-  kind: string;
-  country?: string;
-  extent?: [number, number, number, number]; // w, n, e, s
-  admin?: 0 | 10 | 20;
-}
-
-const fmt = (lon: number, lat: number) => `${Math.abs(lat).toFixed(3)}°${lat >= 0 ? "N" : "S"}, ${Math.abs(lon).toFixed(3)}°${lon >= 0 ? "E" : "W"}`;
-
 const PLACES: { name: string; es: string; ll: [number, number] }[] = [
   { name: "Amazon basin", es: "Cuenca amazónica", ll: [-62, -3.5] },
   { name: "Indus delta", es: "Delta del Indo", ll: [67.5, 24.4] },
@@ -50,68 +38,6 @@ const PLACES: { name: string; es: string; ll: [number, number] }[] = [
 ];
 
 const RADII = [2, 5, 10, 25, 50, 200];
-
-// how far around a named point to look, by the kind of place it is
-function radiusFor(kind: string, extent?: Hit["extent"]) {
-  if (extent) {
-    const [w, n, e, s] = extent;
-    const km = Math.hypot((e - w) * 111 * Math.cos((((n + s) / 2) * Math.PI) / 180), (n - s) * 111) / 2;
-    return Math.max(2, Math.min(200, Math.round(km)));
-  }
-  if (/village|hamlet|locality|neighbourhood|suburb|house|isolated/.test(kind)) return 5;
-  if (/town/.test(kind)) return 10;
-  if (/city/.test(kind)) return 25;
-  return 10;
-}
-
-const ADMIN: Record<string, 0 | 10 | 20> = { country: 0, state: 10, county: 20, district: 20 };
-
-async function searchPlaces(q: string, signal: AbortSignal, lang: Lang, coordLabel: string, kinds: Record<string, string>): Promise<Hit[]> {
-  const coord = q.match(/^\s*(-?\d+(?:\.\d+)?)\s*[, ]\s*(-?\d+(?:\.\d+)?)\s*$/);
-  if (coord) {
-    const lat = Number(coord[1]);
-    const lon = Number(coord[2]);
-    if (Math.abs(lat) <= 90 && Math.abs(lon) <= 180) return [{ label: fmt(lon, lat), sub: coordLabel, lon, lat, kind: "point" }];
-  }
-  const [photon, meteo] = await Promise.all([
-    fetch(`https://photon.komoot.io/api/?q=${encodeURIComponent(q)}&limit=8&lang=${lang === "es" ? "default" : "en"}`, { signal })
-      .then((r) => r.json())
-      .catch(() => ({ features: [] })),
-    fetch(`https://geocoding-api.open-meteo.com/v1/search?name=${encodeURIComponent(q)}&count=6&language=${lang}`, { signal })
-      .then((r) => r.json())
-      .catch(() => ({ results: [] })),
-  ]);
-  const hits: Hit[] = [];
-  for (const f of photon.features ?? []) {
-    const p = f.properties ?? {};
-    if (p.osm_key === "amenity" || p.osm_key === "shop" || p.osm_key === "building" || p.type === "house" && p.osm_key !== "place" && p.osm_key !== "historic" && p.osm_key !== "leisure") continue;
-    const kind = p.type === "other" || p.type === "house" ? p.osm_value : p.type;
-    hits.push({
-      label: p.name,
-      sub: [kinds[kind] ?? kind?.replace(/_/g, " "), [p.county, p.state, p.country].filter((x: string) => x && x !== p.name).join(", ")].filter(Boolean).join(" · "),
-      lon: f.geometry.coordinates[0],
-      lat: f.geometry.coordinates[1],
-      kind: kind ?? "place",
-      country: p.countrycode,
-      extent: p.extent,
-      admin: ADMIN[p.type],
-    });
-  }
-  for (const m of meteo.results ?? []) {
-    if (hits.some((h) => (Math.abs(h.lat - m.latitude) < 0.05 && Math.abs(h.lon - m.longitude) < 0.05) || (h.label === m.name && h.country?.toUpperCase() === m.country_code && Math.abs(h.lat - m.latitude) < 3))) continue;
-    const kind = m.feature_code?.startsWith("PPL") ? (m.population > 100000 ? "city" : m.population > 10000 ? "town" : "village") : m.feature_code === "PCLI" ? "country" : "place";
-    hits.push({
-      label: m.name,
-      sub: [kinds[kind] ?? kind, [m.admin2, m.admin1, m.country].filter(Boolean).join(", ")].join(" · "),
-      lon: m.longitude,
-      lat: m.latitude,
-      kind,
-      country: m.country_code,
-      admin: kind === "country" ? 0 : undefined,
-    });
-  }
-  return hits.slice(0, 10);
-}
 
 /** The iNaturalist standard place (official boundary) at a point, at the wanted admin level. */
 async function boundaryAt(lat: number, lon: number, level: 0 | 10 | 20) {

@@ -11,6 +11,8 @@ export { GERARD_BOOK, gerardPage, gerardUrl } from "./gerard-urls";
 
 const bySlug = new Map(CODEX.map((e) => [e.slug, e]));
 const byInat = new Map(CODEX.filter((e) => e.inatId).map((e) => [e.inatId!, e]));
+/** iNaturalist taxon id → codex slug, for client panels that list live species and want the library's own sheet when it has one. */
+export const CODEX_IDS: Record<number, string> = Object.fromEntries(CODEX.filter((e) => e.inatId).map((e) => [e.inatId!, e.slug]));
 
 export const getEntry = (slug: string) => bySlug.get(slug);
 export const getByInat = (id: number) => byInat.get(id);

@@ -124,3 +124,53 @@ img { image-rendering: auto; }
 .chip { border: 1px solid var(--rule); padding: .3rem .7rem; font-size: .85rem; white-space: nowrap; transition: border-color .15s, background-color .15s; }
 .chip:hover { border-color: var(--ink); }
 .chip[aria-pressed="true"] { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* TAE's logo (black on transparent) as a mask, so it takes the ink colour */
+.tae-logo { background-color: currentColor; -webkit-mask: url(/brand/tae.png) center / contain no-repeat; mask: url(/brand/tae.png) center / contain no-repeat; }
+
+/* soften OpenStreetMap's colours toward the paper palette */
+.nl-tiles { filter: saturate(0.6) sepia(0.12) brightness(1.02); }
+
+/* ---- the installed app: a tab bar for the field tools, on phone-sized screens only ---- */
+.nl-appbar { display: none; }
+@media (max-width: 820px) and (display-mode: standalone) {
+  .nl-appbar { display: grid; }
+  body { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px)); }
+}
+@media (max-width: 820px) {
+  html.nl-app .nl-appbar { display: grid; }
+  html.nl-app body { padding-bottom: calc(3.75rem + env(safe-area-inset-bottom, 0px)); }
+}
+.nl-appbar {
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 60;
+  grid-template-columns: repeat(5, 1fr); align-items: end;
+  background: color-mix(in srgb, var(--paper) 94%, transparent); backdrop-filter: blur(8px);
+  border-top: 1px solid var(--ink); padding: .3rem .25rem calc(.3rem + env(safe-area-inset-bottom, 0px));
+}
+.nl-appbar a { display: flex; flex-direction: column; align-items: center; gap: .15rem; padding: .3rem 0; color: var(--ink-2); font-family: var(--font-plex-mono), monospace; font-size: .56rem; letter-spacing: .1em; text-transform: uppercase; -webkit-tap-highlight-color: transparent; }
+.nl-appbar a[aria-current="page"] { color: var(--moss); }
+.nl-appbar a.nl-appbar-log svg { width: 2.5rem; height: 2.5rem; padding: .55rem; margin-top: -1.1rem; border-radius: 50%; background: var(--moss); color: var(--paper); box-shadow: 0 4px 12px -4px #0008; }
+.nl-appbar a.nl-appbar-log { color: var(--moss); }
+/* in the app, taps should feel like taps: no grey flash, no accidental text selection on controls, no rubber-band zoom on inputs */
+@media (display-mode: standalone) { button, .btn, .chip, nav a { -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; } }
+html.nl-app button, html.nl-app .btn, html.nl-app .chip, html.nl-app nav a { -webkit-tap-highlight-color: transparent; -webkit-user-select: none; user-select: none; }
+/* in the app on a phone the long site footer gives way to the tab bar (its links stay reachable from Settings and About) */
+@media (max-width: 820px) and (display-mode: standalone) { body > footer, body footer.mt-24 { display: none; } }
+@media (max-width: 820px) { html.nl-app body footer.mt-24 { display: none; } }
+/* beyond the edge of the world, and before tiles arrive, the map shows sea rather than Leaflet's default grey */
+.leaflet-container { background: #cfdcd8; }
+
+/* a lesson plan on paper: the plan itself, without the site around it */
+@media print {
+  header, footer, .nl-appbar, nav[aria-label], [role="status"] { display: none !important; }
+  body { background: #fff !important; }
+  .school-lesson { max-width: none !important; padding: 0 !important; font-size: 11pt; }
+  .school-lesson a { text-decoration: none; }
+  .school-lesson .specimen-label { outline: none; }
+  .school-lesson li, .school-lesson section { break-inside: avoid; }
+}
+
+/* study view (a class in the Apothecary): preparation and dose details give way to a note saying why */
+.study-note { display: none; }
+html[data-study] .study-hide { display: none; }
+html[data-study] .study-note { display: block; }

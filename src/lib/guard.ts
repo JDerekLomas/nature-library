@@ -5,7 +5,11 @@ const hits = new Map<string, number[]>();
 export function guard(req: Request, perHour: number): string | null {
   const host = req.headers.get("host");
   const from = req.headers.get("origin") ?? req.headers.get("referer");
-  if (!from || !host || new URL(from).host !== host) return "forbidden";
+  let fromHost: string | null = null;
+  try {
+    fromHost = from ? new URL(from).host : null; // "Origin: null" (sandboxed frames, some privacy modes) is not a URL
+  } catch {}
+  if (!host || fromHost !== host) return "forbidden";
   const ip = (req.headers.get("x-forwarded-for") ?? "").split(",")[0].trim() || "unknown";
   const now = Date.now();
   const recent = (hits.get(ip) ?? []).filter((t) => now - t < 3600_000);

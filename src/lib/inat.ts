@@ -35,9 +35,14 @@ export async function getChildren(id: number, perPage = 60, locale = "en"): Prom
 }
 
 export async function searchTaxa(q: string, perPage = 30, locale = "en"): Promise<ITaxon[]> {
-  const r = await fetch(`${API}/taxa?q=${encodeURIComponent(q)}&per_page=${perPage}&is_active=true&locale=${locale}`, { next: { revalidate: 86400 } });
-  if (!r.ok) return [];
-  return (await r.json()).results ?? [];
+  // search has other sources beside it (GBIF, the Catalogue of Life): if iNaturalist hangs or is down, give them the page
+  try {
+    const r = await fetch(`${API}/taxa?q=${encodeURIComponent(q)}&per_page=${perPage}&is_active=true&locale=${locale}`, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(10000) });
+    if (!r.ok) return [];
+    return (await r.json()).results ?? [];
+  } catch {
+    return [];
+  }
 }
 
 export function photosOf(t: ITaxon, max = 12): Photo[] {

@@ -17,6 +17,18 @@ interface Pub {
   created_at: string;
 }
 
+/**
+ * The public fields only, through a function: a profile row also holds the reader's home place, which is never public.
+ * Falls back to the table for a database that has not had supabase/003_hardening.sql run yet.
+ */
+async function publicProfile(handle: string): Promise<Pub | null> {
+  const c = sb();
+  const r = await c.rpc("public_profile", { p_handle: handle });
+  if (!r.error) return ((r.data as Pub[] | null) ?? [])[0] ?? null;
+  const old = await c.from("profiles").select("display_name,handle,avatar_url,bio,created_at").eq("handle", handle).eq("is_public", true).maybeSingle();
+  return (old.data as Pub | null) ?? null;
+}
+
 /** A naturalist who chose to show their collection. Species and dates only; never places. */
 export default function PublicProfile({ handle }: { handle: string }) {
   const lang = useLang();
@@ -29,11 +41,11 @@ export default function PublicProfile({ handle }: { handle: string }) {
     if (!ACCOUNTS_ON) return setP(null);
     const c = sb();
     Promise.all([
-      c.from("profiles").select("display_name,handle,avatar_url,bio,created_at").eq("handle", handle).eq("is_public", true).maybeSingle(),
+      publicProfile(handle),
       c.rpc("public_collection", { p_handle: handle }),
       c.rpc("public_counts", { p_handle: handle }),
     ]).then(([prof, col, counts]) => {
-      setP((prof.data as Pub) ?? null);
+      setP(prof);
       // eslint-disable-next-line @typescript-eslint/no-explicit-any
       const list: Specimen[] = (col.data ?? []).map((r: any) => ({
         key: r.inat_id ? `i${r.inat_id}` : `s${r.sci}`, inat_id: r.inat_id, sci: r.sci, common: r.common, slug: r.slug, grp: r.grp, img: r.img,

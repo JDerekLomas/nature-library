@@ -171,6 +171,17 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
       </section>
 
       {/* ——— Room I: the Bestiary ——— */}
+      <section className="mx-auto max-w-[1320px] px-4 sm:px-6 mt-16">
+        <Link href={L("/school")} className="group grid md:grid-cols-[1fr_auto] gap-x-10 gap-y-4 items-center border border-ink bg-card px-6 sm:px-8 py-7 hover:bg-paper-2">
+          <span>
+            <span className="label text-moss">{T.school.kicker}</span>
+            <span className="block font-display text-3xl sm:text-4xl leading-tight mt-1 group-hover:text-moss">{T.school.title}</span>
+            <span className="block mt-2 text-ink-2 leading-relaxed max-w-[66ch]">{T.school.lede}</span>
+          </span>
+          <span className="btn btn-solid !px-6 !py-3 justify-self-start">{T.school.browse} →</span>
+        </Link>
+      </section>
+
       <section className="mx-auto max-w-[1320px] px-4 sm:px-6 mt-24">
         <div className="flex items-baseline justify-between border-b-[3px] border-double border-ink pb-3">
           <h2 className="font-display text-[2.2rem] leading-none">

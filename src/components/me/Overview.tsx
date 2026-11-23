@@ -2,7 +2,7 @@
 
 import { useState } from "react";
 import Link from "next/link";
-import dynamic from "next/dynamic";
+import MapView from "./LazyMap";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp } from "@/i18n/config";
 import { SEALS, xpOf } from "@/lib/me/naturalist";
@@ -13,7 +13,7 @@ import SightingForm from "./SightingForm";
 import { RankBar, Seals } from "./Rank";
 import { pointsOf } from "./MyMap";
 
-const MapView = dynamic(() => import("./MapView"), { ssr: false });
+
 
 /** The reader's front page: their journal's cover, a quick way to log a find, where they've looked, what they've found. */
 export default function Overview() {

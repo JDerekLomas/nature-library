@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import dynamic from "next/dynamic";
+import MapView from "./LazyMap";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp, LOCALE } from "@/i18n/config";
 import { GROUPS, rarityOf, RARITY_TONE, type Group, type SightingRow } from "@/lib/me/naturalist";
@@ -9,7 +9,7 @@ import { speciesHref } from "@/lib/me/taxa";
 import MeShell, { MeHeading } from "./MeShell";
 import type { MapPoint } from "./MapView";
 
-const MapView = dynamic(() => import("./MapView"), { ssr: false });
+
 
 /** Every pinned find on one map. */
 export default function MyMap() {

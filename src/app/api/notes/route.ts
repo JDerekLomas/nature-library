@@ -68,17 +68,25 @@ export async function GET(req: Request) {
   const blocked = guard(req, 40);
   if (blocked) return NextResponse.json({ error: blocked }, { status: blocked === "forbidden" ? 403 : 429 });
 
-  const t = await getTaxon(id);
-  const title = t?.wikipedia_url?.split("/wiki/")[1];
-  if (!t || !title) return NextResponse.json({ error: "no-article" }, { status: 404 });
-
-  const wr = await fetch(
-    `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${title}`,
-    { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 604800 } }
-  );
-  const wj = wr.ok ? await wr.json().catch(() => ({})) : {};
-  const page = Object.values(wj.query?.pages ?? {})[0] as { extract?: string; title?: string } | undefined;
-  const article = page?.extract;
+  // both lookups can fail or hang upstream; that is "try later", not a crash
+  let t: Awaited<ReturnType<typeof getTaxon>> = null;
+  let page: { extract?: string; title?: string } | undefined;
+  try {
+    t = await getTaxon(id);
+    const title = t?.wikipedia_url?.split("/wiki/")[1];
+    if (!t || !title) return NextResponse.json({ error: "no-article" }, { status: 404 });
+    const wr = await fetch(
+      `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${title}`,
+      { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 604800 }, signal: AbortSignal.timeout(12000) }
+    );
+    const wj = wr.ok ? await wr.json().catch(() => ({})) : {};
+    page = Object.values(wj.query?.pages ?? {})[0] as { extract?: string; title?: string } | undefined;
+  } catch {
+    return NextResponse.json({ error: "upstream" }, { status: 502 });
+  }
+  if (!t) return NextResponse.json({ error: "no-article" }, { status: 404 });
+  // the longest articles run to hundreds of thousands of characters; the sections the notes draw on sit well inside this
+  const article = page?.extract?.slice(0, 80000);
   if (!article || article.length < 300) return NextResponse.json({ error: "no-article" }, { status: 404 });
 
   const client = new Anthropic();
@@ -108,6 +116,8 @@ export async function GET(req: Request) {
     if (err instanceof Anthropic.AuthenticationError) return NextResponse.json({ error: "The desk needs a valid ANTHROPIC_API_KEY." }, { status: 503 });
     if (err instanceof Anthropic.RateLimitError) return NextResponse.json({ error: "busy" }, { status: 429 });
     if (err instanceof Anthropic.APIError) return NextResponse.json({ error: err.message }, { status: 502 });
+    // output cut short or otherwise not the JSON asked for
+    if (err instanceof SyntaxError) return NextResponse.json({ error: "empty" }, { status: 502 });
     throw err;
   }
 }

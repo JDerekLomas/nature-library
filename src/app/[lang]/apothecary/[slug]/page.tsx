@@ -1,4 +1,5 @@
 /* eslint-disable @next/next/no-img-element */
+import { StudyGate } from "@/components/school/StudyView";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -168,6 +169,7 @@ export default async function RemedyPage({ params }: { params: Promise<{ lang: s
           )}
 
           {r.preparations && r.preparations.length > 0 && (
+            <StudyGate>
             <Sec title={R.preparations}>
               <div className="grid sm:grid-cols-2 gap-4">
                 {r.preparations.map((p, i) => (
@@ -181,6 +183,7 @@ export default async function RemedyPage({ params }: { params: Promise<{ lang: s
               </div>
               <p className="text-xs text-ink-2 mt-3">{R.amountNote}</p>
             </Sec>
+            </StudyGate>
           )}
 
           <Sec title={R.safety}>

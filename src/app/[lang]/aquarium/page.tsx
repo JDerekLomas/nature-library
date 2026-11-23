@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { codexIn } from "@/lib/codex";
+import { CODEX_IDS, codexIn } from "@/lib/codex";
+import LifeNear from "@/components/near/LifeNear";
 import SpecimenCard from "@/components/SpecimenCard";
 import { toCard } from "@/lib/cards";
 import { asLang, lp } from "@/i18n/config";
@@ -54,6 +55,10 @@ export default async function Aquarium({ params, searchParams }: { params: Promi
         <Link href={L("/me/dives")} className="group night flex items-center justify-between gap-4 px-5 py-4">
           <span className="font-display text-xl text-glow">{t.divers}</span>
         </Link>
+      </div>
+
+      <div className="mt-8">
+        <LifeNear room="aquarium" codex={CODEX_IDS} radius={5} />
       </div>
 
       <div className="double-rule mt-8 pt-4 flex flex-wrap items-center gap-2">

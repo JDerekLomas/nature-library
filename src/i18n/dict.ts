@@ -9,8 +9,10 @@ import * as rooms from "./s/rooms";
 import * as me from "./s/me";
 import * as apothecary from "./s/apothecary";
 import * as aquarium from "./s/aquarium";
+import * as near from "./s/near";
+import * as school from "./s/school";
 
-const SECTIONS = { common, sheet, widgets, identify, home, species, rooms, me, apothecary, aquarium } as const;
+const SECTIONS = { common, sheet, widgets, identify, home, species, rooms, me, apothecary, aquarium, near, school } as const;
 
 type Sections = typeof SECTIONS;
 export type Dict = { [K in keyof Sections]: Sections[K]["en"] };

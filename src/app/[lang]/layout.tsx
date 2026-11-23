@@ -1,11 +1,14 @@
-import type { Metadata } from "next";
-import { IM_Fell_English, Source_Serif_4, IBM_Plex_Mono } from "next/font/google";
+import type { Metadata, Viewport } from "next";
+import { IM_Fell_English, Source_Serif_4, IBM_Plex_Mono, Archivo } from "next/font/google";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import SearchBox from "@/components/SearchBox";
 import LangSwitch from "@/components/LangSwitch";
 import AccountButton from "@/components/me/AccountButton";
 import Mark from "@/components/Mark";
+import OfflineKit from "@/components/offline/OfflineKit";
+import AppBar from "@/components/offline/AppBar";
+import { STUDY_SCRIPT } from "@/lib/study";
 import { LangProvider } from "@/i18n/LangProvider";
 import { LANGS, isLang, lp, type Lang } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
@@ -14,6 +17,8 @@ import "../globals.css";
 const fell = IM_Fell_English({ variable: "--font-fell", subsets: ["latin"], weight: "400", style: ["normal", "italic"] });
 const serif = Source_Serif_4({ variable: "--font-source-serif", subsets: ["latin"], weight: ["400", "500", "600"], style: ["normal", "italic"] });
 const mono = IBM_Plex_Mono({ variable: "--font-plex-mono", subsets: ["latin"], weight: ["400", "500"] });
+// Only for the Wisdom Frontiers wordmark in the footer, which is set in Archivo
+const archivo = Archivo({ subsets: ["latin"], weight: "800", preload: false });
 
 export function generateStaticParams() {
   return LANGS.map((lang) => ({ lang }));
@@ -27,8 +32,13 @@ export async function generateMetadata({ params }: { params: Promise<{ lang: str
     twitter: { card: "summary_large_image" },
     title: { default: t.siteName, template: `%s · ${t.siteName}` },
     description: t.siteDescription,
+    // "Add to Home Screen" on an iPhone: opens full-screen from its own icon, under the library's name
+    appleWebApp: { capable: true, title: t.siteName, statusBarStyle: "default" },
+    icons: { apple: "/brand/apple-touch-icon.png" },
   };
 }
+
+export const viewport: Viewport = { themeColor: "#ede7d7" };
 
 export default async function RootLayout({ children, params }: Readonly<{ children: React.ReactNode; params: Promise<{ lang: string }> }>) {
   const { lang: raw } = await params;
@@ -37,11 +47,23 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
   const t = dict(lang).common;
   const L = (p: string) => lp(lang, p);
   return (
-    <html lang={lang} className={`${fell.variable} ${serif.variable} ${mono.variable} antialiased`}>
+    <html lang={lang} className={`${fell.variable} ${serif.variable} ${mono.variable} antialiased`} suppressHydrationWarning>
+      <head>
+        {/* a class arriving at the Apothecary from a lesson sees it without preparation and dose details, from the first paint */}
+        <script dangerouslySetInnerHTML={{ __html: STUDY_SCRIPT }} />
+      </head>
       <body className="min-h-screen flex flex-col">
         <LangProvider lang={lang}>
+          {/* on the widest screens the header's one row of rooms has no room to spare, so the School's door is a strip above it */}
+          <div className="hidden 2xl:block border-b rule bg-paper-2 print:hidden">
+            <div className="mx-auto max-w-[1500px] px-6 py-1.5 text-right">
+              <Link href={L("/school")} className="label !text-[0.62rem] text-moss hover:text-rust">
+                {dict(lang).school.kicker} · {dict(lang).school.title} →
+              </Link>
+            </div>
+          </div>
           <header className="sticky top-0 z-50 border-b rule bg-paper/92 backdrop-blur-sm">
-            <div className="mx-auto flex max-w-[1320px] items-center gap-4 px-4 sm:px-6 py-3">
+            <div className="mx-auto flex max-w-[1320px] 2xl:max-w-[1500px] items-center gap-4 px-4 sm:px-6 py-3">
               <Link href={L("/")} className="group flex items-center gap-2.5 shrink-0" aria-label={t.siteName}>
                 <Mark size={38} className="text-moss shrink-0 w-[30px] h-[30px] sm:w-[38px] sm:h-[38px] transition-colors group-hover:text-rust" />
                 <span className="flex flex-col">
@@ -67,6 +89,10 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
                   <path d="M15.5 15.5 21 21" />
                 </svg>
               </Link>
+              {/* the School is not a room of the library but a door beside it: it sits with the reader's own links */}
+              <Link href={L("/school")} className="hidden sm:inline-block 2xl:hidden label !text-[0.62rem] border border-moss text-moss px-2.5 py-1.5 hover:bg-moss hover:text-paper transition-colors shrink-0">
+                {dict(lang).school.short}
+              </Link>
               <span className="2xl:ml-0">
                 <LangSwitch />
               </span>
@@ -78,8 +104,12 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
                   {d.label}
                 </Link>
               ))}
+              <Link href={L("/school")} className="px-3 py-2 text-sm shrink-0 text-moss sm:hidden">
+                {dict(lang).school.short}
+              </Link>
             </nav>
           </header>
+          <OfflineKit />
           <main className="flex-1">{children}</main>
           <footer className="mt-24 border-t-[3px] border-double border-ink">
             <div className="mx-auto max-w-[1320px] px-4 sm:px-6 py-12 grid gap-10 md:grid-cols-[1.4fr_1fr_1fr_1fr] text-sm">
@@ -113,28 +143,47 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               />
               <FooterCol title={t.footerLibrary} links={t.footerLinks.map(([h, l]) => [L(h), l])} />
             </div>
-            <div className="mx-auto max-w-[1320px] px-4 sm:px-6 pb-8 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-3 border-t rule pt-5">
-              <p className="text-sm flex flex-wrap items-center gap-x-2.5 gap-y-2">
-                <span>{t.poweredBy[0]}</span>
-                <a href="https://sourcelibrary.org" target="_blank" rel="noreferrer" className="inline-flex opacity-90 hover:opacity-100 transition-opacity" aria-label="Source Library">
-                  {/* eslint-disable-next-line @next/next/no-img-element */}
-                  <img src="/brand/source-library.svg" alt="Source Library" width={143} height={22} className="h-[22px] w-auto" />
-                </a>
-                <span>{t.poweredBy[1]}</span>
-                <a className="link-ink" href="https://wisdom-frontiers.com/" target="_blank" rel="noreferrer">
-                  Wisdom Frontiers
-                </a>
-                <span className="text-ink-2/50 mx-1" aria-hidden>·</span>
-                <span>
-                  {t.foundedBy}{" "}
-                  <a href={L("/about")} className="link-ink">
-                    Qasim Anwar
-                  </a>
+            <div className="mx-auto max-w-[1320px] px-4 sm:px-6 py-7 flex flex-wrap items-center gap-x-12 gap-y-6 border-t rule">
+              <span className="label text-ink-2">{t.collaboration}</span>
+              <a href="https://sourcelibrary.org" target="_blank" rel="noreferrer" className="inline-flex opacity-85 hover:opacity-100 transition-opacity" aria-label="Source Library">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src="/brand/source-library.svg" alt="Source Library" width={166} height={26} className="h-[26px] w-auto" />
+              </a>
+              <a
+                href="https://wisdom-frontiers.com/"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Wisdom Frontiers"
+                className="inline-flex items-center gap-3 text-ink opacity-85 hover:opacity-100 transition-opacity"
+              >
+                <svg viewBox="0 0 100 100" className="h-[30px] w-[30px] shrink-0" aria-hidden="true">
+                  <polygon points="50,6 95,94 5,94" fill="currentColor" />
+                </svg>
+                <span className={`${archivo.className} block text-[0.82rem] leading-[1.15] uppercase tracking-[0.28em]`}>
+                  Wisdom
+                  <br />
+                  Frontiers
                 </span>
+              </a>
+              <a
+                href="https://transformacionarteyeducacion.mx"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="TAE · Transformación, Arte y Educación"
+                className="tae-logo block h-[64px] w-[104px] text-ink opacity-85 hover:opacity-100 transition-opacity"
+              />
+            </div>
+            <div className="mx-auto max-w-[1320px] px-4 sm:px-6 pb-8 flex flex-col sm:flex-row sm:items-baseline sm:justify-between gap-3 border-t rule pt-5">
+              <p className="text-sm">
+                {t.foundedBy}{" "}
+                <a href={L("/about")} className="link-ink">
+                  Qasim Anwar
+                </a>
               </p>
               <p className="label text-ink-2/70 sm:text-right sm:max-w-[60ch]">{t.disclaimer}</p>
             </div>
           </footer>
+          <AppBar />
         </LangProvider>
       </body>
     </html>

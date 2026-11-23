@@ -1,14 +1,15 @@
 "use client";
 
 /* eslint-disable @next/next/no-img-element */
-import { useEffect, useState } from "react";
+import { useEffect, useMemo, useRef, useState } from "react";
 import Link from "next/link";
 import { useLang, useT } from "@/i18n/LangProvider";
-import { INAT_LOCALE, lp } from "@/i18n/config";
-import { sb } from "@/lib/me/supabase";
-import { addSightings, locate, localNow, type Reward as R } from "@/lib/me/actions";
-import { toHit, type TaxonHit } from "@/lib/me/taxa";
+import { lp } from "@/i18n/config";
+import { localNow, newEntryId, record, type Reward as R } from "@/lib/me/actions";
+import type { TaxonHit } from "@/lib/me/taxa";
 import { XP } from "@/lib/me/naturalist";
+import PlaceField from "@/components/near/PlaceField";
+import LifeNear from "@/components/near/LifeNear";
 import MeShell, { MeHeading } from "./MeShell";
 import TaxonPicker from "./TaxonPicker";
 import Reward from "./Reward";
@@ -20,17 +21,44 @@ export default function Outing() {
   return <MeShell>{() => <Tally />}</MeShell>;
 }
 
+// an outing in progress is kept on the device as it is counted: a reload, a call or a dead battery must not lose the morning
+const DRAFT = "nl-outing-draft";
+interface Draft {
+  id: string;
+  started: number;
+  startAt: string;
+  place: string;
+  geo: { lat: number; lon: number } | null;
+  protocol: Protocol;
+  counts: { hit: TaxonHit; n: number }[];
+  km: string;
+  minutes: string;
+  /** when the tally was last touched: an outing picked up the next morning did not last all night */
+  edited: number;
+  notes: string;
+  complete: boolean;
+}
+function readDraft(): Draft | null {
+  try {
+    const d = JSON.parse(localStorage.getItem(DRAFT) ?? "null") as Draft | null;
+    // older than two days is not this outing any more
+    return d && Array.isArray(d.counts) && d.counts.length && Date.now() - d.started < 48 * 3600 * 1000 ? d : null;
+  } catch {
+    return null;
+  }
+}
+
 function Tally() {
   const lang = useLang();
-  const t = useT().me;
-  const [started] = useState(() => new Date());
+  const T = useT();
+  const t = T.me;
+  const [started, setStarted] = useState(() => Date.now());
   const [startAt, setStartAt] = useState(localNow());
   const [now, setNow] = useState(Date.now());
   const [place, setPlace] = useState("");
   const [geo, setGeo] = useState<{ lat: number; lon: number } | null>(null);
   const [protocol, setProtocol] = useState<Protocol>("traveling");
   const [counts, setCounts] = useState<{ hit: TaxonHit; n: number }[]>([]);
-  const [nearby, setNearby] = useState<TaxonHit[]>([]);
   const [minutes, setMinutes] = useState("");
   const [km, setKm] = useState("");
   const [complete, setComplete] = useState(true);
@@ -38,32 +66,56 @@ function Tally() {
   const [busy, setBusy] = useState(false);
   const [err, setErr] = useState<string | null>(null);
   const [done, setDone] = useState<R[] | null>(null);
+  const [queued, setQueued] = useState(false);
+  const [resumed, setResumed] = useState(false);
+  const entryId = useRef(newEntryId()); // one id per outing: pressing Save again after a failure cannot log it twice
+  const loaded = useRef(false);
+
+  // pick up an outing that was under way on this device
+  useEffect(() => {
+    const d = readDraft();
+    if (d) {
+      entryId.current = d.id;
+      setStarted(d.started);
+      setStartAt(d.startAt);
+      setPlace(d.place);
+      setGeo(d.geo);
+      setProtocol(d.protocol);
+      setCounts(d.counts);
+      setKm(d.km);
+      setMinutes(d.minutes || String(Math.max(1, Math.round(((d.edited ?? Date.now()) - d.started) / 60000))));
+      setNotes(d.notes);
+      setComplete(d.complete);
+      setResumed(true);
+    }
+    loaded.current = true;
+  }, []);
+  useEffect(() => {
+    if (!loaded.current || done) return;
+    try {
+      if (counts.length) localStorage.setItem(DRAFT, JSON.stringify({ id: entryId.current, started, startAt, place, geo, protocol, counts, km, minutes, edited: Date.now(), notes, complete } satisfies Draft));
+      else localStorage.removeItem(DRAFT);
+    } catch {}
+  }, [started, startAt, place, geo, protocol, counts, km, minutes, notes, complete, done]);
+  const fresh = () => {
+    try {
+      localStorage.removeItem(DRAFT);
+    } catch {}
+    entryId.current = newEntryId();
+    setStarted(Date.now());
+    setStartAt(localNow());
+    setCounts([]);
+    setKm("");
+    setMinutes("");
+    setNotes("");
+    setResumed(false);
+  };
 
   useEffect(() => {
     const i = setInterval(() => setNow(Date.now()), 30000);
     return () => clearInterval(i);
   }, []);
-  const elapsed = Math.max(1, Math.round((now - started.getTime()) / 60000));
-
-  // the birds most often recorded within 10 km, for one-tap counting
-  useEffect(() => {
-    if (!geo) return;
-    fetch(
-      `https://api.inaturalist.org/v1/observations/species_counts?lat=${geo.lat}&lng=${geo.lon}&radius=10&iconic_taxa=Aves&quality_grade=research&per_page=40&locale=${INAT_LOCALE[lang]}`
-    )
-      .then((r) => r.json())
-      // eslint-disable-next-line @typescript-eslint/no-explicit-any
-      .then((j) => setNearby((j.results ?? []).map((x: any) => toHit(x.taxon))))
-      .catch(() => {});
-  }, [geo, lang]);
-
-  const here = async () => {
-    try {
-      const p = await locate();
-      setGeo({ lat: p.lat, lon: p.lon });
-      if (p.place && !place) setPlace(p.place);
-    } catch {}
-  };
+  const elapsed = Math.max(1, Math.round((now - started) / 60000));
 
   const bump = (hit: TaxonHit, d = 1) =>
     setCounts((cs) => {
@@ -73,25 +125,35 @@ function Tally() {
       return n <= 0 ? cs.filter((_, j) => j !== i) : cs.map((c, j) => (j === i ? { ...c, n } : c));
     });
 
+  const inTally = useMemo(() => new Map(counts.map((c) => [c.hit.inat_id, c.n])), [counts]);
+
   const save = async () => {
     if (!counts.length) return;
     setBusy(true);
     setErr(null);
     try {
-      const seen_at = new Date(startAt).toISOString();
-      const { data, error } = await sb()
-        .from("outings")
-        .insert({
-          place: place || null, lat: geo?.lat ?? null, lon: geo?.lon ?? null, started_at: seen_at, protocol, complete,
-          duration_min: minutes ? Number(minutes) : elapsed, distance_km: km ? Number(km) : null, notes: notes || null,
-        })
-        .select("id")
-        .single();
-      if (error) throw error;
-      const r = await addSightings(
-        counts.map(({ hit, n }) => ({ taxon: hit, count: n, seen_at, place, lat: geo?.lat, lon: geo?.lon, source: "outing" as const, outing_id: data.id }))
-      );
-      setDone(r);
+      const when = new Date(startAt);
+      const seen_at = (isNaN(+when) ? new Date(started) : when).toISOString();
+      const r = await record({
+        id: entryId.current,
+        kind: "outing",
+        title: place || seen_at.slice(0, 10),
+        parent: {
+          table: "outings",
+          row: {
+            place: place || null, lat: geo?.lat ?? null, lon: geo?.lon ?? null, started_at: seen_at, protocol,
+            // an incidental list is by definition not a complete one
+            complete: protocol === "incidental" ? false : complete,
+            duration_min: minutes && !isNaN(Number(minutes)) ? Math.round(Number(minutes)) : elapsed, distance_km: protocol === "traveling" && km ? Number(km) : null, notes: notes || null,
+          },
+        },
+        sightings: counts.map(({ hit, n }) => ({ taxon: hit, count: n, seen_at, place, lat: geo?.lat, lon: geo?.lon, source: "outing" as const })),
+      });
+      try {
+        localStorage.removeItem(DRAFT);
+      } catch {}
+      setQueued(r.queued);
+      setDone(r.rewards);
     } catch (e) {
       setErr((e as Error).message);
     } finally {
@@ -105,6 +167,7 @@ function Tally() {
         <MeHeading title={t.birding.saved} />
         {/* the outing itself is worth XP on top of the birds */}
         <Reward rewards={[...done, { taxon: done[0].taxon, isNew: false, xp: XP.outing }]} />
+        {queued && <p className="text-sm text-moss mt-3">{T.near.offline.queued}</p>}
         <div className="mt-6 flex gap-3">
           <Link href={lp(lang, "/me/birding")} className="btn btn-solid">
             {t.birding.title} →
@@ -113,27 +176,26 @@ function Tally() {
       </div>
     );
 
-  const inTally = new Map(counts.map((c) => [c.hit.inat_id, c.n]));
   const total = counts.reduce((n, c) => n + c.n, 0);
 
   return (
     <div>
       <MeHeading title={t.birding.newOuting} lede={t.birding.outingLede} />
+      {resumed && (
+        <p className="text-sm text-moss -mt-3 mb-5">
+          {t.birding.resume}{" "}
+          <button type="button" className="underline text-ink-2" onClick={fresh}>
+            {t.birding.discardDraft}
+          </button>
+        </p>
+      )}
       <div className="grid lg:grid-cols-[1fr_380px] gap-8 items-start">
-        <div className="grid gap-6">
-          <div className="grid sm:grid-cols-2 gap-4">
-            <div className="field">
-              <span>{t.birding.place}</span>
-              <div className="flex gap-2">
-                <input value={place} onChange={(e) => setPlace(e.target.value)} placeholder={t.form.wherePh} className="flex-1" />
-                <button type="button" onClick={here} className="btn !px-3 shrink-0" title={t.form.here} aria-label={t.form.here}>
-                  {geo ? "✓" : "⌖"}
-                </button>
-              </div>
-            </div>
+        <div className="grid grid-cols-1 gap-6 min-w-0">
+          <div className="grid grid-cols-1 gap-4">
+            <PlaceField label={t.birding.place} place={place} geo={geo} onPlace={setPlace} onGeo={setGeo} placeholder={t.form.wherePh} />
             <label className="field">
               <span>{t.birding.started}</span>
-              <input type="datetime-local" value={startAt} onChange={(e) => setStartAt(e.target.value)} />
+              <input type="datetime-local" value={startAt} max={localNow()} onChange={(e) => setStartAt(e.target.value)} required />
             </label>
           </div>
           <div className="flex flex-wrap gap-2">
@@ -149,26 +211,7 @@ function Tally() {
             <TaxonPicker onPick={(h) => bump(h)} placeholder={t.form.speciesPh} iconic="Aves" clearOnPick />
           </div>
 
-          {nearby.length > 0 && (
-            <ul className="grid grid-cols-2 sm:grid-cols-3 xl:grid-cols-4 gap-2">
-              {nearby.map((h) => {
-                const n = inTally.get(h.inat_id);
-                return (
-                  <li key={h.inat_id}>
-                    <button
-                      type="button"
-                      onClick={() => bump(h)}
-                      className={`w-full flex items-center gap-2 p-1.5 border text-left transition-colors ${n ? "border-moss bg-moss/10" : "rule bg-card hover:border-ink"}`}
-                    >
-                      <span className="w-10 h-10 shrink-0 bg-paper-3 overflow-hidden">{h.img && <img src={h.img} alt="" className="w-full h-full object-cover" />}</span>
-                      <span className="text-sm leading-tight flex-1 min-w-0 line-clamp-2">{h.common ?? h.sci}</span>
-                      {n && <span className="font-display text-xl text-moss pr-1">{n}</span>}
-                    </button>
-                  </li>
-                );
-              })}
-            </ul>
-          )}
+          {geo && <LifeNear room="outing" at={{ ...geo, label: place }} onPick={(h) => bump(h)} picked={inTally} byMonth radius={10} />}
         </div>
 
         <aside className="border border-ink/70 bg-card p-4 lg:sticky lg:top-24">
@@ -208,7 +251,7 @@ function Tally() {
             <textarea rows={2} value={notes} onChange={(e) => setNotes(e.target.value)} />
           </label>
           <label className="flex gap-2 items-start mt-3 text-sm">
-            <input type="checkbox" checked={complete} onChange={(e) => setComplete(e.target.checked)} className="mt-1 accent-[var(--moss)]" />
+            <input type="checkbox" checked={protocol !== "incidental" && complete} disabled={protocol === "incidental"} onChange={(e) => setComplete(e.target.checked)} className="mt-1 accent-[var(--moss)]" />
             {t.birding.complete}
           </label>
           {err && <p className="text-sm text-stamp mt-2">{err}</p>}

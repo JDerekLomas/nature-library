@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { codexIn } from "@/lib/codex";
+import { codexIn, CODEX_IDS } from "@/lib/codex";
+import LifeNear from "@/components/near/LifeNear";
 import SpecimenCard from "@/components/SpecimenCard";
 import { toCard } from "@/lib/cards";
 import { asLang, lp } from "@/i18n/config";
@@ -47,6 +48,10 @@ export default async function Bestiary({ params }: { params: Promise<{ lang: str
       <Link href={L("/checklists")} className="group mt-6 flex items-center justify-between gap-4 border border-ink bg-card px-5 py-4 hover:bg-paper-2">
         <span className="font-display text-2xl group-hover:text-moss">{dict(lang).rooms.checklists.banner}</span>
       </Link>
+      <div className="mt-8">
+        <LifeNear room="bestiary" codex={CODEX_IDS} />
+      </div>
+
       <nav className="double-rule mt-8 pt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
         {groups
           .filter((g) => g.list.length)

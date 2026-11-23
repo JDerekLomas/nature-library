@@ -6,7 +6,10 @@ import Link from "next/link";
 import type { User } from "@supabase/supabase-js";
 import { useLang, useT } from "@/i18n/LangProvider";
 import { lp, LOCALE, type Lang } from "@/i18n/config";
-import { sb } from "@/lib/me/supabase";
+import { sb, sessionUid } from "@/lib/me/supabase";
+import { deleteParent } from "@/lib/me/actions";
+import { isOffline, keep, kept } from "@/lib/offline/db";
+import { pending } from "@/lib/offline/outbox";
 import { collect, type SightingRow } from "@/lib/me/naturalist";
 import { speciesHref } from "@/lib/me/taxa";
 import MeShell, { MeHeading } from "./MeShell";
@@ -20,6 +23,8 @@ interface OutingRow {
   protocol: string;
   complete: boolean;
   notes: string | null;
+  /** still in the outbox */
+  waiting?: boolean;
 }
 
 export default function Birding() {
@@ -48,13 +53,44 @@ function Lists({ rows, user, lang }: { rows: SightingRow[]; user: User; lang: La
   const [outings, setOutings] = useState<OutingRow[] | null>(null);
   const [open, setOpen] = useState<string | null>(null);
 
+  const [loadErr, setLoadErr] = useState(false);
+  const [delErr, setDelErr] = useState<string | null>(null);
+  const [tick, setTick] = useState(0);
   useEffect(() => {
-    sb()
-      .from("outings")
-      .select("id,place,started_at,duration_min,distance_km,protocol,complete,notes")
-      .order("started_at", { ascending: false })
-      .then(({ data }) => setOutings((data ?? []) as OutingRow[]));
-  }, [user.id, rows.length]);
+    let dead = false;
+    (async () => {
+      let list: OutingRow[] | null = null;
+      try {
+        if (isOffline()) throw new Error("offline");
+        if ((await sessionUid()) !== user.id) throw new Error("no session"); // an anonymous read answers "no outings"
+        const { data, error } = await sb().from("outings").select("id,place,started_at,duration_min,distance_km,protocol,complete,notes").order("started_at", { ascending: false });
+        if (error) throw error;
+        list = (data ?? []) as OutingRow[];
+        keep(`outings:${user.id}`, list);
+      } catch {
+        list = (await kept<OutingRow[]>(`outings:${user.id}`))?.value ?? (isOffline() ? [] : null);
+      }
+      // outings still waiting in the outbox belong in the list
+      const have = new Set((list ?? []).map((o) => o.id));
+      const waiting = (await pending(user.id)).filter((i) => i.parent?.table === "outings" && !have.has(i.id)).map((i) => ({ ...(i.parent!.row as unknown as OutingRow), waiting: true }));
+      if (dead) return;
+      setLoadErr(!list && !waiting.length);
+      setOutings(list || waiting.length ? [...waiting, ...(list ?? [])].sort((a, b) => (a.started_at < b.started_at ? 1 : -1)) : []);
+    })();
+    return () => {
+      dead = true;
+    };
+  }, [user.id, rows.length, tick]);
+  const del = async (id: string) => {
+    if (!confirm(t.birding.confirmDel)) return;
+    setDelErr(null);
+    try {
+      await deleteParent("outings", id);
+      setTick((n) => n + 1);
+    } catch (e) {
+      setDelErr((e as Error).message);
+    }
+  };
 
   const life = collect(rows).sort((a, b) => (a.first < b.first ? -1 : 1));
   const yearList = collect(rows.filter((r) => new Date(r.seen_at).getFullYear() === year)).sort((a, b) => (a.first < b.first ? -1 : 1));
@@ -103,6 +139,13 @@ function Lists({ rows, user, lang }: { rows: SightingRow[]; user: User; lang: La
       {view === "outings" &&
         (!outings ? (
           <p className="label text-ink-2">{t.loading}</p>
+        ) : loadErr ? (
+          <p className="text-stamp">
+            {t.birding.loadError}{" "}
+            <button className="underline" onClick={() => setTick((n) => n + 1)}>
+              {t.retry}
+            </button>
+          </p>
         ) : !outings.length ? (
           <p className="text-ink-2">{t.birding.noOutings}</p>
         ) : (
@@ -133,6 +176,14 @@ function Lists({ rows, user, lang }: { rows: SightingRow[]; user: User; lang: La
                           </li>
                         ))}
                       </ul>
+                      {o.waiting ? (
+                        <p className="text-sm text-moss mt-3">{t.dives.waiting}</p>
+                      ) : (
+                        <button className="link-ink text-sm text-ink-2 hover:text-stamp mt-3" onClick={() => del(o.id)}>
+                          {t.birding.del}
+                        </button>
+                      )}
+                      {delErr && <p className="text-sm text-stamp mt-1">{delErr}</p>}
                     </div>
                   )}
                 </li>

@@ -23,9 +23,18 @@ function identifyVersion() {
 const nextConfig: NextConfig = {
   env: { NEXT_PUBLIC_IDENTIFY_VERSION: identifyVersion() },
   // the world checklists are read from disk at request time; make sure they ship with the server
-  outputFileTracingIncludes: { "/**": ["./data/checklists/*.json"] },
+  outputFileTracingIncludes: { "/**": ["./data/checklists/*.json", "./data/school/reviews/*.md"] },
   async headers() {
     return [
+      {
+        // the service worker must never be served stale: a phone would keep an old one for as long as the cache said
+        source: "/sw.js",
+        headers: [
+          { key: "Cache-Control", value: "no-cache, no-store, must-revalidate" },
+          { key: "Content-Type", value: "application/javascript; charset=utf-8" },
+          { key: "Service-Worker-Allowed", value: "/" },
+        ],
+      },
       {
         // species embeddings and labels for the in-browser identifier (fetched with ?v=<fingerprint>, so safe to cache long)
         source: "/identify/:file*",

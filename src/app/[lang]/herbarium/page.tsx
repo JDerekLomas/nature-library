@@ -1,6 +1,7 @@
 import Link from "next/link";
 import type { Metadata } from "next";
-import { codexIn } from "@/lib/codex";
+import { codexIn, CODEX_IDS } from "@/lib/codex";
+import LifeNear from "@/components/near/LifeNear";
 import SpecimenCard from "@/components/SpecimenCard";
 import { toCard } from "@/lib/cards";
 import { asLang, lp, LOCALE } from "@/i18n/config";
@@ -50,6 +51,10 @@ export default async function Herbarium({ params }: { params: Promise<{ lang: st
     <div className="mx-auto max-w-[1320px] px-4 sm:px-6 pt-10">
       <h1 className="font-display text-[clamp(2.6rem,6vw,4.8rem)] leading-none mt-2">{t.title}</h1>
       <p className="mt-4 max-w-[66ch] text-lg text-ink-2 leading-relaxed">{t.intro(plants.length, fungi.length)}</p>
+      <div className="mt-8">
+        <LifeNear room="herbarium" codex={CODEX_IDS} />
+      </div>
+
       <nav className="double-rule mt-8 pt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">
         {sections.flatMap((s) =>
           s.groups.map((g) => (
