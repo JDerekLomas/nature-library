@@ -1,0 +1,18 @@
+{
+  "appId": "org.thenaturelibrary.app",
+  "appName": "Nature Library",
+  "webDir": "www",
+  "backgroundColor": "#ede7d7",
+  "server": {
+    "url": "https://thenaturelibrary.org/me?source=ios",
+    "errorPath": "offline.html",
+    "allowNavigation": ["thenaturelibrary.org", "www.thenaturelibrary.org"]
+  },
+  "ios": {
+    "contentInset": "automatic",
+    "limitsNavigationsToAppBoundDomains": true,
+    "preferredContentMode": "mobile",
+    "backgroundColor": "#ede7d7",
+    "allowsLinkPreview": false
+  }
+}

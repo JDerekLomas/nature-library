@@ -15,3 +15,8 @@ data/raw/*
 !data/raw/gerard
 data/raw/gerard/pages.json
 supabase/.temp
+# the iPhone app's own dependencies and Xcode build products
+ios-app/node_modules
+ios-app/ios/App/build
+ios-app/ios/DerivedData
+ios-app/ios/App/App/public
