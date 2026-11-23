@@ -3404,6 +3404,11 @@
           "with": "caffeine and other stimulants",
           "effect": "Ephedrine–caffeine combinations were the products most linked to palpitations, psychiatric and autonomic symptoms; additive stimulant effects on heart and blood pressure.",
           "severity": "major"
+        },
+        {
+          "with": "MAO inhibitors (phenelzine, tranylcypromine, selegiline, isocarboxazid)",
+          "effect": "Risk of a dangerous rise in blood pressure. Ephedrine and pseudoephedrine must not be combined with an MAO inhibitor or taken within two weeks of stopping one.",
+          "severity": "major"
         }
       ],
       "contraindications": [
@@ -3445,6 +3450,10 @@
       {
         "title": "Kim TJ, LeBourgeois HW. Banned, but not forgotten: a case of ephedrine-induced psychosis. Prim Care Companion J Clin Psychiatry 2004",
         "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC474739"
+      },
+      {
+        "title": "MedlinePlus: Pseudoephedrine",
+        "url": "https://medlineplus.gov/druginfo/meds/a682619.html"
       }
     ],
     "checked": "2026-10-23"
@@ -4000,9 +4009,9 @@
     ],
     "preparations": [
       {
-        "form": "fresh plant",
-        "how": "Cold-pressed oil from the seeds, taken by mouth on an empty stomach; it acts within a few hours. The oil does not contain ricin, which is a water-soluble protein left in the press cake.",
-        "amount": "EMA monograph (2016): adults 2–5 g (2.1–5.3 ml) as a single daily dose, normally no more than 2–3 times a week; use beyond one week needs medical supervision; not recommended under 18.",
+        "form": "pressed oil (pharmacy castor oil)",
+        "how": "Commercial cold-pressed castor oil only, never the seeds or any other part of the plant: the seeds contain ricin and a few chewed seeds can kill. The oil is taken by mouth on an empty stomach and acts within a few hours; it does not contain ricin, which is a water-soluble protein left in the press cake.",
+        "amount": "Commercial castor oil only, never seeds or plant. EMA monograph (2016): adults 2–5 g (2.1–5.3 ml) as a single daily dose, normally no more than 2–3 times a week; use beyond one week needs medical supervision; not recommended under 18.",
         "for": [
           "constipation"
         ]

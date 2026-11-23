@@ -3863,9 +3863,9 @@
   },
   "safety": {
    "rating": "caution",
-   "pregnancy": "insufficient data",
-   "breastfeeding": "insufficient data",
-   "children": "No safety data.",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "children": "NCCIH: berberine should not be given to infants. It can cause or worsen jaundice in newborns and lead to kernicterus, a rare form of brain damage; for the same reason it is avoided in pregnancy and while breastfeeding.",
    "interactions": [
     {
      "with": "ciclosporin",
@@ -3920,6 +3920,10 @@
    {
     "title": "GBIF: Berberis aristata DC. — IUCN Red List category Least Concern",
     "url": "https://www.gbif.org/species/3982087"
+   },
+   {
+    "title": "NCCIH: In the News: Berberine",
+    "url": "https://www.nccih.nih.gov/health/in-the-news-berberine"
    }
   ],
   "checked": "2026-10-24"

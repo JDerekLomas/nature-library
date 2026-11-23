@@ -2996,9 +2996,12 @@
   },
   "safety": {
    "rating": "toxic",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "avoid",
    "interactions": [],
    "contraindications": [
-    "Any internal use"
+    "Any internal use",
+    "Pregnancy: the CDC states that podofilox, podophyllin and sinecatechins should not be used during pregnancy"
    ],
    "sideEffects": [
     "More local adverse events with podophyllotoxin than with imiquimod in wart trials"
@@ -3026,6 +3029,10 @@
    {
     "title": "Jain MK et al. A rare case of podophyllin poisoning: early intervention is lifesaving. Indian J Crit Care Med 2020",
     "url": "https://pubmed.ncbi.nlm.nih.gov/32863644/"
+   },
+   {
+    "title": "CDC STI Treatment Guidelines: Anogenital warts",
+    "url": "https://www.cdc.gov/std/treatment-guidelines/anogenital-warts.htm"
    }
   ],
   "checked": "2026-10-24"

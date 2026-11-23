@@ -3428,8 +3428,8 @@
   },
   "safety": {
    "rating": "caution",
-   "pregnancy": "insufficient data",
-   "breastfeeding": "insufficient data",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
    "children": "No safety data.",
    "interactions": [],
    "contraindications": [
@@ -3439,7 +3439,7 @@
     "Diarrhoea with large amounts of tea",
     "Vomiting and purging: the Cherokee and Koasati used it as an emetic and cathartic"
    ],
-   "toxicity": "Listed in the FDA's Poisonous Plants Database; the US National Library of Medicine describes its safety as unknown. Not for home use in serious fevers such as dengue or malaria, which need medical care."
+   "toxicity": "Listed in the FDA's Poisonous Plants Database; the US National Library of Medicine describes its safety as unknown. Not for home use in serious fevers such as dengue or malaria, which need medical care. Boneset contains dehydropyrrolizidine alkaloids (lycopsamine and intermedine types), which pass readily into teas and tinctures; alkaloids of this kind can damage the liver with repeated use."
   },
   "history": "Many eastern nations, from the Abenaki to the Cherokee, used boneset for fevers, colds and broken bones, and taught the colonists to use it as a sweating remedy. It remained a common fever tea among rural African-Americans of the South into the 20th century. In 2020 the US FDA warned firms selling boneset supplements as COVID-19 treatments.",
   "sources": [
@@ -3466,6 +3466,10 @@
    {
     "title": "Nayak D et al. Effectiveness of Eupatorium perfoliatum 30C in prevention of dengue fever (homeopathic, open-label cohort). Complement Med Res 2023 (abstract)",
     "url": "https://pubmed.ncbi.nlm.nih.gov/37952513/"
+   },
+   {
+    "title": "Colegate SM et al. Potentially toxic pyrrolizidine alkaloids in Eupatorium perfoliatum and three related species. Phytochem Anal 2018",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/29968391/"
    }
   ],
   "checked": "2026-10-24"

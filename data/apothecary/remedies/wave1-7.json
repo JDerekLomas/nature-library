@@ -598,7 +598,13 @@
    "pregnancy": "insufficient data",
    "breastfeeding": "insufficient data",
    "children": "EMA: motion-sickness use not recommended under 6; other uses not recommended under 18 (lack of data).",
-   "interactions": [],
+   "interactions": [
+    {
+     "with": "anticoagulants, antiplatelet drugs and NSAIDs",
+     "effect": "Ginger supplements may increase the risk of bleeding; the evidence is inconclusive. Memorial Sloan Kettering advises stopping supplements two weeks before surgery and avoiding them with bleeding disorders. Ginger as food is not the concern.",
+     "severity": "moderate"
+    }
+   ],
    "contraindications": [
     "Allergy to ginger (EMA)"
    ],
@@ -629,6 +635,10 @@
    {
     "title": "EMA: Zingiberis rhizoma (herbal medicine overview page)",
     "url": "https://www.ema.europa.eu/en/medicines/herbal/zingiberis-rhizoma"
+   },
+   {
+    "title": "Memorial Sloan Kettering Cancer Center: Ginger",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/ginger"
    }
   ],
   "checked": "2026-10-23"
@@ -2267,11 +2277,25 @@
    "rating": "caution",
    "pregnancy": "insufficient data",
    "breastfeeding": "insufficient data",
-   "interactions": [],
-   "contraindications": [],
+   "interactions": [
+    {
+     "with": "anticoagulants and antiplatelet drugs (warfarin, clopidogrel, aspirin)",
+     "effect": "Reishi may slow clotting and add to the risk of bleeding.",
+     "severity": "moderate"
+    },
+    {
+     "with": "immunosuppressants",
+     "effect": "Reishi stimulates immune responses and may work against these medicines.",
+     "severity": "moderate"
+    }
+   ],
+   "contraindications": [
+    "Before surgery, and with bleeding disorders"
+   ],
    "sideEffects": [
     "Nausea and insomnia reported in one trial",
-    "Generally well tolerated in cancer-patient trials, with no significant blood or liver toxicity reported in the Cochrane review"
+    "Generally well tolerated in cancer-patient trials, with no significant blood or liver toxicity reported in the Cochrane review",
+    "Liver injury has been reported with powdered reishi, including one fatal case"
    ]
   },
   "history": "Lingzhi appears in Chinese art and Daoist texts as the mushroom of immortality, and archaeologists have reported Ganoderma at Neolithic sites in China.",
@@ -2295,6 +2319,10 @@
    {
     "title": "Cao Y, Wu SH, Dai YC. Species clarification of the prize medicinal Ganoderma mushroom 'Lingzhi'. Fungal Divers 2012",
     "url": "https://doi.org/10.1007/s13225-012-0178-5"
+   },
+   {
+    "title": "Memorial Sloan Kettering Cancer Center: Reishi Mushroom",
+    "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
    }
   ],
   "checked": "2026-10-23"

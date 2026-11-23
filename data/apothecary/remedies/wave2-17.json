@@ -2418,7 +2418,13 @@
    "pregnancy": "insufficient data",
    "breastfeeding": "insufficient data",
    "children": "Reported wintergreen-oil poisonings were mostly from swallowing the oil, especially by children; as little as 4 ml has been lethal in a child.",
-   "interactions": [],
+   "interactions": [
+    {
+     "with": "warfarin",
+     "effect": "Methyl salicylate absorbed through the skin has raised the INR sharply, even from modest amounts of a rub or gel (one reported case reached 12.2). People on warfarin should not use wintergreen oil or methyl salicylate rubs without telling their anticoagulation clinic.",
+     "severity": "major"
+    }
+   ],
    "contraindications": [
     "Swallowing the essential oil",
     "Applying salicylate rubs over large areas, broken or diseased skin (e.g. psoriasis, ichthyosis) or for long periods",
@@ -2442,6 +2448,10 @@
    {
     "title": "Tabatabai N et al. Unmasking the hidden risk of systemic toxicity from topical salicylates. West J Emerg Med 2025",
     "url": "https://europepmc.org/article/PMC/PMC12591629"
+   },
+   {
+    "title": "Joss JD, LeBlond RF. Potentiation of warfarin anticoagulation associated with topical methyl salicylate. Ann Pharmacother 2000",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/10860133/"
    }
   ],
   "checked": "2026-10-24"
