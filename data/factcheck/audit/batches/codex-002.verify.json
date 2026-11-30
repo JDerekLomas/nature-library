@@ -1,0 +1,423 @@
+{
+  "batch": "codex-002",
+  "verifier": "naturalist (second check)",
+  "date": "2026-11-29",
+  "sourcesUnavailable": [
+    "iucnredlist.org refused automated access (HTTP 403); the two Red List categories were checked against the IUCN checklist on GBIF (with its assessment citation), the DOI records in Crossref, and iNaturalist's record of the global IUCN status",
+    "Europe PMC's full-text service returned errors for articles outside the open-access set (Wennig 2020, Graeme 2014, Doron & Snydman 2015); those were read as abstracts only or not at all",
+    "ncbi.nlm.nih.gov (StatPearls) served a browser check; img.medscape.com 402; di.aerzteblatt.de 404",
+    "inaturalist.org/taxon_changes (403), improbable.com (403), japantimes.co.jp (403), fs.usda.gov FEIS (403), science.ksc.nasa.gov (no response), scientificdiscoveries.ars.usda.gov (400), acs.org (empty page)",
+    "archive.org: the two scans of Period Piece the first researcher cited are lending-only; the passage was read in an open scan of the 1954 printing instead",
+    "Wang et al. 2018 (Mycological Progress) was not read; no abstract is available through Crossref or Europe PMC"
+  ],
+  "changes": [
+    {
+      "id": "codex:phallus-impudicus",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Read the passage in the open scan of the 1954 printing of Period Piece: the catch was 'burnt in the deepest secrecy on the drawing-room fire, with the door locked; because of the morals of the maids.' The phrase in the entry ('for the sake of the maids' morals') does not occur in the book. The rest of the sentence (Aunt Etty, hunting by scent in the woods, first published by Faber 1952) matches the text. The Spanish keeps the English quotation with a gloss, as the sheet already did.",
+      "sources": [
+        "https://archive.org/details/dli.ernet.526865"
+      ]
+    },
+    {
+      "id": "codex:flammulina-velutipes",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "iNaturalist, GBIF and the Catalogue of Life all list Flammulina filiformis as an accepted species separate from F. velutipes; GBIF gives the combination as Wang et al., Mycological Progress 17(9): 1021 (2018), raised from F. velutipes var. filiformis. Two papers I opened (abstracts) call the cultivated East Asian winter mushroom F. filiformis, 'previously known as Asian F. velutipes'. The new sentence is accurate in each part and the Spanish says the same. I did not read Wang et al. 2018 itself (title and record only). For the editor: the sheet's common name, other names, grow section, lore and fun fact still describe enoki under this species; the summary now explains why, but whether enoki gets its own sheet is still open.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/1156575",
+        "https://www.gbif.org/species/10418172",
+        "https://www.catalogueoflife.org/data/taxon/6J83G",
+        "https://doi.org/10.1371/journal.pone.0239890",
+        "https://doi.org/10.1186/s12864-020-07108-6"
+      ]
+    },
+    {
+      "id": "codex:flammulina-velutipes",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "The Red List's own page refused access (HTTP 403). The IUCN checklist on GBIF gives Flammulina velutipes as Least Concern, global, citing Dahlberg, A. 2019 with this DOI; the DOI resolves in Crossref; and iNaturalist independently records the global IUCN status as LC with a link to the same assessment. The entry has no iucn field at present, and LC does not touch the 'endangered' shelf. The 2019 assessment predates general use of the name F. filiformis, so it probably covers the species in the broad sense.",
+      "sources": [
+        "https://www.gbif.org/species/176750948",
+        "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T122090512A223007576.en",
+        "https://www.inaturalist.org/taxa/67594"
+      ]
+    },
+    {
+      "id": "codex:laetiporus-sulphureus",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "iNaturalist (the house standard), GBIF and the Catalogue of Life all place Laetiporus sulphureus in Laetiporaceae, and the revised family classification of the Polyporales (Justo et al. 2017) recognises Laetiporaceae as a family separate from Fomitopsidaceae. MushroomExpert uses the same family.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/53713",
+        "https://www.gbif.org/species/9072021",
+        "https://www.catalogueoflife.org/data/taxon/6NSSX",
+        "https://doi.org/10.1016/j.funbio.2017.05.010",
+        "https://www.mushroomexpert.com/laetiporus_sulphureus.html"
+      ]
+    },
+    {
+      "id": "codex:coprinus-comatus",
+      "n": 0,
+      "verdict": "amended",
+      "now": "Good edible when young and white, cooked within a few hours of picking. Lookalikes: the common ink cap (Coprinopsis atramentaria), which contains coprine and causes a severe alcohol reaction (flushing, palpitations, vomiting) if alcohol is drunk with the meal or up to about three days afterwards (up to five days, according to the North American Mycological Association); and white Amanita and Lepiota species, which have white gills, a volva or ring and white spore prints. Shaggy ink cap gills turn pink then black, and its spore print is black. Avoid collecting it on roadsides or polluted ground.",
+      "nowEs": "Buen comestible cuando es joven y blanco, cocinado en las pocas horas siguientes a su recogida. Parecidos: el coprino entintado (Coprinopsis atramentaria), que contiene coprina y causa una reacción grave con el alcohol (enrojecimiento, palpitaciones, vómitos) si se bebe alcohol con la comida o hasta unos tres días después (hasta cinco días, según la North American Mycological Association); y las especies blancas de Amanita y Lepiota, que tienen láminas blancas, volva o anillo y esporada blanca. Las láminas de la barbuda se vuelven rosadas y luego negras, y su esporada es negra. Evite recogerla en cunetas o terrenos contaminados.",
+      "note": "The North American Mycological Association does say alcohol 'as much as 5 days after eating Inky Caps' can trigger the reaction, so the longer window belongs in the note. But the other sources of standing I opened give the shorter figure: the Florida Poison Information Center Network gives 72 hours (citing Reynolds & Lowe, N Engl J Med 1965), and Duffy's Toxic Fungi of Western North America gives a usual window of up to 48 hours with milder recurrences at 72. Replacing 'about three days' with 'about five days' as the only figure would overstate what most clinical sources report; keeping three days and adding the association's five, attributed, is accurate to all of them and keeps the stronger warning in view. Nothing else in the note is changed. Medscape and StatPearls would not load.",
+      "sources": [
+        "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+        "https://clintox.org/?p=23216",
+        "https://www.mykoweb.com/TFWNA/P-51.html"
+      ]
+    },
+    {
+      "id": "codex:coprinus-comatus",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "The Red List's own page refused access (HTTP 403). The IUCN checklist on GBIF gives Coprinus comatus as Least Concern, global, citing Dahlberg, A. 2019 with this DOI; the DOI resolves in Crossref; and iNaturalist independently records the global IUCN status as LC with a link to the same assessment. The entry has no iucn field at present.",
+      "sources": [
+        "https://www.gbif.org/species/176750866",
+        "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T122090475A222967238.en",
+        "https://www.inaturalist.org/taxa/47392"
+      ]
+    },
+    {
+      "id": "codex:cladonia-rangiferina",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Åhman 1998 (pages 121–122 read from the scan) gives the limits (Sweden 300 Bq/kg for all food, 1,500 for reindeer meat from May 1987; Norway 600, raised to 6,000 for reindeer meat in November 1986) and says both countries set up systems to compensate producers; Åhman, Åhman & Rydberg 1990 (abstract) says about 75% of the reindeer meat produced in Sweden in autumn and winter 1986/87 was rejected. Neither describes a cull ordered by either state, so the new sentence is accurate and the old one is not supported. Two phrases in the researcher's reason go further than I could confirm: 'Herds were not culled' (a secondary account from the University of Texas, citing Stephens, says some Norwegian herders did cull contaminated animals for subsidies, though this was uncommon) and 'slaughter went on as usual' (from a search extract the researcher did not open; Åhman 1998 lists changing the time of slaughter as a countermeasure). The reason is what gets published, so the editor may want to trim it to what the sources say: limits, rejected meat and compensation, not a state-ordered cull.",
+      "sources": [
+        "https://septentrio.uit.no/index.php/rangifer/article/download/1455/1370/",
+        "https://septentrio.uit.no/index.php/rangifer/article/view/835",
+        "https://www.laits.utexas.edu/sami/dieda/socio/chernobyl.htm"
+      ]
+    },
+    {
+      "id": "codex:physarum-polycephalum",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Under the house rule the name is iNaturalist's: its active taxon is Badhamia polycephala (taxon 1598948) and Physarum polycephalum (taxon 68855) is inactive. The Catalogue of Life treats Physarum polycephalum as a synonym of Badhamia polycephala (Schwein.) J.M.García-Martín, J.C.Zamora & Lado 2023; the paper is García-Martín, Zamora & Lado, Persoonia 51: 89–124 (abstract read; the page making the combination was not opened). GBIF still accepts Physarum polycephalum. I could not open iNaturalist's taxon-change page (HTTP 403), so the 'January 2025' in the reason is the researcher's reading, not mine. The rename is made by hand; I agree with the researcher that the old name should stay visible on the sheet, since every paper the sheet cites uses it.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/1598948",
+        "https://www.catalogueoflife.org/data/taxon/CD5DY",
+        "https://doi.org/10.3767/persoonia.2023.51.02",
+        "https://www.gbif.org/species/3214606"
+      ]
+    }
+  ],
+  "spotChecks": [
+    {
+      "id": "codex:claviceps-purpurea",
+      "claim": "medicinal.cautions: ergot drugs 'dangerous with HIV protease inhibitors, macrolide antibiotics … and in pregnancy outside obstetric use'",
+      "result": "holds",
+      "note": "The Cafergot (ergotamine and caffeine) label carries a boxed warning on protease inhibitors and macrolide antibiotics (peripheral and cerebral ischaemia, contraindicated) and states the drug is contraindicated in pregnancy. The label says only that it should not be given with other vasoconstrictors; the triptan statement rests on the triptan label the first researcher opened.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=4db7eece-2eef-bc1b-e063-6394a90a98cb"
+    },
+    {
+      "id": "codex:claviceps-purpurea",
+      "claim": "lore: 'In 1976, Linnda Caporael proposed … that ergotism lay behind the Salem witch trials'",
+      "result": "holds",
+      "note": "Caporael LR, 'Ergotism: the satan loosed in Salem?', Science 1976 (PubMed 769159). Record and title read; the article itself was not opened.",
+      "source": "https://doi.org/10.1126/science.769159"
+    },
+    {
+      "id": "codex:claviceps-purpurea",
+      "claim": "medicinal.uses[0]: 'Pulvis parturiens' as the name used in European midwifery (16th–19th c.)",
+      "result": "unconfirmed",
+      "note": "van Dongen & de Groot 1995 (abstract) give the European nickname as 'pulvis ad partum' (later 'pulvis ad mortem') and date the first description to 1582 and the restriction to postpartum use to after 1828. 'Pulvis parturiens' was not found in anything I opened; it may belong to the American literature rather than European midwifery. Nothing opened contradicts the use itself.",
+      "source": "https://doi.org/10.1016/0028-2243(95)02104-z"
+    },
+    {
+      "id": "codex:mycena-chlorophos",
+      "claim": "abilities[0]: green light 'near 520 nm'",
+      "result": "holds",
+      "note": "Mori et al. 2011 (abstract), working on cultivated Mycena chlorophos, give the emission maximum of luminous fungi as about 530 nm; 520–530 nm is the range in the literature, so 'near 520 nm' is within it but at the low end.",
+      "source": "https://doi.org/10.1002/bio.1280"
+    },
+    {
+      "id": "codex:mycena-chlorophos",
+      "claim": "abilities[1]: 'Glows most strongly at about 27 °C and stops glowing in cold or dry conditions'",
+      "result": "unconfirmed",
+      "note": "Wikipedia gives maximum luminescence at 27 °C, citing Niitsu et al. 2000 (Mycoscience; the record exists in Crossref but has no abstract and I did not read the paper). That glowing stops in cold or dry conditions was not found; Mori et al. 2011 say only that temperature affects emission. Nothing contradicts it.",
+      "source": "https://en.wikipedia.org/wiki/Mycena_chlorophos"
+    },
+    {
+      "id": "codex:phallus-impudicus",
+      "claim": "edibilityNote: the immature egg is eaten in parts of Europe, e.g. Germany, 'sliced raw or fried'",
+      "result": "holds",
+      "note": "The German Mycological Society (Mushroom of the Year 2020) says the peeled eggs are prepared like fried potatoes and the white core is regarded by some as a delicacy. Eating it raw, the mention of France, and the warning about Amanita eggs rest on secondary sources (Wikipedia and foraging guides); the warning errs on the safe side.",
+      "source": "https://www.dgfm-ev.de/pilz-des-jahres/2020-gewoehnliche-stinkmorchel"
+    },
+    {
+      "id": "codex:phallus-impudicus",
+      "claim": "funFact: genus and species names given by Linnaeus in 1753",
+      "result": "holds",
+      "note": "GBIF: Phallus impudicus L., Species Plantarum 2: 1178 (1753).",
+      "source": "https://www.gbif.org/species/3314876"
+    },
+    {
+      "id": "codex:phallus-impudicus",
+      "claim": "summary: 'the stalk can grow about 10–15 cm in a few hours'",
+      "result": "holds",
+      "note": "The German Mycological Society gives half a millimetre to two millimetres a minute (about 3–12 cm an hour), so the entry's figure is conservative.",
+      "source": "https://www.dgfm-ev.de/pilz-des-jahres/2020-gewoehnliche-stinkmorchel"
+    },
+    {
+      "id": "codex:calvatia-gigantea",
+      "claim": "edibilityNote: edible only when pure white inside and cooked; slice top to bottom; deadly lookalike destroying angel (Amanita) buttons",
+      "result": "holds",
+      "note": "Missouri Department of Conservation: 'choice edible, with caution'; pure white when fresh and young; cut top to bottom, the inside smooth and plain throughout; the deadly destroying angel has stages that could be mistaken for a puffball; cook thoroughly. The page does not mention earthballs; that sentence rests on Wikipedia (poisonous common earthball, interior dark purplish-black).",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/giant-puffball"
+    },
+    {
+      "id": "codex:calvatia-gigantea",
+      "claim": "abilities[1]: 'A single large fruiting body produces several trillion spores'",
+      "result": "holds",
+      "note": "Missouri Department of Conservation: one mycologist estimated a 15-inch puffball could hold as many as seven trillion spores.",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/giant-puffball"
+    },
+    {
+      "id": "codex:penicillium-rubens",
+      "claim": "funFact: 'Mary Hunt, a lab assistant nicknamed Mouldy Mary, found the super-producing strain on a rotting cantaloupe in a Peoria market'",
+      "result": "fails",
+      "note": "Stated as fact, but the finder is disputed. The Scientist's history of the strain reports that local newspapers credited Mary Hunt and that the 1944 paper thanks 'Miss Mary K. Hunt', but that Kenneth Raper of the Peoria laboratory later said a local housewife had simply dropped the cantaloupe off. The USDA's own histories of the work do not name a finder (one says the mould was found 'on a moldy cantaloupe in a Peoria garbage can'). The cantaloupe and the strain (NRRL 1951) are well documented; who found it is not.",
+      "source": "https://www.the-scientist.com/how-a-moldy-cantaloupe-took-fleming-s-penicillin-from-discovery-to-mass-production-72304"
+    },
+    {
+      "id": "codex:penicillium-rubens",
+      "claim": "lore: mass production in the US in time for D-Day 1944; Fleming, Florey and Chain shared the 1945 Nobel Prize",
+      "result": "holds",
+      "note": "USDA Agricultural Research Service: penicillin 'was made available in quantity to treat Allied soldiers wounded on D-Day'. Gaynes 2017 (full text) confirms the 1945 Nobel Prize to Fleming, Chain and Florey.",
+      "source": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+    },
+    {
+      "id": "codex:penicillium-rubens",
+      "claim": "summary: DNA work in 2011 showed Fleming's isolate and the industrial strain are P. rubens",
+      "result": "holds",
+      "note": "Houbraken, Frisvad & Samson 2011 (full text): Fleming's strain CBS 205.57 and the Wisconsin strain NRRL 1951 from a mouldy cantaloupe in Peoria are both re-identified as P. rubens.",
+      "source": "https://europepmc.org/article/PMC/PMC3317369"
+    },
+    {
+      "id": "codex:saccharomyces-cerevisiae",
+      "claim": "medicinal.cautions and edibilityNote: probiotic yeast has caused bloodstream infection in seriously ill patients, with central venous catheters a risk",
+      "result": "holds",
+      "note": "Muñoz et al. 2005 (abstract): an intensive-care outbreak traced to a Saccharomyces boulardii probiotic, with 57 further cases in the literature, and a call to reassess its use in immunosuppressed or critically ill patients. Enache-Angoulvant & Hennequin 2005 (abstract): 92 invasive cases, an intravascular catheter the most frequent predisposing factor.",
+      "source": "https://doi.org/10.1086/429916"
+    },
+    {
+      "id": "codex:saccharomyces-cerevisiae",
+      "claim": "summary: genome fully sequenced in 1996",
+      "result": "holds",
+      "note": "Goffeau et al., 'Life with 6000 genes', Science 1996 (abstract): 'The genome of the yeast Saccharomyces cerevisiae has been completely sequenced'. That it was the first eukaryote is the standard description; the abstract does not use those words.",
+      "source": "https://doi.org/10.1126/science.274.5287.546"
+    },
+    {
+      "id": "codex:ophiocordyceps-unilateralis",
+      "claim": "abilities[3]: bite scars on 48-million-year-old fossil leaves from Messel",
+      "result": "holds",
+      "note": "Hughes, Wappler & Labandeira 2011 (abstract): the stereotypical death grip 'from 48 Ma leaves of Messel, Germany'.",
+      "source": "https://doi.org/10.1098/rsbl.2010.0521"
+    },
+    {
+      "id": "codex:ophiocordyceps-unilateralis",
+      "claim": "abilities[0] and [1]: ants die about 25 cm above the forest floor; biting synchronised around solar noon",
+      "result": "holds",
+      "note": "Hughes et al. 2011, BMC Ecology (abstract): ants die on sapling leaves 'ca. 25 cm above the soil surface'; the transition to the death grip was 'abrupt and synchronized around solar noon' (Camponotus leonardi, Thailand).",
+      "source": "https://doi.org/10.1186/1472-6785-11-13"
+    },
+    {
+      "id": "codex:flammulina-velutipes",
+      "claim": "edibilityNote: packaged enoki 'has caused deadly Listeria outbreaks (e.g. US 2016–2020) when eaten raw'",
+      "result": "holds",
+      "note": "CDC: 36 ill in 17 states, 31 hospitalised, 4 deaths, linked to enoki mushrooms. Two details are loose, as the first researcher also noted: specimens were collected from November 2016 to December 2019 (the notice was posted and closed in 2020), and the CDC notice does not say the mushrooms were eaten raw.",
+      "source": "https://archive.cdc.gov/www_cdc_gov/listeria/outbreaks/enoki-mushrooms-03-20/index.html"
+    },
+    {
+      "id": "codex:flammulina-velutipes",
+      "claim": "edibilityNote: Galerina marginata is deadly, has a rusty-brown spore print and often a ring; velvet shank has a white spore print and no ring",
+      "result": "holds",
+      "note": "Missouri Department of Conservation, deadly galerina: 'DEADLY'; spore print rusty; partial veil leaving a ring on the upper stalk; on deciduous and coniferous logs, especially September–November; velvet foot 'does not have a ring and has white spores'.",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/deadly-galerina"
+    },
+    {
+      "id": "codex:grifola-frondosa",
+      "claim": "edibilityNote (the Tier A item the first researcher could not finish): lookalikes are not deadly — black-staining polypore (Meripilus sumstinei/giganteus) edible but tougher and bruises black; Berkeley's polypore (Bondarzewia berkeleyi) edible but bitter",
+      "result": "holds",
+      "note": "Three Missouri Department of Conservation pages, which loaded under their current addresses. Hen of the woods: a choice edible; lookalikes are the black-staining polypore, Berkeley's polypore and the eastern cauliflower mushroom; it is a polypore and lacks gills. Black-staining polypore (Meripilus sumstinei, 'formerly M. giganteus'): 'Edible … a good edible, when young and fresh', bruises black when cut or touched, use only the softer outer edges with long slow cooking. Berkeley's polypore: 'Edible. When young and easy to cut'; 'gets tough, woody and bitter with age'. 'Edible but bitter' is a slight shortening (bitter with age), not an error. With this the record's one open Tier A statement is sourced; the record's verdict is still the first researcher's.",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/hen-woods-maitake"
+    },
+    {
+      "id": "codex:grifola-frondosa",
+      "claim": "summary: 'sometimes weighing over 20 kg'",
+      "result": "holds",
+      "note": "Missouri Department of Conservation: 5–10 pounds, 'often up to 50 pounds' (about 23 kg); returns to the same tree year after year, which also supports the fun fact in substance.",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/hen-woods-maitake"
+    },
+    {
+      "id": "codex:laetiporus-sulphureus",
+      "claim": "edibilityNote: 'A minority of people get vomiting, dizziness or swollen lips'; must be well cooked; tender outer edges",
+      "result": "holds",
+      "note": "Missouri Department of Conservation: a choice edible; 'some people get a bit of stomach upset or swollen lips after eating them'; cook thoroughly; cut off the tender outer edges. Dizziness is not mentioned there.",
+      "source": "https://mdc.mo.gov/discover-nature/field-guide/sulfur-colored-chicken-woods"
+    },
+    {
+      "id": "codex:laetiporus-sulphureus",
+      "claim": "edibilityNote: avoid specimens on yew, eucalyptus, locust or conifers, 'which some foragers report as more likely to cause illness'",
+      "result": "unconfirmed",
+      "note": "Not found in a source of standing. MushroomExpert places the conifer-growing eastern North American fungus in a different species (L. huroniensis), and Wikipedia attributes bad reactions to confusion with L. huroniensis (hemlock) and L. gilbertsonii (eucalyptus); neither the Missouri Department of Conservation nor NAMA's poisoning page mentions hosts to avoid, and nothing opened mentions yew or locust. The advice is attributed to foragers and errs on the safe side.",
+      "source": "https://www.mushroomexpert.com/laetiporus_sulphureus.html"
+    },
+    {
+      "id": "codex:coprinus-comatus",
+      "claim": "abilities[1]: immobilises and digests nematodes using spiny structures and a toxin, first reported in 2004",
+      "result": "holds",
+      "note": "Luo et al. 2004, Mycologia (abstract): 'spiny balls'; nematodes become inactive within hours, 'probably by a toxin', and are then penetrated and digested.",
+      "source": "https://doi.org/10.1080/15572536.2005.11832870"
+    },
+    {
+      "id": "codex:coprinus-comatus",
+      "claim": "abilities[3]: 'Accumulates heavy metals and arsenic from polluted soil'",
+      "result": "holds",
+      "note": "Falandysz & Borovička 2013 (full text): Coprinus comatus is named as a potential arsenic accumulator, with 410 mg/kg dry weight at an arsenic-contaminated mine site (Koch et al. 2000), and bioaccumulates cadmium, copper and lead in pot studies. This also supports the advice not to collect it on polluted ground.",
+      "source": "https://doi.org/10.1007/s00253-012-4552-8"
+    },
+    {
+      "id": "codex:auricularia-auricula-judae",
+      "claim": "edibilityNote: over-soaked wood ear has caused fatal bongkrekic acid poisoning (Burkholderia gladioli), with deaths in China",
+      "result": "holds",
+      "note": "Zhang et al. 2023 (full text): three outbreaks from Auricularia in China in 2018–2020, five cases and three deaths, the highest fatality rate of any vehicle; the paper speaks of foods kept at room temperature, and the soaking detail rests on the Hong Kong food-safety source the first researcher opened.",
+      "source": "https://europepmc.org/article/PMC/PMC9833544"
+    },
+    {
+      "id": "codex:auricularia-auricula-judae",
+      "claim": "abilities[2] and edibilityNote: contains compounds that inhibit platelet clumping; 'thins the blood mildly'",
+      "result": "holds",
+      "note": "Poniedziałek et al. 2019 (abstract): a hot-water extract of Auricularia auricula-judae gave the strongest inhibition of ADP- and arachidonic-acid-induced platelet aggregation among eight cultivated species, in vitro. NAMA notes purplish bruising and bleeding risk with cooked Auricularia. The material tested was cultivated, so probably the Asian species; the caution errs on the safe side.",
+      "source": "https://doi.org/10.3390/nu11123040"
+    },
+    {
+      "id": "codex:cortinarius-rubellus",
+      "claim": "edibilityNote: symptoms begin 2–20 days after eating; many survivors need lifelong dialysis or a transplant",
+      "result": "holds",
+      "note": "NAMA: 36 hours to 3 weeks, average about 8 days. Finnish Poison Information Centre: 12 hours to 14 days, typically about 3 days. Danel et al. 2001 (abstract, 245 cases): chronic renal failure in half, of whom 70% needed dialysis or a transplant.",
+      "source": "https://doi.org/10.1016/s0041-0101(00)00248-8"
+    },
+    {
+      "id": "codex:cortinarius-rubellus",
+      "claim": "lore: 'a 1952 mass poisoning … in Konin, Poland, which affected 102 people and killed 11'; Grzymala isolated the toxin in 1962",
+      "result": "unconfirmed",
+      "note": "The figures and the 1962 isolation hold: Shao et al. 2016 give about 102 people poisoned by C. orellanus in Poland, 10% of whom died, and two reviews give Grzymala 1962 for the isolation. The year does not: the papers I opened say the toxicity was 'first recognized in 1957 in Poland' (the year of Grzymala's report) or 'in the 1950s', and one lists 144 cases and 25 deaths for 1955–1957. '1952' and 'Konin' rest on Wikipedia, which is where the earlier correction took them from. The fun fact's 'almost three decades' depends on the same year; one review dates a first structure proposal to 1975.",
+      "source": "https://europepmc.org/article/PMC/PMC4885072"
+    },
+    {
+      "id": "codex:cortinarius-rubellus",
+      "claim": "abilities[1]: orellanine 'glows blue-white under UV light'",
+      "result": "holds",
+      "note": "Gouvinhas et al. 2024 (full text) describe orellanine as 'a colorless, finely crystalline, blue-fluorescing chemical'. Blue, then; 'blue-white' is close enough.",
+      "source": "https://europepmc.org/article/PMC/PMC11333700"
+    },
+    {
+      "id": "codex:gyromitra-esculenta",
+      "claim": "edibilityNote: boiling twice with good ventilation 'reduces but does not reliably remove the toxin'; do not eat",
+      "result": "holds",
+      "note": "Finnish Food Authority leaflet (read in Finnish): boil twice in plenty of water for at least five minutes, rinse, ventilate well; 'all the poison never disappears completely with any treatment'; not recommended at all for children, pregnant or breastfeeding women; because of the residues the false morel is no longer among the recommended edible mushrooms. Symptoms and onset agree with the Finnish Poison Information Centre and NAMA. The leaflet says nothing about labelling on sale, so 'mandatory warnings' in the summary remains as the first researcher left it, unverified.",
+      "source": "https://www.ruokavirasto.fi/globalassets/tietoa-meista/julkaisut/esitteet/elintarvikkeet/korvasieni_esite.pdf"
+    },
+    {
+      "id": "codex:gyromitra-esculenta",
+      "claim": "funFact: monomethylhydrazine was the fuel of the Space Shuttle's manoeuvring thrusters",
+      "result": "holds",
+      "note": "Wikipedia only (the orbital manoeuvring and reaction control engines burned monomethylhydrazine with a nitrogen tetroxide oxidiser); NASA's shuttle reference page would not load. This is the standard account and I know of no source that differs, but it is not a primary-source check.",
+      "source": "https://en.wikipedia.org/wiki/Space_Shuttle_Orbital_Maneuvering_System"
+    },
+    {
+      "id": "codex:xanthoria-parietina",
+      "claim": "funFact: potassium hydroxide turns it 'deep crimson'",
+      "result": "holds",
+      "note": "British Lichen Society species account: 'K+ crimson/purple'. The same account confirms the habitat on nutrient-enriched bark, rock and roofs, that it is increasing with nitrate and ammonia pollution, and that it is 'often grey in the shade'.",
+      "source": "https://britishlichensociety.org.uk/resources/species-accounts/xanthoria-parietina"
+    },
+    {
+      "id": "codex:xanthoria-parietina",
+      "claim": "lore: 'Following the doctrine of signatures, 17th-century herbalists prescribed this yellow lichen for jaundice'",
+      "result": "unconfirmed",
+      "note": "The use and the signature hold; the century does not. Sharnoff's database of human uses of lichens records, from Llano 1951, that it was 'supposed in 15th century to cure jaundice (signature)', and from Schneider 1904 that it was 'considered a specific in jaundice' (undated). Nothing opened places the prescription in the 17th century. Listed under missed.",
+      "source": "https://www.sharnoffphotos.com/lichen_info/usetaxon.html"
+    },
+    {
+      "id": "codex:cladonia-rangiferina",
+      "claim": "abilities[1]: 'Grows only about 3–5 mm a year'",
+      "result": "holds",
+      "note": "Helle, Aspi & Tarvainen 1983 (abstract): 3.9–4.3 mm a year in north-eastern Finland. Scotter 1963 (abstract): 4.1 mm a year in the Northwest Territories.",
+      "source": "https://doi.org/10.7557/2.3.2.471"
+    },
+    {
+      "id": "codex:cladonia-rangiferina",
+      "claim": "lore: Arctic peoples ate the half-digested lichen from caribou stomachs",
+      "result": "holds",
+      "note": "Sharnoff's database of human uses of lichens, citing Kuhnlein & Turner 1991 and Kari 1987: caribou stomach contents eaten by several Inuit groups and the Inland Dena'ina.",
+      "source": "https://www.sharnoffphotos.com/lichen_info/usetaxon.html"
+    },
+    {
+      "id": "codex:cladonia-rangiferina",
+      "claim": "edibilityNote: eaten 'only after soaking in water or wood-ash lye and boiling'; medicinal.uses[0]: Cree and Dene decoctions for colds, fevers and joint pain",
+      "result": "unconfirmed",
+      "note": "Wikipedia says it can be soaked with wood ashes to remove bitterness and that the lichen acids may upset the stomach if it is not well cooked. In Sharnoff's database the ash treatment is recorded for Iceland moss (Cetraria islandica), not for reindeer lichen, whose recorded preparation is crushing and boiling or soaking in hot water (Inland Dena'ina); the recorded medicinal uses are for diarrhoea (Dena'ina), chest pains (Aleut) and worms (Woods Cree, with the related C. stellaris), not colds, fevers or joint pain. Possible conflation with Iceland moss; nothing dangerous follows from it, and nothing opened contradicts it outright.",
+      "source": "https://www.sharnoffphotos.com/lichen_info/usetaxon.html"
+    },
+    {
+      "id": "codex:physarum-polycephalum",
+      "claim": "funFact: 'Researchers at Hokkaido University won an Ig Nobel Prize in 2008 and again in 2010 for showing that slime moulds can solve puzzles'",
+      "result": "fails",
+      "note": "One reason is given for two different prizes. The 2010 prize was in Transportation Planning, for 'using slime mold to determine the optimal routes for railroad tracks' (NBC News, quoting the citation), and went to nine researchers from Japan and the UK; the 2008 prize, in Cognitive Science, was the one for puzzle-solving. By 2010 Toshiyuki Nakagaki, who led both, was reported at Future University Hakodate, so 'at Hokkaido University' is also loose for the second prize (search extract of the Japan Times report; the page itself refused access, as did improbable.com).",
+      "source": "https://www.nbcnews.com/science/cosmic-log/slime-mold-wins-geeky-prize-again-flna6c10403784"
+    },
+    {
+      "id": "codex:physarum-polycephalum",
+      "claim": "abilities[1]: networks 'matched the real rail system in efficiency' (Tero et al., Science 2010)",
+      "result": "holds",
+      "note": "Tero et al. 2010 (abstract): the slime mould 'forms networks with comparable efficiency, fault tolerance, and cost to those of real-world infrastructure networks — in this case, the Tokyo rail system'. This settles the item the first researcher left unverified.",
+      "source": "https://doi.org/10.1126/science.1177894"
+    },
+    {
+      "id": "codex:physarum-polycephalum",
+      "claim": "lore: Thomas Pesquet took it to the International Space Station in 2021",
+      "result": "holds",
+      "note": "European Space Agency, Alpha mission page (March 2021): 'Thomas will conduct an experiment on the Space Station' with the blob, an educational project of the French space agency. The 720 mating types (16 × 15 × 3 alleles) and the Paris zoo's October 2019 opening were seen only in French Wikipedia.",
+      "source": "https://www.esa.int/Science_Exploration/Human_and_Robotic_Exploration/Alpha/Blob"
+    }
+  ],
+  "missed": [
+    {
+      "id": "codex:penicillium-rubens",
+      "path": "funFact",
+      "severity": "factual",
+      "problem": "The fun fact states as fact that Mary Hunt found the cantaloupe. Accounts conflict: newspapers credited her and the 1944 paper thanks 'Miss Mary K. Hunt', but Kenneth Raper of the Peoria laboratory later said a local housewife dropped the melon off, and the USDA's own histories name no finder. The sentence should say she is traditionally credited, or be replaced. The first researcher had listed it as unverified.",
+      "sources": [
+        "https://www.the-scientist.com/how-a-moldy-cantaloupe-took-fleming-s-penicillin-from-discovery-to-mass-production-72304",
+        "https://www.ars.usda.gov/oc/timeline/penicillin",
+        "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+      ]
+    },
+    {
+      "id": "codex:physarum-polycephalum",
+      "path": "funFact",
+      "severity": "precision",
+      "problem": "The 2010 Ig Nobel Prize (Transportation Planning) was for using slime mould to determine the optimal routes for railway tracks, not for showing that slime moulds can solve puzzles (that was the 2008 Cognitive Science prize), and the 2010 winners were nine researchers from Japan and the UK whose leader had by then moved from Hokkaido University. The sentence needs the two prizes given their own reasons. The official winners' list (improbable.com) refused access; the researcher who takes this up should confirm the 2008 citation there or from another primary report.",
+      "sources": [
+        "https://www.nbcnews.com/science/cosmic-log/slime-mold-wins-geeky-prize-again-flna6c10403784"
+      ]
+    },
+    {
+      "id": "codex:xanthoria-parietina",
+      "path": "lore",
+      "severity": "precision",
+      "problem": "'17th-century herbalists prescribed this yellow lichen for jaundice' has a century no source supports. The one dated record found (Llano 1951, as compiled in Sharnoff's database of lichen uses) says it was 'supposed in 15th century to cure jaundice (signature)'; Schneider 1904 gives the use undated. Either trace a 17th-century herbal that prescribes it or drop the century (and check 'Early modern European herbalism' in medicinal.uses[0].tradition against the same evidence). Not a failed check in the strict sense (nothing proves the 17th century wrong), but a dated claim with no trace.",
+      "sources": [
+        "https://www.sharnoffphotos.com/lichen_info/usetaxon.html"
+      ]
+    }
+  ],
+  "removals": [],
+  "notes": "Result values in spotChecks: 'holds', 'fails', and 'unconfirmed' where nothing contradicts the statement but I could not support it from a source of the standing its tier needs. Coprinus comatus: iNaturalist now files Coprinus under Coprinaceae, while GBIF and the Catalogue of Life keep Agaricaceae as the entry does; the first researcher raised this for the editor and I confirm the lookup. If the house rule covers families as well as binomials (as it was applied to Laetiporus in this same batch), the family should change to Coprinaceae; this is an editorial ruling, not listed under missed. Grifola frondosa keeps the first researcher's not-reached verdict, but its one outstanding Tier A statement is now sourced (see spotChecks). Flammulina velutipes still describes enoki throughout under a name the summary will now say enoki does not bear; an editorial decision on a separate Flammulina filiformis sheet is still needed."
+}

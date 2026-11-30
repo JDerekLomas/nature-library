@@ -876,7 +876,7 @@
    "ema": "none",
    "commissionE": "approved",
    "who": true,
-   "notes": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006."
+   "notes": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). Citing that assessment, Germany's regulator BfArM again ordered the revocation of the marketing authorisations of kava-containing medicines in December 2019. The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006."
   },
   "safety": {
    "rating": "significant risk",
@@ -947,9 +947,17 @@
    {
     "title": "NIH LiverTox: Kava kava",
     "url": "https://www.ncbi.nlm.nih.gov/books/NBK548637/"
+   },
+   {
+    "title": "BfArM: Medicinal products containing kava-kava – risk of severe hepatic injury (procedure history, including the revocation notice of 20 December 2019)",
+    "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+   },
+   {
+    "title": "WHO monographs on selected medicinal plants, vol. 2: Rhizoma Piperis Methystici",
+    "url": "https://iris.who.int/handle/10665/42052"
    }
   ],
-  "checked": "2026-10-23"
+  "checked": "2026-11-30"
  },
  {
   "slug": "piper-nigrum",

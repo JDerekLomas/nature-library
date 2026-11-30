@@ -1,0 +1,657 @@
+{
+  "batch": "codex-001",
+  "researcher": "naturalist",
+  "date": "2026-11-29",
+  "sourcesUnavailable": [
+    "iucnredlist.org returned HTTP 403 to every page fetch, so no Red List species page was opened. Categories and assessment years were taken from the IUCN's own checklist dataset as published on GBIF, whose records carry the full assessment citation and DOI; criteria and population trend were not seen.",
+    "amanitaceae.org (Tulloss & Yang, the specialist Amanita reference) did not connect; Amanita spore sizes and ranges were compared with MykoWeb, MushroomExpert and Wikipedia instead.",
+    "cdc.gov refused curl (403) but opened through the page-fetch tool; both MMWR reports were read that way, through the fetch tool's summary with quotations rather than the raw page.",
+    "erowid.org (403), nph.onlinelibrary.wiley.com (403), zobodat.at (403), huh.harvard.edu (403), home.cyf-kr.edu.pl (403), the live fs.usda.gov PDF (403; the University of North Texas web-archive copy was used), gutenberg.org (503) and founders.archives.gov (empty page) could not be read.",
+    "Open-access full texts (PMC3253283, PMC7765491, PMC4854404, PMC7998285, PMC12119244) were read through the Europe PMC full-text service; the findings cite their PubMed Central addresses.",
+    "Talou et al. 1990 (Mycological Research) was confirmed to exist through Crossref, which has no abstract; its result was read in an open-access review that cites it.",
+    "The Ferguson et al. 2003 paper was read as its Crossref abstract only; the spread rates behind its age estimates were taken from the Forest Service pamphlet that reproduces its table."
+  ],
+  "records": [
+    {
+      "id": "codex:amanita-muscaria",
+      "fingerprint": "b2f55eb0a55f",
+      "verdict": "corrected",
+      "claimsChecked": 34,
+      "sourcedChecks": 11,
+      "changes": [
+        {
+          "op": "set",
+          "path": "funFact",
+          "was": "Muscimol passes into urine largely unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time.",
+          "now": "Ibotenic acid and muscimol are quickly excreted in the urine, a substantial part of the ibotenic acid unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time.",
+          "nowEs": "El ácido iboténico y el muscimol se excretan rápidamente en la orina, y una parte considerable del ácido iboténico sin alterar. Relatos de Siberia describen a personas que bebían la orina de alguien que había comido la seta para volver a experimentar el efecto.",
+          "reason": "The compound documented as leaving the body largely unmetabolised is ibotenic acid, not muscimol; both are readily excreted in urine. The entry attributed the finding to muscimol alone.",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/21751026/",
+            "https://en.wikipedia.org/wiki/Amanita_muscaria"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: Wasson's 'Soma: Divine Mushroom of Immortality' dated 1968 and proposing fly agaric as Soma. Not opened this session; relied on the standard bibliographic record of the book (unsourced check).",
+        "edibilityNote: 'Deaths are rare but have been recorded'. Stříbrný et al. 2012 say lethal cases are rare; NAMA says there is no reliably documented death from the toxins in the past 100 years apart from a camper who froze while comatose. The sentence stands on the older record, but a reader could take it to mean deaths are a current occurrence.",
+        "otherNames: 'Ovolo malefico (Italian)' and 'Beni-tengu-take (Japanese)' not checked against a dictionary source.",
+        "abilities[0]: fir as a mycorrhizal host was not found in the sources opened (birch, pine and spruce were)."
+      ],
+      "notes": "The Wikipedia text supporting the urine statement cites Michelot & Melendez-Howell 2003 (Mycological Research), which I could not open; the second checker should try to. No IUCN record exists for this species in the checklist, so the omitted field is correct."
+    },
+    {
+      "id": "codex:amanita-phalloides",
+      "fingerprint": "5a63d76469d5",
+      "verdict": "corrected",
+      "claimsChecked": 36,
+      "sourcedChecks": 14,
+      "changes": [
+        {
+          "op": "set",
+          "path": "abilities[2]",
+          "was": "Symptoms are delayed 6–12 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
+          "now": "Symptoms are delayed 6–24 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
+          "nowEs": "Los síntomas se retrasan entre 6 y 24 horas y van seguidos de una engañosa remisión, la “fase de luna de miel”, antes de la insuficiencia hepática",
+          "reason": "The CDC and the North American Mycological Association both give the symptom-free interval after eating amatoxin mushrooms as 6 to 24 hours. '6–12 hours' is too narrow: a person still well 12 hours after eating one is not in the clear.",
+          "sources": [
+            "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm",
+            "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+          ],
+          "severity": "safety",
+          "tier": "A"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "abilities[1]: toxins survive 'drying and freezing'. The CDC report confirms heat stability only; drying and freezing rest on Wikipedia.",
+        "seed.description: spores 'globose to subglobose, 8–10.5 × 7–9 µm'. Wikipedia gives 8–10 µm, globular to egg-shaped; MushroomExpert gives 7–12 × 6–9 µm, ellipsoid. Within the published spread, not contradicted.",
+        "abilities[3]: spread on imported oak roots. Chestnut is supported (Wikipedia, citing a 2006 review); oak as the vehicle was not found in a source opened this session.",
+        "summary: 'reported to taste pleasant' not checked."
+      ],
+      "notes": "Voltaire's remark was found in the text itself (Mémoires pour servir à la vie de M. de Voltaire, French Wikisource): 'ce plat de champignons changea la destinée de l'Europe'. 'Half a cap can kill an adult' is consistent with the CDC figures (lethal dose as low as 0.1 mg/kg; one mushroom up to 15 mg)."
+    },
+    {
+      "id": "codex:amanita-ocreata",
+      "fingerprint": "5a15c82f9a19",
+      "verdict": "corrected",
+      "claimsChecked": 28,
+      "sourcedChecks": 11,
+      "changes": [
+        {
+          "op": "set",
+          "path": "iucn",
+          "now": "LC",
+          "reason": "The species has been assessed for the IUCN Red List as Least Concern (Siegel 2021); the sheet carried no category.",
+          "sources": [
+            "https://api.gbif.org/v1/species/188417238/distributions",
+            "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T198477478A198489125.en"
+          ],
+          "severity": "status",
+          "tier": "A"
+        },
+        {
+          "op": "set",
+          "path": "abilities[2]",
+          "was": "Fruits in the cool wet season (January–April), unusually early for an Amanita",
+          "now": "Fruits from late winter into spring (January–April), after the autumn season of the death cap, which grows under the same oaks",
+          "nowEs": "Fructifica desde finales del invierno hasta la primavera (enero–abril), después de la temporada otoñal de la oronja verde, que crece bajo las mismas encinas",
+          "reason": "It is not early for an Amanita: in California it fruits later in the mushroom season than nearly all the others, in late winter and spring, after the death cap's autumn season.",
+          "sources": [
+            "https://www.mykoweb.com/CAF/species/Amanita_ocreata.html",
+            "https://en.wikipedia.org/wiki/Amanita_ocreata"
+          ],
+          "severity": "factual",
+          "tier": "C"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "abilities[1]: mycorrhizal 'also with other oaks and pines'. Sources opened name coast live oak, Garry oak and hazel; pines were not found. Siegel's Red List text, which would settle it, could not be opened.",
+        "edibilityNote: confusion with 'white Lepiota' not found in the sources opened (puffballs, Agaricus, Amanita velosa, A. lanei and Volvopluteus were).",
+        "nativeRange: Washington to Baja California rests on Wikipedia only; MykoWeb covers California alone."
+      ],
+      "notes": "The iucn field does not exist in this record, so the change has no 'was' (the applying program compares a missing field with a missing 'was'; a null would be refused). The Red List page itself returned 403, so the category comes from the IUCN checklist on GBIF, which gives the assessor, year and DOI but not the criteria."
+    },
+    {
+      "id": "codex:cantharellus-cibarius",
+      "fingerprint": "c07cd957f8a9",
+      "verdict": "corrected",
+      "claimsChecked": 36,
+      "sourcedChecks": 9,
+      "changes": [
+        {
+          "op": "set",
+          "path": "family",
+          "was": "Cantharellaceae",
+          "now": "Hydnaceae",
+          "reason": "iNaturalist, the house standard, now files Cantharellus under Hydnaceae, as do GBIF and the Catalogue of Life; Cantharellaceae has been merged into it.",
+          "sources": [
+            "https://www.inaturalist.org/taxa/47347",
+            "https://www.catalogueoflife.org/data/taxon/QMKY",
+            "https://www.gbif.org/species/324234341"
+          ],
+          "severity": "taxonomy",
+          "tier": "A"
+        },
+        {
+          "op": "set",
+          "path": "funFact",
+          "was": "DNA studies since 2011 have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom.",
+          "now": "DNA studies since the 1990s have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom.",
+          "nowEs": "Los estudios de ADN realizados desde la década de 1990 han demostrado que los “rebozuelos dorados” de Norteamérica son varias especies distintas; el verdadero Cantharellus cibarius es esencialmente una seta europea.",
+          "reason": "The splitting of North America's golden chanterelles began well before 2011: Cantharellus formosus was separated in 1997, and a 2003 DNA study that named C. cascadensis already refers to earlier genetic surveys. 2011 is only the date of the first paper on the eastern species.",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/14635765/",
+            "https://en.wikipedia.org/wiki/Cantharellus_cibarius",
+            "https://www.mushroomexpert.com/cantharellus_cibarius.html"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [
+        {
+          "flag": "edibility: text describes a species that can kill, but it is not on the deadly shelf",
+          "why": "The deadly species named (Cortinarius orellanus, C. rubellus) are look-alikes, not the chanterelle; it is correctly kept off the deadly shelf."
+        }
+      ],
+      "unverified": [
+        "seed.description: spores 8–11 × 4.5–6 µm not found in a source opened (MushroomExpert's page gives none; Wikipedia gives only a yellowish print).",
+        "abilities[2] and [3]: resistance to insect larvae and fruiting 'for decades' from the same spot not checked against a source.",
+        "edibilityNote: Cortinarius as a chanterelle look-alike was not found in the sources opened (Omphalotus and Hygrophoropsis were). It is a warning in the cautious direction and matches my knowledge of the 2008 Scottish C. rubellus poisoning, but that is memory, not a source.",
+        "lore: Lithuanian and Polish exports 'by the tonne' not checked."
+      ],
+      "notes": "The family flag was graded low, but three registries including the house standard agree. Cantharellaceae is still used by MycoBank and most field guides, so the editor may prefer to keep it; if the change is made, other chanterelle-family sheets (Craterellus, other Cantharellus) should be brought into line. Red List category confirmed LC (Dahlberg 2025, from the IUCN checklist on GBIF)."
+    },
+    {
+      "id": "codex:boletus-edulis",
+      "fingerprint": "ba81a4758119",
+      "verdict": "clean",
+      "claimsChecked": 34,
+      "sourcedChecks": 7,
+      "changes": [],
+      "flagsDismissed": [
+        {
+          "flag": "edibility: text describes a species that can kill, but it is not on the deadly shelf",
+          "why": "The poisoning described is caused by look-alikes (Rubroboletus satanas and other red-pored boletes), and it is gastric, not fatal; the porcini itself does not belong on the deadly shelf."
+        }
+      ],
+      "unverified": [
+        "seed.description: spore width 4–5.5 µm. Wikipedia gives 12–17 × 5–7 µm (length agrees, width is larger); I could not open a monograph. Not contradicted outright, but the width is at the low end.",
+        "abilities[3]: radiocaesium accumulation in polluted areas not checked against a source (selenium was: Falandysz 2008).",
+        "nativeRange: introduction to southern Africa, Australia and New Zealand not checked against a source this session.",
+        "lore: 'traded across the Alps for centuries' not checked.",
+        "edibilityNote: Tylopilus felleus and Rubroboletus satanas descriptions rest on my own field knowledge (standard European guides), not on a source opened."
+      ],
+      "notes": "Red List category confirmed LC (Dahlberg 2019, IUCN checklist on GBIF). The 3.2 kg specimen (Isle of Skye, 1995) and Bulliard 1782 rest on Wikipedia."
+    },
+    {
+      "id": "codex:morchella-esculenta",
+      "fingerprint": "12d855472673",
+      "verdict": "corrected",
+      "claimsChecked": 45,
+      "sourcedChecks": 9,
+      "changes": [
+        {
+          "op": "set",
+          "path": "lore",
+          "was": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first book devoted to fungi.",
+          "now": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first treatise devoted to fungi, printed as an appendix to his Rariorum plantarum historia.",
+          "nowEs": "Las gucchi recolectadas en las estribaciones del Himalaya se secan ensartadas en cordeles y se venden a precios altos, y el gucchi pulao es un plato de fiesta de Cachemira. En Europa, Carolus Clusius describió las colmenillas en su relato de 1601 sobre los hongos de Panonia (Hungría), el primer tratado dedicado a los hongos, impreso como apéndice de su Rariorum plantarum historia.",
+          "reason": "Clusius's account of the fungi of Pannonia was not a book in its own right: it was printed inside his Rariorum plantarum historia (1601). It is regarded as the first treatise devoted to fungi.",
+          "sources": [
+            "https://historyofmedicine.com/id/16101",
+            "https://mushroomthejournal.com/greatlakesdata/Authors/Clusius1430.html",
+            "https://en.wikipedia.org/wiki/Carolus_Clusius"
+          ],
+          "severity": "precision",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: that Clusius described morels in that work. A search result reports a Morchella esculenta plate on p. 264 of the Rariorum plantarum historia, but the three pages that would show it (Harvard Herbaria, zobodat, a conference paper) all refused access. The sentence is carried over unchanged in my proposed text and the second checker should confirm it.",
+        "seed.description: spores 20–24 × 12–14 µm. Wikipedia gives 17.5–21.9 × 8.8–11 µm for M. esculenta; MushroomExpert gives 17–24 × 11–15 µm for the American sister species. The entry's range sits at the top of the published spread.",
+        "abilities[0]: soil temperature of about 10–12 °C, and grow.steps[3] 8–15 °C, not checked against a source.",
+        "lore: gucchi dried on strings, gucchi pulao; summary: 'among the most expensive foods in South Asia'. Not checked this session (the earlier check had already softened this passage).",
+        "grow: the Chinese nutrient-bag method is described from my knowledge of the cultivation literature (Liu et al. 2018, Mycology), not from a source opened."
+      ],
+      "notes": "The 2023 Montana outbreak (51 ill, two deaths) is confirmed by the CDC report, but the morels were cultivated Morchella sextelata imported from China, not M. esculenta. The entry says 'morels' in general, so the sentence is true as written. Lead and arsenic in orchard morels confirmed (Spencer & Palmer 2021, citing Shavit & Shavit 2010)."
+    },
+    {
+      "id": "codex:hericium-erinaceus",
+      "fingerprint": "2e1a2aebd829",
+      "verdict": "corrected",
+      "claimsChecked": 48,
+      "sourcedChecks": 12,
+      "changes": [
+        {
+          "op": "set",
+          "path": "iucn",
+          "now": "LC",
+          "reason": "The species has been assessed for the IUCN Red List as Least Concern worldwide (Kałucka & Olariaga Ibarguren 2019); the sheet carried no category.",
+          "sources": [
+            "https://api.gbif.org/v1/species/176751216/distributions",
+            "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T70401627A70401637.en"
+          ],
+          "severity": "status",
+          "tier": "A"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "medicinal.cautions: 'take care with anticoagulants or diabetes medicines'. Neither Memorial Sloan Kettering nor WebMD lists these interactions. The basis is laboratory and animal work only (hericenone B inhibits platelet aggregation in vitro, PMID 20637576; an extract lowered glucose in diabetic rats, PMID 24090482). The wording is hedged ('possible') and cautious, so I left it.",
+        "grow: temperatures, humidity and timings not checked against a cultivation manual.",
+        "lore and funFact: 'mountain delicacy' and the crab-meat substitute not checked this session.",
+        "nativeRange: UK protection (Schedule 8) was confirmed by the earlier check, not re-opened."
+      ],
+      "notes": "Globally Least Concern does not conflict with 'rare and legally protected in parts of Europe'. As with A. ocreata the iucn field is absent, so the change has no 'was'. 'Hedgehog mushroom' is given as a name for this species by Wikipedia, though in most guides it means Hydnum repandum; both are edible, so I left it."
+    },
+    {
+      "id": "codex:ganoderma-lingzhi",
+      "fingerprint": "9d7f28975bf1",
+      "verdict": "corrected",
+      "claimsChecked": 52,
+      "sourcedChecks": 15,
+      "changes": [
+        {
+          "op": "set",
+          "path": "scientific",
+          "was": "Ganoderma lingzhi",
+          "now": "Ganoderma sichuanense",
+          "reason": "iNaturalist, GBIF and the Catalogue of Life all now treat Ganoderma lingzhi (2012) as a later synonym of Ganoderma sichuanense (1983), following a 2023 study that sequenced the type specimen of G. sichuanense.",
+          "sources": [
+            "https://www.inaturalist.org/taxa/480130",
+            "https://pubmed.ncbi.nlm.nih.gov/36983491/",
+            "https://www.catalogueoflife.org/data/taxon/6JWNR"
+          ],
+          "severity": "taxonomy",
+          "tier": "A"
+        },
+        {
+          "op": "set",
+          "path": "medicinal.cautions",
+          "was": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver toxicity with powders. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy.",
+          "now": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver injury with powdered reishi, one of them fatal. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy.",
+          "nowEs": "Una revisión Cochrane (2016) encontró pruebas insuficientes para respaldarlo como tratamiento de primera línea del cáncer. Hay casos descritos de lesión hepática con reishi en polvo, uno de ellos mortal. Puede aumentar el riesgo de hemorragia con anticoagulantes o antiagregantes plaquetarios. Puede bajar la presión arterial y la glucemia. Evítelo antes de una cirugía y durante el embarazo.",
+          "reason": "The liver warning was softer than the source: Memorial Sloan Kettering records hepatotoxicity with powdered reishi 'leading to death in one instance'.",
+          "sources": [
+            "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
+          ],
+          "severity": "safety",
+          "tier": "A"
+        },
+        {
+          "op": "set",
+          "path": "funFact",
+          "was": "The scientific name is a 2012 description; before that, East Asian reishi was misfiled for over a century under the name of a European mushroom.",
+          "now": "East Asian reishi was long misfiled under the name of a European mushroom, Ganoderma lucidum. It was described as a new species, Ganoderma lingzhi, in 2012, but a 2023 study of the type specimen of Ganoderma sichuanense, named in 1983, concluded that the two are the same species and the older name has priority.",
+          "nowEs": "El reishi de Asia oriental estuvo mucho tiempo mal clasificado con el nombre de una seta europea, Ganoderma lucidum. En 2012 se describió como especie nueva, Ganoderma lingzhi, pero un estudio de 2023 del ejemplar tipo de Ganoderma sichuanense, nombrada en 1983, concluyó que ambas son la misma especie y que el nombre más antiguo tiene prioridad.",
+          "reason": "The fun fact presented the 2012 name as the settled one. A 2023 study found it to be the same species as Ganoderma sichuanense, described in 1983, and the registries now use that name. The new wording is true whichever name heads the sheet.",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/36983491/",
+            "https://en.wikipedia.org/wiki/Lingzhi_(mushroom)"
+          ],
+          "severity": "taxonomy",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: 'The cloud-shaped ruyi sceptre of Chinese art is modelled on its form.' Wikipedia's ruyi article says only that the head is fashioned like a fist, a cloud or a lingzhi, and gives other origins (a back-scratcher). The entry states one origin as fact; I found no stronger source either way and left it.",
+        "medicinal.cautions: blood pressure, blood sugar, surgery and pregnancy statements are supported only by WebMD, a secondary source; Memorial Sloan Kettering lists bleeding risk, immunosuppressants, chemotherapy and CYP450 substrates but not these.",
+        "abilities[1]: 'more than 150 triterpenoids' not checked against a review.",
+        "seed.description: spores 9–12 × 6–8 µm not checked (Cao et al. 2012 not opened).",
+        "funFact (carried into the new wording): 'named in 1983' rests on Wikipedia (Zhao & Zhang 1983) and the registry authorship, not on the protologue.",
+        "edibilityNote: products containing other Ganoderma species or only mycelium on grain not checked this session.",
+        "grow: temperatures and timings not checked."
+      ],
+      "notes": "The rename is for the editor: slug, links and the Spanish sheet move with it, and the summary's last sentence ('this East Asian species, not the European Ganoderma lucidum') still reads correctly afterwards. The Apothecary has a remedy under the same name (mentioned in the earlier log) that will need the same rename. The name remains argued over in the literature (Du et al. call it 'a hotly debated question'), but the house standard is unambiguous. Family Polyporaceae agrees with iNaturalist. Memorial Sloan Kettering also lists immunosuppressants as an interaction, which the codex caution omits; the Apothecary entry already has it and I did not add it here."
+    },
+    {
+      "id": "codex:lentinula-edodes",
+      "fingerprint": "00f98a9d8f20",
+      "verdict": "corrected",
+      "claimsChecked": 55,
+      "sourcedChecks": 11,
+      "changes": [
+        {
+          "op": "set",
+          "path": "lore",
+          "was": "Chinese tradition credits Wu Sangong of Zhejiang (Song dynasty, around 1000 CE) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
+          "now": "Chinese tradition credits Wu Sangong of Zhejiang (Southern Song dynasty, 12th century) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
+          "nowEs": "La tradición china atribuye a Wu Sangong, de Zhejiang (dinastía Song del Sur, siglo XII), el descubrimiento de que golpear los troncos los hacía fructificar. Longquan y Qingyuan todavía lo honran en templos. La técnica pasó a Japón, donde el 'donko', de sombrero grueso y de estación fresca, se convirtió en una calidad muy apreciada.",
+          "reason": "Chinese sources place Wu Sangong in the Southern Song dynasty (1127–1279), in the reign of Gaozong, 'more than 800 years ago', not around 1000 CE. The earliest written record of shiitake cultivation dates from 1209.",
+          "sources": [
+            "https://paper.people.com.cn/rmrbwap/html/2023-01/07/nw.D110000renmrb_20230107_3-07.htm",
+            "https://m.thepaper.cn/baijiahao_14263500",
+            "https://en.wikipedia.org/wiki/Shiitake"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        },
+        {
+          "op": "set",
+          "path": "summary",
+          "was": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for about a thousand years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
+          "now": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for more than 800 years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
+          "nowEs": "Una de las setas más cultivadas del mundo, con aproximadamente una cuarta parte de la producción de setas cultivadas. Se cultiva sobre troncos en China desde hace más de 800 años. Es rica en guanilato, un compuesto sabroso (umami), y en ácido lentínico, un precursor azufrado del aroma.",
+          "reason": "Follows from the same sources: cultivation is traced to the Southern Song dynasty, a little over 800 years ago, and first recorded in writing in 1209. 'About a thousand years' overstates it.",
+          "sources": [
+            "https://m.thepaper.cn/baijiahao_14263500",
+            "https://paper.people.com.cn/rmrbwap/html/2023-02/03/nw.D110000renmrb_20230203_1-13.htm",
+            "https://en.wikipedia.org/wiki/Shiitake"
+          ],
+          "severity": "precision",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: that Wu Sangong discovered 'striking logs made them fruit'. The sources opened credit him with the 'chop-flower' method (cutting notches in felled logs for wild spores to settle in); striking the logs (jingxun) is listed as one step of that method but not explained. I left the wording; a fuller correction needs a source describing jingxun.",
+        "lore: temples to him in Longquan and Qingyuan not found in the pages opened (a search result mentions the Xiyang temple and pilgrimages from Longquan, Qingyuan and Jingning, but I did not open it).",
+        "medicinal.uses[0]: Wu Rui's Riyong Bencao as Yuan dynasty. Not opened; from my own knowledge the work is dated 1329, which is Yuan (many English sources wrongly say Ming). Unsourced check.",
+        "abilities[1]: lentinan's approval in Japan for gastric cancer not confirmed from a regulatory source; a meta-analysis of its gastric-cancer trials was opened (PMID 19596954).",
+        "abilities[2], abilities[3], summary: lenthionine on rehydration, eritadenine in animals, guanylate and lentinic acid not checked this session.",
+        "seed.description: spores 5–6.5 × 3–3.5 µm not checked.",
+        "edibilityNote: Galerina marginata on shiitake logs is a cautious warning I did not source.",
+        "grow: log sizes, timings and soak times not checked against an extension guide.",
+        "funFact: vitamin D on sun-drying is supported in general terms by Wikipedia (UVB converts ergosterol); 'gills up' and 'sharply' were not checked."
+      ],
+      "notes": "The People's Daily article names the inventor Wu Yu of Longyan village, Qingyuan (Wu Sangong is his honorific), and gives garbled years for Gaozong's reign (1107–1187; he reigned 1127–1162). Both lie in the 12th century, which is why I gave the century and not a year. Family Omphalotaceae agrees with iNaturalist and the Catalogue of Life."
+    },
+    {
+      "id": "codex:pleurotus-ostreatus",
+      "fingerprint": "c6e32a06381e",
+      "verdict": "clean",
+      "claimsChecked": 48,
+      "sourcedChecks": 9,
+      "changes": [],
+      "flagsDismissed": [],
+      "unverified": [
+        "edibilityNote: jack-o'-lantern as a look-alike and 'oysters grow on hardwood' rest on my field knowledge; Pleurotus ostreatus does occasionally fruit on conifer wood, so the hardwood rule is a guide, not an absolute.",
+        "seed.description: spore width 3–4 µm; MushroomExpert gives 7–11 × 2–4 µm. Consistent.",
+        "abilities[1]: degradation of petroleum hydrocarbons and pesticides not checked.",
+        "grow: pasteurisation temperature, spawn rate and timings not checked against a cultivation manual.",
+        "lore: Indian and Chinese cultivation on straw not checked.",
+        "otherNames: Dhingri, Gírgola and the others not checked."
+      ],
+      "notes": "Confirmed from sources: 3-octanone in toxocysts and rapid paralysis (Lee et al. 2023), lovastatin in fruiting bodies (Gunde-Cimerman & Cimerman 1995), the 2004 Japanese encephalopathy outbreak from Pleurocybella porrigens in patients with renal failure (Kato et al. 2004), first cultivation in Germany during the First World War (Wikipedia). iNaturalist also holds a 'Pleurotus ostreatus complex'; the species name stands."
+    },
+    {
+      "id": "codex:cordyceps-militaris",
+      "fingerprint": "b6d823377055",
+      "verdict": "corrected",
+      "claimsChecked": 44,
+      "sourcedChecks": 7,
+      "changes": [
+        {
+          "op": "set",
+          "path": "otherNames[2]",
+          "was": "Bei chong cao 北冬虫夏草 (Chinese)",
+          "now": "Bei chong cao 北虫草 (Chinese)",
+          "reason": "The romanisation and the characters did not match: 'bei chong cao' is 北虫草, while 北冬虫夏草 reads 'bei dong chong xia cao'. 北虫草 is the name Chinese sources give for this species.",
+          "sources": [
+            "https://zh.wikipedia.org/wiki/蟲草花"
+          ],
+          "severity": "precision",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: 'Since the 1980s, Chinese growers have mass-produced it'. No source found for the decade; two database searches turned up nothing on the history of its cultivation. Plausible, not contradicted.",
+        "lore: wild caterpillar fungus 'costs more than its weight in gold' not checked.",
+        "medicinal.cautions: 'avoid with immunosuppressants ... or during pregnancy' not found in a source opened; Memorial Sloan Kettering (whose page is for Ophiocordyceps sinensis, not this species) lists anticoagulants and blood-sugar medicines. The blood-sugar interaction is absent from the sheet.",
+        "medicinal.cautions: 'Cordycepin affects purine metabolism' not checked.",
+        "abilities[2]: light needed for carotenoid pigments; grow details. Not checked against a source.",
+        "medicinal.uses[1]: Korean folk use as a tea for fatigue not checked.",
+        "common: 'Scarlet caterpillar club' not checked against the British Mycological Society list."
+      ],
+      "notes": "Cordycepin 1950 confirmed (Cunningham et al., Nature 166:949). Part-spore size agrees with MushroomExpert (2–4.5 × 1–1.5 µm) within normal variation. A 2019 review reports that large-scale cultivation of the Himalayan species has now been achieved, but on reared host larvae, so 'unlike its Himalayan cousin it can be grown on grain' remains true. This record had the least source coverage in the batch."
+    },
+    {
+      "id": "codex:inonotus-obliquus",
+      "fingerprint": "57c3fea4b916",
+      "verdict": "corrected",
+      "claimsChecked": 40,
+      "sourcedChecks": 11,
+      "changes": [
+        {
+          "op": "set",
+          "path": "iucn",
+          "now": "LC",
+          "reason": "The species has been assessed for the IUCN Red List as Least Concern (Vellinga 2025); the sheet carried no category.",
+          "sources": [
+            "https://api.gbif.org/v1/species/324233377/distributions",
+            "https://doi.org/10.2305/IUCN.UK.2025-1.RLTS.T138329505A138330336.en"
+          ],
+          "severity": "status",
+          "tier": "A"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "medicinal.uses[2]: 'Befungin, a chaga extract, was approved in the USSR for gastritis'. No regulatory or scholarly source opened confirms it; a search reported chaga entering the Soviet drug registry in 1959 and the State Pharmacopoeia in the early 1960s for gastritis and ulcers, but the pages were not opened and the one open review I read does not mention Befungin.",
+        "medicinal.uses[1]: Finnish wartime coffee substitute not checked.",
+        "lore: 'Cancer Ward' dated 1966. The novel was completed and circulated in samizdat in 1966 and first published in 1968; either date is defensible. That the book concerns chaga and cancer is confirmed by a 2020 review, the plot detail by memory only.",
+        "abilities[1]: betulin and betulinic acid concentrated 'from birch bark' not checked.",
+        "medicinal.cautions: 'Over-harvesting is depleting wild populations' sits oddly beside a Least Concern assessment; the Red List text could not be opened to see what it says about harvest.",
+        "seed.description: spore print colour not checked (spore size agrees with MushroomExpert)."
+      ],
+      "notes": "Oxalate nephropathy confirmed (Kikuchi et al. 2014: 4–5 teaspoons of powder daily for six months, haemodialysis; Memorial Sloan Kettering lists two further cases including end-stage renal disease). Bleeding-risk and blood-sugar cautions confirmed (MSK). The Spanish sheet translates 'conk' as 'esclerocio', which is common usage though not strictly accurate; not changed."
+    },
+    {
+      "id": "codex:trametes-versicolor",
+      "fingerprint": "feee62c9f0a5",
+      "verdict": "corrected",
+      "claimsChecked": 44,
+      "sourcedChecks": 9,
+      "changes": [
+        {
+          "op": "set",
+          "path": "abilities[2]",
+          "was": "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from gill-less lookalikes",
+          "now": "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from pore-less lookalikes",
+          "nowEs": "Tiene por debajo una superficie de poros, con 3–5 poros diminutos por milímetro, que lo distingue de parecidos sin poros",
+          "reason": "A slip of wording: the pore surface separates turkey tail from look-alikes that have no pores, such as Stereum with its smooth underside. 'Gill-less' describes turkey tail itself. The Spanish sheet already says 'sin poros' and is unchanged.",
+          "sources": [
+            "https://www.mushroomexpert.com/stereum_ostrea.html",
+            "https://www.mushroomexpert.com/trametes_versicolor.html"
+          ],
+          "severity": "precision",
+          "tier": "C"
+        },
+        {
+          "op": "set",
+          "path": "lore",
+          "was": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Japan's health ministry approved Krestin in 1977.",
+          "now": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Krestin was approved in Japan in 1976 and came into clinical use in 1977.",
+          "nowEs": "Investigadores japoneses de Kureha Chemical aislaron el PSK en la década de 1960, después de que, según se cuenta, un ingeniero químico viera a un vecino tratarse su propio cáncer con infusión de kawaratake. El Krestin se aprobó en Japón en 1976 y empezó a usarse en la clínica en 1977.",
+          "reason": "A review of PSK's development written with the manufacturer's involvement gives approval in 1976 and the start of clinical use in 1977.",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253283/"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [
+        {
+          "flag": "edibility: text describes a species that can kill, but it is not on the deadly shelf",
+          "why": "Nothing in the text describes turkey tail or its look-alikes as lethal; the flag was evidently set off by the references to cancer treatment."
+        }
+      ],
+      "unverified": [
+        "lore: the first sentence (PSK isolated in the 1960s after a chemical engineer 'reportedly noticed a neighbour treating his own cancer with kawaratake tea'). A targeted search and the PSK development review found no trace of the story. It is hedged with 'reportedly' and I carried it over unchanged, but it is an anecdote of exactly the kind that should have a source; the second checker should either find one or cut it.",
+        "medicinal.cautions: Memorial Sloan Kettering advises pregnant or breastfeeding women to avoid it for want of safety data; the sheet does not say so. Not added, since it reflects absence of data and not a known harm.",
+        "medicinal.uses[0]: the traditional Chinese indications (damp-heat, spleen and lungs) not checked.",
+        "abilities[1]: laccase degradation of dyes and PCBs not checked.",
+        "summary: 'one of the most common fungi on Earth' not checked.",
+        "grow: timings not checked."
+      ],
+      "notes": "Pore density: MushroomExpert gives '3–6 or more' per mm against the entry's 3–5; close enough to leave. PSK as a Kureha product used since the mid-1970s after gastric and colorectal resection, and PSP as the Chinese counterpart, confirmed (NCI PDQ). Dark stools confirmed (MSK)."
+    },
+    {
+      "id": "codex:tuber-melanosporum",
+      "fingerprint": "fbecda94fcb9",
+      "verdict": "corrected",
+      "claimsChecked": 46,
+      "sourcedChecks": 11,
+      "changes": [
+        {
+          "op": "set",
+          "path": "funFact",
+          "was": "Truffle pigs were traditionally used because truffle aroma includes androstenol, a pig sex pheromone. Dogs are now preferred because they don't eat the find.",
+          "now": "Truffles contain androstenol, a pig sex pheromone, long said to be why sows hunt them, but a 1990 study found that pigs and dogs are drawn by dimethyl sulphide instead. Dogs are now preferred because they don't eat the find.",
+          "nowEs": "Las trufas contienen androstenol, una feromona sexual del cerdo, y durante mucho tiempo se dijo que por eso las buscan las cerdas, pero un estudio de 1990 halló que lo que atrae a cerdos y perros es el sulfuro de dimetilo. Hoy se prefieren los perros porque no se comen el hallazgo.",
+          "reason": "The androstenol explanation was stated as fact, but it was overturned: a 1990 study showed that truffle-hunting pigs and dogs respond to dimethyl sulphide, not androstenol. The sheet's own list of abilities already names dimethyl sulphide as what animals smell.",
+          "sources": [
+            "https://pmc.ncbi.nlm.nih.gov/articles/PMC7765491/",
+            "https://doi.org/10.1016/S0953-7562(09)80630-8",
+            "https://en.wikipedia.org/wiki/Truffle"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "abilities[3]: mating types as 'a finding (2011)'. Rubini et al. is dated 2011 in PubMed (online 2010); Wikipedia dates the change of view to 2010, the year of the genome paper. Defensible either way.",
+        "lore: Talon 'planted acorns'. Wikipedia says he transplanted seedlings gathered under truffle oaks in 1808; other accounts say acorns. Not settled.",
+        "nativeRange: 'northern and central Spain'. Wikipedia lists Spain, France, Italy and Croatia; the main Spanish truffle country (Teruel, Castellón) is in the east. Loose, not checked further.",
+        "seed.description: spores 25–45 µm long; Wikipedia gives 22–55 × 20–35 µm. Width agrees, length range is narrower in the entry.",
+        "grow: USDA zones 6–9, pH 7.5–8.3, spacing not checked against a truffle-growing guide.",
+        "edibilityNote: Scleroderma and Elaphomyces as look-alikes rest on my field knowledge."
+      ],
+      "notes": "Brillat-Savarin's phrase was found in the text itself (Physiologie du goût, Méditation VI, French Wikisource): 'la truffe est le diamant de la cuisine'. The book appeared in December 1825, so the date stands."
+    },
+    {
+      "id": "codex:tricholoma-matsutake",
+      "fingerprint": "a4419118fd5d",
+      "verdict": "clean",
+      "claimsChecked": 34,
+      "sourcedChecks": 9,
+      "changes": [],
+      "flagsDismissed": [],
+      "unverified": [
+        "abilities[2]: aroma from 1-octen-3-ol and methyl cinnamate. Not opened; from my own knowledge of the flavour-chemistry literature (Yajima et al. 1981). Unsourced check.",
+        "seed.description: spores 6–7.5 × 4.5–6 µm not checked.",
+        "lore: that the Man'yōshū poem praises the fragrance. Japanese Wikipedia confirms a Man'yōshū poem on the matsutake of Mount Takamado; the praise of its scent is from memory of the poem.",
+        "lore: Tsing's fieldwork places (Oregon, Yunnan, Finland) not checked.",
+        "nativeRange: Scandinavia, the Baltic and Siberia not checked against the Red List account, which could not be opened.",
+        "edibilityNote: Amanita phalloides is listed among 'deadly white Amanitas'; it is normally olive-green, with white forms. Loose, but the warning is in the right direction."
+      ],
+      "notes": "Red List category confirmed VU (Brandrud 2020, IUCN checklist on GBIF, and iNaturalist). The harvest decline is, if anything, understated: 12,000 tonnes in 1941 against a few dozen tonnes now (Furukawa et al. 2025), a fall of more than 99%. Amanita smithiana confused with Tricholoma murrillianum confirmed (NAMA)."
+    },
+    {
+      "id": "codex:armillaria-ostoyae",
+      "fingerprint": "14283eba663e",
+      "verdict": "corrected",
+      "claimsChecked": 42,
+      "sourcedChecks": 15,
+      "changes": [
+        {
+          "op": "set",
+          "path": "summary",
+          "was": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 2,400 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
+          "now": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 1,900 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
+          "nowEs": "Un solo individuo de este hongo que pudre las raíces se extiende bajo tierra por unas 965 hectáreas en las Blue Mountains de Oregón, lo que lo convierte en uno de los organismos más grandes de la Tierra. Su edad estimada va de unos 1900 a 8650 años. En la superficie, en otoño, brotan grupos de setas de miel pardas con anillo en el pie.",
+          "reason": "The study that measured the Oregon fungus estimated its age at 1,900 to 8,650 years. 2,400 is not in it; it appears to echo the fungus's area in acres (2,385).",
+          "sources": [
+            "https://doi.org/10.1139/x03-065",
+            "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        },
+        {
+          "op": "set",
+          "path": "abilities[0]",
+          "was": "Spreads through soil via black, bootlace-like rhizomorphs that can extend metres per year",
+          "now": "Spreads through soil via black, bootlace-like rhizomorphs, advancing through conifer forest at an estimated 0.2–1 m a year",
+          "nowEs": "Se extiende por el suelo mediante rizomorfos negros, como cordones de zapato, y avanza por los bosques de coníferas a un ritmo estimado de 0,2–1 m al año",
+          "reason": "'Metres per year' overstates it. The spread rates used to date the Oregon fungus are 0.7 to 3.3 feet a year, about 0.2 to 1 m.",
+          "sources": [
+            "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf",
+            "https://doi.org/10.1139/x03-065"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        },
+        {
+          "op": "delete",
+          "path": "abilities[3]",
+          "was": "Feeds the Chinese medicinal orchid Gastrodia elata (tianma), which has no chlorophyll and digests Armillaria",
+          "reason": "This belongs to other honey fungi, not this species. The Armillaria that feed the orchid Gastrodia elata are less aggressive relatives (A. gallica, A. cepistipes, A. nabsnona and others); a survey of the strains used with the orchid in China found A. ostoyae among none of them and classes it with the aggressive tree-killers.",
+          "sources": [
+            "https://pubmed.ncbi.nlm.nih.gov/27138686/",
+            "https://doi.org/10.1186/s12864-024-10897-9"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        },
+        {
+          "op": "set",
+          "path": "funFact",
+          "was": "Researchers mapped the Oregon giant by genetically matching fungal samples from hundreds of dying trees across the forest.",
+          "now": "Researchers found the Oregon giant by isolating 112 samples of the fungus from dead and dying conifers across about 16,100 hectares of forest and pairing the cultures in the laboratory to see which belonged to the same individual.",
+          "nowEs": "Los investigadores descubrieron al gigante de Oregón aislando 112 muestras del hongo de coníferas muertas y moribundas en unas 16 100 hectáreas de bosque y enfrentando los cultivos en el laboratorio para ver cuáles pertenecían al mismo individuo.",
+          "reason": "The study took 112 samples, not hundreds, and they covered the whole 16,100-hectare study area, not the giant alone. Individuals were told apart by pairing cultures (somatic incompatibility tests); DNA was used to identify the species.",
+          "sources": [
+            "https://doi.org/10.1139/x03-065"
+          ],
+          "severity": "factual",
+          "tier": "B"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "lore: foxfire lighting the depth gauge of Bushnell's Turtle (1775). Wikipedia says foxfire marked the needles of the depth gauge and compass and failed in the cold during trials in November 1775; Bushnell's letter on Founders Online would not open. The entry's 'it is said' is appropriate.",
+        "edibilityNote: 'eaten widely in Eastern Europe', Pholiota and Hypholoma fasciculare as look-alikes, and Galerina growing among honey fungus rest on my field knowledge. NAMA confirms stomach upset from the Armillaria mellea group in susceptible people.",
+        "nativeRange and regions: Asian range not checked.",
+        "lore: Russians pickling 'opyata' not checked.",
+        "es:abilities[2] translates foxfire as 'fuego fatuo', which is the will-o'-the-wisp, a different phenomenon. I did not open a dictionary source, so I have not proposed a change; the editor may wish to replace it with 'luminiscencia de la madera' or simply 'foxfire'."
+      ],
+      "notes": "Deleting abilities[3] removes the same element from the Spanish sheet. If the editor would prefer to keep the orchid, a true version would be: 'Less aggressive relatives such as Armillaria gallica feed the Chinese medicinal orchid Gastrodia elata (tianma), which has no chlorophyll and digests the fungus', but that describes other species. I could not rule out an isolated report of A. ostoyae with the orchid elsewhere (for example Korea); the Chinese survey and the prior Japanese list it cites contain none. Aristotle's observation was found in the text (De Anima II.7: fungi among things that 'appear fiery or shining' in the dark). Bioluminescent mycelium of A. ostoyae, with emission at 515–525 nm (green), confirmed by Mihail 2015. Name confirmed as accepted by iNaturalist, GBIF and the Catalogue of Life."
+    },
+    {
+      "id": "codex:psilocybe-cubensis",
+      "fingerprint": "7b723697c796",
+      "verdict": "corrected",
+      "claimsChecked": 46,
+      "sourcedChecks": 12,
+      "changes": [
+        {
+          "op": "set",
+          "path": "edibilityNote",
+          "was": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. Foragers have died after mistaking deadly amatoxin-containing Galerina marginata or Pholiotina rugosa (P. filaris) for Psilocybe; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
+          "now": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. At least one forager has died after mistaking deadly amatoxin-containing Galerina marginata for a Psilocybe, and Pholiotina rugosa (P. filaris), which contains the same toxins, can be mistaken for it too; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
+          "nowEs": "No es un alimento. Provoca alucinaciones intensas, ansiedad y pánico, aumento de la frecuencia cardiaca y alteración del juicio, lo que puede causar accidentes peligrosos. Está controlada por ley en la mayoría de los países. Al menos una persona ha muerto tras confundir con una Psilocybe la mortal Galerina marginata, que contiene amatoxinas, y Pholiotina rugosa (P. filaris), que contiene las mismas toxinas, también puede confundirse con ella; además, sobre estiércol crecen también Panaeolus y Agrocybe no psicoactivos.",
+          "reason": "One death is documented: a 16-year-old who ate Galerina taken for Psilocybe in December 1981. No death from Pholiotina mistaken for Psilocybe was found, though it carries the same toxins and is confused with it. The warning is unchanged in force; the sentence now claims only what the record shows.",
+          "sources": [
+            "https://bibliography.maps.org/resources/download/19947",
+            "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+            "https://en.wikipedia.org/wiki/Pholiotina_rugosa"
+          ],
+          "severity": "precision",
+          "tier": "A"
+        }
+      ],
+      "flagsDismissed": [],
+      "unverified": [
+        "abilities[3]: spores surviving passage through a cow's gut not checked.",
+        "abilities[1]: the chemistry of the blue bruising (oxidised, polymerised psilocin) not checked; Wikipedia confirms only that all parts stain blue.",
+        "medicinal.cautions: psychosis risk with personal or family history not checked against a clinical source this session.",
+        "common: 'Golden cap'. Wikipedia gives 'gold cap', 'gold top' and 'golden top'; a close variant, left alone.",
+        "funFact: 'teonanácatl' as 'flesh of the gods' not checked.",
+        "medicinal.uses[0]: Mazatec use of P. mexicana and P. caerulescens not checked."
+      ],
+      "notes": "The Galerina death is from Allen 1988 (Journal of Psychoactive Drugs 20(4)), who cites Seattle newspapers of 28 December 1981; the species was recorded as Galerina autumnalis, now included in G. marginata. This change is a judgement call: the original is defensible on a loose reading, and the second checker may reasonably prefer to leave it. The lithium warning is confirmed (Nayak et al. 2021: seizures in 47% of 62 online reports of lithium taken with a classic psychedelic). 'Late-stage clinical trials' is still accurate for the United States; psilocybin has been approved for treatment-resistant depression in Australia since 2023, which the summary does not mention."
+    }
+  ]
+}

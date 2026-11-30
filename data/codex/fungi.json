@@ -53,7 +53,7 @@
    "Fungus muscarum",
    "Fliegenschwamm"
   ],
-  "funFact": "Muscimol passes into urine largely unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time."
+  "funFact": "Ibotenic acid and muscimol are quickly excreted in the urine, a substantial part of the ibotenic acid unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time."
  },
  {
   "slug": "amanita-phalloides",
@@ -91,7 +91,7 @@
   "abilities": [
    "Produces amatoxins (chiefly α-amanitin), which block RNA polymerase II and destroy liver cells",
    "Its toxins survive cooking, drying and freezing",
-   "Symptoms are delayed 6–12 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
+   "Symptoms are delayed 6–24 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
    "Has spread to new continents as a mycorrhizal hitchhiker on imported oak and chestnut roots"
   ],
   "edibility": "deadly",
@@ -138,7 +138,7 @@
   "abilities": [
    "Contains amatoxins and phallotoxins that cause delayed liver and kidney failure",
    "Forms mycorrhizae mainly with coast live oak (Quercus agrifolia), and also with other oaks and pines",
-   "Fruits in the cool wet season (January–April), unusually early for an Amanita"
+   "Fruits from late winter into spring (January–April), later than most other Amanitas of the region"
   ],
   "edibility": "deadly",
   "edibleParts": [],
@@ -151,7 +151,8 @@
   "historicalNames": [
    "Amanita bivolvata"
   ],
-  "funFact": "A drop of potassium hydroxide (KOH) stains its flesh yellow, a reaction it shares with other destroying angels."
+  "funFact": "A drop of potassium hydroxide (KOH) stains its flesh yellow, a reaction it shares with other destroying angels.",
+  "iucn": "LC"
  },
  {
   "slug": "cantharellus-cibarius",
@@ -167,7 +168,7 @@
   ],
   "kingdom": "Fungi",
   "form": "Mushroom",
-  "family": "Cantharellaceae",
+  "family": "Hydnaceae",
   "shelves": [
    "edible"
   ],
@@ -207,7 +208,7 @@
    "Gallinaccio",
    "Eierschwamm"
   ],
-  "funFact": "DNA studies since 2011 have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom."
+  "funFact": "DNA studies since the 1990s have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom."
  },
  {
   "slug": "boletus-edulis",
@@ -331,7 +332,7 @@
     "Results are unreliable outside specialised farms, so treat it as an experiment"
    ]
   },
-  "lore": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first book devoted to fungi.",
+  "lore": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first treatise devoted to fungi, printed as an appendix to his Rariorum plantarum historia.",
   "historicalNames": [
    "Boletus esculentus",
    "Fungus spongiosus",
@@ -425,7 +426,8 @@
    "Hydnum erinaceus",
    "Fungus erinaceus"
   ],
-  "funFact": "Vegetarian chefs in China and Japan have long shredded lion's mane as a convincing stand-in for crab meat."
+  "funFact": "Vegetarian chefs in China and Japan have long shredded lion's mane as a convincing stand-in for crab meat.",
+  "iucn": "LC"
  },
  {
   "slug": "ganoderma-lingzhi",
@@ -489,7 +491,7 @@
     "ganodermanontriol"
    ],
    "evidence": "traditional",
-   "cautions": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver toxicity with powders. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy."
+   "cautions": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver injury with powdered reishi, one of them fatal. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy."
   },
   "seed": {
    "description": "Spore print brown; spores ovoid with a truncated tip, double-walled with an ornamented inner wall, about 9–12 × 6–8 µm",
@@ -518,7 +520,7 @@
    "Ruizhi",
    "Zhi"
   ],
-  "funFact": "The scientific name is a 2012 description; before that, East Asian reishi was misfiled for over a century under the name of a European mushroom."
+  "funFact": "East Asian reishi was long misfiled under the name of a European mushroom, Ganoderma lucidum. It was described as a new species, Ganoderma lingzhi, in 2012, but a 2023 study of the type specimen of Ganoderma sichuanense, named in 1983, concluded that the two are the same species and the older name has priority."
  },
  {
   "slug": "lentinula-edodes",
@@ -539,7 +541,7 @@
    "medicinal",
    "toxic"
   ],
-  "summary": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for about a thousand years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
+  "summary": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for more than 800 years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
   "nativeRange": "East and Southeast Asia (China, Japan, Korea, Indochina); cultivated worldwide",
   "regions": [
    "East Asia",
@@ -602,7 +604,7 @@
     "Pick when caps are 70–90% open; rest the log 6–8 weeks between soakings"
    ]
   },
-  "lore": "Chinese tradition credits Wu Sangong of Zhejiang (Song dynasty, around 1000 CE) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
+  "lore": "Chinese tradition credits Wu Sangong of Zhejiang (Southern Song dynasty, 12th century) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
   "historicalNames": [
    "Xianggu",
    "Agaricus edodes",
@@ -693,7 +695,7 @@
   "otherNames": [
    "Chong cao hua 虫草花 (Chinese, 'cordyceps flower')",
    "Sanagitake (Japanese)",
-   "Bei chong cao 北冬虫夏草 (Chinese)",
+   "Bei chong cao 北虫草 (Chinese)",
    "Puppen-Kernkeule (German)"
   ],
   "kingdom": "Fungi",
@@ -851,7 +853,8 @@
    "Polyporus obliquus",
    "Chaga"
   ],
-  "funFact": "The word 'chaga' comes into Russian from Komi (tšak), a Uralic language of the Kama basin, where it simply means mushroom."
+  "funFact": "The word 'chaga' comes into Russian from Komi (tšak), a Uralic language of the Kama basin, where it simply means mushroom.",
+  "iucn": "LC"
  },
  {
   "slug": "trametes-versicolor",
@@ -883,7 +886,7 @@
   "abilities": [
    "A white-rot decomposer that breaks down lignin in dead hardwood",
    "Its laccase enzymes can degrade dyes, PCBs and other pollutants (studied for bioremediation)",
-   "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from gill-less lookalikes",
+   "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from pore-less lookalikes",
    "Velvety, concentrically banded caps vary greatly in colour, hence 'versicolor'"
   ],
   "edibility": "not-edible",
@@ -934,7 +937,7 @@
     "Harvest firm, fresh brackets and dry them for tea"
    ]
   },
-  "lore": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Japan's health ministry approved Krestin in 1977.",
+  "lore": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Krestin was approved in Japan in 1976 and came into clinical use in 1977.",
   "historicalNames": [
    "Boletus versicolor",
    "Polyporus versicolor",
@@ -1009,7 +1012,7 @@
    "Truffe",
    "Tartufo"
   ],
-  "funFact": "Truffle pigs were traditionally used because truffle aroma includes androstenol, a pig sex pheromone. Dogs are now preferred because they don't eat the find."
+  "funFact": "Truffles contain androstenol, a pig sex pheromone, long said to be why sows hunt them, but a 1990 study found that pigs and dogs are drawn by dimethyl sulphide instead. Dogs are now preferred because they don't eat the find."
  },
  {
   "slug": "tricholoma-matsutake",
@@ -1083,7 +1086,7 @@
    "ancient",
    "marvel"
   ],
-  "summary": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 2,400 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
+  "summary": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 1,900 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
   "nativeRange": "Temperate Northern Hemisphere conifer forests: Europe, North America, Asia",
   "regions": [
    "North America",
@@ -1097,10 +1100,9 @@
    "Montane forest"
   ],
   "abilities": [
-   "Spreads through soil via black, bootlace-like rhizomorphs that can extend metres per year",
+   "Spreads through soil via black, bootlace-like rhizomorphs, advancing through conifer forest at an estimated 0.2–1 m a year",
    "Kills living conifers by colonising roots and the cambium beneath the bark",
    "Its mycelium in rotting wood glows faintly green ('foxfire')",
-   "Feeds the Chinese medicinal orchid Gastrodia elata (tianma), which has no chlorophyll and digests Armillaria",
    "Oregon's 'humongous fungus' (Malheur National Forest) is a single genetic individual covering about 965 ha"
   ],
   "edibility": "edible-with-care",
@@ -1118,7 +1120,7 @@
    "Armillaria solidipes",
    "Hallimasch"
   ],
-  "funFact": "Researchers mapped the Oregon giant by genetically matching fungal samples from hundreds of dying trees across the forest."
+  "funFact": "Researchers found the Oregon giant by isolating 112 samples of the fungus from dead and dying conifers across about 16,100 hectares of forest and pairing the cultures in the laboratory to see which belonged to the same individual."
  },
  {
   "slug": "psilocybe-cubensis",
@@ -1160,7 +1162,7 @@
   ],
   "edibility": "toxic",
   "edibleParts": [],
-  "edibilityNote": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. Foragers have died after mistaking deadly amatoxin-containing Galerina marginata or Pholiotina rugosa (P. filaris) for Psilocybe; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
+  "edibilityNote": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. At least one forager has died after mistaking deadly amatoxin-containing Galerina marginata for a Psilocybe, and Pholiotina rugosa (P. filaris), which contains the same toxins, can be mistaken for it too; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
   "medicinal": {
    "uses": [
     {
@@ -1354,7 +1356,7 @@
    "description": "Spores (not seeds) in a slimy olive-green gleba; spores ellipsoid, smooth, about 3–5 × 1.5–2 µm",
    "dispersal": "Flies attracted by the carrion smell eat the slime and spread the spores"
   },
-  "lore": "Gwen Raverat's memoir 'Period Piece' (1952) recalls her aunt Etty, Charles Darwin's daughter, hunting stinkhorns in the woods. She burned them in secret 'for the sake of the maids' morals'.",
+  "lore": "Gwen Raverat's memoir 'Period Piece' (1952) recalls her aunt Etty, Charles Darwin's daughter, hunting stinkhorns in the woods. She burned them in secret 'because of the morals of the maids'.",
   "historicalNames": [
    "Fungus phalloides",
    "Phallus hadriani",
@@ -1647,7 +1649,7 @@
    "edible",
    "toxic"
   ],
-  "summary": "In the wild, this winter mushroom has sticky orange-brown caps on velvety dark stems and survives being frozen solid. Grown in the dark under high CO₂, the same fungus becomes enoki: long, pale noodle-like stems sold in Asian markets.",
+  "summary": "In the wild, this winter mushroom has sticky orange-brown caps on velvety dark stems and survives being frozen solid. Enoki, the long, pale noodle-like stems sold in Asian markets, comes from a closely related East Asian fungus grown in the dark under high CO₂; long treated as this species, it has been named separately as Flammulina filiformis since 2018.",
   "nativeRange": "Temperate Northern Hemisphere: Europe, Asia and North America; cultivated mainly in East Asia",
   "regions": [
    "Europe",
@@ -1697,7 +1699,8 @@
    "Agaricus velutipes",
    "Collybia velutipes"
   ],
-  "funFact": "The Chinese name jin zhen gu means 'golden needle mushroom', after its thin stems."
+  "funFact": "The Chinese name jin zhen gu means 'golden needle mushroom', after its thin stems.",
+  "iucn": "LC"
  },
  {
   "slug": "grifola-frondosa",
@@ -1795,7 +1798,7 @@
   ],
   "kingdom": "Fungi",
   "form": "Bracket fungus",
-  "family": "Fomitopsidaceae",
+  "family": "Laetiporaceae",
   "shelves": [
    "edible",
    "toxic"
@@ -1872,7 +1875,7 @@
   "edibleParts": [
    "young white caps (cooked soon after picking)"
   ],
-  "edibilityNote": "Good edible when young and white, cooked within a few hours of picking. Lookalikes: the common ink cap (Coprinopsis atramentaria), which contains coprine and causes a severe alcohol reaction (flushing, palpitations, vomiting) if alcohol is drunk with the meal or up to about three days afterwards; and white Amanita and Lepiota species, which have white gills, a volva or ring and white spore prints. Shaggy ink cap gills turn pink then black, and its spore print is black. Avoid collecting it on roadsides or polluted ground.",
+  "edibilityNote": "Good edible when young and white, cooked within a few hours of picking. Lookalikes: the common ink cap (Coprinopsis atramentaria), which contains coprine and causes a severe alcohol reaction (flushing, palpitations, vomiting) if alcohol is drunk with the meal or up to about three days afterwards (up to five days, according to the North American Mycological Association); and white Amanita and Lepiota species, which have white gills, a volva or ring and white spore prints. Shaggy ink cap gills turn pink then black, and its spore print is black. Avoid collecting it on roadsides or polluted ground.",
   "seed": {
    "description": "Spore print black; spores ellipsoid, smooth, with a germ pore, about 10–15 × 6–8.5 µm",
    "dispersal": "Wind-borne basidiospores shed as the gills liquefy from the cap edge upward"
@@ -1898,7 +1901,8 @@
    "Agaricus comatus",
    "Agaricus cylindricus"
   ],
-  "funFact": "Self-digestion is the point: the gills liquefy from the bottom edge up so that each newly exposed layer of spores can drop freely."
+  "funFact": "Self-digestion is the point: the gills liquefy from the bottom edge up so that each newly exposed layer of spores can drop freely.",
+  "iucn": "LC"
  },
  {
   "slug": "auricularia-auricula-judae",
@@ -2218,7 +2222,7 @@
    "description": "Mainly reproduces by fragments; rarely produces brown apothecia with colourless, one-celled ascospores",
    "dispersal": "Fragments broken off by trampling animals, wind and water"
   },
-  "lore": "Sámi reindeer herding has followed the lichen pastures for centuries. Indigenous Arctic peoples ate the half-digested lichen from caribou stomachs. After Chernobyl in 1986, radioactive caesium in lichen-fed reindeer forced Sweden and Norway to cull herds.",
+  "lore": "Sámi reindeer herding has followed the lichen pastures for centuries. Indigenous Arctic peoples ate the half-digested lichen from caribou stomachs. After Chernobyl in 1986, radioactive caesium in lichen-fed reindeer forced Sweden and Norway to set caesium limits for reindeer meat and compensate herders for meat that could not be sold.",
   "historicalNames": [
    "Lichen rangiferinus",
    "Muscus rangiferinus",

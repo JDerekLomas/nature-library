@@ -1,0 +1,486 @@
+{
+  "batch": "remedy-003",
+  "verifier": "naturalist (second check)",
+  "date": "2026-11-29",
+  "sourcesUnavailable": [
+    "www.ncbi.nlm.nih.gov/books (LiverTox, LactMed) answered with a challenge page; both books were read from NCBI's own open-access archive (ftp.ncbi.nlm.nih.gov/pub/litarch), chapters Tinospora, Eugenol and Morphine.",
+    "www.bfarm.de timed out on two of four requests; the English page was read in full on a successful one.",
+    "Refused automated access (403): efloras.org, kew.org, drugs.com, merriam-webster.com, perseus.tufts.edu, tandfonline.com, aacrjournals.org, collinsdictionary.com. Memorial Sloan Kettering has no Tinospora page at the address tried (404).",
+    "Two printed accounts of taxol's isolation and the 360,000-trees estimate were read only as full-text search extracts on the Internet Archive (the books are lending-restricted)."
+  ],
+  "changes": [
+    {
+      "id": "remedy:piper-methysticum",
+      "n": 0,
+      "verdict": "amended",
+      "now": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). Citing that assessment, Germany's regulator BfArM again ordered the revocation of the marketing authorisations of kava-containing medicines in December 2019. The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006.",
+      "note": "The fact is right: BfArM's own page records a notice of 20 December 2019 ordering the revocation of the marketing authorisations of kava-containing medicines, after a renewed hearing held because the HMPC judged the benefit-risk balance unfavourable; Thomsen & Schmidt (J Ethnopharmacol 2021) independently say kava medicines were 'banned in Germany in 2002 and again in 2019' on the strength of the HMPC report. Amended only to drop 'all': the notice covers kava and kavain medicines 'including homeopathic preparations with a final concentration up to and including D4', so higher homeopathic dilutions were outside it. The rest of the note was re-read against the EMA assessment report (2015 Higher Administrative Court decision, NTP study and group 2B, UK 2003 order and 2006 review) and stands.",
+      "sources": [
+        "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html",
+        "https://pubmed.ncbi.nlm.nih.gov/33189846/",
+        "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+      ]
+    },
+    {
+      "id": "remedy:piper-methysticum",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "The page opens and carries the procedure history including the notice of 20 December 2019. It becomes sources[8]; no use is repointed.",
+      "sources": [
+        "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+      ]
+    },
+    {
+      "id": "remedy:piper-methysticum",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Read in the volume itself: Rhizoma Piperis Methystici is in vol. 2 (pp. 231 ff.), posology 'crude drug and extracts equivalent to 60–210 mg kava pyrones' daily, contraindicated 'during pregnancy and lactation, and in patients with endogenous depression or liver disease'. The EMA report quotes the same dose. The address is WHO's record for all four volumes, which is how the library already cites the series. It becomes sources[9].",
+      "sources": [
+        "https://iris.who.int/handle/10665/42052",
+        "https://iris.who.int/server/api/core/bitstreams/3d613749-d5e9-4286-96db-7b3abc5dfdbe/content",
+        "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+      ]
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Label read through DailyMed's own service (set id d5e07279…, Accord): 'indicated for temporary blockade of severe or life threatening muscarinic effects, e.g., as an antisialagogue, an antivagal agent, an antidote for organophosphorus or muscarinic mushroom poisoning, and to treat bradyasystolic cardiac arrest'. Supports the heart use as worded. Becomes sources[7].",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+      ]
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Label read (set id 20491566…, Isopto Atropine 1%, Alcon): indicated for mydriasis, cycloplegia and penalisation of the healthy eye in amblyopia. Supports the eye use as worded. Becomes sources[8].",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+      ]
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Numbers come out right: the list has 7 sources (0–6), the injection label is the first append and so becomes 7. Depends on change 0 being applied (confirmed).",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+      ]
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "Numbers come out right: the eye-drop label is the second append and becomes 8. Depends on changes 0 and 1 both being applied (both confirmed).",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+      ]
+    },
+    {
+      "id": "remedy:hypericum-perforatum",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Read in the volume itself: Herba Hyperici is a monograph of vol. 2 (2002). Becomes sources[5]; no use is repointed.",
+      "sources": [
+        "https://iris.who.int/handle/10665/42052",
+        "https://iris.who.int/server/api/core/bitstreams/3d613749-d5e9-4286-96db-7b3abc5dfdbe/content"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 0,
+      "verdict": "amended",
+      "now": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting; four of them died and two needed a liver transplant. Most people recover after stopping, sometimes with steroids, but LiverTox describes several fatal cases, most often in people with existing liver disease, and one patient with cirrhosis died in a Mumbai series.",
+      "note": "Right in substance and needed: the full text of Kulkarni 2022 says 'Four patients (9.3%, all with acute worsening of CLD) died … and 2 patients (4.7%) underwent liver transplantation', and LiverTox says 'Several fatal cases with submassive hepatic necrosis have been described, most often in patients with preexisting liver disease'. Amended in the last sentence only: as written it made the Mumbai death one of the deaths 'LiverTox records', but LiverTox's own note on that series (Nagral 2021) says all six recovered. The death is in the paper itself (a woman with cirrhosis who 'succumbed to hepatorenal syndrome around 120 days from the first presentation'), so the two statements are now attributed separately.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC9134809",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC8252698/"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "RxList (text from the Natural Medicines database) reads: 'Not enough is known about the use of Tinospora cordifolia during pregnancy and breast-feeding. Stay on the safe side and avoid use.' That is the library's 'avoid', and it agrees with the codex sheet. LiverTox (score A, fatal cases) gives the reason for caution. Limit of this check: I could not open a second clinical reference with a pregnancy statement (Memorial Sloan Kettering has no page at the addresses tried; Drugs.com refused); the other pages a search returned draw on the same database. No source contradicts it and the change is the conservative one.",
+      "sources": [
+        "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Same passage of RxList covers breastfeeding ('avoid use'). LactMed has no Tinospora record (checked in NCBI's archive of the book). Same limit as for pregnancy.",
+      "sources": [
+        "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/90/6c/lactmed_NBK501922.tar.gz"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "RxList lists 'Medications that decrease the immune system (Immunosuppressants)', rating Moderate, and names azathioprine, cyclosporine, tacrolimus, prednisone and corticosteroids; the new entry says no more than that and labels it theoretical. It rests on one reference family; LiverTox says the plant's immune effects are shown only in cell and animal work, which is consistent with 'theoretical'.",
+      "sources": [
+        "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 4,
+      "verdict": "confirmed",
+      "note": "RxList lists 'Medications for diabetes', rating Moderate ('might cause your blood sugar to go too low. Monitor your blood sugar closely'), naming insulin and sulfonylureas. Independent support: LiverTox records hypoglycaemic activity in animal models, and a rat study found the extract raised the bioavailability of glibenclamide (Sahu 2018).",
+      "sources": [
+        "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+        "https://pubmed.ncbi.nlm.nih.gov/29413979/"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 5,
+      "verdict": "confirmed",
+      "note": "The page opens and says what it is cited for. Becomes sources[5]; no use is repointed.",
+      "sources": [
+        "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+      ]
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "n": 6,
+      "verdict": "confirmed",
+      "note": "LiverTox (chapter dated 27 June 2025): 'Likelihood score: A (well established cause of clinically apparent liver injury)'. 'Occasional instances' is only its summary of one paper in the reference list. The clause carried over, 'some authors still dispute this', which the first researcher could not confirm, also holds: Panneer Selvam et al. 2023 argue it is 'unlikely that the authentic TC could have induced autoimmune-like hepatitis'.",
+      "sources": [
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+        "https://pubmed.ncbi.nlm.nih.gov/36400639/"
+      ]
+    },
+    {
+      "id": "remedy:baliospermum-montanum",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Right under the house rule: iNaturalist's active taxon 509092 is Baliospermum solanifolium and answers a search for B. montanum; the Catalogue of Life and GBIF both give B. montanum (Willd.) Müll.Arg. as a synonym of B. solanifolium (Burm.) Suresh. Made by hand, and these move with it: slug; synonyms (take out 'Baliospermum solanifolium (Burm.) Suresh', put in 'Baliospermum montanum (Willd.) Müll.Arg.'); regulatory.notes, whose first sentence explains why B. montanum was kept and whose 'IUCN: Least Concern (as B. solanifolium …)' then needs no qualifier; the title of sources[6]. The summaries call the plant Danti and the papers' titles keep B. montanum, so nothing else needs rewording. There is no codex sheet for this plant.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/509092",
+        "https://www.catalogueoflife.org/data/taxon/KGZ9",
+        "https://www.gbif.org/species/3062302"
+      ]
+    },
+    {
+      "id": "remedy:baliospermum-montanum",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Full text read: 'Danti avaleha in the dose of 5 g and 10 g for Madhyama and Krura koshta, respectively'; seven krura and twenty madhyama patients; 're-administration of medicine was observed in all Madhyama koshta patients', while the krura patients purged 'without requiring re-administration of the second dose'; ages 20–40. The paper glosses krura as 'strong' and madhyama as 'moderate/normal'. The old wording had it the wrong way round.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC4719493"
+      ]
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Abstract read: randomised, placebo-controlled, double-blind; 41 patients (22 extract hydrogel, 19 hydrogel alone); 'no significant difference between the groups (P = 0·815)'; 'not superior to a hydrogel alone'. Same Mexican group as the 2007 trial (Rivera-Arce is an author of both). The carried-over account of the 2007 trial was re-read against its abstract and is exact. 'Limited' still fits.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/22128789/",
+        "https://europepmc.org/article/MED/17088036"
+      ]
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Follows from the same trial; the new clause is accurate and the rest of the summary is unchanged.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+      ]
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Authors, title, journal and year match PubMed. Becomes sources[6].",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+      ]
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "Numbers come out right: 6 sources (0–5), one append, so the 2012 trial is 6. Depends on change 2 being applied (confirmed).",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+      ]
+    },
+    {
+      "id": "remedy:symphytum-officinale",
+      "n": 0,
+      "verdict": "rejected",
+      "note": "The original grade can be defended, so it stands. The reason given is that the use rests on one trial, but that is true only of the Cochrane review's selection: there are at least three placebo-controlled randomised trials of comfrey root creams in knee osteoarthritis, all positive for pain (Grube 2007, 220 people; Smith & Jacobson 2011, 43; Laslett 2012, 133; the last two tested comfrey with tannic acid). The schema's 'moderate' is 'several RCTs with mostly positive results', and the Cochrane review itself calls the comfrey result 'moderate evidence' that it 'probably improves pain'. A fair case can be made either way, which is not enough to change a grade. For the editor: the summary's 'rests on a single trial' describes the Cochrane review, not the literature; adding the two later trials as sources would make the grade and the text agree.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/23728701/",
+        "https://pubmed.ncbi.nlm.nih.gov/22014903/",
+        "https://pubmed.ncbi.nlm.nih.gov/22863612/",
+        "https://pubmed.ncbi.nlm.nih.gov/17169543/"
+      ]
+    },
+    {
+      "id": "remedy:symphytum-officinale",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "American Heritage Dictionary: 'Middle English comferi, from Old French cumfirie, from Vulgar Latin *cōnfervia, from Latin cōnferva, from cōnfervēre, to boil together'. Lewis & Short add the sense that explains the name: conferveo, 'in medic. lang., of broken limbs, to heal, grow together' (Celsus). So the new wording is right and now agrees with the codex sheet ('to boil together' or heal). 'Confirmare' has no dictionary behind it.",
+      "sources": [
+        "https://www.ahdictionary.com/word/search.html?q=comfrey",
+        "https://alatius.com/ls/index.php?met=up&ord=conferveo"
+      ]
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Read in the cited label and in a second one (MS Contin): 'Use of opioid analgesics for an extended period of time during pregnancy may cause neonatal withdrawal syndrome', which the boxed warning calls potentially life-threatening; 'Pregnancy: May cause fetal harm'. For the plant and its home preparations, which the entry already rules out for everyone, 'contraindicated' is the right word and matches how the library treats its other 'toxic' plants. It is a statement about the plant as a remedy, not about prescribed opioids.",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698"
+      ]
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Both labels: 'Morphine is present in breast milk … advise patients that breastfeeding is not recommended during treatment'. LactMed (Morphine, read in NCBI's archive) agrees that newborns 'seem to be particularly sensitive to the effects of even small dosages'. Note for the editor: LactMed does not rule out a short, low-dose prescribed course while breastfeeding, so 'contraindicated' is correct for the plant and home preparations (the subject of this field) and should not be read as a statement about prescribed morphine.",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698",
+        "https://ftp.ncbi.nlm.nih.gov/pub/litarch/90/6c/lactmed_NBK501922.tar.gz"
+      ]
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Both labels list under Contraindications 'Concurrent use of monoamine oxidase inhibitors (MAOIs) or use of MAOIs within the last 14 days', and under Drug Interactions: 'MAOI interactions with opioids may manifest as serotonin syndrome or opioid toxicity (e.g., respiratory depression, coma)'. The sentence kept from the original is Gillman's own wording ('Morphine, codeine, oxycodone and buprenorphine are known not to be SRIs, and do not precipitate serotonin toxicity with MAOIs').",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698",
+        "https://pubmed.ncbi.nlm.nih.gov/16051647/"
+      ]
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "The label opens and carries all three statements. Becomes sources[14]; no use is repointed.",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Approval: Drugs@FDA lists NDA 020262, ORIG-1, 'Approval, Type 1 - New Molecular Entity', action date 12/29/1992. Isolation in 1966, which the first researcher had only from Wikipedia: Wall's own chapter in Chronicles of Drug Discovery vol. 3 (1993) has 'By November 1966 we were able to isolate…', and Taxus: the genus Taxus (2003) has 'the first pure sample was isolated in 1966'; Wikipedia's sentence (September 1966) cites Wall & Wani's 1995 lecture, which is already source 5. Limit: the two books were read as search extracts on the Internet Archive, not as whole pages. The 1971 structure paper is PubMed 5553076.",
+      "sources": [
+        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+        "https://archive.org/details/chroniclesofdrug0003unse",
+        "https://archive.org/details/taxusgenustaxus0000unse",
+        "https://en.wikipedia.org/wiki/Paclitaxel"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Same FDA record. Agrees with printed accounts found on the Internet Archive ('A new drug application was filed by the company in July 1992, and by December, taxol … was approved'). The rest of the paragraph (Barclay, a single tree in Washington State, 1962; Wall and Wani; structure 1971) matches the NCI's account.",
+      "sources": [
+        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+        "https://www.cancer.gov/research/progress/discovery/taxol",
+        "https://archive.org/details/discoveriesinpha0000pati"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Abstract read: 1,314 patients at 73 centres, randomised and double-blind; ischaemia-driven target-vessel revascularisation at nine months 12.0% with the bare-metal stent against 4.7% with the paclitaxel stent. Supports the coronary half of the use; the summary also says 'peripheral', which this trial does not cover. Becomes sources[7].",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "The record opens and shows the original approval on 29 December 1992. Becomes sources[8].",
+      "sources": [
+        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 4,
+      "verdict": "confirmed",
+      "note": "Numbers come out right: 7 sources (0–6); the stent trial is the first append and becomes 7. Depends on change 2 being applied (confirmed).",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+      ]
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "n": 5,
+      "verdict": "confirmed",
+      "note": "Numbers come out right: the FDA record is the second append and becomes 8. Depends on changes 2 and 3 both being applied (both confirmed); if either append were dropped this number would be wrong.",
+      "sources": [
+        "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+      ]
+    }
+  ],
+  "spotChecks": [
+    {
+      "id": "remedy:piper-methysticum",
+      "claim": "uses[0]: 'A Cochrane review (2003) of 11 trials (645 people) … about 5 points more than placebo' and 'a well-run 16-week trial in 171 people … found no benefit'",
+      "result": "holds",
+      "note": "PubMed 12535473: eleven trials, 645 participants, weighted mean difference 5.0 on the Hamilton scale (six trials, n = 345). PubMed 31813230: 171 participants, 16 weeks, difference favouring placebo, more memory and tremor complaints.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/12535473/"
+    },
+    {
+      "id": "remedy:piper-methysticum",
+      "claim": "preparations[1].amount: 'Commission E (1990): equivalent of 60–120 mg kavalactones daily, for no more than 3 months'; safety.pregnancy and breastfeeding 'contraindicated'",
+      "result": "holds",
+      "note": "EMA assessment report: Commission E 'preparations for oral use corresponds to 60 to 120 mg of kavalactones for short-term use, not more than 3 months'. WHO vol. 2 contraindicates kava 'during pregnancy and lactation'.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "claim": "safety.interactions[0] and contraindications: tricyclic antidepressants, amantadine and quinidine increase anticholinergic effects; glaucoma, fast rhythms, prostate with retention, gut narrowing and megacolon, pulmonary oedema; physostigmine in hospital",
+      "result": "holds",
+      "note": "Altmeyers' summary of the Commission E monograph lists each contraindication, 'Tricyclic antidepressants, amantadine and quinidine may increase the anticholinergic effect', and physostigmine as antidote.",
+      "source": "https://www.altmeyers.org/en/naturopathy/belladonnae-folium-143992"
+    },
+    {
+      "id": "remedy:atropa-bella-donna",
+      "claim": "safety.lookalikes: 'berries are confused with blueberries and bilberries; they can be told from black nightshade (Solanum nigrum) by the larger berry and the large star-shaped calyx'",
+      "result": "unconfirmed",
+      "note": "Checked in part. Confusion with edible berries: a case report says the risk to children comes from 'confusion with other berries (blackcurrant, blueberry)'. Black nightshade side: the Kew-led revision gives S. nigrum berries 6–10 mm, dull black, 3–10 to a cluster, calyx lobes about 1 mm. Belladonna side: the Woodland Trust describes 'shiny black berries with five sepals visible'; I could not open a flora giving the berry's diameter (eFloras and Kew refused), so 'larger berry' is supported by the comparison only as far as the black nightshade measurement and my own field knowledge go. Nothing contradicts it.",
+      "source": "https://europepmc.org/article/PMC/PMC6070582"
+    },
+    {
+      "id": "remedy:hypericum-perforatum",
+      "claim": "preparations[0].amount: 'methanolic extract (DER 3–7:1): 300–600 mg 1–3 times daily (600–1,800 mg/day)'; under 18 not recommended",
+      "result": "holds",
+      "note": "EMA monograph Rev. 1: preparation a) dry extract (DER 3-7:1), methanol 80% V/V, single dose 300-600 mg, daily dose 600-1800 mg; not recommended under 18.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-european-union-herbal-monograph-hypericum-perforatum-l-herba-revision-1_en.pdf"
+    },
+    {
+      "id": "remedy:hypericum-perforatum",
+      "claim": "safety.interactions[2]: 'HIV protease inhibitors and NNRTIs (indinavir, fosamprenavir, nevirapine) … Contraindicated (EMA)'",
+      "result": "holds",
+      "note": "The clinical statement is right: the monograph contraindicates 'fosamprenavir, indinavir and other protease inhibitors', and reduced nevirapine and indinavir levels are among the well-documented interactions (Borrelli & Izzo 2009). The attribution is loose in one word: the monograph's text says 'nucleoside reverse transcriptase inhibitors', not non-nucleoside. The first researcher noted the same; not treated as an error.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19859815/"
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "claim": "uses[0]: 'randomised, double-blind trial of 75 people with allergic rhinitis over 8 weeks … sneezing in 83% and nasal discharge in 69%, against little relief with placebo'",
+      "result": "holds",
+      "note": "PubMed 15619563 (Badar 2005): complete relief of sneezing in 83%, nasal discharge in 69%; on placebo no relief in 79% and 84.8%.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/15619563/"
+    },
+    {
+      "id": "remedy:tinospora-cordifolia",
+      "claim": "preparations[1].amount 'LiverTox: typical dose 400 to 1,000 mg daily'; sideEffects 'a few weeks to six months after starting'",
+      "result": "holds",
+      "note": "LiverTox: 'The typical dose is 400 to 1000 mg daily'; 'The latency to onset ranged from a few weeks to 6 months'.",
+      "source": "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+    },
+    {
+      "id": "remedy:baliospermum-montanum",
+      "claim": "safety.sideEffects: abdominal cramps within minutes in 20 of 27 patients; vomiting in 20 of 27",
+      "result": "holds",
+      "note": "Chaganti & Prasad: pain 'experienced by twenty patients … within 10 min of administration'; vomiting in 80% of the twenty madhyama patients (16) and four of the seven krura patients.",
+      "source": "https://europepmc.org/article/PMC/PMC4719493"
+    },
+    {
+      "id": "remedy:baliospermum-montanum",
+      "claim": "uses[1]: 'Alcohol and water extracts paralysed and killed earthworms and roundworms from fowl in the lab at 100 mg/ml, a crude screening test only'",
+      "result": "holds",
+      "note": "Mali & Wadekar 2008: Pheretima posthuma and Ascaridia galli, 10–100 mg/ml, shortest paralysis and death times at 100 mg/ml. Separately, on safety.pregnancy 'insufficient data': like the first researcher I found no pregnancy statement for this plant in any source (Europe PMC search for pregnancy or abortifacient reports returned nothing on point), so I have not listed it as missed; the editor may still prefer 'avoid' for a drastic purgative the entry says is not for home use.",
+      "source": "https://europepmc.org/article/PMC/PMC2852054"
+    },
+    {
+      "id": "remedy:syzygium-aromaticum",
+      "claim": "safety.children: 'Swallowing 5–10 ml of clove oil has caused life-threatening poisoning in children under 2'; EMA doses (1–5% mouthwash; at least 50% solutions or 20% gels; repeat after 20 minutes then every 2 hours; 1 week)",
+      "result": "holds",
+      "note": "EMA monograph section 4.9: 'After oral administration of 5-10 ml of clove oil in children below 2 years of age, life threatening…'; posology lines match word for word; 4.5 interactions 'None reported'.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-monograph/final-community-herbal-monograph-syzygium-aromaticum-l-merill-et-l-m-perry-floris-aetheroleum_en.pdf"
+    },
+    {
+      "id": "remedy:syzygium-aromaticum",
+      "claim": "safety.toxicity: 'LiverTox: therapeutic doses have not caused liver injury, but overdose can cause severe liver injury'",
+      "result": "holds",
+      "note": "LiverTox, Eugenol (Clove Oil): 'Eugenol in therapeutic doses has not been implicated in causing serum enzyme elevations or clinically apparent liver injury, but ingestions of high doses, as with an overdose, can cause severe liver injury.'",
+      "source": "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "claim": "traditions[2] and history: 'DMT was first found in a plant when O. Gonçalves de Lima identified it in M. hostilis roots in 1946'",
+      "result": "holds",
+      "note": "This is the standard attribution in the review literature: the cited review (Chaves 2024), Barker 2018 ('In 1946 … Gonçalves de Lima discovered DMT's natural occurrence in plants') and Lowe 2022 ('often credited for being the first to extract DMT (then referred to as \"Nigerine\")'). Caveat for the editor, which I could not take beyond Wikipedia and two paper titles: his alkaloid was named nigerine, and its identity with DMT was established in 1959 (Pachter et al.), after DMT had been identified in Anadenanthera seeds in 1955 (Fish et al.). 'Credited with' would be safer than 'first', but I have no opened primary source that makes the present wording wrong.",
+      "source": "https://europepmc.org/article/PMC/PMC6088236"
+    },
+    {
+      "id": "remedy:mimosa-tenuiflora",
+      "claim": "compounds[0]: DMT 'about 0.5–2% of stem and root bark, only 0.01–0.03% of leaves and flowers'; safety.toxicity: malformations and abortion in livestock, DMT suspected",
+      "result": "holds",
+      "note": "de Oliveira 2025: 'approximately 2% in the stem bark and root bark'; root bark 0.5–1.7%; leaves and flowers 0.01–0.03%. (The same paper also quotes about 0.3% for stem bark from other studies, so the lower bound is generous for stem bark.) Lima Bezerra 2021: 'embryotoxic, fetotoxic and abortive potential in farm animals', DMT the main suspect.",
+      "source": "https://europepmc.org/article/PMC/PMC12489689"
+    },
+    {
+      "id": "remedy:symphytum-officinale",
+      "claim": "regulatory.notes: Commission E 'no more than 100 µg unsaturated pyrrolizidine alkaloids per day and no more than 4–6 weeks a year'",
+      "result": "holds",
+      "note": "EMA assessment report: 'According to the Commission E, the daily dose should not exceed more than 100 μg pyrrolizidine alkaloids with 1,2 unsaturated necine structure … not be longer than 4-6 week per year'.",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-symphytum-officinale-l-radix_en.pdf"
+    },
+    {
+      "id": "remedy:symphytum-officinale",
+      "claim": "safety.toxicity: the three veno-occlusive cases (six months of comfrey root supplements; a 13-year-old boy given comfrey tea and root; about 10 cups of comfrey tea a day for years)",
+      "result": "holds",
+      "note": "EMA assessment report: a 49-year-old woman after a comfrey root supplement 'over 6 months' (Ridker 1985); 'a 13 year old boy … comfrey root … herbal tea containing comfrey leaf' (Weston 1987); a 47-year-old woman, '10 cups of tea per day and comfrey pills' for years (Bach 1989).",
+      "source": "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-symphytum-officinale-l-radix_en.pdf"
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "claim": "safety.toxicity: 'LactMed: maternal opioids can sedate breastfed newborns, and drowsiness, poor feeding, breathing difficulty or limpness needs urgent medical attention' (the attribution the first researcher could not check)",
+      "result": "holds",
+      "note": "LactMed, Morphine: 'If the baby shows signs of increased sleepiness (more than usual), difficulty breastfeeding, breathing difficulties, or limpness during maternal morphine use, a physician should be contacted immediately.' Read in NCBI's open-access archive of the book.",
+      "source": "https://ftp.ncbi.nlm.nih.gov/pub/litarch/90/6c/lactmed_NBK501922.tar.gz"
+    },
+    {
+      "id": "remedy:papaver-somniferum",
+      "claim": "safety.toxicity: 'In 2022–23 … 40 poisonings from seed tea: muscle spasms, rigidity, convulsions, kidney injury, two cardiac arrests and one death'",
+      "result": "holds",
+      "note": "Isoardi 2023: forty cases, November 2022 to January 2023; spasms in all tested, rigidity, convulsions, acute kidney injury; 'There were two cardiac arrests … There was one death.'",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/37855308/"
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "claim": "uses[2] and safety.toxicity: taxines 'cause heart failure and death'; 'a fatal ingestion of Pacific yew was reported in 2023'",
+      "result": "holds",
+      "note": "Wilson 2001: 'their chief action is on cardiac myocytes resulting in heart failure and death'. The 2023 case report exists under the cited DOI (Temple & Lopez, Toxicology Communications, 'Fatal ingestion of Taxus brevifolia (Pacific yew): a case report'), but the publisher refused automated access, so only its title was read.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/10978734/"
+    },
+    {
+      "id": "remedy:taxus-brevifolia",
+      "claim": "regulatory.notes: 'an NCI estimate put the need at 360,000 trees a year for US ovarian cancer and melanoma alone'",
+      "result": "unconfirmed",
+      "note": "The figure is repeated in printed accounts found by full-text search of the Internet Archive ('the bark of 360,000 trees was needed to produce a single year's…', Cannings 2005; Torrence 2017). The attribution to the NCI and to those two cancers rests on Wikipedia's citation; I did not reach the original estimate. Secondary support only.",
+      "source": "https://archive.org/details/rockiesnaturalhi0000cann"
+    }
+  ],
+  "missed": [],
+  "removals": []
+}

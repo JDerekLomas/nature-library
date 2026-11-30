@@ -1,0 +1,676 @@
+{
+ "batch": "condition-006",
+ "researcher": "naturalist",
+ "date": "2026-11-30",
+ "sourcesUnavailable": [
+  "cdc.gov (malaria clinical guidance, NIOSH rhabdomyolysis) refused automated access (HTTP 403); used the NHS, the WHO malaria fact sheet and MedlinePlus instead",
+  "mayoclinic.org (burns first aid, easy bruising) refused automated access (HTTP 403); used MedlinePlus and NIDDK instead",
+  "sja.org.uk burns page and nhsinform.scot psoriasis page returned 404 at the addresses tried; not pursued",
+  "The NHS has no page at /conditions/bruises/, /conditions/rhabdomyolysis/, /conditions/urinary-retention/ or /conditions/cauda-equina-syndrome/ (404); used MedlinePlus for those points"
+ ],
+ "records": [
+  {
+   "id": "condition:viral",
+   "fingerprint": "0be55ca3676d",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 0,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text, so there is no statement to check. The heading covers unrelated illnesses (the remedies filed here concern herpes, hepatitis, influenza, dengue and others), and no single guidance page gives warning signs for 'viral infections' as a group, so I propose no text. The editor may want a line pointing readers to the Fever, Flu and HIV pages, which carry their own red flags; that is an editorial decision, not a correction."
+  },
+  {
+   "id": "condition:immune",
+   "fingerprint": "bc4b9ee3d81e",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Both signs match MedlinePlus (Immunodeficiency disorders): 'infections that keep coming back or do not go away' and 'a severe infection from bacteria or other germs that do not usually cause severe infection'. Not proposed, for the editor to consider: the same page says anyone on chemotherapy or corticosteroids who develops a fever of 38 °C or higher should contact their provider right away. Source: https://medlineplus.gov/ency/article/000818.htm"
+  },
+  {
+   "id": "condition:allergy",
+   "fingerprint": "60e5f0acec72",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Matches the NHS anaphylaxis and allergies pages: call 999 if the lips, mouth, throat or tongue suddenly become swollen, or if breathing is very fast or a struggle. Sources: https://www.nhs.uk/conditions/anaphylaxis/ and https://www.nhs.uk/conditions/allergies/"
+  },
+  {
+   "id": "condition:malaria",
+   "fingerprint": "925dd42540eb",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS: 'Malaria is an emergency and needs to be treated quickly', with an urgent appointment for anyone with symptoms who has travelled to a malaria country in the last 12 months. WHO fact sheet: untreated P. falciparum malaria can progress to severe illness and death within 24 hours; artemisinin-based combinations are the most effective treatment. 'Several derive from plants' rests on quinine and artemisinin and their derivatives (Kingston & Cassera 2022, PMID 34977998, abstract read). The CDC clinical page refused automated access."
+  },
+  {
+   "id": "condition:wounds",
+   "fingerprint": "501966c58655",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "All four signs are on the NHS cuts-and-grazes and animal-and-human-bites pages. Not proposed, for the editor to consider: the NHS also sends people to A&E for a cut with something stuck in it, or with loss of feeling or movement near it, and treats human bites like animal bites. The Spanish 'abiertas' for 'gaping' is broader than the English but not softer."
+  },
+  {
+   "id": "condition:burns",
+   "fingerprint": "a4fba556846c",
+   "verdict": "corrected",
+   "claimsChecked": 5,
+   "sourcedChecks": 5,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Burns larger than the palm, on the face, hands or genitals, or that are white or charred.",
+     "now": "Burns larger than the palm, on the face, hands or genitals, that are white or charred, or caused by chemicals or electricity. Sunburn with blistering, a high temperature, dizziness or feeling sick, or any sunburn in a baby or young child, also needs urgent medical advice.",
+     "nowEs": "Quemaduras mayores que la palma de la mano, en cara, manos o genitales, blancas o carbonizadas, o causadas por productos químicos o electricidad. Una quemadura solar con ampollas, fiebre alta, mareo o náuseas, o cualquier quemadura solar en un bebé o niño pequeño, también requiere consejo médico urgente.",
+     "reason": "The text left out chemical and electrical burns, which the NHS and MedlinePlus both treat as emergencies whatever their size, and said nothing about sunburn although the page covers it. The NHS asks for urgent advice when sunburn blisters, comes with a high temperature, dizziness or sickness, or affects a baby or young child. The existing signs are unchanged.",
+     "sources": [
+      "https://www.nhs.uk/conditions/burns-and-scalds/",
+      "https://medlineplus.gov/ency/article/000030.htm",
+      "https://www.nhs.uk/conditions/sunburn/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "'Larger than the palm' is MedlinePlus's threshold ('about the size of your palm or larger'); the current NHS page (reviewed March 2026) says only 'very large or deep'. Hands are named by MedlinePlus ('burns on the face, hands, feet, and genitals can be particularly serious'); white or charred skin is its description of a full-thickness burn. The Mayo Clinic first-aid page and the St John Ambulance page could not be opened."
+  },
+  {
+   "id": "condition:eczema",
+   "fingerprint": "aa8b3bd739c0",
+   "verdict": "corrected",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Weeping, crusted or infected skin.",
+     "now": "Weeping, crusted or infected skin. Eczema that suddenly worsens and becomes painful, with clustered blisters or fever, may be eczema herpeticum and needs same-day medical care.",
+     "nowEs": "Piel que supura, con costras o infectada. Un eccema que empeora de repente y se vuelve doloroso, con ampollas agrupadas o fiebre, puede ser un eccema herpético y requiere atención médica el mismo día.",
+     "reason": "The text did not mention eczema herpeticum, a herpes infection of eczema that NICE says needs same-day specialist advice. NICE describes it as rapidly worsening, painful eczema with clustered blisters and possible fever; the NHS lists blistering, pain, sudden worsening and a high temperature as reasons for an urgent appointment. The existing signs are unchanged.",
+     "sources": [
+      "https://www.nice.org.uk/guidance/cg57/chapter/Recommendations",
+      "https://www.nhs.uk/conditions/atopic-eczema/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NICE CG57 (recommendations 1.5.1.40 to 1.5.1.42) is written for children under 12; the NHS page applies the same warning to adults and children."
+  },
+  {
+   "id": "condition:psoriasis",
+   "fingerprint": "7fb346d532f7",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Painful swollen joints alongside psoriasis (psoriatic arthritis).",
+     "now": "Painful swollen joints alongside psoriasis (psoriatic arthritis). Skin that quickly turns red and breaks out in pus-filled bumps, or a severe flare covering most of the body, is an emergency.",
+     "nowEs": "Articulaciones hinchadas y dolorosas junto con la psoriasis (artritis psoriásica). Una piel que enrojece rápidamente y se cubre de bultos con pus, o un brote grave que cubre la mayor parte del cuerpo, es una emergencia.",
+     "reason": "The text named only joint symptoms, which the NHS treats as a routine reason to see a GP, and left out the two forms of psoriasis that are emergencies. The NHS says to call 999 or go to A&E if the skin quickly turns red with pus-filled bumps; NICE says generalised pustular psoriasis and erythroderma need same-day specialist assessment; MedlinePlus says to go to the emergency room for a severe outbreak covering all or most of the body.",
+     "sources": [
+      "https://www.nhs.uk/conditions/psoriasis/",
+      "https://www.nice.org.uk/guidance/cg153/chapter/Recommendations",
+      "https://medlineplus.gov/ency/article/000434.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": ""
+  },
+  {
+   "id": "condition:acne",
+   "fingerprint": "681f228b41d7",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS acne page: see a GP if 'the spots are deep, painful or causing scars'; nodules and cysts are described there as the larger lumps under the skin. The NHS lists no urgent or emergency sign for acne."
+  },
+  {
+   "id": "condition:fungal-skin",
+   "fingerprint": "e9071cdf72cb",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text. I read the NHS pages for athlete's foot, ringworm and fungal nail infection: none lists an urgent or emergency sign, so I propose no text. For the editor: all three tell people with diabetes or a weakened immune system to see a GP, and the athlete's foot page adds a foot or leg that is hot, painful and red. Sources: https://www.nhs.uk/conditions/athletes-foot/ , https://www.nhs.uk/conditions/ringworm/ , https://www.nhs.uk/conditions/fungal-nail-infection/"
+  },
+  {
+   "id": "condition:insect-bites",
+   "fingerprint": "0feb7376d29a",
+   "verdict": "corrected",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Swelling of the face or throat, or difficulty breathing (anaphylaxis).",
+     "now": "Swelling of the face or throat, or difficulty breathing, may be anaphylaxis: call emergency services.",
+     "nowEs": "La hinchazón de cara o garganta, o la dificultad para respirar, puede ser anafilaxia: llama a emergencias.",
+     "reason": "The page shows this text under the heading 'See a doctor if', and it named anaphylaxis without saying what to do. The NHS and MedlinePlus both say to call the emergency number at once for these signs after a bite or sting. The signs themselves are unchanged; the wording now matches the library's Allergy page.",
+     "sources": [
+      "https://www.nhs.uk/conditions/insect-bites-and-stings/",
+      "https://medlineplus.gov/ency/article/000033.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Not proposed, for the editor to consider: the NHS also asks for an urgent appointment after a sting in the mouth or throat or near the eyes, after several stings, or if there has been a serious reaction before."
+  },
+  {
+   "id": "condition:bruises",
+   "fingerprint": "4544e46f6b62",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS sprains and strains: 999 or A&E for signs of a broken bone; NHS 111 if 'you cannot put any weight on it'. MedlinePlus (Bruise): contact a provider if 'you are bruising without any injury, fall, or other reason'. The NHS has no page at /conditions/bruises/. Not proposed: MedlinePlus also treats extreme pressure in a large, very painful bruised area (compartment syndrome) as needing emergency care."
+  },
+  {
+   "id": "condition:arthritis",
+   "fingerprint": "6ca04a7ae05d",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Matches the NHS septic arthritis page: an urgent appointment for joint pain with feeling generally unwell and a high temperature, swelling and a change in skin colour around the joint."
+  },
+  {
+   "id": "condition:gout",
+   "fingerprint": "cf86ed5e8c06",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "",
+     "now": "Sudden joint pain and swelling with a high temperature, feeling sick, or pain that keeps getting worse may be a joint infection and needs urgent medical help.",
+     "nowEs": "Un dolor e hinchazón repentinos en una articulación con fiebre alta, náuseas, o un dolor que no deja de empeorar, pueden deberse a una infección articular y requieren ayuda médica urgente.",
+     "reason": "The page had no red-flag text. The NHS gout page asks for an urgent appointment when sudden joint pain and swelling come with a very high temperature, feeling sick, or pain that is getting worse, because these can mean an infection inside the joint.",
+     "sources": [
+      "https://www.nhs.uk/conditions/gout/",
+      "https://www.nhs.uk/conditions/septic-arthritis/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": ""
+  },
+  {
+   "id": "condition:muscle-pain",
+   "fingerprint": "842360c52429",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "MedlinePlus (Rhabdomyolysis): 'dark, red, or cola-colored urine', with statins among the causes; MedlinePlus (Statins): tell your provider if you start having muscle pain. The NHS statins page lists muscle pain as a side effect to discuss with a doctor. The CDC rhabdomyolysis page refused automated access."
+  },
+  {
+   "id": "condition:back-pain",
+   "fingerprint": "74e7e60e1f33",
+   "verdict": "corrected",
+   "claimsChecked": 4,
+   "sourcedChecks": 4,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "With numbness in the groin, loss of bladder or bowel control, fever, or after a fall.",
+     "now": "With numbness in the groin, weakness or numbness in both legs, difficulty passing urine, loss of bladder or bowel control, fever, or after a fall.",
+     "nowEs": "Con entumecimiento en la ingle, debilidad o entumecimiento en ambas piernas, dificultad para orinar, pérdida del control de la vejiga o el intestino, fiebre, o tras una caída.",
+     "reason": "Two of the signs for which the NHS says to call 999 or go to A&E were missing: back pain with 'pain, tingling, weakness or numbness in both legs', or with 'difficulty peeing'. The signs already listed are unchanged.",
+     "sources": [
+      "https://www.nhs.uk/conditions/back-pain/",
+      "https://medlineplus.gov/ency/article/007425.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "'After a fall': the NHS says 'after a serious accident, such as a car accident'; MedlinePlus says 'back pain after a severe blow or fall'. The NHS also lists chest pain with back pain as an emergency; not proposed here."
+  },
+  {
+   "id": "condition:hypertension",
+   "fingerprint": "9a05dd5ce20e",
+   "verdict": "corrected",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Herbs do not replace prescribed treatment. Very high readings with headache or chest pain are an emergency.",
+     "now": "Herbs do not replace prescribed treatment. Very high readings (above 180/120 mmHg) with headache, chest pain, breathlessness, numbness or weakness, or changes in vision or speech are an emergency.",
+     "nowEs": "Las hierbas no sustituyen al tratamiento recetado. Cifras muy altas (por encima de 180/120 mmHg) con dolor de cabeza o de pecho, falta de aire, entumecimiento o debilidad, o cambios en la visión o el habla son una emergencia.",
+     "reason": "'Very high' was left undefined and most of the emergency signs were missing. The American Heart Association says to call the emergency number when blood pressure is higher than 180/120 with chest pain, shortness of breath, numbness, weakness, a change in vision or difficulty speaking; MedlinePlus lists headache among the symptoms of the same emergency.",
+     "sources": [
+      "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/hypertensive-crisis-when-you-should-call-911-for-high-blood-pressure",
+      "https://medlineplus.gov/ency/article/000491.htm",
+      "https://www.nhs.uk/conditions/high-blood-pressure/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "'Herbs do not replace prescribed treatment' is the library's own caution and was not compared with a source. The American Heart Association's own list does not include headache (it also lists back pain); headache is kept because MedlinePlus and the NHS both name it. The 180/120 figure is the Association's threshold for people who are not pregnant; the library's Pregnancy page carries the warning for pregnancy. The Mayo Clinic page refused automated access."
+  },
+  {
+   "id": "condition:cholesterol",
+   "fingerprint": "8371ac214c83",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text. The NHS high cholesterol page lists no urgent or emergency sign (high cholesterol causes no symptoms), so none is proposed."
+  },
+  {
+   "id": "condition:heart",
+   "fingerprint": "31230ffe3a36",
+   "verdict": "corrected",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Chest pain, palpitations with fainting, or breathlessness: seek urgent care.",
+     "now": "Chest pain, palpitations with fainting, or breathlessness: seek urgent care. Sudden chest pain that does not go away, spreads to the arm, neck, jaw or back, or comes with sweating, nausea or breathlessness may be a heart attack: call emergency services.",
+     "nowEs": "Dolor en el pecho, palpitaciones con desmayo o falta de aire: busca atención urgente. Un dolor repentino en el pecho que no cede, que se extiende al brazo, el cuello, la mandíbula o la espalda, o que se acompaña de sudor, náuseas o falta de aire puede ser un infarto: llama a emergencias.",
+     "reason": "'Seek urgent care' was softer than the guidance for a possible heart attack. The NHS says to call 999 straight away for sudden chest pain that does not go away, pain that spreads to the arm, neck, jaw, stomach or back, or chest pain with sweating, sickness, light-headedness or shortness of breath. The original sentence is kept.",
+     "sources": [
+      "https://www.nhs.uk/conditions/chest-pain/",
+      "https://www.nhs.uk/conditions/heart-palpitations/",
+      "https://www.nhs.uk/conditions/shortness-of-breath/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The NHS palpitations page says to call 999 or go to A&E for palpitations with chest pain, shortness of breath or fainting, which supports the original sentence."
+  },
+  {
+   "id": "condition:circulation",
+   "fingerprint": "19f2dea7b0d9",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "A swollen, hot, painful calf may be a blood clot.",
+     "now": "A swollen, hot, painful calf may be a blood clot and needs urgent assessment; with breathlessness or chest pain, call emergency services.",
+     "nowEs": "Una pantorrilla hinchada, caliente y dolorosa puede ser un coágulo y requiere valoración urgente; si se acompaña de falta de aire o dolor en el pecho, llama a emergencias.",
+     "reason": "The text named the clot but not what to do, and left out the signs that it has reached the lungs. The NHS asks for an urgent appointment for a suspected deep vein thrombosis and says to call 999 or go to A&E if there is also breathlessness or chest pain; MedlinePlus says the same.",
+     "sources": [
+      "https://www.nhs.uk/conditions/deep-vein-thrombosis-dvt/",
+      "https://medlineplus.gov/ency/article/000156.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Not proposed, for the editor to consider: the NHS varicose veins page asks for an urgent appointment for a varicose vein that is bleeding."
+  },
+  {
+   "id": "condition:diabetes",
+   "fingerprint": "faeb5c60fcc4",
+   "verdict": "corrected",
+   "claimsChecked": 2,
+   "sourcedChecks": 2,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Never stop prescribed diabetes medicine; some herbs add to its effect and can cause dangerous lows.",
+     "now": "Never stop prescribed diabetes medicine; some herbs add to its effect and can cause dangerous lows. High blood sugar with vomiting, fast breathing, fruity-smelling breath, drowsiness or confusion may be diabetic ketoacidosis: call emergency services.",
+     "nowEs": "No dejes nunca la medicación para la diabetes; algunas hierbas suman su efecto y pueden causar bajadas peligrosas. Un azúcar alto con vómitos, respiración rápida, aliento con olor a fruta, somnolencia o confusión puede ser una cetoacidosis diabética: llama a emergencias.",
+     "reason": "The text gave a caution about medicines but no warning sign at all. The NHS says to call 999 or go to A&E for high blood sugar with sickness, faster breathing, drowsiness, fruity-smelling breath or confusion, the signs of diabetic ketoacidosis; MedlinePlus calls it a medical emergency. The original sentence is kept.",
+     "sources": [
+      "https://www.nhs.uk/conditions/high-blood-sugar-hyperglycaemia/",
+      "https://www.nhs.uk/conditions/diabetic-ketoacidosis/",
+      "https://medlineplus.gov/ency/article/000320.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The original sentence: NCCIH (Diabetes and Dietary Supplements) says 'it's very important not to replace medical treatment for diabetes with an unproven health product'; NCCIH's fenugreek page says 'large doses may cause a harmful drop in blood sugar' and its Asian ginseng page that it 'might lower blood sugar levels'. Not proposed: the NHS also says to call 999 for someone with very low blood sugar who is not responding normally when glucagon is not available or has not worked within 10 minutes."
+  },
+  {
+   "id": "condition:thyroid",
+   "fingerprint": "e8ae03fab8b9",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "",
+     "now": "In someone with an overactive thyroid, a racing heart with a high temperature, severe agitation or confusion may be a thyroid storm: call emergency services.",
+     "nowEs": "En una persona con hipertiroidismo, un pulso muy rápido con fiebre alta, agitación intensa o confusión puede ser una tormenta tiroidea: llama a emergencias.",
+     "reason": "The page had no red-flag text. The NHS describes a thyroid storm (a rapid heartbeat, a high temperature, severe agitation and confusion in someone with an undiagnosed or poorly controlled overactive thyroid) as a medical emergency needing a 999 call; MedlinePlus says the same.",
+     "sources": [
+      "https://www.nhs.uk/conditions/overactive-thyroid-hyperthyroidism/complications/",
+      "https://medlineplus.gov/ency/article/000400.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The NHS underactive thyroid page also calls myxoedema coma an emergency but gives no signs for readers to recognise, so it is not included."
+  },
+  {
+   "id": "condition:weight",
+   "fingerprint": "fc76da67aa1b",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text. The NHS page on unintentional weight loss gives only routine advice (see a GP if you keep losing weight without trying), so no urgent sign is proposed. For the editor: several remedies filed here carry their own safety warnings (candlenut, for one), which this page does not echo."
+  },
+  {
+   "id": "condition:uti",
+   "fingerprint": "75c58380c634",
+   "verdict": "corrected",
+   "claimsChecked": 6,
+   "sourcedChecks": 6,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Fever, back pain, blood in urine, or any UTI in men, children or pregnancy.",
+     "now": "Fever, back pain, blood in urine, or any UTI in men, children or pregnancy. Confusion or drowsiness with a UTI is an emergency.",
+     "nowEs": "Fiebre, dolor de espalda, sangre en la orina, o cualquier infección urinaria en hombres, niños o en el embarazo. La confusión o la somnolencia con una infección urinaria es una emergencia.",
+     "reason": "The one sign for which the NHS says to call 999 or go to A&E was missing: a person with a urinary infection who is confused, drowsy or has difficulty speaking. The six signs already listed all match the NHS list for an urgent appointment and are unchanged.",
+     "sources": [
+      "https://www.nhs.uk/conditions/urinary-tract-infections-utis/",
+      "https://www.nhs.uk/conditions/kidney-infection/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": ""
+  },
+  {
+   "id": "condition:kidney-stones",
+   "fingerprint": "43f591cd293a",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS kidney stones: urgent appointment for severe pain or a high temperature. NIDDK: 'inability to urinate or can only urinate a small amount' is among the symptoms for which to 'see a health care professional right away'. MedlinePlus agrees on pain and fever. The Mayo Clinic page refused automated access."
+  },
+  {
+   "id": "condition:prostate",
+   "fingerprint": "626bd3ef9cc8",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS enlarged prostate: urgent appointment for blood in the pee or being unable to pee at all. Bone pain: MedlinePlus (Prostate cancer), 'when the cancer has spread, there may be bone pain or tenderness, most often in the lower back and pelvic bones'; the NHS prostate cancer page gives lower back pain and weight loss as signs of advanced disease."
+  },
+  {
+   "id": "condition:menstrual-pain",
+   "fingerprint": "61421eecda19",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS period pain: urgent appointment for pelvic or period pain that is 'severe or worse than usual' when painkillers have not helped; see a GP if periods become more painful. MedlinePlus (Painful menstrual periods): contact a provider if 'your pain occurs at times other than menstruation', and right away for sudden or severe pain or fever with pelvic pain."
+  },
+  {
+   "id": "condition:pms",
+   "fingerprint": "eeb0316ec2d6",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "",
+     "now": "Severe low mood, anxiety or anger before periods may be premenstrual dysphoric disorder (PMDD); feeling suicidal is an emergency.",
+     "nowEs": "Un ánimo muy bajo, ansiedad o ira intensas antes de la regla pueden ser un trastorno disfórico premenstrual (TDPM); tener pensamientos suicidas es una emergencia.",
+     "reason": "The page had no red-flag text. The NHS premenstrual syndrome page describes premenstrual dysphoric disorder, in which a woman may feel 'very anxious, angry, depressed or suicidal', and says to call 999 or go to A&E if you have its symptoms and are feeling suicidal.",
+     "sources": [
+      "https://www.nhs.uk/conditions/pre-menstrual-syndrome/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": ""
+  },
+  {
+   "id": "condition:menopause",
+   "fingerprint": "78f96c2f6952",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS postmenopausal bleeding: see a GP for any bleeding after the menopause, 'even if it's only a small amount or it's only happened once', with referral to a specialist within 2 weeks. MedlinePlus agrees."
+  },
+  {
+   "id": "condition:fertility",
+   "fingerprint": "15856af864c1",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text. The NHS infertility page gives only routine advice (see a GP after a year of trying, sooner for women aged 36 and over), so no urgent sign is proposed."
+  },
+  {
+   "id": "condition:lactation",
+   "fingerprint": "31aa46e8a7ff",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "",
+     "now": "A baby with fewer wet nappies than usual, a sunken soft spot on the head, or unusual drowsiness may be dehydrated and needs urgent medical advice.",
+     "nowEs": "Un bebé que moja menos pañales de lo habitual, con la fontanela hundida o inusualmente adormilado puede estar deshidratado y necesita consejo médico urgente.",
+     "reason": "The page had no red-flag text. The risk in low milk supply is to the baby: the NHS asks for an urgent appointment when a baby has fewer wet nappies, a sunken soft spot on the head or seems drowsy, as signs of serious dehydration, and gives at least 6 heavy wet nappies a day from day 5 as a sign of enough milk.",
+     "sources": [
+      "https://www.nhs.uk/conditions/dehydration/",
+      "https://www.nhs.uk/baby/breastfeeding-and-bottle-feeding/breastfeeding-problems/enough-milk/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The NHS page on milk supply itself gives no urgent sign (it says to ask a midwife or health visitor for help early); the signs proposed come from the NHS dehydration page, which is written for babies as well as adults. The second checker should weigh whether this addition belongs here."
+  },
+  {
+   "id": "condition:labour",
+   "fingerprint": "111d92c57de7",
+   "verdict": "corrected",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Herbs that act on the uterus are dangerous without midwifery or medical care.",
+     "now": "Herbs that act on the uterus are dangerous without midwifery or medical care. Bleeding, waters breaking, a baby moving less than usual, or labour before 37 weeks need a midwife or maternity unit straight away.",
+     "nowEs": "Las hierbas que actúan sobre el útero son peligrosas sin atención de matrona o médica. El sangrado, la rotura de aguas, que el bebé se mueva menos de lo habitual o un parto antes de las 37 semanas requieren avisar de inmediato a la matrona o a la maternidad.",
+     "reason": "The text gave a caution about herbs but none of the signs that need a midwife at once. The NHS says to call a midwife or maternity unit urgently if the waters break, there is vaginal bleeding, the baby is moving less than usual, or labour may have started before 37 weeks. The original sentence is kept.",
+     "sources": [
+      "https://www.nhs.uk/pregnancy/labour-and-birth/signs-of-labour/signs-that-labour-has-begun/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The original sentence was compared with Dugoua et al. 2008 (PMID 18204101, abstract read): case reports of perinatal stroke, heart attack and heart failure in newborns after blue cohosh taken to induce labour, and the conclusion that it should be used only under medical professional supervision. The NHS list also includes contractions lasting over 2 minutes or 6 or more in 10 minutes; left out to keep the text short."
+  },
+  {
+   "id": "condition:sexual-function",
+   "fingerprint": "5996fb316d3a",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "No red-flag text. The NHS pages on erection problems and loss of libido give only routine advice (see a GP if it keeps happening), so no urgent sign is proposed."
+  },
+  {
+   "id": "condition:mouth",
+   "fingerprint": "4d1af650341d",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Matches the NHS mouth ulcers page exactly: see a dentist or GP if an ulcer 'lasts longer than 3 weeks'. The NHS gum disease page lists reasons for an urgent dentist appointment (very sore and swollen gums, loose teeth, a lump in the mouth or on the lip) but no emergency sign; not proposed."
+  },
+  {
+   "id": "condition:toothache",
+   "fingerprint": "25a29edde534",
+   "verdict": "corrected",
+   "claimsChecked": 2,
+   "sourcedChecks": 2,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Facial swelling or fever with toothache needs a dentist urgently.",
+     "now": "Facial swelling or fever with toothache needs a dentist urgently. Swelling around the eye or in the neck, or swelling that makes it hard to breathe, swallow or speak, needs an emergency department.",
+     "nowEs": "Hinchazón de la cara o fiebre con dolor de muelas requieren dentista urgente. La hinchazón alrededor del ojo o en el cuello, o la que dificulta respirar, tragar o hablar, requiere acudir a urgencias.",
+     "reason": "The text sent every swelling to a dentist. The NHS says to go to A&E, not a dentist, when toothache comes with swelling around the eye or in the neck, or swelling in the mouth or neck that makes it difficult to breathe, swallow or speak. The original sentence is kept.",
+     "sources": [
+      "https://www.nhs.uk/conditions/toothache/",
+      "https://www.nhs.uk/conditions/dental-abscess/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": ""
+  }
+ ]
+}

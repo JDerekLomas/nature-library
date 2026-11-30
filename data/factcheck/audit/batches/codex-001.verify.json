@@ -1,0 +1,532 @@
+{
+ "batch": "codex-001",
+ "verifier": "naturalist (second check)",
+ "date": "2026-11-29",
+ "sourcesUnavailable": [
+  "iucnredlist.org was not opened (it refuses automated access). Red List categories were taken from the IUCN's own checklist as published on GBIF (lookup.mjs iucn, and GBIF's iucnRedListCategory endpoint), with the assessment citation it carries; each assessment DOI was confirmed to exist in Crossref. Criteria and population trend were not seen.",
+  "NCBI Bookshelf (StatPearls, Amatoxin Mushroom Toxicity) answered with a reCAPTCHA page and was not read; an open-access toxicology review (Le Daré et al. 2021) and the MSD Manual were used instead.",
+  "cdc.gov was read through the page-fetch tool, which returns quotations picked out by a summarising model, not the raw page.",
+  "dle.rae.es (the Spanish Academy's dictionary) returned 403; Spanish Wikipedia's article 'Fuego fatuo' was used for the meaning of that term.",
+  "Michelot & Melendez-Howell 2003 (Mycological Research), which the first researcher asked the second check to open, is behind a paywall and was not opened; Ott's Pharmacotheon PDF did not yield text. For the fly agaric change I relied on the Stříbrný 2012 abstract and on the quotations from Ott (1976, 1996) and Chilton (1975) reproduced in the footnotes of Wikipedia's 'Ibotenic acid' and 'Muscimol' articles.",
+  "Talou et al. 1990 and Feibelman et al. 1994 were confirmed as Crossref records only (no abstract); their findings were read in papers that cite them.",
+  "The fao.org page for the Qingyuan forest-mushroom system and kureha.co.jp/en/aboutus/history.html returned 404; a 2026 review in Panfungi and Kureha's current history page (kureha.co.jp/en/about/history.html) were used."
+ ],
+ "changes": [
+  {
+   "id": "codex:amanita-muscaria",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The original is not supported: muscimol is excreted only partly unmetabolised, while it is ibotenic acid of which a substantial fraction leaves in the urine unchanged within 20 to 90 minutes (Chilton 1975, as quoted by Ott 1976 and 1996). Stříbrný et al. state that both compounds are 'rapidly absorbed from the gastrointestinal tract and readily excreted in urine'. The new sentence says no more than that. Spanish matches. I could not open Michelot & Melendez-Howell 2003 either.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/21751026/",
+    "https://en.wikipedia.org/wiki/Ibotenic_acid",
+    "https://en.wikipedia.org/wiki/Muscimol",
+    "https://en.wikipedia.org/wiki/Amanita_muscaria"
+   ]
+  },
+  {
+   "id": "codex:amanita-phalloides",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "CDC (MMWR 2017): 'a postingestion latency of 6–24 hours'. NAMA: 'symptoms are delayed for 6 to 24 hours after ingestion'. A third source the first researcher did not cite, Le Daré et al. 2021 (Toxins): 'The first phase appears abruptly, 6 to 24 h after ingestion'. The MSD Manual and the BC Centre for Disease Control give the usual onset as 6 to 12 and 8 to 12 hours, so the original was the typical figure, not an error of fact; but as the outer limit a reader may rely on, 24 hours is what the sources support, and the change widens a warning. Spanish matches.",
+   "sources": [
+    "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm",
+    "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC8230822/"
+   ]
+  },
+  {
+   "id": "codex:amanita-ocreata",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The IUCN checklist on GBIF gives Amanita ocreata as Least Concern, citing Siegel 2021; the assessment DOI is registered in Crossref, and Wikipedia's taxobox cites the same assessment as LC. The Red List page itself was not opened. LC does not touch the shelves (the sheet is not on the endangered shelf).",
+   "sources": [
+    "https://api.gbif.org/v1/species/5452199/iucnRedListCategory",
+    "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T198477478A198489125.en",
+    "https://en.wikipedia.org/wiki/Amanita_ocreata"
+   ]
+  },
+  {
+   "id": "codex:amanita-ocreata",
+   "n": 1,
+   "verdict": "amended",
+   "now": "Fruits from late winter into spring (January–April), later than most other Amanitas of the region",
+   "nowEs": "Fructifica desde finales del invierno hasta la primavera (enero–abril), más tarde que la mayoría de las demás amanitas de la región",
+   "note": "The first researcher is right that 'unusually early for an Amanita' is wrong: MykoWeb has it 'fruiting from late winter to spring' and Wikipedia says it 'occurs later in the year than other amanitas except A. calyptroderma'. But the proposed replacement adds a statement about the death cap ('after the autumn season of the death cap') that MykoWeb's own death cap page does not bear out: there the death cap is 'common from early fall to mid-winter' and fruits sporadically in summer, so its season runs into January and overlaps the start of this one. A reader should not be led to think death caps are over by winter. The amended wording corrects only the false clause and makes no claim about the death cap. Note for the editor: the reason that will be published with this change still mentions 'the death cap's autumn season'; it would be better trimmed to its first half.",
+   "sources": [
+    "https://www.mykoweb.com/CAF/species/Amanita_ocreata.html",
+    "https://www.mykoweb.com/CAF/species/Amanita_phalloides.html",
+    "https://en.wikipedia.org/wiki/Amanita_ocreata"
+   ],
+   "reason": "It is not early for an Amanita: in California it fruits from late winter into spring, later than most other Amanitas of the region. (Reason reworded by the editor to match the second check, which removed a comparison with the death cap season.)"
+  },
+  {
+   "id": "codex:cantharellus-cibarius",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "iNaturalist's lineage for Cantharellus cibarius (taxon 47347) is Cantharellales > Hydnaceae, and the Catalogue of Life and GBIF agree. Under the house rule the family is Hydnaceae. Other sheets in the chanterelle group that still say Cantharellaceae should be brought into line, or the library will contradict itself.",
+   "sources": [
+    "https://www.inaturalist.org/taxa/47347",
+    "https://www.catalogueoflife.org/data/taxon/QMKY",
+    "https://www.gbif.org/species/5249504"
+   ]
+  },
+  {
+   "id": "codex:cantharellus-cibarius",
+   "n": 1,
+   "verdict": "confirmed",
+   "note": "'Since 2011' is too late. Dunham et al. 2003 already describe C. cascadensis from DNA and refer to earlier 'broad scale genetic surveys' showing variation in the ITS region; that survey is Feibelman, Bayman & Cibula 1994 (Mycological Research 98), and C. formosus was separated from C. cibarius in 1997 (Redhead, Norvell & Danell, Mycotaxon). 2011 is the date of the first paper on the Texas species (Buyck & Hofstetter), as MushroomExpert says. 'Since the 1990s' is supported. Spanish matches.",
+   "sources": [
+    "https://pubmed.ncbi.nlm.nih.gov/14635765/",
+    "https://doi.org/10.1016/S0953-7562(09)80407-3",
+    "https://doi.org/10.5962/p.415645",
+    "https://www.mushroomexpert.com/cantharellus_cibarius.html"
+   ]
+  },
+  {
+   "id": "codex:morchella-esculenta",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "Garrison-Morton (historyofmedicine.com) describes the Rariorum plantarum historia of 1601 as containing 'the first printing of the Fungorum in Pannoniis observatorum brevis historia, the first treatise dedicated exclusively to mycology', and Wikipedia calls it an appendix to that work; so 'book' was wrong and the new wording is right. The sentence carried over unchanged, that Clusius described morels there, which the first researcher could not confirm, also holds: Istvánffi's 1900 edition of the Clusius codex prints the Latin of his first genus of edible fungi, 'Vocatur autem ab Vngaris Szemerchyek ... à Germanis Maurachen: Cujus quatuor observantur' (Maurachen being morels), and the 1899 French translation in the Bulletin de la Société Mycologique de France has the same passage. Spanish matches.",
+   "sources": [
+    "https://historyofmedicine.com/id/16101",
+    "https://en.wikipedia.org/wiki/Carolus_Clusius",
+    "https://archive.org/details/mobot31753000821055",
+    "https://archive.org/details/bulletin-trimestriel-de-la-societe-mycologique-de-france_1899_15_4"
+   ]
+  },
+  {
+   "id": "codex:hericium-erinaceus",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The IUCN checklist on GBIF gives Hericium erinaceus as Least Concern, citing Kałucka & Olariaga Ibarguren 2019; the assessment DOI is registered in Crossref. The Red List page itself was not opened. A global LC does not conflict with the sheet's 'rare and legally protected in parts of Europe', and the sheet is not on the endangered shelf.",
+   "sources": [
+    "https://api.gbif.org/v1/species/5248508/iucnRedListCategory",
+    "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T70401627A70401637.en"
+   ]
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The rename is right under the house rule. iNaturalist's active taxon 480130 is Ganoderma sichuanense, with 'Ganoderma lingzhi' matched to it as a synonym; the Catalogue of Life and GBIF both list G. lingzhi Sheng H. Wu, Y. Cao & Y.C. Dai (2012) as a synonym of G. sichuanense J.D. Zhao & X.Q. Zhang (1983). Du et al. 2023 sequenced the holotype of G. sichuanense and treat G. lingzhi as its later synonym. Nothing else proposed for this record depends on the rename being carried out: the new fun fact (change 2) is true under either heading, and the cautions (change 1) are independent. The slug, links, the Spanish sheet's 'scientific' and the Apothecary remedy of the same name move with it.",
+   "sources": [
+    "https://www.inaturalist.org/taxa/480130",
+    "https://www.catalogueoflife.org/data/taxon/6JWNR",
+    "https://www.gbif.org/species/7690471",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10051598/"
+   ]
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "n": 1,
+   "verdict": "confirmed",
+   "note": "Memorial Sloan Kettering: 'Hepatoxicity: With the use of powdered reishi mushroom, leading to death in one instance'. The fatal case is Wanmuang et al. 2007, 'Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder', whose abstract I read; it followed one to two months of the powdered form. The rest of the field is unchanged and the Spanish says the same ('uno de ellos mortal'). The sheet's edibilityNote still says only 'case reports of liver toxicity'; that is consistent, though softer.",
+   "sources": [
+    "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom",
+    "https://pubmed.ncbi.nlm.nih.gov/17621752/"
+   ]
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "n": 2,
+   "verdict": "confirmed",
+   "note": "Every clause is in Du et al. 2023: the cultivated lingzhi 'has commonly been misidentified as Ganoderma lucidum for a long period of time'; G. lingzhi was published in Fungal Diversity 56 (2012); G. sichuanense in Acta Mycologica Sinica 2(3): 159 (1983); they sequenced the holotype (HMAS 42798) and conclude that, under Art. 11.3 of the Code, G. sichuanense has priority and G. lingzhi is a later synonym. The wording stays true whichever name heads the sheet, so it can be applied before the rename is made. Longer than the original, but the original's first clause is false once the name changes. Spanish matches.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10051598/",
+    "https://www.gbif.org/species/2549668"
+   ]
+  },
+  {
+   "id": "codex:lentinula-edodes",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The Chinese sources the first researcher cites say what is claimed: People's Daily places the invention in the reign of Gaozong of the Southern Song, and The Paper says cultivation in Qingyuan 'began in the Southern Song' with Wu Sangong 'more than eight hundred years ago'. A source they did not cite, a 2026 review of xianggu cultivation in Panfungi, gives his dates as 1130–1208 and his birthplace as Longyan village, Qingyuan. 'Around 1000 CE' is therefore more than a century too early, and 'Southern Song dynasty, 12th century' is right. Spanish matches.",
+   "sources": [
+    "https://paper.people.com.cn/rmrbwap/html/2023-01/07/nw.D110000renmrb_20230107_3-07.htm",
+    "https://m.thepaper.cn/baijiahao_14263500",
+    "https://www.maxapress.com/article/doi/10.48130/panfungi-0026-0003"
+   ]
+  },
+  {
+   "id": "codex:lentinula-edodes",
+   "n": 1,
+   "verdict": "confirmed",
+   "note": "With the inventor placed in the 12th century, 'about a thousand years' overstates the documented history and contradicts the sheet's own lore once that is corrected. The Panfungi review gives 'a cultivation history of over 800 years', and the Chinese press sources say the same. Spanish matches.",
+   "sources": [
+    "https://www.maxapress.com/article/doi/10.48130/panfungi-0026-0003",
+    "https://paper.people.com.cn/rmrbwap/html/2023-02/03/nw.D110000renmrb_20230203_1-13.htm",
+    "https://m.thepaper.cn/baijiahao_14263500"
+   ]
+  },
+  {
+   "id": "codex:cordyceps-militaris",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The romanisation and the characters did not match. Chinese Wikipedia gives 北虫草 among the names of Cordyceps militaris, and Peng et al. 2024 (Frontiers in Microbiology) open with 'Cordyceps militaris, also called as bei-chong-cao'. 北虫草 reads 'bei chong cao'.",
+   "sources": [
+    "https://zh.wikipedia.org/wiki/蟲草花",
+    "https://doi.org/10.3389/fmicb.2024.1386855"
+   ]
+  },
+  {
+   "id": "codex:inonotus-obliquus",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "The IUCN checklist on GBIF gives Inonotus obliquus as Least Concern, citing Vellinga 2025; the assessment DOI is registered in Crossref and Wikipedia's taxobox cites the same assessment as LC. The Red List page itself was not opened. The sheet is not on the endangered shelf. Its caution 'Over-harvesting is depleting wild populations' now sits beside a Least Concern category and was not checked by either of us.",
+   "sources": [
+    "https://api.gbif.org/v1/species/2521089/iucnRedListCategory",
+    "https://doi.org/10.2305/IUCN.UK.2025-1.RLTS.T138329505A138330336.en",
+    "https://en.wikipedia.org/wiki/Inonotus_obliquus"
+   ]
+  },
+  {
+   "id": "codex:trametes-versicolor",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "A slip of wording, rightly caught. MushroomExpert: 'the tell-tale difference between true and false Turkey Tails is found underneath the cap: Stereum ostrea lacks a pore surface, and therefore has a smooth underside'. The look-alikes are pore-less, not gill-less. The Spanish sheet already says 'sin poros' and is unchanged.",
+   "sources": [
+    "https://www.mushroomexpert.com/stereum_ostrea.html",
+    "https://www.mushroomexpert.com/trametes_versicolor.html"
+   ]
+  },
+  {
+   "id": "codex:trametes-versicolor",
+   "n": 1,
+   "verdict": "confirmed",
+   "note": "Maehara et al. 2012 (Surgery Today), written with the maker's support: PSK 'was approved in 1976 for the treatment of cancers of the digestive organ, lung and breast. Clinical use in Japan was started in 1977.' Kureha's own history page gives 1977 as the 'sales start of anti-cancer agent Krestin', which agrees with the second half. The approval year 1976 rests on the one review; I found no source that contradicts it. The anecdote in the first sentence, carried over unchanged, has a published source (see the spot-check). Spanish matches.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253283/",
+    "https://www.kureha.co.jp/en/about/history.html"
+   ]
+  },
+  {
+   "id": "codex:tuber-melanosporum",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "Mustafa et al. 2020 (Molecules): 'It was reported that a steroidal pheromone, 5α-androstenol, emanating from both black and white truffles ... is responsible for attracting pigs. However, it was later demonstrated that dogs and pigs were attracted not by 5α-androstenol but by dimethyl sulfide', citing Talou et al. 1990, 'Dimethyl sulphide: the secret for black truffle hunting by animals?' (Mycological Research 94: 277–278, confirmed in Crossref). The original stated the overturned explanation as fact and contradicted the sheet's own abilities list. Spanish matches.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC7765491/",
+    "https://doi.org/10.1016/S0953-7562(09)80630-8"
+   ]
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "Ferguson et al. 2003, abstract: 'age estimates for the genet ranging from 1900 to 8650 years'. The Forest Service pamphlet's table gives 1900, 2200 and 8650 years for Genet D and its area as 2,385 acres, which is very likely where '2,400' came from. Spanish matches.",
+   "sources": [
+    "https://doi.org/10.1139/x03-065",
+    "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf"
+   ]
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "n": 1,
+   "verdict": "confirmed",
+   "note": "The pamphlet: the genet's age was estimated 'at rates ranging from 0.7 to 3.3 feet a year' (0.7 ft, van der Kamp 1993; 2.8 ft, Shaw and Roth 1976; 3.3 ft, Peet and others 1996), that is 0.21 to 1.0 m. The figures fit the paper's arithmetic (3,810 m across, 1,900 to 8,650 years). 'Metres per year' was an overstatement; the new wording gives the published rates and says they are estimates. Spanish matches.",
+   "sources": [
+    "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf",
+    "https://doi.org/10.1139/x03-065"
+   ]
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "n": 2,
+   "verdict": "confirmed",
+   "note": "I read the full text of Guo et al. 2016. The seven lineages found with cultivated Gastrodia elata in China are Lineages 1 to 3, A. nabsnona, Nag. E, A. cepistipes and Lineage 6; the six taxa previously reported with it in Japan are A. cepistipes, A. gallica, A. mellea subsp. nipponica, A. jezoensis, A. tabescens and A. nabsnona. A. ostoyae is in neither list, and the paper classes it with the strongly pathogenic species. A 2023 review of the orchid's symbiotic fungi (Liu et al., Frontiers in Plant Science) likewise mentions A. ostoyae only as a virulent species. PubMed and Europe PMC searches for A. ostoyae as a Gastrodia symbiont found nothing. The statement belongs to other honey fungi and should go; the deletion also removes the matching element of the Spanish sheet.",
+   "sources": [
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854404/",
+    "https://pmc.ncbi.nlm.nih.gov/articles/PMC10804856/"
+   ]
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "n": 3,
+   "verdict": "confirmed",
+   "note": "Ferguson et al. 2003, abstract: about 16,100 ha; 'sampling of recently dead or live, symptomatic conifers produced 112 isolates'; genets 'identified through the use of somatic incompatibility pairings'; the species were identified by a PCR diagnostic and diploid pairings. 'Hundreds of dying trees' and 'genetically matching' were both wrong, and every figure in the new sentence is in the abstract. Spanish matches.",
+   "sources": [
+    "https://doi.org/10.1139/x03-065"
+   ]
+  },
+  {
+   "id": "codex:psilocybe-cubensis",
+   "n": 0,
+   "verdict": "confirmed",
+   "note": "Allen 1988 (Journal of Psychoactive Drugs 20(4)): 'On December 24, 1981, a 16-year-old girl died after consuming several specimens of Galerina autumnalis, which had been mistaken for Psilocybe ... Two other youths, both males, also became sick but eventually recovered.' A source the first researcher did not cite, Stamets 1996, records the same event: 'On Whidbey Island, Washington, in 1981, three people picked and ingested deadly Galerinas, mistaking them for Psilocybes.' I found no recorded death from Pholiotina taken for Psilocybe; NAMA lists Pholiotina (Conocybe) filaris among the amatoxin mushrooms and warns that Galerina 'and other amanitoxin-bearing little brown mushrooms may be mistaken for hallucinogenic species'. The new sentence keeps the word 'deadly' and the warning's force, and claims only what is on record. The Spanish has 'una persona' for 'forager', with the same meaning.",
+   "sources": [
+    "https://bibliography.maps.org/resources/download/19947",
+    "https://archive.org/details/psilocybinmushro0000stam",
+    "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+   ]
+  }
+ ],
+ "spotChecks": [
+  {
+   "id": "codex:amanita-muscaria",
+   "claim": "edibilityNote: 'Deaths are rare but have been recorded'",
+   "result": "holds",
+   "note": "Stříbrný et al. 2012: 'Prognosis of the poisoning is generally good; lethal cases are rare.' NAMA is more guarded: 'there are no reliably documented cases of death from toxins in these mushrooms in the past 100 years, though there is one case where a camper froze to death while in the comatose state.' The sentence is true of the historical record; it should not be strengthened.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/21751026/"
+  },
+  {
+   "id": "codex:amanita-muscaria",
+   "claim": "lore: R. Gordon Wasson's 1968 book 'Soma: Divine Mushroom of Immortality'",
+   "result": "holds",
+   "note": "Open Library's record gives R. Gordon Wasson, 'Soma: divine mushroom of immortality', first published 1968 (Mouton; Harcourt Brace Jovanovich). The book's thesis was not opened.",
+   "source": "https://openlibrary.org/search.json?title=Soma+divine+mushroom+of+immortality&author=Wasson"
+  },
+  {
+   "id": "codex:amanita-phalloides",
+   "claim": "summary: 'Half a cap can kill an adult'",
+   "result": "holds",
+   "note": "CDC: 'A lethal dose can be as low as 0.1 mg/kg, and a single mushroom can contain up to 15 mg'. For a 70 kg adult that is 7 mg, about half of one mushroom.",
+   "source": "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm"
+  },
+  {
+   "id": "codex:amanita-phalloides",
+   "claim": "abilities[1]: 'Its toxins survive cooking, drying and freezing'",
+   "result": "holds",
+   "note": "The first researcher could confirm heat only. Le Daré et al. 2021 (Toxins): amatoxins 'present a great resistance to heat and cold, making them extremely resistant to various consumption processes (cooking, freezing, drying)'.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8230822/"
+  },
+  {
+   "id": "codex:amanita-ocreata",
+   "claim": "lore: 'formally described by Charles Horton Peck in 1909 from California specimens'",
+   "result": "holds",
+   "note": "GBIF: Amanita ocreata Peck, Bull. Torrey Bot. Club 36(6): 330 (1909); MykoWeb gives the same protologue. Wikipedia: described by Peck in 1909 'from material collected by Charles Fuller Baker in Claremont, California'.",
+   "source": "https://www.mykoweb.com/CAF/species/Amanita_ocreata.html"
+  },
+  {
+   "id": "codex:amanita-ocreata",
+   "claim": "funFact: KOH 'stains its flesh yellow, a reaction it shares with other destroying angels'",
+   "result": "holds",
+   "note": "MykoWeb: 'context ... yellowing in KOH' and KOH 'yellows the cap cuticle and context'. MushroomExpert: A. bisporigera gives a 'yellow reaction of its cap' and A. ocreata 'also turns yellow with KOH', but 'other eastern North American destroying angels ... do not turn yellow with KOH'. True as 'some other destroying angels', not of all of them; a reader who took it as universal would be wrong. Not a safety matter.",
+   "source": "https://www.mushroomexpert.com/amanita_bisporigera.html"
+  },
+  {
+   "id": "codex:cantharellus-cibarius",
+   "claim": "edibilityNote: the jack-o'-lantern (Omphalotus) 'causes severe vomiting'",
+   "result": "holds",
+   "note": "NAMA: 'Generally, one to three hours after a meal, the victim will suffer nausea (90% of cases) and vomiting (73% of cases) with abdominal pain, headache, feelings of exhaustion, weakness'. The gill and habit description was not sourced.",
+   "source": "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  },
+  {
+   "id": "codex:cantharellus-cibarius",
+   "claim": "edibilityNote: orange webcaps, 'including deadly C. orellanus and C. rubellus', as chanterelle look-alikes",
+   "result": "holds",
+   "note": "The first researcher had this from memory only. Short et al. 1980 (Lancet): three adults poisoned by Cortinarius speciosissimus (now C. rubellus) in Scotland in 1979, two left with permanent renal failure and later transplants. Wikipedia's account of the same cases says they had mistaken it for the chanterelle, and that Swedish victims mistook it for chanterelles and Craterellus tubaeformis. The confusion itself rests on Wikipedia; the harm on the Lancet report.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/6107589/"
+  },
+  {
+   "id": "codex:boletus-edulis",
+   "claim": "lore: the name 'edulis' 'was given by Pierre Bulliard in 1782'",
+   "result": "holds",
+   "note": "GBIF: Boletus edulis Bull., Herb. Fr. (Paris) 2: Tab. 60 (1782).",
+   "source": "https://www.gbif.org/species/5954958"
+  },
+  {
+   "id": "codex:boletus-edulis",
+   "claim": "edibilityNote: Satan's bolete (Rubroboletus satanas) causes 'severe gastric poisoning'",
+   "result": "holds",
+   "note": "Wikipedia: 'classified as a poisonous mushroom, known to cause violent gastroenteritis', with blue-staining flesh and yellow to orange-red pores. Wikipedia only; NAMA's page does not treat this European species. No source describes it as lethal, so its absence from the deadly shelf is right.",
+   "source": "https://en.wikipedia.org/wiki/Rubroboletus_satanas"
+  },
+  {
+   "id": "codex:morchella-esculenta",
+   "claim": "edibilityNote: raw or undercooked morels caused severe poisoning 'and, in a 2023 outbreak in Montana, two deaths'",
+   "result": "holds",
+   "note": "CDC: 'a total of 51 persons reported mild to severe gastrointestinal illness'; 'three hospitalizations and two deaths'; March–April 2023, Bozeman, Montana; 'consumption of raw morels was more strongly associated with illness'. The morels were Morchella sextelata, cultivated and imported from China, not M. esculenta; the sheet says 'morels', which is accurate.",
+   "source": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7310a1.htm"
+  },
+  {
+   "id": "codex:morchella-esculenta",
+   "claim": "edibilityNote: the false morel (Gyromitra esculenta) 'contains gyromitrin'; some people react to cooked morels, 'especially with alcohol'",
+   "result": "holds",
+   "note": "NAMA lists Gyromitra esculenta first among the gyromitrin mushrooms and describes the toxin's breakdown to monomethylhydrazine; it lists morels among mushrooms causing 'GI distress in susceptible individuals' with alcohol, and says 'even Morels can cause upset if consumed raw or not thoroughly cooked'.",
+   "source": "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  },
+  {
+   "id": "codex:hericium-erinaceus",
+   "claim": "medicinal.uses[1] and evidence 'moderate': 'Small trials of the dried mushroom for mild cognitive impairment'",
+   "result": "holds",
+   "note": "Mori et al. 2009 (Phytotherapy Research): double-blind, placebo-controlled, 30 Japanese adults aged 50 to 80 with mild cognitive impairment, tablets of 96% dry powder for 16 weeks; cognitive scores rose and fell back after stopping. One small trial is enough for 'moderate' as the schema defines it (some clinical trials), and the cautions say 'few and small'.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/18844328/"
+  },
+  {
+   "id": "codex:hericium-erinaceus",
+   "claim": "medicinal.cautions: 'Allergic reactions, including skin rash and breathing difficulty, have been reported'",
+   "result": "holds",
+   "note": "Memorial Sloan Kettering: 'Abdominal discomfort, nausea, and skin rash were reported in a clinical study'. Breathing difficulty: Nakatsugawa et al. 2003, a case report of acute respiratory distress syndrome induced by a Hericium extract (title and record read; abstract not opened). MSK lists no drug interactions for lion's mane, so the anticoagulant and diabetes-medicine caution rests on laboratory work, as the first researcher says.",
+   "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/lions-mane-mushroom"
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "claim": "medicinal.cautions: 'A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment'",
+   "result": "holds",
+   "note": "Jin et al., Cochrane Database Syst Rev 2016;4:CD007731: 'Our review did not find sufficient evidence to justify the use of G. lucidum as a first-line treatment for cancer.'",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/27045603/"
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "claim": "medicinal.cautions: 'May increase bleeding risk with anticoagulants or antiplatelet drugs'",
+   "result": "holds",
+   "note": "Memorial Sloan Kettering: 'Anticoagulants / Antiplatelets: Reishi can increase the risk of bleeding.' The same list has an interaction the sheet omits: 'Immunosuppressants: Reishi can enhance immune response' (see missed).",
+   "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
+  },
+  {
+   "id": "codex:lentinula-edodes",
+   "claim": "edibilityNote: raw or undercooked shiitake can cause 'shiitake dermatitis', a whip-like itchy rash linked to lentinan",
+   "result": "holds",
+   "note": "Nguyen et al. 2017, a systematic review of 50 cases: 'a rare cutaneous reaction to lentinan'; most cases after raw mushrooms, 22% after lightly cooked or undercooked ones; linear flagellate dermatitis in 98%, itching in 78%. The onset 'a day or two later' is not in the abstract and was not checked.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/28054338/"
+  },
+  {
+   "id": "codex:lentinula-edodes",
+   "claim": "abilities[1]: lentinan is 'approved in Japan as an injectable adjunct for gastric cancer'",
+   "result": "holds",
+   "note": "The first researcher could not confirm this. Ina et al. 2013: lentinan 'has been approved as a biological response modifier for the treatment of gastric cancer in Japan', used with chemotherapy. A review, not a regulatory document; the route of administration was not checked in it.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/23092289/"
+  },
+  {
+   "id": "codex:pleurotus-ostreatus",
+   "claim": "edibilityNote: angel's wings (Pleurocybella porrigens) 'linked to fatal brain disease in Japan (2004), mainly in people with kidney disease'",
+   "result": "holds",
+   "note": "Kato et al. 2004: an outbreak of encephalopathy in September and October 2004 in Yamagata, Akita and Niigata among people with chronic renal failure who had eaten sugihiratake; of ten cases analysed, three died.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/15729876/"
+  },
+  {
+   "id": "codex:pleurotus-ostreatus",
+   "claim": "abilities[0]: releases 3-octanone from tiny hyphal knobs that paralyses nematodes",
+   "result": "holds",
+   "note": "Lee et al. 2023 (Science Advances): 'small lollipop-shaped structures (toxocysts) on fungal hyphae are nematicidal and ... a volatile ketone, 3-octanone, is detected in these fragile toxocysts'; it reproduces 'the rapid paralysis'. 'Within minutes' is not in the abstract.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/36652525/"
+  },
+  {
+   "id": "codex:cordyceps-militaris",
+   "claim": "funFact: 'Cordycepin was first isolated from Cordyceps militaris in 1950'",
+   "result": "holds",
+   "note": "Crossref: Cunningham et al., 'Cordycepin, a Metabolic Product isolated from Cultures of Cordyceps militaris (Linn.) Link.', Nature 166: 949, 2 December 1950. 'One of the earliest nucleoside antibiotics' was not checked.",
+   "source": "https://doi.org/10.1038/166949a0"
+  },
+  {
+   "id": "codex:cordyceps-militaris",
+   "claim": "medicinal.cautions: 'Avoid with immunosuppressants, anticoagulants or during pregnancy'",
+   "result": "holds",
+   "note": "Holds for anticoagulants only on what I opened. Memorial Sloan Kettering's cordyceps page (written for Ophiocordyceps sinensis): 'Laboratory studies suggest cordyceps inhibits platelet aggregation and may increase the effects of these drugs', with a case of excessive bleeding after a tooth extraction. Immunosuppressants and pregnancy are not on that page; they are cautions in the safe direction and nothing contradicts them, but they remain unsourced. MSK also lists hypoglycaemic drugs (laboratory evidence, 'clinical relevance has yet to be determined'), which the sheet does not mention.",
+   "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/cordyceps"
+  },
+  {
+   "id": "codex:inonotus-obliquus",
+   "claim": "edibilityNote: 'heavy daily use has caused kidney failure (oxalate nephropathy)'",
+   "result": "holds",
+   "note": "Kikuchi et al. 2014: a 72-year-old woman took 4 to 5 teaspoons of chaga powder a day for six months; 'Renal function decreased and hemodialysis was initiated ... oxalate nephropathy was diagnosed. Chaga mushrooms contain extremely high oxalate concentrations.' MSK lists two further cases, one ending in end-stage renal disease.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/23149251/"
+  },
+  {
+   "id": "codex:inonotus-obliquus",
+   "claim": "medicinal.uses[2]: 'Befungin, a chaga extract, was approved in the USSR for gastritis'",
+   "result": "holds",
+   "note": "The first researcher left this unverified. Géry et al. 2018 (Integrative Cancer Therapies): 'In 1955, the USSR Ministry of Health recognized the therapeutic interest of I. obliquus used as a decoction and wrote it down in the Soviet Pharmacopeia under the name of Befunginum.' The official recognition and the name are confirmed. The gastritis indication was seen only in a search summary of a Pharmaceutical Chemistry Journal review (chaga 'recommended ... for the treatment of gastritis, stomach ulcers, polyposis'), which I did not open; other sources date the listing to 1959 or the early 1960s. The sheet gives no year, so nothing in it is contradicted.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6142110/"
+  },
+  {
+   "id": "codex:inonotus-obliquus",
+   "claim": "medicinal.cautions: 'May increase bleeding risk with anticoagulants and lower blood sugar'",
+   "result": "holds",
+   "note": "Memorial Sloan Kettering: chaga extract 'inhibited platelet aggregation in a murine model ... clinical relevance is not known'; 'In vitro, chaga had additive effects in lowering blood sugar levels ... Clinical significance is yet unknown.' The sheet's 'may' is the right strength.",
+   "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/chaga-mushroom"
+  },
+  {
+   "id": "codex:trametes-versicolor",
+   "claim": "lore: PSK was isolated 'after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea'",
+   "result": "holds",
+   "note": "The first researcher found no trace of this and asked for it to be sourced or cut. It is in print: Halpern, 'Healing Mushrooms' (2007), has the story begin 'in 1965 when a chemical engineer working for Kureha Chemical Industry Company ... observed his neighbor attempting to cure himself of gastric cancer with a folk remedy', after which the mushroom was found and PSK developed. A popular book, not a primary source, and the PSK development review does not mention it; with 'reportedly' the sentence claims no more than that the story is told.",
+   "source": "https://archive.org/details/healingmushrooms0000halp"
+  },
+  {
+   "id": "codex:trametes-versicolor",
+   "claim": "medicinal.uses[1] and cautions: PSK is an approved drug in Japan, given by mouth with chemotherapy for gastric and colorectal cancer",
+   "result": "holds",
+   "note": "Maehara et al. 2012: 'After reevaluation in 1989, PSK was approved for use in combination with chemotherapy to prolong survival of patients with gastric cancer (resected cases) or colorectal cancer'; trials used oral PSK. Also checked: the sheet's '3–5 tiny pores per millimetre' against MushroomExpert's '3–6 or more tiny pores per mm'; close enough to stand.",
+   "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253283/"
+  },
+  {
+   "id": "codex:tuber-melanosporum",
+   "claim": "lore: the first plantations began in Vaucluse in the early 1800s, 'when Joseph Talon planted acorns from truffle-producing oaks'",
+   "result": "holds",
+   "note": "French Wikipedia: Talon, who owned land at the foot of the Monts de Vaucluse, 'y planta, en 1808, des glands qu'il avait recueillis dans une truffière'. English Wikipedia, citing Zambonelli & Bonito 2013, says he transplanted seedlings gathered under truffle oaks in 1808. Two versions of the same event; the acorn version is the traditional French one. Wikipedia only.",
+   "source": "https://fr.wikipedia.org/wiki/Joseph_Talon"
+  },
+  {
+   "id": "codex:tuber-melanosporum",
+   "claim": "edibilityNote: earthballs (Scleroderma) are a toxic look-alike",
+   "result": "holds",
+   "note": "Wikipedia: Scleroderma citrinum 'is poisonous and can be mistaken with truffles by inexperienced mushroom hunters. Ingestion ... can cause gastrointestinal distress'. Wikipedia only; no poison-centre source was opened.",
+   "source": "https://en.wikipedia.org/wiki/Scleroderma_citrinum"
+  },
+  {
+   "id": "codex:tricholoma-matsutake",
+   "claim": "edibilityNote: in North America Amanita smithiana 'grows with the related T. murrillianum and causes delayed kidney failure'",
+   "result": "holds",
+   "note": "NAMA: 'Amanita smithiana has caused numerous poisonings in the Pacific Northwest, where it is possibly being mistaken for the popular Matsutake, or Pine Mushroom, Tricholoma murrillianum'. MSD Manual: 'delayed gastroenteritis, usually 6 to 12 hours after ingestion, and acute renal failure (usually within 1 to 2 weeks after ingestion) that often requires dialysis'.",
+   "source": "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  },
+  {
+   "id": "codex:tricholoma-matsutake",
+   "claim": "lore: matsutake 'appears in the 8th-century Man'yōshū poetry anthology, where its fragrance is praised'",
+   "result": "holds",
+   "note": "The first researcher had the praise of the scent from memory. Tsing's book (2015) prints the poem as its epigraph: 'Takamato ridge, crowded with expanding caps, filling up, thriving— the wonder of autumn aroma. —From the eighth-century Japanese poetry collection Man-nyo Shu'. Japanese Wikipedia confirms a Man'yōshū poem on the matsutake of Mount Takamado. The iucn value VU was also re-confirmed from the IUCN checklist on GBIF (Brandrud 2020).",
+   "source": "https://archive.org/details/mushroomatendofw0000tsin"
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "claim": "lore: foxfire 'is said to have lit the depth gauge of David Bushnell's 1775 submarine Turtle'",
+   "result": "holds",
+   "note": "Wikipedia (citing Diamant): 'The internal instruments had small pieces of bioluminescent foxfire affixed to the needles to indicate their position in the dark. During trials in November 1775, Bushnell discovered that this illumination failed when the temperature dropped too low.' Wikipedia only; 'it is said' is the right register.",
+   "source": "https://en.wikipedia.org/wiki/Turtle_(submersible)"
+  },
+  {
+   "id": "codex:armillaria-ostoyae",
+   "claim": "edibilityNote: 'raw or undercooked it causes stomach upset, and some people react even to cooked ones'",
+   "result": "holds",
+   "note": "NAMA lists the 'Armillaria mellea group' among mushrooms that cause 'GI distress in susceptible individuals'. The effect of undercooking specifically was not sourced. The 965 ha and Malheur National Forest figures elsewhere in the sheet were confirmed against Ferguson et al. 2003 and the Forest Service pamphlet (2,385 acres).",
+   "source": "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/"
+  },
+  {
+   "id": "codex:psilocybe-cubensis",
+   "claim": "medicinal.cautions: 'Dangerous with lithium (seizures reported)'",
+   "result": "holds",
+   "note": "Nayak et al. 2021: '47% of 62 lithium plus psychedelic reports involved seizures ... 39% of lithium reports involved medical attention'; 'psychedelic use may pose a significant seizure risk for patients on lithium'. Online self-reports, as the authors say.",
+   "source": "https://pubmed.ncbi.nlm.nih.gov/34348413/"
+  },
+  {
+   "id": "codex:psilocybe-cubensis",
+   "claim": "lore: 'first described from Cuba in 1906, as Stropharia cubensis'",
+   "result": "holds",
+   "note": "GBIF: Stropharia cubensis Earle, Inf. An. Estac. Cent. Agr. Cuba 1: 240 (1906), a synonym of Psilocybe cubensis (Earle) Singer (1948).",
+   "source": "https://www.gbif.org/species/2533577"
+  }
+ ],
+ "missed": [
+  {
+   "id": "codex:armillaria-ostoyae",
+   "path": "es:abilities[2]",
+   "problem": "The Spanish sheet glosses foxfire as 'fuego fatuo' (\"Su micelio en la madera podrida emite un tenue brillo verde (“fuego fatuo” o foxfire)\"). Fuego fatuo is the will-o'-the-wisp, the flickering light over marshes and graveyards put down to burning marsh gas, not the glow of fungus-infested wood; Spanish Wikipedia defines it so ('luces atmosféricas fantasmales ... sobre ciénagas o pantanos', from the 'inflamación de ciertas materias ... en putrefacción'), and the English article Foxfire links to a separate Spanish article, 'Foxfire (bioluminiscencia)', which I did not open. The English is right; the Spanish names a different phenomenon. The first researcher noticed this and left it for want of a source; the Spanish Academy's dictionary refused access, so this rests on Wikipedia. Simplest repair: drop the gloss, leaving \"Su micelio en la madera podrida emite un tenue brillo verde (foxfire)\".",
+   "sources": [
+    "https://es.wikipedia.org/wiki/Fuego_fatuo"
+   ],
+   "severity": "precision"
+  },
+  {
+   "id": "codex:ganoderma-lingzhi",
+   "path": "medicinal.cautions",
+   "problem": "A judgement call for the next researcher, not a failed check. Memorial Sloan Kettering lists four interactions for reishi; the sheet has the first (bleeding risk) but not the second: 'Immunosuppressants: Reishi can enhance immune response', with the advice to patients 'Talk to your healthcare provider if you're on immunosuppressants. Reishi may not be safe for you.' The library's own Apothecary entry for this fungus already carries the immunosuppressant interaction, so the two records disagree by omission, while the sheet does carry blood-pressure and blood-sugar cautions that the first researcher could source only to WebMD. The basis is theoretical (immune stimulation), not case reports. The first researcher saw this and chose not to add it.",
+   "sources": [
+    "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
+   ],
+   "severity": "safety"
+  }
+ ],
+ "removals": []
+}

@@ -1,0 +1,21 @@
+{
+ "applied": 26,
+ "rejected": 0,
+ "conflicts": [],
+ "editor": [
+  "remedy:ganoderma-lingzhi: rename Ganoderma lingzhi → Ganoderma sichuanense (https://www.inaturalist.org/taxa/480130 https://www.gbif.org/species/7690471 https://www.catalogueoflife.org/data/taxon/6JWNR https://doi.org/10.3390/jof9030323) — renames touch links, saved items and the Spanish sheet, so they are made by hand",
+  "remedy:turbina-corymbosa: rename Turbina corymbosa → Ipomoea corymbosa (https://www.inaturalist.org/taxa/945610 https://www.gbif.org/species/5341706 https://www.catalogueoflife.org/data/taxon/59MNL https://pmc.ncbi.nlm.nih.gov/articles/PMC11051596/) — renames touch links, saved items and the Spanish sheet, so they are made by hand"
+ ],
+ "removals": [],
+ "spanishStale": [],
+ "unverified": 28,
+ "notReached": 0,
+ "requeued": [
+  "remedy:aconitum-carmichaelii",
+  "remedy:hyssopus-officinalis",
+  "remedy:convallaria-majalis"
+ ],
+ "spotChecks": 28,
+ "spotChecksFailed": 2,
+ "spotChecksUnconfirmed": 0
+}

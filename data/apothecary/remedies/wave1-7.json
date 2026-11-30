@@ -2167,7 +2167,7 @@
    "Linh chi (Vietnamese)",
    "Chizhi / danzhi (classical Chinese, 'red / cinnabar zhi')"
   ],
-  "family": "Ganodermataceae",
+  "family": "Polyporaceae",
   "kingdom": "Fungi",
   "partsUsed": [
    "fruiting body",
@@ -2190,7 +2190,7 @@
    {
     "condition": "cancer-support",
     "evidence": "limited",
-    "summary": "A 2016 Cochrane review (5 trials, 373 participants) found people given G. lucidum alongside chemotherapy or radiotherapy were more likely to respond (RR 1.50), and reported better quality of life in four studies, but the trials were poorly conducted. It found no evidence to justify it as first-line treatment, and it is unknown whether it prolongs survival.",
+    "summary": "A 2016 Cochrane review (5 trials, 373 participants) found people given G. lucidum alongside chemotherapy or radiotherapy were more likely to respond (RR 1.50), though the confidence interval (0.90 to 2.51) includes no effect, and reported better quality of life in four studies; the trials were poorly conducted. It found no evidence to justify it as first-line treatment, and it is unknown whether it prolongs survival.",
     "sources": [
      0,
      1
@@ -2236,7 +2236,7 @@
    {
     "tradition": "Modern pharmacology",
     "name": "Ganopoly and other extracts",
-    "uses": "Standardised extracts studied as adjuncts in cancer care, with no measured effect on cancer outcomes so far."
+    "uses": "Standardised extracts studied as adjuncts in cancer care; no trial in the 2016 Cochrane review recorded long-term survival."
    }
   ],
   "preparations": [
@@ -2271,7 +2271,7 @@
    "pharmacopoeia": [
     "Pharmacopoeia of the People's Republic of China"
    ],
-   "notes": "Approved as an adjunct to cancer treatment in China (NCI); a supplement elsewhere. The taxonomy is unsettled: Asian lingzhi is not the European G. lucidum, and its accepted name is now G. sichuanense."
+   "notes": "NCI states that medicinal mushrooms as a group have been approved adjuncts to standard cancer treatments in Japan and China for more than 30 years, and that reishi is used by Chinese physicians to support immune function during chemotherapy or radiotherapy; a supplement elsewhere. The taxonomy is unsettled: Asian lingzhi is not the European G. lucidum, and its accepted name is now G. sichuanense."
   },
   "safety": {
    "rating": "caution",
@@ -2325,7 +2325,7 @@
     "url": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
    }
   ],
-  "checked": "2026-10-23"
+  "checked": "2026-11-30"
  },
  {
   "slug": "trametes-versicolor",

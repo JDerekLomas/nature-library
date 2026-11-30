@@ -1698,20 +1698,31 @@
   ],
   "evidence": "limited",
   "regulatory": {
-   "notes": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox reports that T. cordifolia itself is occasionally associated with acute liver injury; some authors still dispute this."
+   "notes": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox now rates T. cordifolia itself a well-established cause of acute liver injury; some authors still dispute this."
   },
   "safety": {
    "rating": "significant risk",
-   "pregnancy": "insufficient data",
-   "breastfeeding": "insufficient data",
-   "interactions": [],
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid",
+   "interactions": [
+    {
+     "with": "immunosuppressants (ciclosporin, tacrolimus, azathioprine, corticosteroids)",
+     "effect": "Theoretical: the herb's immune-stimulating activity may work against these drugs; interaction references advise caution.",
+     "severity": "moderate"
+    },
+    {
+     "with": "diabetes medicines (insulin, sulfonylureas)",
+     "effect": "May lower blood sugar, so could add to their effect; interaction references advise caution and monitoring of blood sugar.",
+     "severity": "moderate"
+    }
+   ],
    "contraindications": [
     "Autoimmune disorders, including latent autoimmune liver disease: case series urge caution"
    ],
    "sideEffects": [
     "Acute hepatitis with jaundice, a few weeks to six months after starting"
    ],
-   "toxicity": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting. Most recover after stopping, sometimes with steroids, but one patient with underlying liver disease died in a Mumbai series."
+   "toxicity": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting; four of them died and two needed a liver transplant. Most people recover after stopping, sometimes with steroids, but LiverTox describes several fatal cases, most often in people with existing liver disease, and one patient with cirrhosis died in a Mumbai series."
   },
   "history": "Guduchi is an herb of Ayurveda. During the COVID-19 pandemic it was widely promoted in India as an immune booster; in 2021 Nagral and colleagues in Mumbai described six patients with autoimmune-like hepatitis after taking it, and a 2022 study from 13 Indian centres described 43 more.",
   "sources": [
@@ -1734,9 +1745,13 @@
    {
     "title": "Nnamani I et al. Tinospora cordifolia (Guduchi/Giloy)-induced liver injury: a case review. Cureus 2023",
     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10238282/"
+   },
+   {
+    "title": "RxList: Tinospora cordifolia (precautions and interactions)",
+    "url": "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
    }
   ],
-  "checked": "2026-10-23"
+  "checked": "2026-11-30"
  },
  {
   "slug": "artocarpus-altilis",
@@ -3638,7 +3653,7 @@
     "url": "https://www.ema.europa.eu/en/medicines/herbal/caryophylli-floris-aetheroleum"
    }
   ],
-  "checked": "2026-10-23"
+  "checked": "2026-11-30"
  },
  {
   "slug": "nelumbo-nucifera",
@@ -4193,7 +4208,7 @@
    "interactions": [
     {
      "with": "MAO inhibitors (including linezolid and moclobemide)",
-     "effect": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it.",
+     "effect": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it, but morphine's US label still rules out use with an MAOI, or within 14 days of one, because the combination can also cause opioid toxicity (depressed breathing, coma).",
      "severity": "major"
     },
     {
@@ -4211,7 +4226,9 @@
     "Dependence and addiction",
     "Constipation; large amounts of raw seed have caused fatal bowel obstruction"
    ],
-   "toxicity": "Opium and home teas have caused fatal overdoses. In 2022–23 a batch of non-food-grade, high-thebaine poppy seeds in Australia caused 40 poisonings from seed tea: muscle spasms, rigidity, convulsions, kidney injury, two cardiac arrests and one death. LactMed: maternal opioids can sedate breastfed newborns, and drowsiness, poor feeding, breathing difficulty or limpness needs urgent medical attention. Poppy-seed foods can also cause positive opiate drug tests. Not for home use."
+   "toxicity": "Opium and home teas have caused fatal overdoses. In 2022–23 a batch of non-food-grade, high-thebaine poppy seeds in Australia caused 40 poisonings from seed tea: muscle spasms, rigidity, convulsions, kidney injury, two cardiac arrests and one death. LactMed: maternal opioids can sedate breastfed newborns, and drowsiness, poor feeding, breathing difficulty or limpness needs urgent medical attention. Poppy-seed foods can also cause positive opiate drug tests. Not for home use.",
+   "pregnancy": "contraindicated",
+   "breastfeeding": "contraindicated"
   },
   "history": "Opium has been used since ancient Mesopotamia, at first credited with near-magical powers, until its analgesic, antitussive and antidiarrhoeal properties were understood. Sertürner isolated morphine in 1804. Opium pills and tinctures sold without prescription led to consumer-protection and prescribing laws.",
   "sources": [
@@ -4270,8 +4287,12 @@
    {
     "title": "Lachenmeier DW et al. Poppy seed foods and opiate drug testing: where are we today? Ther Drug Monit 2010",
     "url": "https://pubmed.ncbi.nlm.nih.gov/19901868/"
+   },
+   {
+    "title": "DailyMed: Morphine sulfate extended-release tablets (US prescribing information: MAOI contraindication, pregnancy, lactation)",
+    "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
    }
   ],
-  "checked": "2026-10-23"
+  "checked": "2026-11-30"
  }
 ]
