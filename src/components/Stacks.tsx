@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import { useT } from "@/i18n/LangProvider";
 
 interface Book {
@@ -18,9 +18,32 @@ interface Book {
 export default function Stacks({ names, scientific }: { names: string[]; scientific: string }) {
   const t = useT().widgets;
   const [books, setBooks] = useState<Book[] | null>(null);
+  // The two searches run only once the shelf is near the viewport. A page that is loaded and never
+  // scrolled (a crawler, a tab opened and closed) then costs neither library a search.
+  const ref = useRef<HTMLDivElement>(null);
+  const [near, setNear] = useState(false);
+  useEffect(() => {
+    const el = ref.current;
+    if (!el || typeof IntersectionObserver === "undefined") {
+      setNear(true);
+      return;
+    }
+    const io = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((e) => e.isIntersecting)) {
+          setNear(true);
+          io.disconnect();
+        }
+      },
+      { rootMargin: "300px 0px" }
+    );
+    io.observe(el);
+    return () => io.disconnect();
+  }, []);
   // Fetched from the visitor's browser (both APIs allow cross-origin), so each reader uses their own Source Library quota
   const key = names.join("|");
   useEffect(() => {
+    if (!near) return;
     let dead = false;
     const sl = fetch(`https://sourcelibrary.org/api/search?q=${encodeURIComponent(names[0])}&limit=8`)
       .then((r) => (r.ok ? r.json() : { results: [] }))
@@ -63,12 +86,12 @@ export default function Stacks({ names, scientific }: { names: string[]; scienti
       dead = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [key]);
+  }, [key, near]);
 
   const quotes = (books || []).filter((b) => b.snippet);
   const shelf = (books || []).filter((b) => !b.snippet);
   return (
-    <div>
+    <div ref={ref}>
       {quotes.length > 0 && (
         <div className="mb-10">
           <p className="label text-ink-2 mb-4">{t.oldBooksSay}</p>
