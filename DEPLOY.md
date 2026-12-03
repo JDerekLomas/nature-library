@@ -92,7 +92,7 @@ The server's values live in one file on the server, which only Derek can change.
 | Push / `vercel --prod` deploys | Push to `main` deploys (this page). |
 | Instant rollback | **Run workflow** with an older commit (above). |
 | Env vars in the dashboard, `vercel env pull` | A file on the server, changed by Derek. No pull command: you keep your own `.env.local`. |
-| Runtime logs | Not self-serve yet. Ask Derek for the log around a time and a URL; the server keeps two weeks. |
+| Runtime logs | Not self-serve yet. Ask Derek for the log around a time and a URL, soon after: at December's traffic the server's request log covers only a few hours. |
 | Preview deployments | **None yet.** See below. |
 | Firewall: AI bots blocked, other bots challenged | Cloudflare in front of the site ("Block AI bots", Bot Fight Mode, which also challenges scripts such as `curl` from servers), the same AI user-agents refused by the server, and `robots.txt` (`src/app/robots.ts`) listing them. |
 | CDN caching | Cloudflare caches pages at the edge; `/_next/static` files are cached forever. Signed-in visitors are never served a cached page. |
