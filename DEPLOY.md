@@ -3,19 +3,37 @@
 This page is for whoever works on the site, and for their Claude Code. It explains how a change gets
 from this repo onto thenaturelibrary.org now that the site runs on its own server and no longer on Vercel.
 
-**In one line:** push to `main`, and the site updates about three minutes later. Nothing else changes in your daily work.
+**In one line:** once deploys are turned on, push to `main` and the site updates about three minutes later.
 
-## Before the first deploy: put your current code on `main`
+## Where things stand (3 December 2026)
 
-Until now, production was deployed with the `vercel` CLI from your own machine. GitHub's `main` is older
-than what is live (it is the code from 19 October, without sign-in, the school, the apothecary or the maps).
-The server builds **only what is on GitHub**, so:
+- **Readers are served by the new server.** thenaturelibrary.org has pointed at it, behind Cloudflare, since the
+  evening of 3 December 2026. <https://thenaturelibrary.org/__version> shows the commit that is live.
+- **`vercel --prod` no longer reaches readers.** It still updates the old Vercel project, which stays deployed for
+  about two weeks as the way back, but the domain does not point at it. A change shipped that way is seen by nobody.
+- **What is live** is your code as you deployed it to Vercel on 21 November, plus pull request #2 here (the shelf
+  searches when it scrolls into view, not on page load). Vercel kept a copy of the source you uploaded; Derek
+  put it, unchanged, in a **private** repository, `JDerekLomas/nature-library-live` (`main` there: this repo's
+  `main` of 19 October, then one commit with the live code, then #2). Nothing in it was published here.
+- **Deploys from this repo are off** until Derek sets `DEPLOY_ENABLED` (below). Until then, pushing to `main`
+  changes nothing on the site, and the server keeps serving the build above.
 
-1. Push your current code to `main` (merge this pull request into it, or push your local `main` and then merge this).
-2. Ask Derek to turn deploys on. That is the repository variable `DEPLOY_ENABLED = true`; until it is set, the
-   Deploy workflow is skipped and pushing to `main` changes nothing.
+## Before the first deploy: put the live code on `main`
 
-Do not use `vercel --prod` after the switch. It would update the old Vercel project, which no longer serves the domain.
+GitHub's `main` here is still the code of 19 October, without sign-in, the school, the apothecary or the maps.
+The server builds **only what is on this repo's `main`**. If deploys were turned on now, the next push would
+put the October site live. So the first push must contain everything that is live:
+
+1. Your current local code (it is what you deployed on 21 November, if you have not changed it since), **with
+   pull request #2 merged into it**. Without #2 the shelf goes back to searching on every page load; on 2 and
+   3 December that turned each automated page view into a search on sourcelibrary.org.
+2. If you are not sure your copy matches what is live, ask Derek for read access to `nature-library-live` and
+   compare, or start from it: its `main` is exactly what readers see.
+3. Merge this pull request too, so `deploy/` and the workflow are on `main`.
+4. Tell Derek the commit. He checks it against what is live and turns deploys on: the repository variable
+   `DEPLOY_ENABLED = true`. From then on every push to `main` goes live, as described below.
+
+Do not use `vercel --prod` any more.
 
 ## How a push becomes a deploy
 
@@ -76,7 +94,7 @@ The server's values live in one file on the server, which only Derek can change.
 | Env vars in the dashboard, `vercel env pull` | A file on the server, changed by Derek. No pull command: you keep your own `.env.local`. |
 | Runtime logs | Not self-serve yet. Ask Derek for the log around a time and a URL; the server keeps two weeks. |
 | Preview deployments | **None yet.** See below. |
-| Firewall: AI bots blocked, other bots challenged | Cloudflare in front of the site ("Block AI bots", Bot Fight Mode), the same AI user-agents refused by the server, and `robots.txt` (`src/app/robots.ts`) listing them. |
+| Firewall: AI bots blocked, other bots challenged | Cloudflare in front of the site ("Block AI bots", Bot Fight Mode, which also challenges scripts such as `curl` from servers), the same AI user-agents refused by the server, and `robots.txt` (`src/app/robots.ts`) listing them. |
 | CDN caching | Cloudflare caches pages at the edge; `/_next/static` files are cached forever. Signed-in visitors are never served a cached page. |
 | Data cache (ISR / `fetch` revalidate) | Same Next.js behaviour, on the server's disk. The cache is kept across deploys and trimmed daily. |
 | Analytics, Speed Insights | Were not in use. |
