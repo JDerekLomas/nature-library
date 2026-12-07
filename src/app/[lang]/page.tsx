@@ -12,13 +12,15 @@ import { toCard } from "@/lib/cards";
 import LibraryPlan, { type Room } from "@/components/LibraryPlan";
 import { libraryStats } from "@/lib/stats";
 import { gbifTaxonQuiet } from "@/lib/gbif";
+import { inatFetch, isInat } from "@/lib/inat-gate";
 
 export const revalidate = 86400;
 
 async function counts() {
   const safe = async (url: string, pick: (j: unknown) => number) => {
     try {
-      const r = await fetch(url, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(5000) });
+      const r = isInat(url) ? await inatFetch(url, { next: { revalidate: 86400 }, timeout: 5000 }) : await fetch(url, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(5000) });
+      if (!r.ok) return null;
       return pick(await r.json());
     } catch {
       return null;

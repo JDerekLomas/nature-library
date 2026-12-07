@@ -1,6 +1,7 @@
 // Species lookup for the journal: iNaturalist's taxa, so any living thing can be logged.
 import { groupOf, type Group } from "./naturalist";
 import { INAT_LOCALE, type Lang } from "@/i18n/config";
+import { inatFetch } from "@/lib/inat-gate";
 
 export interface TaxonHit {
   inat_id: number;
@@ -37,7 +38,7 @@ export async function searchTaxa(q: string, lang: Lang, opts: { iconic?: string;
   u.searchParams.set("locale", INAT_LOCALE[lang]);
   u.searchParams.set("is_active", "true");
   if (opts.iconic) u.searchParams.set("iconic_taxa", opts.iconic);
-  const r = await fetch(u, { signal: opts.signal });
+  const r = await inatFetch(u, { signal: opts.signal });
   if (!r.ok) return [];
   const j = await r.json();
   // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -45,7 +46,7 @@ export async function searchTaxa(q: string, lang: Lang, opts: { iconic?: string;
 }
 
 export async function taxonById(id: number, lang: Lang): Promise<TaxonHit | null> {
-  const r = await fetch(`https://api.inaturalist.org/v1/taxa/${id}?locale=${INAT_LOCALE[lang]}`);
+  const r = await inatFetch(`https://api.inaturalist.org/v1/taxa/${id}?locale=${INAT_LOCALE[lang]}`);
   if (!r.ok) return null;
   const j = await r.json();
   return j.results?.[0] ? toHit(j.results[0]) : null;
@@ -53,7 +54,7 @@ export async function taxonById(id: number, lang: Lang): Promise<TaxonHit | null
 
 /** Best match for a scientific name (used where a page knows only the binomial). */
 export async function taxonByName(sci: string, lang: Lang): Promise<TaxonHit | null> {
-  const r = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank_level=10&per_page=5&locale=${INAT_LOCALE[lang]}`);
+  const r = await inatFetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank_level=10&per_page=5&locale=${INAT_LOCALE[lang]}`);
   if (!r.ok) return null;
   const j = await r.json();
   // eslint-disable-next-line @typescript-eslint/no-explicit-any

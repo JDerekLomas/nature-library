@@ -1,6 +1,7 @@
 // Finding pictures for species that have none in the usual places: iNaturalist's photos, then Wikimedia Commons
 // (photographs and old natural-history plates), then the figures of the paper that described it (Plazi's
 // Biodiversity Literature Repository on Zenodo) — often the only pictures of a species named last year. Only openly licensed files that name the species, each with its credit.
+import { inatFetch } from "./inat-gate";
 
 export interface FoundImage {
   url: string; // display size
@@ -19,10 +20,11 @@ const strip = (h = "") => h.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").repla
 /** iNaturalist taxon photos for an exact scientific name (CC-licensed only). */
 export async function inatPhotosByName(name: string, limit = 6): Promise<FoundImage[]> {
   try {
-    const r = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=5&is_active=true`, { next: { revalidate: 2592000 }, signal: AbortSignal.timeout(8000) });
+    const r = await inatFetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=5&is_active=true`, { next: { revalidate: 2592000 }, timeout: 8000 });
+    if (!r.ok) return [];
     const t = ((await r.json()).results ?? []).find((x: { name: string }) => x.name.toLowerCase() === name.toLowerCase());
     if (!t?.id) return [];
-    const full = await fetch(`https://api.inaturalist.org/v1/taxa/${t.id}`, { next: { revalidate: 2592000 }, signal: AbortSignal.timeout(8000) }).then((x) => x.json());
+    const full = await inatFetch(`https://api.inaturalist.org/v1/taxa/${t.id}`, { next: { revalidate: 2592000 }, timeout: 8000 }).then((x) => (x.ok ? x.json() : { results: [] }));
     const photos = (full.results?.[0]?.taxon_photos ?? []).map((p: { photo: unknown }) => p.photo) as { url: string; medium_url?: string; square_url?: string; attribution: string; license_code?: string; id: number }[];
     return photos
       .filter((p) => p.license_code)

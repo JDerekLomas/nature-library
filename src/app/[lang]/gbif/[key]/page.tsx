@@ -13,6 +13,7 @@ import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
 import WhereItLives from "@/components/WhereItLives";
 import Stacks from "@/components/Stacks";
+import { inatFetch } from "@/lib/inat-gate";
 import { Section, IucnStamp } from "@/components/Sheet";
 
 export const revalidate = 2592000;
@@ -30,7 +31,8 @@ const INAT_KINGDOM: Record<string, number> = { Animalia: 1, Plantae: 47126, Fung
 
 async function inatMatch(name: string, rank: string, kingdom?: string) {
   try {
-    const r = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=10&is_active=true`, { next: { revalidate: 2592000 }, signal: AbortSignal.timeout(6000) });
+    const r = await inatFetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=10&is_active=true`, { next: { revalidate: 2592000 }, timeout: 6000 });
+    if (!r.ok) return undefined;
     const j = await r.json();
     const k = kingdom ? INAT_KINGDOM[kingdom] : undefined;
     return (j.results as { id: number; name: string; rank: string; ancestor_ids?: number[] }[]).find(

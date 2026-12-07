@@ -2,6 +2,7 @@ import { guard } from "@/lib/guard";
 import Anthropic from "@anthropic-ai/sdk";
 import { NextResponse } from "next/server";
 import { getByInat } from "@/lib/codex";
+import { inatFetch } from "@/lib/inat-gate";
 
 export const maxDuration = 120;
 
@@ -50,7 +51,8 @@ interface Taxon {
 }
 
 async function resolve(name: string): Promise<Taxon | null> {
-  const r = await fetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=3&is_active=true&locale=en`);
+  const r = await inatFetch(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(name)}&per_page=3&is_active=true&locale=en`, { timeout: 10000 }).catch(() => null);
+  if (!r) return null;
   if (!r.ok) return null;
   const j = await r.json();
   const exact = (j.results as Taxon[]).find((t) => t.name.toLowerCase() === name.toLowerCase());

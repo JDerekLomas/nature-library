@@ -1,6 +1,7 @@
 // Thin server-side helpers over the public iNaturalist API (https://api.inaturalist.org/v1/docs/)
 import type { Photo } from "./types";
 import { fetchJson } from "./fetch-json";
+import { inatFetch } from "./inat-gate";
 
 const API = "https://api.inaturalist.org/v1";
 
@@ -37,7 +38,7 @@ export async function getChildren(id: number, perPage = 60, locale = "en"): Prom
 export async function searchTaxa(q: string, perPage = 30, locale = "en"): Promise<ITaxon[]> {
   // search has other sources beside it (GBIF, the Catalogue of Life): if iNaturalist hangs or is down, give them the page
   try {
-    const r = await fetch(`${API}/taxa?q=${encodeURIComponent(q)}&per_page=${perPage}&is_active=true&locale=${locale}`, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(10000) });
+    const r = await inatFetch(`${API}/taxa?q=${encodeURIComponent(q)}&per_page=${perPage}&is_active=true&locale=${locale}`, { next: { revalidate: 86400 }, timeout: 10000 });
     if (!r.ok) return [];
     return (await r.json()).results ?? [];
   } catch {
