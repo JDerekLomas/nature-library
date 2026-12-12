@@ -1578,13 +1578,25 @@
      "with": "digoxin and other cardiac glycosides",
      "effect": "Same mechanism; additive and potentially fatal toxicity.",
      "severity": "major"
+    },
+    {
+     "with": "quinine, quinidine and calcium supplements",
+     "effect": "Listed in the herbal monograph for strophanthus as combinations not to be taken, because of the risk of serious heart problems.",
+     "severity": "major"
+    },
+    {
+     "with": "medicines that lower potassium (diuretics, stimulant laxatives, corticosteroids)",
+     "effect": "Low potassium increases the toxicity of cardiac glycosides; the herbal monograph for strophanthus lists all three.",
+     "severity": "moderate"
     }
    ],
    "contraindications": [
     "Any self-medication"
    ],
    "sideEffects": [],
-   "toxicity": "Not for home use. The seeds are a hunting poison; their glycosides act on the heart in the same way as ouabain and digitalis, and overdose is potentially fatal. Even medical use was by measured intravenous doses under supervision."
+   "toxicity": "Not for home use. The seeds are a hunting poison; their glycosides act on the heart in the same way as ouabain and digitalis, and overdose is potentially fatal. Even medical use was by measured intravenous doses under supervision.",
+   "pregnancy": "avoid",
+   "breastfeeding": "avoid"
   },
   "history": "In 1872 Thomas Fraser published 'On the Kombè arrow-poison of Africa' in the Journal of Anatomy and Physiology (attributing it then to Strophanthus hispidus). The seed glycoside mixture, strophanthin-K, entered medicine as an intravenous digitalis-like drug and was still being compared with digoxin in heart failure in the 1990s.",
   "sources": [
@@ -1621,7 +1633,7 @@
     "url": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12190584/"
    }
   ],
-  "checked": "2026-10-24"
+  "checked": "2026-11-30"
  },
  {
   "slug": "mitragyna-speciosa",
@@ -2394,6 +2406,16 @@
      "with": "P-glycoprotein inhibitors",
      "effect": "Convallatoxin is a P-glycoprotein substrate, so drugs that block this transporter could raise its levels (laboratory finding).",
      "severity": "moderate"
+    },
+    {
+     "with": "quinine, quinidine and calcium supplements",
+     "effect": "Herbal monographs list these as increasing the effect of lily-of-the-valley glycosides on the heart, with a risk of serious heart problems.",
+     "severity": "major"
+    },
+    {
+     "with": "medicines that lower potassium (diuretics, stimulant laxatives, corticosteroids)",
+     "effect": "Low potassium increases the toxicity of cardiac glycosides; herbal monographs list all three for lily of the valley, and the Natural Medicines consumer monograph rates corticosteroids as a major interaction and the other two as moderate.",
+     "severity": "moderate"
     }
    ],
    "contraindications": [
@@ -2401,7 +2423,8 @@
    ],
    "sideEffects": [],
    "toxicity": "The plant contains many toxins. Poisoning causes salivation, nausea, vomiting, abdominal pain, dilated pupils and slow, irregular heartbeat (digitalis-like toxicity); large intakes cause heart failure. Serious harm is rare in adults, but a French case of digitalis intoxication after accidental poisoning was reported in 2012. Pets have died after drinking water from a vase of the flowers. Digoxin Fab antidote is unlikely to work.",
-   "lookalikes": "Leaves are confused with wild garlic (ramsons, Allium ursinum) and alpine leek (Allium victorialis), causing repeated serious human and animal poisonings; without flowers the leaves look similar."
+   "lookalikes": "Leaves are confused with wild garlic (ramsons, Allium ursinum) and alpine leek (Allium victorialis), causing repeated serious human and animal poisonings; without flowers the leaves look similar.",
+   "pregnancy": "avoid"
   },
   "history": "Lily of the valley entered European herbal medicine as a heart remedy in the sixteenth century, one of several plant sources of cardiac glycosides alongside foxglove and squill. Modern toxicology knows it mainly as a cause of accidental poisoning in children, foragers and pets.",
   "sources": [
@@ -2434,7 +2457,7 @@
     "url": "https://pubmed.ncbi.nlm.nih.gov/25264938/"
    }
   ],
-  "checked": "2026-10-24"
+  "checked": "2026-11-30"
  },
  {
   "slug": "piper-longum",

@@ -73,6 +73,28 @@ node fetch-labels-ext.mjs && node resolve-parents.mjs && node embed-ext.mjs     
 
 The hand-edited entries live in `data/codex/*.json` (schema in `data/SCHEMA.md`). The links from codex species to Gerard's chapters are hand-checked in `data/gerard-concordance.json`. Fact-check logs are in `data/factcheck/`.
 
+## Fact-checking
+
+The library's hand-written text is checked in three passes, and a ledger records which records have been through them.
+
+1. **By program**, over every record (`scripts/audit/`):
+   - `names.mjs`: each scientific name, family and Red List category against GBIF, iNaturalist and the IUCN checklist.
+   - `sources.mjs`: each source cited in the Apothecary, looked up in PubMed, Europe PMC, Crossref or GBIF to confirm it exists and is the work cited.
+   - `consistency.mjs`: the library's statements against one another (a codex sheet and its remedy, a rating and the text under it, English and Spanish).
+2. **By the naturalist** (`.claude/agents/naturalist.md`), a research agent that reads every statement in a record and checks it against primary sources, starting from the program's flags. It proposes changes; it does not make them.
+3. **By a second naturalist**, who sees the proposed changes, tries to refute each from sources of their own, and spot-checks what the first one passed.
+
+```bash
+node scripts/audit/names.mjs && node scripts/audit/sources.mjs && node scripts/audit/consistency.mjs
+node scripts/audit/ledger.mjs status                       # what has been checked, what has not
+node scripts/audit/ledger.mjs next --kind remedy --n 6     # hand out a batch → data/factcheck/audit/packets/<batch>.json
+#   the naturalist researches the packet        → data/factcheck/audit/batches/<batch>.findings.json
+#   a second naturalist verifies the findings   → data/factcheck/audit/batches/<batch>.verify.json
+node scripts/audit/ledger.mjs apply <batch>                # make the changes that survived; write the public log
+```
+
+`apply` changes the English and Spanish files together, refuses any change whose quoted text no longer matches the file, leaves renames and removals for a person, and regenerates `data/factcheck/naturalist-*.md`, which `/about/corrections` publishes. `data/factcheck/ledger.json` keeps a fingerprint of each record as it was checked, so a record edited afterwards goes back in the queue.
+
 ## Run locally
 
 ```bash

@@ -1676,7 +1676,7 @@
    "stem bark",
    "root bark"
   ],
-  "summary": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers.",
+  "summary": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers, but a second trial found it no better than the gel alone.",
   "actions": [
    "vulnerary",
    "astringent",
@@ -1691,9 +1691,10 @@
    {
     "condition": "wounds",
     "evidence": "limited",
-    "summary": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small and has not been widely replicated.",
+    "summary": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small, and a second randomised, double-blind trial (41 patients, 2012) found the extract hydrogel no better than the hydrogel alone.",
     "sources": [
-     0
+     0,
+     6
     ]
    },
    {
@@ -1803,9 +1804,13 @@
    {
     "title": "GBIF: Mimosa tenuiflora (Willd.) Poir. (IUCN Least Concern; vernacular names)",
     "url": "https://www.gbif.org/species/2969531"
+   },
+   {
+    "title": "Lammoglia-Ordiales L et al. A randomised comparative trial on the use of a hydrogel with tepescohuite extract (Mimosa tenuiflora cortex extract-2G) in the treatment of venous leg ulcers. Int Wound J 2012",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/22128789/"
    }
   ],
-  "checked": "2026-10-24"
+  "checked": "2026-11-30"
  },
  {
   "slug": "celastrus-paniculatus",

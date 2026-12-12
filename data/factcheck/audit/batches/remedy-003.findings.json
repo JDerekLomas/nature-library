@@ -1,0 +1,696 @@
+{
+ "batch": "remedy-003",
+ "researcher": "naturalist",
+ "date": "2026-11-29",
+ "sourcesUnavailable": [
+  "www.ncbi.nlm.nih.gov/books (LiverTox, LactMed) answered automated requests with a reCAPTCHA challenge. The LiverTox chapters on kava, Tinospora, eugenol and comfrey were read instead from NCBI's own open-access archive of the same book (ftp.ncbi.nlm.nih.gov/pub/litarch, livertox_NBK547852). LactMed: Morphine was not opened; the DailyMed morphine label was used for the breastfeeding statement.",
+  "etymonline.com and merriam-webster.com returned 403; the American Heritage Dictionary was used for the etymology of comfrey.",
+  "Memorial Sloan Kettering About Herbs: no Tinospora page found at the addresses tried (404); RxList, a secondary reference, was used for pregnancy advice and interactions.",
+  "Kew POWO's search service returned no data; names rest on iNaturalist, GBIF and the Catalogue of Life.",
+  "dtp.cancer.gov (the NCI Taxol timeline) now redirects to a general page, and acs.org's Taxol landmark page returned an empty stub; cancer.gov's Taxol account and Drugs@FDA were used.",
+  "cochranelibrary.com refuses automated access (as the packet noted); the review was read through PubMed and Europe PMC.",
+  "Abstract only (no open full text): Lee 2007, Fatur & Kreft 2020, Jacobs 2005, Venkatesh 2011, Wall & Wani 1995, Wilson 2001; title only: Temple & Lopez 2023, Wani 1971."
+ ],
+ "records": [
+  {
+   "id": "remedy:piper-methysticum",
+   "fingerprint": "2830a97a763a",
+   "verdict": "corrected",
+   "claimsChecked": 52,
+   "sourcedChecks": 41,
+   "changes": [
+    {
+     "op": "set",
+     "path": "regulatory.notes",
+     "was": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006.",
+     "now": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). Citing that assessment, Germany's regulator BfArM again revoked the authorisations of all kava medicines in December 2019. The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006.",
+     "reason": "The note stopped at the 2015 court decision that restored German kava medicines, which leaves the impression they are still authorised. BfArM ordered the revocation of all kava-containing medicines again in a notice dated 20 December 2019, after the HMPC judged the balance of benefit and risk unfavourable.",
+     "sources": [
+      "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html",
+      "https://www.aerztezeitung.de/Medizin/Endgueltiges-Aus-fuer-Kava-Kava-Arzneimittel-405347.html"
+     ],
+     "severity": "status",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "BfArM: Medicinal products containing kava-kava – risk of severe hepatic injury (procedure history, including the revocation notice of 20 December 2019)",
+      "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+     },
+     "reason": "Source for the 2019 German revocation now stated in the regulatory note.",
+     "sources": [
+      "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "WHO monographs on selected medicinal plants, vol. 2: Rhizoma Piperis Methystici",
+      "url": "https://iris.who.int/handle/10665/42052"
+     },
+     "reason": "The entry says there is a WHO monograph and quotes its dose (60–210 mg kavalactones daily) but listed no WHO source. The monograph is in volume 2 and gives that dose; it also contraindicates kava in pregnancy, breastfeeding and liver disease, as the entry says.",
+     "sources": [
+      "https://iris.who.int/handle/10665/42052",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "name: GBIF matches only the family Piperaceae, not the species",
+     "why": "A gap in the GBIF backbone, not an error in the entry. iNaturalist (taxon 166895) has Piper methysticum as an active species in Piperaceae, which is the house standard; the EMA and WHO monographs use the same name. Catalogue of Life lists it only as an 'ambiguous synonym' under Macropiper, which no regulator or the house standard follows."
+    },
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "Not changed. The two amounts are attributed monograph doses (Commission E, WHO), the preparation is described as 'now restricted in many countries', and the liver risk, bans and contraindications are set out in full. Kava is not one of the poison-class plants that schema rule 3 names, and it is lawfully sold as a food or supplement in several countries, so 'not for home use' would be a new editorial claim that no source I opened makes. Left for the editor to decide whether rule 3 is meant to cover every 'significant risk' entry."
+    }
+   ],
+   "unverified": [
+    "safety.contraindications[3] 'Parkinson's disease': not stated in the EMA assessment report, WHO monograph, NCCIH or LiverTox text I opened (the EMA report records one case of reduced levodopa effect and reports of dyskinesia, which is consistent with it); nothing contradicts it.",
+    "uses[2] (insomnia, 'against'): the Jacobs 2005 abstract confirms 391 adults and that 'neither kava nor valerian relieved anxiety or insomnia more than placebo', but kava's primary outcome in that trial was anxiety; I could not open the full text to see the kava-versus-placebo insomnia figures.",
+    "Commission E and WHO contraindicate kava in 'endogenous depression'; the entry does not list this. Not added (not a serious omission), noted for the editor."
+   ],
+   "notes": "Checked against the EMA/HMPC assessment report and public statement (2017), WHO vol. 2, NCCIH (updated April 2025), LiverTox (read from NCBI's open-access archive, because the Bookshelf website refused automated access), and the PubMed abstracts of sources 0, 1, 3 and 5. All figures in the uses, the Commission E and WHO doses, the 96% kavalactone figure, the German 1976–2002 authorisation, the 2015 court decision, the UK 2003 order and 2006 review, the alprazolam and levodopa case reports and the alcohol interaction match those sources. Detail for the editor: BfArM's own page says the 2015 court ruling overturned its revocation decision 'from the end of 2007' (the 2002 revocation had been followed by further decisions in 2005 and 2007); the entry follows the EMA report's wording ('the 2002 revocation') and I left that alone. The codex sheet says the German ban 'was overturned in court in 2014' (the first-instance Cologne ruling) and does not mention the 2019 revocation either: codex:piper-methysticum needs the same follow-up."
+  },
+  {
+   "id": "remedy:atropa-bella-donna",
+   "fingerprint": "8dec65d45f55",
+   "verdict": "corrected",
+   "claimsChecked": 44,
+   "sourcedChecks": 29,
+   "changes": [
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "DailyMed: Atropine sulfate injection (US prescribing information)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+     },
+     "reason": "The 'strong' grade for atropine in slow heart rate and in surgery rested on a Wikipedia article alone. The US label gives the approved uses: an antisialagogue, an antivagal agent, an antidote for organophosphorus poisoning and treatment of bradyasystolic cardiac arrest.",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "DailyMed: Isopto Atropine (atropine sulfate ophthalmic solution 1%), US prescribing information",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+     },
+     "reason": "The 'strong' grade for atropine eye drops rested on a Wikipedia article alone. The US label gives the approved uses: mydriasis, cycloplegia and penalisation of the healthy eye in amblyopia.",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "uses[1].sources",
+     "was": [
+      0
+     ],
+     "now": [
+      0,
+      7
+     ],
+     "reason": "Points the heart use at the atropine injection label added as a source, so that a 'strong' grade no longer rests on Wikipedia alone. The grade itself is right (an approved medicine).",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "uses[4].sources",
+     "was": [
+      0
+     ],
+     "now": [
+      0,
+      8
+     ],
+     "reason": "Points the eye use at the atropine eye-drop label added as a source, so that a 'strong' grade no longer rests on Wikipedia alone. The grade itself is right (an approved medicine).",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "name: GBIF only matches by approximation: \"Atropa belladonna\" — possible misspelling",
+     "why": "Not a misspelling. iNaturalist's active name is Atropa bella-donna (taxon 159098; its unhyphenated 'Atropa belladonna' record is inactive), and the hyphenated form is the one required by the botanical code (Art. 60). GBIF simply files it unhyphenated. The entry already lists 'Atropa belladonna' as a synonym."
+    }
+   ],
+   "unverified": [
+    "uses[0] and history: 'atropine isolated in 1833'. The cited Wikipedia article says 1833 and Lee 2007 (source 4) says 'in the 1830s'; some histories credit Mein in 1831. Not contradicted by the cited sources, so left.",
+    "safety.lookalikes (Tier A): the confusion with edible berries is supported by Fatur & Kreft 2020 ('primarily ingested as a result of the berries being mistaken for edible fruits'), but the features separating it from black nightshade (larger berry, large star-shaped calyx) are supported only by the Wikipedia article the entry cites. They match my own field knowledge (single glossy berry about cherry-sized on a spreading five-lobed calyx, against small dull berries in clusters), but that is not a sourced check.",
+    "traditions[0]: flying ointments 'with opium poppy, monkshood and hemlock' — not found in the parts of the sources I opened; a commonplace of the literature, not contradicted.",
+    "safety.children: 'Never give belladonna-containing products to infants' and safety.toxicity 'Recreational use carries a high risk of fatal overdose' — no source opened; consistent with the toxicology.",
+    "regulatory.who false: I did not go through all WHO monograph volumes to prove the absence."
+   ],
+   "notes": "Checked: Altmeyers' Commission E summary (indications, every listed contraindication, the tricyclic/amantadine/quinidine interaction, prescription-only status, the bar on registration as a traditional herbal product, Ph. Eur. quality) all match. The scopolamine meta-analysis (20 studies, RR 0.35) matches PubMed. The Gerard reference was checked against the library's own transcription (data/gerard.json, Book 2 chapter 51 'Of sleeping Nightshade'): 'Solanum Lethale. Dwale, or deadly Nightshade' and 'the Venetians and Italians call it Bella dona' are both there. Physostigmine as the hospital antidote is confirmed by Altmeyers and Wikipedia."
+  },
+  {
+   "id": "remedy:hypericum-perforatum",
+   "fingerprint": "a7bc7b05b4ae",
+   "verdict": "corrected",
+   "claimsChecked": 58,
+   "sourcedChecks": 45,
+   "changes": [
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Herba Hyperici",
+      "url": "https://iris.who.int/handle/10665/42052"
+     },
+     "reason": "The entry says there is a WHO monograph (vol. 2, 2002) but listed no WHO source. Volume 2 does contain the Herba Hyperici monograph.",
+     "sources": [
+      "https://iris.who.int/handle/10665/42052"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "Not changed, because the statement would be untrue. The amounts are those of the EMA monograph for licensed products, and its traditional-use indications are for self-medication. The 'significant risk' rating reflects the drug interactions, which the entry sets out in detail with EMA's contraindications."
+    }
+   ],
+   "unverified": [
+    "safety.interactions[6]: ivabradine, phenytoin and carbamazepine are not named in the monograph text (it names amitriptyline, fexofenadine, alprazolam, diazepam, midazolam, methadone, simvastatin, digoxin and finasteride as examples and refers to a longer list in the assessment report, which I did not open). Plausible CYP3A4 substrates and inducers; nothing contradicts it.",
+    "traditions[1]: Dioscorides, De materia medica III, 'among wound and urinary remedies' — the text itself was not opened. From memory, Dioscorides treats hyperikon and its relatives in Book III and calls it diuretic and good for burns and sciatica, which fits; not a sourced check.",
+    "traditions[2]: the extract codes LI 160, WS 5570 and Ze 117 — known to me as the extracts of the German trials, not checked this session."
+   ],
+   "notes": "Every dose, age limit, duration, contraindicated drug class, the contraceptive, anaesthetic and serotonergic warnings, the one-week washout, the pregnancy and breastfeeding statement and the side effects were compared line by line with the EMA monograph (EMA/HMPC/7695/2021) and match. Cochrane 2008 (29 trials, 5,489 patients, the German-speaking-countries effect) matches PubMed. NCCIH (updated May 2025) supports the hot-flush, wound-healing, severe-depression and breastfed-infant statements. Two small points left alone: (1) the three amounts call the monograph '(Rev. 1, 2023)'; the HMPC adopted it on 23 November 2022 and the published file is copyrighted 2023, so either year can be defended; (2) interactions[2] says EMA contraindicates use with 'HIV protease inhibitors and NNRTIs (… nevirapine)', whereas the monograph's own wording is 'fosamprenavir, indinavir and other protease inhibitors, nucleoside reverse transcriptase inhibitors'. The clinical message is the same (and nevirapine is the better-documented interaction), so I did not propose a change, but the attribution to EMA is not word for word."
+  },
+  {
+   "id": "remedy:tinospora-cordifolia",
+   "fingerprint": "7a7018b76354",
+   "verdict": "corrected",
+   "claimsChecked": 38,
+   "sourcedChecks": 33,
+   "changes": [
+    {
+     "op": "set",
+     "path": "safety.toxicity",
+     "was": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting. Most recover after stopping, sometimes with steroids, but one patient with underlying liver disease died in a Mumbai series.",
+     "now": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting; four of them died and two needed a liver transplant. Most people recover after stopping, sometimes with steroids, but LiverTox records several deaths from liver failure, mostly in people with existing liver disease, among them one patient in a Mumbai series.",
+     "reason": "The text mentioned a single death. The 43-patient multicentre study the entry already cites reports that four patients died and two needed a liver transplant, and LiverTox describes 'several fatal cases', mostly in people with existing liver disease.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/35037744/",
+      "https://www.ncbi.nlm.nih.gov/books/NBK608429/",
+      "https://pmc.ncbi.nlm.nih.gov/articles/PMC8252698/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "safety.pregnancy",
+     "was": "insufficient data",
+     "now": "avoid",
+     "reason": "There are no pregnancy data, but 'insufficient data' reads as neutral for a plant that LiverTox rates a well-established cause of liver injury, with deaths; the reference summary I opened advises avoiding it in pregnancy and breastfeeding, and the library's own codex sheet already says 'Avoid in pregnancy'.",
+     "sources": [
+      "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+      "https://www.ncbi.nlm.nih.gov/books/NBK608429/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "safety.breastfeeding",
+     "was": "insufficient data",
+     "now": "avoid",
+     "reason": "As for pregnancy: no data, an established and sometimes fatal liver toxicity, and reference advice to avoid use while breastfeeding.",
+     "sources": [
+      "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+      "https://www.ncbi.nlm.nih.gov/books/NBK608429/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "safety.interactions",
+     "now": {
+      "with": "immunosuppressants (ciclosporin, tacrolimus, azathioprine, corticosteroids)",
+      "effect": "Theoretical: the herb's immune-stimulating activity may work against these drugs; interaction references advise caution.",
+      "severity": "moderate"
+     },
+     "reason": "The interaction list was empty, although schema rule 4 requires immunosuppressants to be checked and the codex sheet already warns about them. Interaction references list this as a moderate, theoretical interaction.",
+     "sources": [
+      "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "safety.interactions",
+     "now": {
+      "with": "diabetes medicines (insulin, sulfonylureas)",
+      "effect": "May lower blood sugar, so could add to their effect; interaction references advise caution and monitoring of blood sugar.",
+      "severity": "moderate"
+     },
+     "reason": "The interaction list was empty, although schema rule 4 requires diabetes drugs to be checked, the entry records its use for diabetes, and the codex sheet already warns about blood sugar. Interaction references list this as a moderate interaction.",
+     "sources": [
+      "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "RxList: Tinospora cordifolia (precautions and interactions)",
+      "url": "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+     },
+     "reason": "Source for the pregnancy and breastfeeding advice and the two interactions.",
+     "sources": [
+      "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "regulatory.notes",
+     "was": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox reports that T. cordifolia itself is occasionally associated with acute liver injury; some authors still dispute this.",
+     "now": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox now rates T. cordifolia itself a well-established cause of acute liver injury; some authors still dispute this.",
+     "reason": "The note was softer than its source and than the entry's own summary. LiverTox gives Tinospora its top likelihood score, A ('well established cause of clinically apparent liver injury'); 'occasional instances' is how it summarises one paper in its bibliography.",
+     "sources": [
+      "https://www.ncbi.nlm.nih.gov/books/NBK608429/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "Not changed. The one amount is LiverTox's description of the typical dose of supplements on sale, attributed as such, and the entry states the liver risk in its summary, uses, contraindications and toxicity. The plant is sold freely as a supplement and no source I opened says it is not for home use, so that sentence would be an editorial judgement. Left for the editor (see the kava note on schema rule 3)."
+    }
+   ],
+   "unverified": [
+    "regulatory.notes 'some authors still dispute this' — the Kulkarni paper discusses and rejects the T. crispa contamination argument; I did not open a paper that still disputes the association.",
+    "safety.interactions (new) rest on RxList, a secondary consumer reference drawing on the Natural Medicines database; I could not open Memorial Sloan Kettering's page (not found at the addresses tried). The second researcher should check them against a clinical reference."
+   ],
+   "notes": "Resolves the consistency flag (codex says 'Avoid in pregnancy', remedy said 'insufficient data'). LiverTox's Tinospora chapter (now dated 27 June 2025; the entry's source title says 'updated 2024') was read from NCBI's open-access archive because the Bookshelf website refused automated access. It confirms: likelihood score A, more than 50 published cases, mostly India and Thailand, typical dose 400–1,000 mg daily, ALT and AST 10–50 times normal, onset a few weeks to six months, autoantibodies, use of leaves, roots and bark, and the T. crispa misidentification history. Kulkarni 2022 confirms 13 centres, 43 patients, median 46 days; Nagral 2021 confirms six patients in Mumbai, twig decoctions, one death in a woman with cirrhosis, and the list of proposed immunostimulant constituents; Badar 2005 confirms 75 patients, 8 weeks, 83% and 69%. The side-effect list still has only 'Acute hepatitis with jaundice'; the fatal outcomes are now in the toxicity text."
+  },
+  {
+   "id": "remedy:baliospermum-montanum",
+   "fingerprint": "af64c8d28e48",
+   "verdict": "corrected",
+   "claimsChecked": 40,
+   "sourcedChecks": 31,
+   "changes": [
+    {
+     "op": "set",
+     "path": "scientific",
+     "was": "Baliospermum montanum",
+     "now": "Baliospermum solanifolium",
+     "reason": "The house rule is the name iNaturalist accepts. iNaturalist, GBIF and the Catalogue of Life all treat Baliospermum montanum (Willd.) Müll.Arg. as a synonym of Baliospermum solanifolium (Burm.) Suresh. B. montanum should move to the synonyms, where the pharmacological literature will still find it.",
+     "sources": [
+      "https://www.inaturalist.org/taxa/509092",
+      "https://www.gbif.org/species/3062302",
+      "https://www.catalogueoflife.org/data/taxon/KGZ9"
+     ],
+     "severity": "taxonomy",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "preparations[0].amount",
+     "was": "Chaganti & Prasad 2015 (case series): Danti avaleha 10 g, with 5 g repeat doses in some patients, in adults aged 20–40.",
+     "now": "Chaganti & Prasad 2015 (case series, adults aged 20–40): Danti avaleha 10 g for the 7 patients classed as krura koshta ('strong' gut) and 5 g for the 20 classed as madhyama koshta ('moderate' gut), all of whom were then given a second 5 g dose.",
+     "reason": "The dose was described the wrong way round. In the case series only 7 of the 27 patients received 10 g; the other 20 received 5 g, and it was those 20 who were all given a second 5 g dose.",
+     "sources": [
+      "https://europepmc.org/article/PMC/PMC4719493"
+     ],
+     "severity": "factual",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "False alarm: the entry does say it. safety.contraindications[0] reads 'Not for home use: a drastic purgative used in Ayurveda only for supervised therapeutic purgation', and the preparation is described as hospital practice 'under supervision'. The check evidently does not look in the contraindications."
+    }
+   ],
+   "unverified": [
+    "compounds[3] and uses[2]: the acridanone alkaloid was tested 'in a mouse anaphylaxis model' — the Venkatesh 2011 abstract says 'systemic anaphylaxis model' at 50 and 75 mg/kg without naming the species; the full text was not available.",
+    "safety.pregnancy 'insufficient data': I found no pregnancy data or statement for this plant in the five cited papers or in a Europe PMC search. A drastic, phorbol-ester-containing purgative would on general pharmacological grounds be avoided in pregnancy, and the entry already says it is not for home use, but with no source for this plant I have not proposed a change. The editor may wish to consider 'avoid'.",
+    "traditions[0]: 'enlarged spleen and leukoderma', 'diuretic' come from Kumar & Mishra's introduction, confirmed; the classical text behind 'six best purgatives' is cited only through Chaganti & Prasad."
+   ],
+   "notes": "The rename is made by hand: the slug, synonyms and regulatory.notes (which explains why B. montanum was kept, and cites GBIF) move with it. IUCN Least Concern as B. solanifolium (2018 assessment) confirmed on the IUCN checklist. Kew's POWO service did not answer, so the name rests on iNaturalist, GBIF and the Catalogue of Life (which follows World Flora Online). All six cited papers were opened (four in full text): 27 patients, 20 with cramps beginning within 10 minutes, 20 with vomiting, 15–24 bouts in the krura group (6–14 in the others), 'least practiced purgative', the six best purgatives, baliospermin and montanin, Sahastara and Benja-Amarit, the 100 mg/ml earthworm and fowl-roundworm test, the paracetamol liver model and the 2026 rat study (which exists: PMID 42789214) all match."
+  },
+  {
+   "id": "remedy:syzygium-aromaticum",
+   "fingerprint": "de1e5a668a32",
+   "verdict": "clean",
+   "claimsChecked": 44,
+   "sourcedChecks": 40,
+   "changes": [],
+   "flagsDismissed": [
+    {
+     "flag": "evidence: codex sheet grades the evidence \"strong\"; the remedy grades it \"limited\"",
+     "why": "The remedy is the one that is right, so nothing changes here. WHO lists no uses supported by clinical data, EMA accepts clove oil on traditional use only, and LiverTox says there are 'no convincing data to support the efficacy' and that neither eugenol nor clove extracts are approved for any medical condition in the United States. The codex sheet's 'strong' is the error: codex:syzygium-aromaticum (medicinal.evidence) should be followed up."
+    },
+    {
+     "flag": "evidence: overall evidence \"limited\" is higher than any single use (traditional ×5)",
+     "why": "Defensible as it stands. The overall 'limited' reflects one small blinded study (Alqareer 2006, 73 volunteers: clove gel reduced needle-stick pain as well as benzocaine and better than placebo) and the laboratory antimicrobial work, which is what the schema's 'limited' means. That study tested numbing of healthy gum, not toothache, so grading the toothache use itself 'traditional' is the cautious and correct choice. If the editor wants the two to agree, lower the overall grade to 'traditional' rather than raise the toothache use."
+    }
+   ],
+   "unverified": [
+    "otherNames (Laung, Qaranfal, Nägelein, Nelkenöl, Clou de girofle) — not checked against a source; WHO's vernacular list has 'clous de girofle' and 'Gewürznelken'."
+   ],
+   "notes": "Every statement attributed to EMA (both indications, the 1–5% mouthwash, undiluted oil / at least 50% solutions / 20% gels, repeat after 20 minutes then every 2 hours, one week, under-18s, Peru balsam, 'avoid contact with gums', the 5–10 ml poisonings in children under 2, the overdose picture and N-acetylcysteine, adoption on 13 September 2011) was compared with the monograph and matches. Every statement attributed to WHO (no uses supported by clinical data, toothache and minor mouth and skin infections, wound dressing, lozenges, 1–5% mouthwash, dyspepsia among unsupported folk uses, eugenol 60–95%, eugenol acetate 2–27%, caryophyllenes 5–10%, platelet and prostaglandin findings, Myrtaceae allergy, contact dermatitis, the 3–5 g infusion dose citing the British Herbal Pharmacopoeia, 'take on the form of nails', the Moluccas and southern Philippines and the list of producing countries) was compared with volume 2 and matches. LiverTox (read from NCBI's open-access archive) and the Alqareer and Cochrane abstracts match. Note: the WHO source address (iris.who.int/handle/10665/42052) is the record for the whole series, holding volumes 1–4; it is the right place but not specific to volume 2. The synonym Eugenia caryophyllus is in WHO's synonym list."
+  },
+  {
+   "id": "remedy:mimosa-tenuiflora",
+   "fingerprint": "4c43a474632a",
+   "verdict": "corrected",
+   "claimsChecked": 34,
+   "sourcedChecks": 26,
+   "changes": [
+    {
+     "op": "set",
+     "path": "uses[0].summary",
+     "was": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small and has not been widely replicated.",
+     "now": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small, and a second randomised, double-blind trial (41 patients, 2012) found the extract hydrogel no better than the hydrogel alone.",
+     "reason": "'Not widely replicated' hid a failed replication. A second placebo-controlled trial of the same kind of gel in venous leg ulcers (Lammoglia-Ordiales 2012) found no difference from the hydrogel alone (P = 0.815). The grade 'limited' (few small trials, mixed results) still fits.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+     ],
+     "severity": "evidence",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "summary",
+     "was": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers.",
+     "now": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers, but a second trial found it no better than the gel alone.",
+     "reason": "The headline gave only the positive trial. The later randomised trial found the extract gel no better than the gel without it.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+     ],
+     "severity": "evidence",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "Lammoglia-Ordiales L et al. A randomised comparative trial on the use of a hydrogel with tepescohuite extract (Mimosa tenuiflora cortex extract-2G) in the treatment of venous leg ulcers. Int Wound J 2012",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+     },
+     "reason": "Source for the second, negative leg-ulcer trial.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "uses[0].sources",
+     "was": [
+      0
+     ],
+     "now": [
+      0,
+      6
+     ],
+     "reason": "Adds the 2012 trial to the sources of the wound use.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "False alarm. The only amount is the composition of the gel used on the skin in the 2007 trial, and the entry does say 'Internal use is psychoactive and not a home remedy' (safety.toxicity), 'Not for internal use' (children) and lists 'Internal use outside a supervised setting' as a contraindication."
+    }
+   ],
+   "unverified": [
+    "traditions[2] and history: 'the first discovery of DMT in a plant' (Gonçalves de Lima, 1946). The cited review (Chaves 2024) does say DMT 'had been identified earlier in Mimosa hostilis roots … by chemist O. Gonçalves de Lima in 1946'. From memory, he named his alkaloid nigerine and its identity with DMT was shown only in 1959, after DMT had been identified in Anadenanthera seeds in 1955; I did not open a source for that, so the entry stands on its citation.",
+    "otherNames 'Cabrera', 'Carbón colorado' and regulatory.notes 'a pioneer species of degraded Caatinga land that regenerates readily' — not checked.",
+    "safety.interactions[1] (SSRIs, 'theoretical risk') — Chaves 2024 discusses receptor-level interactions between DMT and serotonergic drugs and suggests they may blunt DMT's effects; the entry's cautious wording is not contradicted."
+   ],
+   "notes": "Rivera-Arce 2007 matches the entry word for word (5% extract, 1.8% tannins, 92% mean reduction after the 8th week, one responder on placebo, no side effects). Zippel 2009, the livestock review (embryotoxic and abortive; DMT suspected), the DMT contents (0.5–1.7% root bark, about 2% in bark, 0.01–0.03% in leaves and flowers) and the Iracema passage (quoted as the epigraph of Chaves 2024: the shaman 'distributes the wine of jurema, which carries the brave Tabajara to heaven') were all confirmed in the cited papers. IUCN Least Concern (2019 assessment) confirmed. The tradition label 'Andean / Amazonian' is a poor fit for north-eastern Brazil's Caatinga, but it is the nearest term in the schema's vocabulary."
+  },
+  {
+   "id": "remedy:symphytum-officinale",
+   "fingerprint": "1f7332574e1d",
+   "verdict": "corrected",
+   "claimsChecked": 46,
+   "sourcedChecks": 37,
+   "changes": [
+    {
+     "op": "set",
+     "path": "uses[1].evidence",
+     "was": "moderate",
+     "now": "limited",
+     "reason": "By the schema, 'moderate' needs several trials with mostly positive results; a single trial is 'limited'. As the summary itself says, the osteoarthritis finding rests on one trial of 220 people, and the Cochrane authors concluded that the quality and quantity of research were insufficient. The entry's own back-pain use, also resting on one trial, is already graded 'limited'.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/23728701/",
+      "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC3491633/"
+     ],
+     "severity": "evidence",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "uses[4].summary",
+     "was": "Folk poultices of root and leaf on wounds and fractures gave it the names knitbone and comfrey (from Latin confirmare, 'to join together'). EMA warns not to apply its products to broken or irritated skin.",
+     "now": "Folk poultices of root and leaf on wounds and fractures gave it the names knitbone and comfrey (through Old French from Latin conferva, from confervere, 'to boil together'). EMA warns not to apply its products to broken or irritated skin.",
+     "reason": "The dictionary etymology of comfrey is Old French cumfirie, from Latin conferva, from confervere, 'to boil together'. 'Confirmare' comes from a history paragraph in the EMA assessment report that draws on a popular encyclopaedia (the same paragraph dates Dioscorides to 'around 200 AD'). The library's codex sheet already gives confervere, so the two records disagreed.",
+     "sources": [
+      "https://www.ahdictionary.com/word/search.html?q=comfrey",
+      "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-symphytum-officinale-l-radix_en.pdf"
+     ],
+     "severity": "factual",
+     "tier": "B"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "safety: rated \"significant risk\" and gives an amount, without saying it is not for home use",
+     "why": "Not changed. The entry says plainly 'Not for internal use' and lists 'Any use by mouth' as a contraindication, which is the form schema rule 3 gives for this plant ('comfrey internally'). The one amount is the EMA monograph's dose for a licensed cream for self-treatment of sprains and bruises, so 'not for home use' would be wrong for it."
+    }
+   ],
+   "unverified": [
+    "traditions[0] and history: 'Dioscorides praised it' and 'gave the plant its Greek name'. The EMA assessment report says he 'praised the therapeutic uses of comfrey … and coined the genus name Symphytum from the Greek word symphuo', but dates him to about 200 AD, so it is a weak witness; the text of Dioscorides was not opened. He certainly describes a symphyton; that he coined the name is doubtful. Left as cited.",
+    "traditions[1]: Culpeper, The English Physician (1652) — Staiger 2012 quotes Culpeper on comfrey from the enlarged edition of 1656; the 1652 first edition was not opened.",
+    "sources[2]: the Cochrane Library page refuses automated access; the review was read through its PubMed/Europe PMC abstract (PMID 23728701)."
+   ],
+   "notes": "Confirmed against the EMA monograph (adopted 5 May 2015; 10% liquid extract, thin layer twice daily, no more than 10 days, not under 18, not on broken skin, eyes or mucous membranes, pregnancy and lactation 'not recommended'), the EMA assessment report (Commission E's 100 µg and 4–6 weeks, the 1992 CPMP list, all three poisoning cases, FDA's request), the FDA letter of 6 July 2001, Staiger 2012 (142 ankle sprains over 8 days, the 164-patient diclofenac comparison, 120 back-pain patients over 5 days, 220 knee patients over 3 weeks, the author's employment by the manufacturer), Cochrane 2013 (mean difference −41.5 points on a 100-point scale) and LiverTox. 'Fatal liver disease' is supported by Yeong 1990 (a 23-year-old man who died of liver failure after eating comfrey leaves). The entry sets pregnancy at 'contraindicated', one step stricter than EMA's 'not recommended'; given genotoxic alkaloids I left it."
+  },
+  {
+   "id": "remedy:papaver-somniferum",
+   "fingerprint": "4fedb8b2f0f7",
+   "verdict": "corrected",
+   "claimsChecked": 42,
+   "sourcedChecks": 33,
+   "changes": [
+    {
+     "op": "set",
+     "path": "safety.pregnancy",
+     "now": "contraindicated",
+     "reason": "The field was empty on an entry rated 'toxic'. Opium and home preparations of the plant are of unknown strength and are ruled out for everyone by the entry's own contraindications; in pregnancy opioids also reach the baby, and the morphine label carries a boxed warning that prolonged use can cause neonatal opioid withdrawal syndrome, which may be life-threatening. (This describes the plant as a remedy; prescribed opioids in pregnancy are a medical decision.)",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "safety.breastfeeding",
+     "now": "contraindicated",
+     "reason": "The field was empty. Morphine passes into breast milk; its label says breastfeeding is not recommended during treatment because of the risk of excess sedation and depressed breathing in the infant, and the entry already records that maternal opioids can sedate breastfed newborns. Home preparations of unknown strength are ruled out altogether.",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "safety.interactions[0].effect",
+     "was": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it.",
+     "now": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it, but morphine's US label still rules out use with an MAOI, or within 14 days of one, because the combination can also cause opioid toxicity (depressed breathing, coma).",
+     "reason": "As written, the entry could be read as saying the poppy's own alkaloids are safe with MAOIs. That is Gillman's conclusion about serotonin toxicity only; the morphine label contraindicates concurrent MAOI use or use within 14 days, warning of serotonin syndrome or opioid toxicity.",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+      "https://pubmed.ncbi.nlm.nih.gov/16051647/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "DailyMed: Morphine sulfate extended-release tablets (US prescribing information: MAOI contraindication, pregnancy, lactation)",
+      "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+     },
+     "reason": "Source for the pregnancy and breastfeeding statements and for the label's MAOI contraindication.",
+     "sources": [
+      "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "unverified": [
+    "safety.toxicity 'LactMed: maternal opioids can sedate breastfed newborns, and drowsiness, poor feeding, breathing difficulty or limpness needs urgent medical attention' — LactMed is on the NCBI Bookshelf website, which refused automated access. The morphine label says the same in substance (monitor breastfed infants for excess sedation and respiratory depression), so the statement is supported but the attribution to LactMed was not checked.",
+    "uses[0], compounds[0], history: 'Sertürner isolated morphine in 1804'. The cited review (Devereaux 2018) says exactly this ('the first extraction and isolation by Sertürner in 1804'). The codex sheet was changed in the earlier fact-check to 'Between 1804 and 1817'; the two are compatible, and I left the remedy as its source has it.",
+    "otherNames has only the Chinese name; nothing to check beyond Zhang 2017, which confirms 'pericarpium papaveris illegally added in foods'."
+   ],
+   "notes": "Both pregnancy flags are resolved by the new field (it did not exist, so the change has no 'was'). All fourteen cited sources were looked up; twelve abstracts and the two WHO list pages were read and match: Mesopotamia and the 'magic-like' reputation, pills and tinctures and opium dens (Presley), noscapine and its sole commercial source (Chen), papaverine evidence 'largely based on animal models' (Vargas), Gillman's list of serotonergic opioids, folk-remedy poisonings of children (Martínez), the Australian cluster of 40 cases with two cardiac arrests and one death (Isoardi), phenazepam and poppy-seed tea (Bailey), the bowel obstruction death (Schuppener) and drug testing (Lachenmeier). Morphine and codeine are both on the WHO list for pain (codeine also for diarrhoea and cough)."
+  },
+  {
+   "id": "remedy:taxus-brevifolia",
+   "fingerprint": "998b49141954",
+   "verdict": "corrected",
+   "claimsChecked": 34,
+   "sourcedChecks": 25,
+   "changes": [
+    {
+     "op": "set",
+     "path": "uses[0].summary",
+     "was": "Paclitaxel, isolated from Pacific yew bark in 1971 and approved in 1993, is standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma; in an early NCI study 13 of 20 patients with AIDS-associated Kaposi sarcoma had partial responses. Hospital use only.",
+     "now": "Paclitaxel, isolated from Pacific yew bark in 1966 (its structure was published in 1971) and first approved in the United States in December 1992, is standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma; in an early NCI study 13 of 20 patients with AIDS-associated Kaposi sarcoma had partial responses. Hospital use only.",
+     "reason": "Two dates were wrong. The FDA's own record gives the original approval of Taxol as 29 December 1992, not 1993. And 1971 is the year Wall and Wani published the structure; the compound was isolated in 1966 (the library's codex sheet was corrected on this point in the earlier fact-check).",
+     "sources": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+      "https://www.cancer.gov/research/progress/discovery/taxol",
+      "https://en.wikipedia.org/wiki/Paclitaxel",
+      "https://pubmed.ncbi.nlm.nih.gov/5553076/"
+     ],
+     "severity": "factual",
+     "tier": "B"
+    },
+    {
+     "op": "set",
+     "path": "history",
+     "was": "In 1962, as part of an NCI-funded screening programme, the botanist Arthur Barclay collected bark from a single Pacific yew in Washington State. Monroe Wall and Mansukh Wani isolated and named taxol and published its structure in 1971; it was approved for medical use in 1993, after a scramble for bark that led to semisynthetic and cell-culture production.",
+     "now": "In 1962, as part of an NCI-funded screening programme, the botanist Arthur Barclay collected bark from a single Pacific yew in Washington State. Monroe Wall and Mansukh Wani isolated and named taxol and published its structure in 1971; it was approved in the United States in December 1992, after a scramble for bark that led to semisynthetic and cell-culture production.",
+     "reason": "The FDA's record gives the original approval of Taxol (for ovarian cancer) as 29 December 1992; the National Cancer Institute's account agrees. '1993' comes from the Wikipedia summary.",
+     "sources": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+      "https://www.cancer.gov/research/progress/discovery/taxol"
+     ],
+     "severity": "factual",
+     "tier": "B"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "Stone GW et al. A polymer-based, paclitaxel-eluting stent in patients with coronary artery disease. N Engl J Med 2004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+     },
+     "reason": "The 'strong' grade for paclitaxel-coated stents rested on a Wikipedia article alone. This randomised trial of 1,314 patients found the paclitaxel stent cut repeat revascularisation at nine months from 12.0% to 4.7% compared with a bare-metal stent.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "append",
+     "path": "sources",
+     "now": {
+      "title": "US FDA, Drugs@FDA: Taxol (paclitaxel), NDA 020262, original approval 29 December 1992",
+      "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+     },
+     "reason": "Source for the corrected approval date.",
+     "sources": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+     ],
+     "severity": "citation",
+     "tier": "B"
+    },
+    {
+     "op": "set",
+     "path": "uses[1].sources",
+     "was": [
+      0
+     ],
+     "now": [
+      0,
+      7
+     ],
+     "reason": "Points the stent use at the trial added as a source, so that a 'strong' grade no longer rests on Wikipedia alone.",
+     "sources": [
+      "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+     ],
+     "severity": "citation",
+     "tier": "A"
+    },
+    {
+     "op": "set",
+     "path": "uses[0].sources",
+     "was": [
+      0,
+      1,
+      2
+     ],
+     "now": [
+      0,
+      1,
+      2,
+      8
+     ],
+     "reason": "Adds the FDA record that carries the corrected approval date.",
+     "sources": [
+      "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+     ],
+     "severity": "citation",
+     "tier": "B"
+    }
+   ],
+   "flagsDismissed": [
+    {
+     "flag": "evidence: uses[1] (heart) is graded \"strong\" but its summary names no approved medicine, review or guideline",
+     "why": "The grade is sound: paclitaxel-eluting coronary stents are approved devices backed by large randomised trials (TAXUS-IV, 1,314 patients, now added as a source). The summary does name the product (paclitaxel coatings on stents); what was missing was a clinical source, which the change supplies."
+    },
+    {
+     "flag": "evidence: uses[2] (poisoning) is graded \"strong\" but its summary names no approved medicine, review or guideline",
+     "why": "Not an error peculiar to this record: it is a house convention. In the built Apothecary at least ten other remedies (among them European yew, thorn apple, henbane, lychee, derris, aconite and Aristolochia) file a poisonous plant under the condition 'poisoning' as a cause rather than a treatment, most of them graded 'strong', meaning strong evidence of harm. I left it, but the convention deserves an editorial decision across the library: the condition is titled 'Poisoning (antidotes)', and on that page a deadly plant appears beside real antidotes with a 'strong' grade."
+    }
+   ],
+   "unverified": [
+    "uses[2]: 'a fatal ingestion of Pacific yew was reported in 2023' — Crossref confirms the paper (Temple & Lopez, Toxicology Communications 2023, 'Fatal ingestion of Taxus brevifolia (Pacific yew): a case report'); its text was not opened.",
+    "uses[0]: the isolation year 1966 rests on Wikipedia's history section (isolation in September 1966, named taxol in June 1967, structure published 1971) and the library's earlier check; the NCI page gives no year for the isolation and the full text of Wall & Wani's 1995 lecture (source 5) was not available. The second researcher should confirm it from a primary account.",
+    "safety.sideEffects: 'many linked to the Cremophor EL solvent' — supported by Wikipedia only ('A number of these side effects are associated with the excipient used, Cremophor EL'); neutropenia, late fevers and rash are confirmed in Saville 1995.",
+    "uses[0]: 'standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma' — matches the Wikipedia summary; US approvals are for breast, ovarian, non-small-cell lung and pancreatic cancer and Kaposi sarcoma, the others being established off-label use. Not contradicted."
+   ],
+   "notes": "Confirmed: Barclay's collection from a single tree in Washington State in 1962 (NCI; Wikipedia gives 21 August 1962 near Packwood), the 1971 structure paper (PubMed), 13 partial responses among 20 patients (Saville 1995), taxines acting on cardiac myocytes 'resulting in heart failure and death' (Wilson 2001), the NCI estimate of 360,000 trees a year for ovarian cancer and melanoma (Wikipedia, attributed to Gordon Cragg), semisynthesis from European yew needles and plant-cell fermentation, the Indigenous uses of the wood, and IUCN Near Threatened (2013 assessment). Not changed but worth the editor's attention: the stent summary does not mention that paclitaxel coronary stents have largely been superseded, or the 2018–2023 debate over late mortality with paclitaxel-coated devices in leg arteries."
+  }
+ ]
+}

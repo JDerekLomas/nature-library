@@ -1,0 +1,533 @@
+{
+ "batch": "condition-005",
+ "researcher": "naturalist",
+ "date": "2026-11-30",
+ "sourcesUnavailable": [
+  "cks.nice.org.uk (NICE Clinical Knowledge Summaries) refused automated access (403); used the NICE guidelines themselves (NG12, CG150, NG79, CG61, NG143), NHS, Mayo Clinic and MedlinePlus instead",
+  "niddk.nih.gov and nhlbi.nih.gov did not resolve from this machine; NIDDK's diarrhoea page was read only through a summarising fetch and is not counted as a sourced check",
+  "dle.rae.es (Real Academia dictionary) refused automated access (403); used MedlinePlus en español and the American Academy of Pediatrics' Spanish breastfeeding page for the Spanish usage of 'senos'",
+  "nhs.uk has no single page for fever in adults at the address tried (404); adult thresholds were taken from Mayo Clinic and MedlinePlus"
+ ],
+ "records": [
+  {
+   "id": "condition:insomnia",
+   "fingerprint": "0ff3a6640c43",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Three months is the definition of long-term (chronic) insomnia (Mayo Clinic: 'lasts for three months or more'; NHS: 'trouble sleeping for months'). Loud snoring with breathing that stops and starts, and daytime tiredness, are the NHS's main symptoms of sleep apnoea; the NHS page also covers driving with excessive sleepiness. Sources: nhs.uk/conditions/insomnia, nhs.uk/conditions/sleep-apnoea, mayoclinic.org insomnia."
+  },
+  {
+   "id": "condition:anxiety",
+   "fingerprint": "5e415a52ccc6",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS (generalised anxiety disorder; panic disorder; where to get urgent help for mental health): see a GP when anxiety affects daily life or with symptoms of panic disorder; urgent help when a person cannot keep themselves safe. Nothing to change."
+  },
+  {
+   "id": "condition:depression",
+   "fingerprint": "b1eb5d33e055",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Matches NHS 'Help for suicidal thoughts' and 'Where to get urgent help for mental health' (999/A&E when a person cannot keep themselves safe; helplines). The NHS depression page also says to see a GP whenever a person thinks they may be depressed; that is not treated as urgent, so no addition is proposed, but the editor may want it."
+  },
+  {
+   "id": "condition:headache",
+   "fingerprint": "718402868ddb",
+   "verdict": "clean",
+   "claimsChecked": 7,
+   "sourcedChecks": 6,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Every sign listed is on the NHS headaches page's 'Call 999 or go to A&E' list (sudden and extremely painful; very high temperature and stiff neck; head injury within 3 months; numbness or weakness; drowsy or confused; loss of vision), and in NICE CG150 1.1.1. The Spanish runs the first two signs together with commas but still reads as a list of alternatives; left alone."
+  },
+  {
+   "id": "condition:migraine",
+   "fingerprint": "aca392dd762b",
+   "verdict": "corrected",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "A first migraine after 50, a change in pattern, or aura lasting over an hour.",
+     "now": "A first migraine after 50, a change in pattern, or aura lasting over an hour. Weakness on one side of the body or face, difficulty speaking, or a headache that comes on suddenly and is extremely painful is an emergency.",
+     "nowEs": "Una primera migraña después de los 50, un cambio en el patrón, o un aura que dura más de una hora. La debilidad en un lado del cuerpo o de la cara, la dificultad para hablar o un dolor de cabeza que aparece de repente y es extremadamente intenso son una emergencia.",
+     "reason": "The text listed only signs for a routine or urgent appointment. The NHS migraine page tells people to call 999 for weakness on one side of the body or face, problems speaking, or a headache that came on suddenly and is extremely painful; Mayo Clinic sends the same symptoms to the emergency room and says they could be a sign of a stroke. These emergency signs were missing.",
+     "sources": [
+      "https://www.nhs.uk/conditions/migraine/",
+      "https://www.mayoclinic.org/diseases-conditions/migraine-headache/symptoms-causes/syc-20360201",
+      "https://www.nice.org.uk/guidance/cg150/chapter/Recommendations"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "'First after 50' and 'change in pattern': Mayo Clinic ('New headache pain after age 50'; 'if the pattern changes') and NICE CG150 1.1.1. 'Aura over an hour': NHS migraine page (urgent: 'aura symptoms last longer than 1 hour at a time'); NICE CG150 gives 5 to 60 minutes as typical aura. The record has none of the signs the NHS migraine page puts under 'Call 999'."
+  },
+  {
+   "id": "condition:nerve-pain",
+   "fingerprint": "098769b3f0f2",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Loss of bladder or bowel control: NHS sciatica page, 'Go to A&E or call 999' (cauda equina signs). Spreading numbness and weakness: NHS Guillain-Barré page (urgent GP/111) and NHS peripheral neuropathy page (urgent when symptoms appear suddenly)."
+  },
+  {
+   "id": "condition:pain",
+   "fingerprint": "ae2e1765c68a",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [
+    "'Severe, unexplained or worsening pain' is a general statement with no single guidance page to compare it with; nothing contradicts it (NHS stomach ache and headache pages treat sudden severe pain as an emergency)."
+   ],
+   "notes": "Chest pain: NHS chest pain page (call 999 for chest pain that does not go away, spreads, or comes with sweating, sickness or breathlessness; otherwise 'get medical advice to make sure it's nothing serious'). 'Chest pain is an emergency' is broader than the NHS wording but errs on the safe side; left alone."
+  },
+  {
+   "id": "condition:memory",
+   "fingerprint": "fdaddf56418f",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS memory loss page (see a GP if memory problems affect daily life; increasing forgetfulness) and NHS confusion page ('Go to A&E or call 999 if someone suddenly becomes confused')."
+  },
+  {
+   "id": "condition:focus",
+   "fingerprint": "28cb43d6201d",
+   "verdict": "clean",
+   "claimsChecked": 1,
+   "sourcedChecks": 0,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The red-flag text is empty and the Spanish sheet has none. Only the name and body system were there to examine; there is no guidance page for 'attention and alertness' as such, so no addition is proposed."
+  },
+  {
+   "id": "condition:fatigue",
+   "fingerprint": "e4cc15f991b9",
+   "verdict": "clean",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS tiredness and fatigue page ('feeling tired for a few weeks and you're not sure why'; tiredness with weight loss), NHS night sweats page (night sweats with weight loss), MedlinePlus fatigue (fatigue with fever, unintentional weight loss or regular sweats), Mayo Clinic fatigue (shortness of breath with fatigue: emergency)."
+  },
+  {
+   "id": "condition:stress",
+   "fingerprint": "a2dcc2256bf0",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The red-flag text is empty. The NHS stress page was read for a missing urgent sign: its urgent lines are the general mental-health ones (call 999 if someone needs immediate help or has seriously harmed themselves), not a sign particular to stress, so no addition is proposed. The editor may wish to give this record the same self-harm line as the anxiety record."
+  },
+  {
+   "id": "condition:indigestion",
+   "fingerprint": "f61206605d26",
+   "verdict": "clean",
+   "claimsChecked": 6,
+   "sourcedChecks": 5,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Difficulty swallowing, weight loss, bloody vomit or stools: NHS indigestion page. Black stools and vomiting blood: NHS stomach ulcer page ('Call 999 or go to A&E'). Age 55: NICE NG12 1.2 (aged 55 and over with weight loss and dyspepsia, reflux or upper abdominal pain: suspected cancer referral; aged 55 or over with treatment-resistant dyspepsia: endoscopy). The current NHS page no longer states the age; NICE still does."
+  },
+  {
+   "id": "condition:bloating",
+   "fingerprint": "232ec2c0ebc1",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS bloating page ('Call 999 or go to A&E' for a swollen stomach with severe sudden stomach ache; urgent for a swelling or lump, or being unable to pass stools or wind) and MedlinePlus abdominal pain ('your belly is rigid and hard to the touch': get medical help right away). Not proposed, because the guidance does not class it as urgent: NHS says to see a GP for bloating that keeps coming back, and NICE NG12 1.5 asks for ovarian cancer tests in women with persistent or frequent bloating (more than 12 times a month), especially at 50 or over."
+  },
+  {
+   "id": "condition:nausea",
+   "fingerprint": "f439b64845a5",
+   "verdict": "clean",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "MedlinePlus nausea and vomiting, adults: 'Been vomiting for longer than 24 hours' and blood or coffee-coloured vomit (emergency). Mayo Clinic gives two days for adults, 24 hours under age 2 and 12 hours for infants; NHS gives two days. The entry follows the stricter MedlinePlus limit, which is acceptable. Dehydration: NHS diarrhoea and vomiting, NHS dehydration."
+  },
+  {
+   "id": "condition:motion-sickness",
+   "fingerprint": "748282199be5",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "The red-flag text is empty. The NHS motion sickness page was read: it lists no urgent or emergency signs, so nothing is missing."
+  },
+  {
+   "id": "condition:morning-sickness",
+   "fingerprint": "ce1db3b23899",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS vomiting and morning sickness ('unable to keep food or fluids down for 24 hours': call midwife, GP or 111) and NHS severe vomiting in pregnancy (hyperemesis gravidarum 'often needs hospital treatment')."
+  },
+  {
+   "id": "condition:constipation",
+   "fingerprint": "436ada73a914",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS constipation page: see a GP for blood in stools, sudden changes in bowel habit, tummy pain. NICE NG12 1.3 for change in bowel habit and rectal bleeding."
+  },
+  {
+   "id": "condition:diarrhoea",
+   "fingerprint": "af37b7199688",
+   "verdict": "clean",
+   "claimsChecked": 7,
+   "sourcedChecks": 5,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [
+    "'the elderly sooner': the NIDDK diarrhoea page would not open directly (DNS failure) and was read only through a summarising fetch, which reported that older adults are a higher-risk group who should keep in touch with their doctor. Plausible and uncontradicted, but not counted as a sourced check."
+   ],
+   "notes": "NHS diarrhoea and vomiting (bloody diarrhoea; more than 7 days; dehydration; babies under 12 months), Mayo Clinic diarrhoea (adults: beyond two days, dehydration, bloody or black stools, fever above 39 °C; children: 24 hours), MedlinePlus diarrhoea (2 days for a child, 5 days for adults)."
+  },
+  {
+   "id": "condition:ibs",
+   "fingerprint": "6efce58b4b96",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS IBS symptoms page (urgent: weight loss for no reason, bleeding from the bottom). Age 50: NICE NG12 1.5 ('aged 50 or over ... symptoms within the last 12 months that suggest irritable bowel syndrome, because IBS rarely presents for the first time at this age')."
+  },
+  {
+   "id": "condition:ulcer",
+   "fingerprint": "29158d373728",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS stomach ulcer page, 'Call 999 or go to A&E': vomiting blood, stools with blood or black, sticky and smelly, severe tummy pain."
+  },
+  {
+   "id": "condition:reflux",
+   "fingerprint": "a7e4354f7f51",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS heartburn and acid reflux (food getting stuck, losing weight for no reason), NICE NG12 1.2 (dysphagia: suspected cancer referral), NHS chest pain (heart attack pain 'can feel like ... burning or indigestion')."
+  },
+  {
+   "id": "condition:appetite",
+   "fingerprint": "4f950d2ccbbe",
+   "verdict": "clean",
+   "claimsChecked": 2,
+   "sourcedChecks": 1,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS unintentional weight loss ('see a GP as soon as possible if you have weight loss and other symptoms'); NHS stomach ulcer page lists lost appetite with weight loss as urgent."
+  },
+  {
+   "id": "condition:worms",
+   "fingerprint": "9fb00159827a",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS threadworms (treated with mebendazole from a pharmacy) and NHS worms in humans (see a GP for a large worm, symptoms over two weeks, weight loss). The text is advice, not a list of signs, and agrees with the guidance."
+  },
+  {
+   "id": "condition:haemorrhoids",
+   "fingerprint": "054e93ed6802",
+   "verdict": "corrected",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Rectal bleeding should be checked by a doctor, especially after 40.",
+     "now": "Rectal bleeding should be checked by a doctor, especially after 40. Heavy or non-stop bleeding, or bleeding with dizziness or faintness, is an emergency.",
+     "nowEs": "El sangrado rectal debe revisarlo un médico, sobre todo después de los 40. Un sangrado abundante o que no se detiene, o un sangrado con mareo o sensación de desmayo, es una emergencia.",
+     "reason": "The emergency sign was missing. The NHS piles page says to go to A&E or call 999 for non-stop bleeding or a lot of blood; Mayo Clinic and MedlinePlus say to seek emergency care for large amounts of rectal bleeding or bleeding with light-headedness, dizziness or faintness.",
+     "sources": [
+      "https://www.nhs.uk/conditions/piles-haemorrhoids/",
+      "https://www.mayoclinic.org/diseases-conditions/hemorrhoids/symptoms-causes/syc-20360268",
+      "https://medlineplus.gov/ency/article/000292.htm"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "'Should be checked by a doctor': MedlinePlus rectal bleeding ('You should see your provider and have an exam, even if you think that hemorrhoids are causing the blood'). 'Especially after 40': the 2024 Italian coloproctology society guideline recommends colonoscopy for rectal bleeding in patients older than 40 (PMC11375232); NICE NG12 puts the threshold for rectal bleeding alone at 50, so the entry is the more cautious of the two and stands."
+  },
+  {
+   "id": "condition:liver",
+   "fingerprint": "549cfec3f4f1",
+   "verdict": "clean",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS jaundice page: 'Ask for an urgent GP appointment or get help from NHS 111 if your skin or the white part of your eyes look yellow. You may also have itchy skin, darker pee and paler poo than usual.'"
+  },
+  {
+   "id": "condition:gallbladder",
+   "fingerprint": "c521c523f9ec",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS gallstones page: pain 'just under your ribs on the right side'; 'Call 999 or go to A&E' for sudden severe pain, very high temperature, yellow skin or eyes."
+  },
+  {
+   "id": "condition:cough",
+   "fingerprint": "b970d0c7a854",
+   "verdict": "clean",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS cough page: more than 3 weeks (see a GP); chest pain, hard to breathe, coughing up blood (urgent)."
+  },
+  {
+   "id": "condition:cold",
+   "fingerprint": "057216129cb2",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS common cold ('high temperature for more than 3 days'; short of breath) and CDC common cold treatment page ('Symptoms, such as fever or cough, that improve then return or worsen'; trouble breathing; CDC gives 4 days for fever)."
+  },
+  {
+   "id": "condition:flu",
+   "fingerprint": "bc54146b7510",
+   "verdict": "corrected",
+   "claimsChecked": 8,
+   "sourcedChecks": 7,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Breathlessness, chest pain, confusion, or high-risk groups (pregnant, elderly, chronic illness) should seek antivirals early.",
+     "now": "Breathlessness, chest pain or confusion; high-risk groups (pregnant, elderly, chronic illness) should seek antivirals early.",
+     "nowEs": "Falta de aire, dolor en el pecho o confusión; los grupos de riesgo (embarazo, mayores, enfermedad crónica) deben buscar antivirales pronto.",
+     "reason": "As punctuated, the English sentence said that breathlessness, chest pain and confusion 'should seek antivirals early'. The CDC lists those three as emergency warning signs needing medical care right away, and separately advises early antiviral treatment for people at higher risk. The Spanish text already separates the two; the English now does too.",
+     "sources": [
+      "https://www.cdc.gov/flu/signs-symptoms/index.html",
+      "https://www.cdc.gov/flu/treatment/index.html",
+      "https://www.nhs.uk/conditions/flu/"
+     ],
+     "severity": "precision",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "CDC flu signs and symptoms (emergency warning signs in adults: difficulty breathing, persistent chest pain or pressure, confusion) and CDC flu treatment ('early treatment as soon as possible for people ... at higher risk'; antivirals work best within two days). NHS flu page lists 65 or over, pregnant, long-term condition for an urgent appointment."
+  },
+  {
+   "id": "condition:sore-throat",
+   "fingerprint": "5e9c1b207bd0",
+   "verdict": "clean",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS sore throat (not improved after a week; 'Call 999' for difficulty breathing, unable to swallow, drooling), MedlinePlus peritonsillar abscess ('Drooling or inability to swallow saliva', 'Muffled voice')."
+  },
+  {
+   "id": "condition:sinusitis",
+   "fingerprint": "3e3a762371bc",
+   "verdict": "corrected",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [
+    {
+     "op": "set",
+     "path": "es:name",
+     "was": "Congestión de los senos",
+     "now": "Congestión de los senos paranasales",
+     "reason": "In Spanish 'senos' on its own usually means the breasts, and congestion of the 'senos' is the wording used for breast engorgement in breastfeeding guidance (the library also has a breast-milk condition). Spanish medical sources name the sinuses 'senos paranasales'.",
+     "sources": [
+      "https://medlineplus.gov/spanish/sinusitis.html",
+      "https://www.healthychildren.org/Spanish/ages-stages/baby/breastfeeding/Paginas/engorgement.aspx"
+     ],
+     "severity": "precision",
+     "tier": "B"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NICE NG79 1.1.9 (refer to hospital: periorbital oedema or cellulitis; severe frontal headache; severe systemic infection) and Mayo Clinic acute sinusitis ('See a health care provider immediately': pain, swelling or redness around the eyes; high fever)."
+  },
+  {
+   "id": "condition:asthma",
+   "fingerprint": "25ee1cecacef",
+   "verdict": "clean",
+   "claimsChecked": 3,
+   "sourcedChecks": 2,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NCCIH asthma page ('Complementary health approaches ... are not a substitute for medical treatment of asthma') and NHS asthma attack page (call 999 when a reliever inhaler does not help or there is no inhaler)."
+  },
+  {
+   "id": "condition:bronchitis",
+   "fingerprint": "22c90e442028",
+   "verdict": "clean",
+   "claimsChecked": 4,
+   "sourcedChecks": 3,
+   "changes": [],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS bronchitis (cough over 3 weeks; feeling short of breath: urgent; struggling to breathe: 999) and Mayo Clinic bronchitis (fever over 38 °C, blood, shortness of breath, more than three weeks). Coughing up blood is on both lists but is covered in the cough record."
+  },
+  {
+   "id": "condition:fever",
+   "fingerprint": "61a2abe39895",
+   "verdict": "corrected",
+   "claimsChecked": 8,
+   "sourcedChecks": 7,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Fever over 39.5 °C, in a baby under three months, with a rash that does not fade under a glass, or lasting more than three days.",
+     "now": "Fever of 39.4 °C or higher; 38 °C or higher in a baby under three months, or 39 °C or higher in a baby of three to six months; fever with a stiff neck, confusion or a rash that does not fade under a glass; or fever lasting more than three days.",
+     "nowEs": "Fiebre de 39,4 °C o más; de 38 °C o más en un bebé de menos de tres meses, o de 39 °C o más en un bebé de tres a seis meses; fiebre con rigidez de nuca, confusión o una erupción que no desaparece al presionar con un vaso; o fiebre de más de tres días.",
+     "reason": "Two things. The thresholds were not those of the guidance: Mayo Clinic and MedlinePlus give 103 °F (39.4 °C) or higher for adults, and the NHS and NICE treat 38 °C or higher under three months and 39 °C or higher at three to six months as needing urgent assessment, which the single figure of 39.5 °C hid. Second, a stiff neck or confusion with fever, which the NHS, Mayo Clinic and MedlinePlus all treat as an emergency (possible meningitis), was missing.",
+     "sources": [
+      "https://www.nhs.uk/symptoms/fever-in-children/",
+      "https://www.nice.org.uk/guidance/ng143/chapter/Recommendations",
+      "https://www.mayoclinic.org/diseases-conditions/fever/symptoms-causes/syc-20352759",
+      "https://medlineplus.gov/ency/article/003090.htm",
+      "https://www.nhs.uk/conditions/meningitis/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "Sources read: NHS high temperature in children, NICE NG143, Mayo Clinic fever, MedlinePlus fever, NHS meningitis."
+  },
+  {
+   "id": "condition:infection",
+   "fingerprint": "4e8b16070e96",
+   "verdict": "corrected",
+   "claimsChecked": 5,
+   "sourcedChecks": 4,
+   "changes": [
+    {
+     "op": "set",
+     "path": "redFlags",
+     "was": "Spreading redness, fever, or a wound that worsens needs antibiotics.",
+     "now": "Spreading redness, fever, or a wound that worsens needs antibiotics. Confusion, slurred speech, very fast breathing, or blue, pale or blotchy skin during an infection may be sepsis, which is an emergency.",
+     "nowEs": "Enrojecimiento que se extiende, fiebre o una herida que empeora necesitan antibióticos. Confusión, habla arrastrada, respiración muy rápida, o piel azulada, pálida o con manchas durante una infección pueden indicar sepsis, que es una emergencia.",
+     "reason": "The signs of sepsis were missing. The NHS says to call 999 or go to A&E when a person with an infection is breathing very fast, is confused or has slurred speech, or has blue, pale or blotchy skin; the CDC calls sepsis a life-threatening medical emergency. Bacterial infections are its commonest cause.",
+     "sources": [
+      "https://www.nhs.uk/conditions/sepsis/",
+      "https://www.cdc.gov/sepsis/about/index.html",
+      "https://www.nhs.uk/conditions/cellulitis/"
+     ],
+     "severity": "safety",
+     "tier": "A"
+    }
+   ],
+   "flagsDismissed": [],
+   "tierAOpen": [],
+   "unverified": [],
+   "notes": "NHS cellulitis ('Early treatment with antibiotics can stop cellulitis becoming more serious'), NHS cuts and grazes (urgent: a cut that is swollen, red and getting more painful, or a cut with a high temperature). 'Needs antibiotics' is stronger than the guidance, which says these need urgent assessment and that antibiotics are the usual treatment for cellulitis; it was left as it is because its purpose here is to say that herbs are not a substitute, but the second checker may prefer 'needs urgent medical assessment'."
+  }
+ ]
+}

@@ -1,0 +1,1623 @@
+[
+ {
+  "id": "codex:phallus-impudicus",
+  "kind": "codex",
+  "label": "Common stinkhorn (phallus-impudicus)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "lore",
+  "was": "Gwen Raverat's memoir 'Period Piece' (1952) recalls her aunt Etty, Charles Darwin's daughter, hunting stinkhorns in the woods. She burned them in secret 'for the sake of the maids' morals'.",
+  "now": "Gwen Raverat's memoir 'Period Piece' (1952) recalls her aunt Etty, Charles Darwin's daughter, hunting stinkhorns in the woods. She burned them in secret 'because of the morals of the maids'.",
+  "reason": "The words in quotation marks are not Raverat's. The 1952 text reads that the stinkhorns were 'burnt in the deepest secrecy on the drawing-room fire, with the door locked; because of the morals of the maids.' The quotation is replaced with her wording.",
+  "severity": "factual",
+  "sources": [
+   "https://archive.org/details/bwb_Y0-BLZ-270",
+   "https://archive.org/details/periodpiece0000gwen_u1c2",
+   "https://archive.org/details/dli.ernet.526865"
+  ]
+ },
+ {
+  "id": "codex:flammulina-velutipes",
+  "kind": "codex",
+  "label": "Velvet shank (enoki) (flammulina-velutipes)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "summary",
+  "was": "In the wild, this winter mushroom has sticky orange-brown caps on velvety dark stems and survives being frozen solid. Grown in the dark under high CO₂, the same fungus becomes enoki: long, pale noodle-like stems sold in Asian markets.",
+  "now": "In the wild, this winter mushroom has sticky orange-brown caps on velvety dark stems and survives being frozen solid. Enoki, the long, pale noodle-like stems sold in Asian markets, comes from a closely related East Asian fungus grown in the dark under high CO₂; long treated as this species, it has been named separately as Flammulina filiformis since 2018.",
+  "reason": "The summary says cultivated enoki is 'the same fungus' as velvet shank. Since 2018 the East Asian cultivated enoki has been treated as a separate species, Flammulina filiformis; iNaturalist (the house standard), GBIF and the Catalogue of Life all accept it, and the cultivation literature now calls enoki 'Flammulina filiformis, previously known as Flammulina velutipes'.",
+  "severity": "taxonomy",
+  "sources": [
+   "https://www.inaturalist.org/taxa/1156575",
+   "https://www.gbif.org/species/10418172",
+   "https://doi.org/10.1007/s11557-018-1409-2",
+   "https://doi.org/10.1007/s00253-019-09652-y",
+   "https://doi.org/10.1186/s12864-020-07108-6",
+   "https://www.catalogueoflife.org/data/taxon/6J83G",
+   "https://doi.org/10.1371/journal.pone.0239890"
+  ]
+ },
+ {
+  "id": "codex:flammulina-velutipes",
+  "kind": "codex",
+  "label": "Velvet shank (enoki) (flammulina-velutipes)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "iucn",
+  "was": null,
+  "now": "LC",
+  "reason": "The entry has no Red List category (shown as not evaluated). The species was assessed for the IUCN Red List as Least Concern (Dahlberg, A. 2019, Red List version 2019-3).",
+  "severity": "status",
+  "sources": [
+   "https://www.gbif.org/species/176750948",
+   "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T122090512A223007576.en",
+   "https://www.inaturalist.org/taxa/67594"
+  ]
+ },
+ {
+  "id": "codex:laetiporus-sulphureus",
+  "kind": "codex",
+  "label": "Chicken of the woods (laetiporus-sulphureus)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "family",
+  "was": "Fomitopsidaceae",
+  "now": "Laetiporaceae",
+  "reason": "The entry places it in Fomitopsidaceae. iNaturalist (the house standard), GBIF, the Catalogue of Life and MushroomExpert all place Laetiporus in its own family, Laetiporaceae.",
+  "severity": "taxonomy",
+  "sources": [
+   "https://www.inaturalist.org/taxa/53713",
+   "https://www.gbif.org/species/9072021",
+   "https://www.catalogueoflife.org/data/taxon/6NSSX",
+   "https://www.mushroomexpert.com/laetiporus_sulphureus.html",
+   "https://doi.org/10.1016/j.funbio.2017.05.010"
+  ]
+ },
+ {
+  "id": "codex:coprinus-comatus",
+  "kind": "codex",
+  "label": "Shaggy ink cap (shaggy mane) (coprinus-comatus)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "edibilityNote",
+  "was": "Good edible when young and white, cooked within a few hours of picking. Lookalikes: the common ink cap (Coprinopsis atramentaria), which contains coprine and causes a severe alcohol reaction (flushing, palpitations, vomiting) if alcohol is drunk with the meal or up to about three days afterwards; and white Amanita and Lepiota species, which have white gills, a volva or ring and white spore prints. Shaggy ink cap gills turn pink then black, and its spore print is black. Avoid collecting it on roadsides or polluted ground.",
+  "now": "Good edible when young and white, cooked within a few hours of picking. Lookalikes: the common ink cap (Coprinopsis atramentaria), which contains coprine and causes a severe alcohol reaction (flushing, palpitations, vomiting) if alcohol is drunk with the meal or up to about three days afterwards (up to five days, according to the North American Mycological Association); and white Amanita and Lepiota species, which have white gills, a volva or ring and white spore prints. Shaggy ink cap gills turn pink then black, and its spore print is black. Avoid collecting it on roadsides or polluted ground.",
+  "reason": "The warning about the common ink cap gave too short a window. The North American Mycological Association states that alcohol drunk as much as five days after eating ink caps can still trigger the reaction; the note said about three days.",
+  "severity": "safety",
+  "sources": [
+   "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+   "https://en.wikipedia.org/wiki/Coprine",
+   "https://clintox.org/?p=23216",
+   "https://www.mykoweb.com/TFWNA/P-51.html"
+  ]
+ },
+ {
+  "id": "codex:coprinus-comatus",
+  "kind": "codex",
+  "label": "Shaggy ink cap (shaggy mane) (coprinus-comatus)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "iucn",
+  "was": null,
+  "now": "LC",
+  "reason": "The entry has no Red List category (shown as not evaluated). The species was assessed for the IUCN Red List as Least Concern (Dahlberg, A. 2019, Red List version 2019-3).",
+  "severity": "status",
+  "sources": [
+   "https://www.gbif.org/species/176750866",
+   "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T122090475A222967238.en",
+   "https://www.inaturalist.org/taxa/47392"
+  ]
+ },
+ {
+  "id": "codex:cladonia-rangiferina",
+  "kind": "codex",
+  "label": "Reindeer lichen (cladonia-rangiferina)",
+  "batch": "codex-002",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "lore",
+  "was": "Sámi reindeer herding has followed the lichen pastures for centuries. Indigenous Arctic peoples ate the half-digested lichen from caribou stomachs. After Chernobyl in 1986, radioactive caesium in lichen-fed reindeer forced Sweden and Norway to cull herds.",
+  "now": "Sámi reindeer herding has followed the lichen pastures for centuries. Indigenous Arctic peoples ate the half-digested lichen from caribou stomachs. After Chernobyl in 1986, radioactive caesium in lichen-fed reindeer forced Sweden and Norway to set caesium limits for reindeer meat and compensate herders for meat that could not be sold.",
+  "reason": "Herds were not culled. Sweden and Norway set limits for radioactive caesium in reindeer meat (300 Bq/kg in Sweden; 600, later 6,000 Bq/kg in Norway), meat above the limit was kept off the market and producers were compensated; slaughter went on as usual and herders used clean feed, moved animals and changed slaughter dates to bring levels down.",
+  "severity": "factual",
+  "sources": [
+   "https://septentrio.uit.no/index.php/rangifer/article/download/1455/1370/",
+   "https://septentrio.uit.no/index.php/rangifer/article/view/835",
+   "https://www.laits.utexas.edu/sami/dieda/socio/chernobyl.htm"
+  ]
+ },
+ {
+  "id": "codex:amanita-muscaria",
+  "kind": "codex",
+  "label": "Fly agaric (amanita-muscaria)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "funFact",
+  "was": "Muscimol passes into urine largely unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time.",
+  "now": "Ibotenic acid and muscimol are quickly excreted in the urine, a substantial part of the ibotenic acid unchanged. Accounts from Siberia describe people drinking the urine of someone who had eaten the mushroom to get the effect a second time.",
+  "reason": "The compound documented as leaving the body largely unmetabolised is ibotenic acid, not muscimol; both are readily excreted in urine. The entry attributed the finding to muscimol alone.",
+  "severity": "factual",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/21751026/",
+   "https://en.wikipedia.org/wiki/Amanita_muscaria",
+   "https://en.wikipedia.org/wiki/Ibotenic_acid",
+   "https://en.wikipedia.org/wiki/Muscimol"
+  ]
+ },
+ {
+  "id": "codex:amanita-phalloides",
+  "kind": "codex",
+  "label": "Death cap (amanita-phalloides)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "abilities[2]",
+  "was": "Symptoms are delayed 6–12 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
+  "now": "Symptoms are delayed 6–24 hours and are followed by a deceptive 'honeymoon' remission before liver failure",
+  "reason": "The CDC and the North American Mycological Association both give the symptom-free interval after eating amatoxin mushrooms as 6 to 24 hours. '6–12 hours' is too narrow: a person still well 12 hours after eating one is not in the clear.",
+  "severity": "safety",
+  "sources": [
+   "https://www.cdc.gov/mmwr/volumes/66/wr/mm6621a1.htm",
+   "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8230822/"
+  ]
+ },
+ {
+  "id": "codex:amanita-ocreata",
+  "kind": "codex",
+  "label": "Western destroying angel (amanita-ocreata)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "iucn",
+  "was": null,
+  "now": "LC",
+  "reason": "The species has been assessed for the IUCN Red List as Least Concern (Siegel 2021); the sheet carried no category.",
+  "severity": "status",
+  "sources": [
+   "https://api.gbif.org/v1/species/188417238/distributions",
+   "https://doi.org/10.2305/IUCN.UK.2021-2.RLTS.T198477478A198489125.en",
+   "https://api.gbif.org/v1/species/5452199/iucnRedListCategory",
+   "https://en.wikipedia.org/wiki/Amanita_ocreata"
+  ]
+ },
+ {
+  "id": "codex:amanita-ocreata",
+  "kind": "codex",
+  "label": "Western destroying angel (amanita-ocreata)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "abilities[2]",
+  "was": "Fruits in the cool wet season (January–April), unusually early for an Amanita",
+  "now": "Fruits from late winter into spring (January–April), later than most other Amanitas of the region",
+  "reason": "It is not early for an Amanita: in California it fruits from late winter into spring, later than most other Amanitas of the region. (Reason reworded by the editor to match the second check, which removed a comparison with the death cap season.)",
+  "severity": "factual",
+  "sources": [
+   "https://www.mykoweb.com/CAF/species/Amanita_ocreata.html",
+   "https://en.wikipedia.org/wiki/Amanita_ocreata",
+   "https://www.mykoweb.com/CAF/species/Amanita_phalloides.html"
+  ]
+ },
+ {
+  "id": "codex:cantharellus-cibarius",
+  "kind": "codex",
+  "label": "Golden chanterelle (cantharellus-cibarius)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "family",
+  "was": "Cantharellaceae",
+  "now": "Hydnaceae",
+  "reason": "iNaturalist, the house standard, now files Cantharellus under Hydnaceae, as do GBIF and the Catalogue of Life; Cantharellaceae has been merged into it.",
+  "severity": "taxonomy",
+  "sources": [
+   "https://www.inaturalist.org/taxa/47347",
+   "https://www.catalogueoflife.org/data/taxon/QMKY",
+   "https://www.gbif.org/species/324234341",
+   "https://www.gbif.org/species/5249504"
+  ]
+ },
+ {
+  "id": "codex:cantharellus-cibarius",
+  "kind": "codex",
+  "label": "Golden chanterelle (cantharellus-cibarius)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "funFact",
+  "was": "DNA studies since 2011 have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom.",
+  "now": "DNA studies since the 1990s have shown that North America's 'golden chanterelles' are several separate species; true Cantharellus cibarius is essentially a European mushroom.",
+  "reason": "The splitting of North America's golden chanterelles began well before 2011: Cantharellus formosus was separated in 1997, and a 2003 DNA study that named C. cascadensis already refers to earlier genetic surveys. 2011 is only the date of the first paper on the eastern species.",
+  "severity": "factual",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/14635765/",
+   "https://en.wikipedia.org/wiki/Cantharellus_cibarius",
+   "https://www.mushroomexpert.com/cantharellus_cibarius.html",
+   "https://doi.org/10.1016/S0953-7562(09)80407-3",
+   "https://doi.org/10.5962/p.415645"
+  ]
+ },
+ {
+  "id": "codex:morchella-esculenta",
+  "kind": "codex",
+  "label": "Yellow morel (morchella-esculenta)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "lore",
+  "was": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first book devoted to fungi.",
+  "now": "Gucchi gathered in the Himalayan foothills is dried on strings and sold at high prices, and gucchi pulao is a Kashmiri feast dish. In Europe, Carolus Clusius described morels in his 1601 account of the fungi of Pannonia (Hungary), the first treatise devoted to fungi, printed as an appendix to his Rariorum plantarum historia.",
+  "reason": "Clusius's account of the fungi of Pannonia was not a book in its own right: it was printed inside his Rariorum plantarum historia (1601). It is regarded as the first treatise devoted to fungi.",
+  "severity": "precision",
+  "sources": [
+   "https://historyofmedicine.com/id/16101",
+   "https://mushroomthejournal.com/greatlakesdata/Authors/Clusius1430.html",
+   "https://en.wikipedia.org/wiki/Carolus_Clusius",
+   "https://archive.org/details/mobot31753000821055",
+   "https://archive.org/details/bulletin-trimestriel-de-la-societe-mycologique-de-france_1899_15_4"
+  ]
+ },
+ {
+  "id": "codex:hericium-erinaceus",
+  "kind": "codex",
+  "label": "Lion's mane (hericium-erinaceus)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "iucn",
+  "was": null,
+  "now": "LC",
+  "reason": "The species has been assessed for the IUCN Red List as Least Concern worldwide (Kałucka & Olariaga Ibarguren 2019); the sheet carried no category.",
+  "severity": "status",
+  "sources": [
+   "https://api.gbif.org/v1/species/176751216/distributions",
+   "https://doi.org/10.2305/IUCN.UK.2019-3.RLTS.T70401627A70401637.en",
+   "https://api.gbif.org/v1/species/5248508/iucnRedListCategory"
+  ]
+ },
+ {
+  "id": "codex:ganoderma-lingzhi",
+  "kind": "codex",
+  "label": "Lingzhi (reishi) (ganoderma-lingzhi)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "medicinal.cautions",
+  "was": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver toxicity with powders. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy.",
+  "now": "A Cochrane review (2016) found insufficient evidence to support it as first-line cancer treatment. Case reports describe liver injury with powdered reishi, one of them fatal. May increase bleeding risk with anticoagulants or antiplatelet drugs. May lower blood pressure and blood sugar. Avoid before surgery and in pregnancy.",
+  "reason": "The liver warning was softer than the source: Memorial Sloan Kettering records hepatotoxicity with powdered reishi 'leading to death in one instance'.",
+  "severity": "safety",
+  "sources": [
+   "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom",
+   "https://pubmed.ncbi.nlm.nih.gov/17621752/"
+  ]
+ },
+ {
+  "id": "codex:ganoderma-lingzhi",
+  "kind": "codex",
+  "label": "Lingzhi (reishi) (ganoderma-lingzhi)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "funFact",
+  "was": "The scientific name is a 2012 description; before that, East Asian reishi was misfiled for over a century under the name of a European mushroom.",
+  "now": "East Asian reishi was long misfiled under the name of a European mushroom, Ganoderma lucidum. It was described as a new species, Ganoderma lingzhi, in 2012, but a 2023 study of the type specimen of Ganoderma sichuanense, named in 1983, concluded that the two are the same species and the older name has priority.",
+  "reason": "The fun fact presented the 2012 name as the settled one. A 2023 study found it to be the same species as Ganoderma sichuanense, described in 1983, and the registries now use that name. The new wording is true whichever name heads the sheet.",
+  "severity": "taxonomy",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/36983491/",
+   "https://en.wikipedia.org/wiki/Lingzhi_(mushroom)",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10051598/",
+   "https://www.gbif.org/species/2549668"
+  ]
+ },
+ {
+  "id": "codex:lentinula-edodes",
+  "kind": "codex",
+  "label": "Shiitake (lentinula-edodes)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "lore",
+  "was": "Chinese tradition credits Wu Sangong of Zhejiang (Song dynasty, around 1000 CE) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
+  "now": "Chinese tradition credits Wu Sangong of Zhejiang (Southern Song dynasty, 12th century) with discovering that striking logs made them fruit. Longquan and Qingyuan still honour him at temples. The technique spread to Japan, where thick-capped, cool-season 'donko' became a prized grade.",
+  "reason": "Chinese sources place Wu Sangong in the Southern Song dynasty (1127–1279), in the reign of Gaozong, 'more than 800 years ago', not around 1000 CE. The earliest written record of shiitake cultivation dates from 1209.",
+  "severity": "factual",
+  "sources": [
+   "https://paper.people.com.cn/rmrbwap/html/2023-01/07/nw.D110000renmrb_20230107_3-07.htm",
+   "https://m.thepaper.cn/baijiahao_14263500",
+   "https://en.wikipedia.org/wiki/Shiitake",
+   "https://www.maxapress.com/article/doi/10.48130/panfungi-0026-0003"
+  ]
+ },
+ {
+  "id": "codex:lentinula-edodes",
+  "kind": "codex",
+  "label": "Shiitake (lentinula-edodes)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "summary",
+  "was": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for about a thousand years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
+  "now": "One of the world's most widely grown mushrooms, making up roughly a quarter of cultivated mushroom production. It has been cultivated on logs in China for more than 800 years. It is rich in the savoury compound guanylate and the sulphur-containing flavour precursor lentinic acid.",
+  "reason": "Follows from the same sources: cultivation is traced to the Southern Song dynasty, a little over 800 years ago, and first recorded in writing in 1209. 'About a thousand years' overstates it.",
+  "severity": "precision",
+  "sources": [
+   "https://m.thepaper.cn/baijiahao_14263500",
+   "https://paper.people.com.cn/rmrbwap/html/2023-02/03/nw.D110000renmrb_20230203_1-13.htm",
+   "https://en.wikipedia.org/wiki/Shiitake",
+   "https://www.maxapress.com/article/doi/10.48130/panfungi-0026-0003"
+  ]
+ },
+ {
+  "id": "codex:cordyceps-militaris",
+  "kind": "codex",
+  "label": "Scarlet caterpillar club (cordyceps-militaris)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "otherNames[2]",
+  "was": "Bei chong cao 北冬虫夏草 (Chinese)",
+  "now": "Bei chong cao 北虫草 (Chinese)",
+  "reason": "The romanisation and the characters did not match: 'bei chong cao' is 北虫草, while 北冬虫夏草 reads 'bei dong chong xia cao'. 北虫草 is the name Chinese sources give for this species.",
+  "severity": "precision",
+  "sources": [
+   "https://zh.wikipedia.org/wiki/蟲草花",
+   "https://doi.org/10.3389/fmicb.2024.1386855"
+  ]
+ },
+ {
+  "id": "codex:inonotus-obliquus",
+  "kind": "codex",
+  "label": "Chaga (inonotus-obliquus)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "iucn",
+  "was": null,
+  "now": "LC",
+  "reason": "The species has been assessed for the IUCN Red List as Least Concern (Vellinga 2025); the sheet carried no category.",
+  "severity": "status",
+  "sources": [
+   "https://api.gbif.org/v1/species/324233377/distributions",
+   "https://doi.org/10.2305/IUCN.UK.2025-1.RLTS.T138329505A138330336.en",
+   "https://api.gbif.org/v1/species/2521089/iucnRedListCategory",
+   "https://en.wikipedia.org/wiki/Inonotus_obliquus"
+  ]
+ },
+ {
+  "id": "codex:trametes-versicolor",
+  "kind": "codex",
+  "label": "Turkey tail (trametes-versicolor)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "abilities[2]",
+  "was": "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from gill-less lookalikes",
+  "now": "Has a pore surface underneath with 3–5 tiny pores per millimetre, which separates it from pore-less lookalikes",
+  "reason": "A slip of wording: the pore surface separates turkey tail from look-alikes that have no pores, such as Stereum with its smooth underside. 'Gill-less' describes turkey tail itself. The Spanish sheet already says 'sin poros' and is unchanged.",
+  "severity": "precision",
+  "sources": [
+   "https://www.mushroomexpert.com/stereum_ostrea.html",
+   "https://www.mushroomexpert.com/trametes_versicolor.html"
+  ]
+ },
+ {
+  "id": "codex:trametes-versicolor",
+  "kind": "codex",
+  "label": "Turkey tail (trametes-versicolor)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "lore",
+  "was": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Japan's health ministry approved Krestin in 1977.",
+  "now": "Kureha Chemical's Japanese researchers isolated PSK in the 1960s after a chemical engineer reportedly noticed a neighbour treating his own cancer with kawaratake tea. Krestin was approved in Japan in 1976 and came into clinical use in 1977.",
+  "reason": "A review of PSK's development written with the manufacturer's involvement gives approval in 1976 and the start of clinical use in 1977.",
+  "severity": "factual",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC3253283/",
+   "https://www.kureha.co.jp/en/about/history.html"
+  ]
+ },
+ {
+  "id": "codex:tuber-melanosporum",
+  "kind": "codex",
+  "label": "Périgord black truffle (tuber-melanosporum)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "funFact",
+  "was": "Truffle pigs were traditionally used because truffle aroma includes androstenol, a pig sex pheromone. Dogs are now preferred because they don't eat the find.",
+  "now": "Truffles contain androstenol, a pig sex pheromone, long said to be why sows hunt them, but a 1990 study found that pigs and dogs are drawn by dimethyl sulphide instead. Dogs are now preferred because they don't eat the find.",
+  "reason": "The androstenol explanation was stated as fact, but it was overturned: a 1990 study showed that truffle-hunting pigs and dogs respond to dimethyl sulphide, not androstenol. The sheet's own list of abilities already names dimethyl sulphide as what animals smell.",
+  "severity": "factual",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC7765491/",
+   "https://doi.org/10.1016/S0953-7562(09)80630-8",
+   "https://en.wikipedia.org/wiki/Truffle"
+  ]
+ },
+ {
+  "id": "codex:armillaria-ostoyae",
+  "kind": "codex",
+  "label": "Dark honey fungus (humongous fungus) (armillaria-ostoyae)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "summary",
+  "was": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 2,400 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
+  "now": "A single individual of this root-rotting fungus in Oregon's Blue Mountains spreads underground across about 965 hectares, making it one of the largest organisms on Earth. Its estimated age runs from about 1,900 to 8,650 years. Above ground it sends up clusters of brown, ring-stemmed honey mushrooms in autumn.",
+  "reason": "The study that measured the Oregon fungus estimated its age at 1,900 to 8,650 years. 2,400 is not in it; it appears to echo the fungus's area in acres (2,385).",
+  "severity": "factual",
+  "sources": [
+   "https://doi.org/10.1139/x03-065",
+   "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf"
+  ]
+ },
+ {
+  "id": "codex:armillaria-ostoyae",
+  "kind": "codex",
+  "label": "Dark honey fungus (humongous fungus) (armillaria-ostoyae)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "abilities[0]",
+  "was": "Spreads through soil via black, bootlace-like rhizomorphs that can extend metres per year",
+  "now": "Spreads through soil via black, bootlace-like rhizomorphs, advancing through conifer forest at an estimated 0.2–1 m a year",
+  "reason": "'Metres per year' overstates it. The spread rates used to date the Oregon fungus are 0.7 to 3.3 feet a year, about 0.2 to 1 m.",
+  "severity": "factual",
+  "sources": [
+   "https://webarchive.library.unt.edu/web/20170225001506/http://www.fs.usda.gov/Internet/FSE_DOCUMENTS/fsbdev3_033146.pdf",
+   "https://doi.org/10.1139/x03-065"
+  ]
+ },
+ {
+  "id": "codex:armillaria-ostoyae",
+  "kind": "codex",
+  "label": "Dark honey fungus (humongous fungus) (armillaria-ostoyae)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "funFact",
+  "was": "Researchers mapped the Oregon giant by genetically matching fungal samples from hundreds of dying trees across the forest.",
+  "now": "Researchers found the Oregon giant by isolating 112 samples of the fungus from dead and dying conifers across about 16,100 hectares of forest and pairing the cultures in the laboratory to see which belonged to the same individual.",
+  "reason": "The study took 112 samples, not hundreds, and they covered the whole 16,100-hectare study area, not the giant alone. Individuals were told apart by pairing cultures (somatic incompatibility tests); DNA was used to identify the species.",
+  "severity": "factual",
+  "sources": [
+   "https://doi.org/10.1139/x03-065"
+  ]
+ },
+ {
+  "id": "codex:armillaria-ostoyae",
+  "kind": "codex",
+  "label": "Dark honey fungus (humongous fungus) (armillaria-ostoyae)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "delete",
+  "path": "abilities[3]",
+  "was": "Feeds the Chinese medicinal orchid Gastrodia elata (tianma), which has no chlorophyll and digests Armillaria",
+  "now": null,
+  "reason": "This belongs to other honey fungi, not this species. The Armillaria that feed the orchid Gastrodia elata are less aggressive relatives (A. gallica, A. cepistipes, A. nabsnona and others); a survey of the strains used with the orchid in China found A. ostoyae among none of them and classes it with the aggressive tree-killers.",
+  "severity": "factual",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/27138686/",
+   "https://doi.org/10.1186/s12864-024-10897-9",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC4854404/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10804856/"
+  ]
+ },
+ {
+  "id": "codex:psilocybe-cubensis",
+  "kind": "codex",
+  "label": "Golden cap (magic mushroom) (psilocybe-cubensis)",
+  "batch": "codex-001",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "edibilityNote",
+  "was": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. Foragers have died after mistaking deadly amatoxin-containing Galerina marginata or Pholiotina rugosa (P. filaris) for Psilocybe; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
+  "now": "Not a food. It causes strong hallucinations, anxiety and panic, raised heart rate and impaired judgement, which can lead to dangerous accidents. It is controlled by law in most countries. At least one forager has died after mistaking deadly amatoxin-containing Galerina marginata for a Psilocybe, and Pholiotina rugosa (P. filaris), which contains the same toxins, can be mistaken for it too; non-psychoactive Panaeolus and Agrocybe also grow on dung.",
+  "reason": "One death is documented: a 16-year-old who ate Galerina taken for Psilocybe in December 1981. No death from Pholiotina mistaken for Psilocybe was found, though it carries the same toxins and is confused with it. The warning is unchanged in force; the sentence now claims only what the record shows.",
+  "severity": "precision",
+  "sources": [
+   "https://bibliography.maps.org/resources/download/19947",
+   "https://namyco.org/interests/toxicology/mushroom-poisoning-syndromes/",
+   "https://en.wikipedia.org/wiki/Pholiotina_rugosa",
+   "https://archive.org/details/psilocybinmushro0000stam"
+  ]
+ },
+ {
+  "id": "remedy:piper-methysticum",
+  "kind": "remedy",
+  "label": "Piper methysticum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "regulatory.notes",
+  "was": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006.",
+  "now": "After reports of liver failure, products were withdrawn or banned in Germany, Switzerland, France, the UK and elsewhere from 2001–2003. In Germany the 2002 revocation was cancelled for ethanolic preparations after a 2015 decision by the Higher Administrative Court of North Rhine-Westphalia. The EMA's HMPC concluded in 2017 that no EU monograph can be established because of liver toxicity and carcinogenicity in animals (a US NTP study led to a 'possibly carcinogenic to humans', group 2B, classification). Citing that assessment, Germany's regulator BfArM again ordered the revocation of the marketing authorisations of kava-containing medicines in December 2019. The UK prohibition on kava in unlicensed medicines (2003) was reviewed and kept in 2006.",
+  "reason": "The note stopped at the 2015 court decision that restored German kava medicines, which leaves the impression they are still authorised. BfArM ordered the revocation of all kava-containing medicines again in a notice dated 20 December 2019, after the HMPC judged the balance of benefit and risk unfavourable.",
+  "severity": "status",
+  "sources": [
+   "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html",
+   "https://www.aerztezeitung.de/Medizin/Endgueltiges-Aus-fuer-Kava-Kava-Arzneimittel-405347.html",
+   "https://pubmed.ncbi.nlm.nih.gov/33189846/",
+   "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf"
+  ]
+ },
+ {
+  "id": "remedy:piper-methysticum",
+  "kind": "remedy",
+  "label": "Piper methysticum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "BfArM: Medicinal products containing kava-kava – risk of severe hepatic injury (procedure history, including the revocation notice of 20 December 2019)",
+   "url": "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+  },
+  "reason": "Source for the 2019 German revocation now stated in the regulatory note.",
+  "severity": "citation",
+  "sources": [
+   "https://www.bfarm.de/SharedDocs/Risikoinformationen/Pharmakovigilanz/EN/RV_STP/g-l/kavakava.html"
+  ]
+ },
+ {
+  "id": "remedy:piper-methysticum",
+  "kind": "remedy",
+  "label": "Piper methysticum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "WHO monographs on selected medicinal plants, vol. 2: Rhizoma Piperis Methystici",
+   "url": "https://iris.who.int/handle/10665/42052"
+  },
+  "reason": "The entry says there is a WHO monograph and quotes its dose (60–210 mg kavalactones daily) but listed no WHO source. The monograph is in volume 2 and gives that dose; it also contraindicates kava in pregnancy, breastfeeding and liver disease, as the entry says.",
+  "severity": "citation",
+  "sources": [
+   "https://iris.who.int/handle/10665/42052",
+   "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-piper-methysticum-g-forst-rhizoma_en.pdf",
+   "https://iris.who.int/server/api/core/bitstreams/3d613749-d5e9-4286-96db-7b3abc5dfdbe/content"
+  ]
+ },
+ {
+  "id": "remedy:atropa-bella-donna",
+  "kind": "remedy",
+  "label": "Atropa bella-donna (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[1].sources",
+  "was": [
+   0
+  ],
+  "now": [
+   0,
+   7
+  ],
+  "reason": "Points the heart use at the atropine injection label added as a source, so that a 'strong' grade no longer rests on Wikipedia alone. The grade itself is right (an approved medicine).",
+  "severity": "citation",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+  ]
+ },
+ {
+  "id": "remedy:atropa-bella-donna",
+  "kind": "remedy",
+  "label": "Atropa bella-donna (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[4].sources",
+  "was": [
+   0
+  ],
+  "now": [
+   0,
+   8
+  ],
+  "reason": "Points the eye use at the atropine eye-drop label added as a source, so that a 'strong' grade no longer rests on Wikipedia alone. The grade itself is right (an approved medicine).",
+  "severity": "citation",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+  ]
+ },
+ {
+  "id": "remedy:atropa-bella-donna",
+  "kind": "remedy",
+  "label": "Atropa bella-donna (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "DailyMed: Atropine sulfate injection (US prescribing information)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+  },
+  "reason": "The 'strong' grade for atropine in slow heart rate and in surgery rested on a Wikipedia article alone. The US label gives the approved uses: an antisialagogue, an antivagal agent, an antidote for organophosphorus poisoning and treatment of bradyasystolic cardiac arrest.",
+  "severity": "citation",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d5e07279-48ca-4f83-9633-299e65a7f821"
+  ]
+ },
+ {
+  "id": "remedy:atropa-bella-donna",
+  "kind": "remedy",
+  "label": "Atropa bella-donna (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "DailyMed: Isopto Atropine (atropine sulfate ophthalmic solution 1%), US prescribing information",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+  },
+  "reason": "The 'strong' grade for atropine eye drops rested on a Wikipedia article alone. The US label gives the approved uses: mydriasis, cycloplegia and penalisation of the healthy eye in amblyopia.",
+  "severity": "citation",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=20491566-e6eb-8d4a-3083-77ea429f7bc4"
+  ]
+ },
+ {
+  "id": "remedy:hypericum-perforatum",
+  "kind": "remedy",
+  "label": "Hypericum perforatum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "WHO monographs on selected medicinal plants, vol. 2 (2002): Herba Hyperici",
+   "url": "https://iris.who.int/handle/10665/42052"
+  },
+  "reason": "The entry says there is a WHO monograph (vol. 2, 2002) but listed no WHO source. Volume 2 does contain the Herba Hyperici monograph.",
+  "severity": "citation",
+  "sources": [
+   "https://iris.who.int/handle/10665/42052",
+   "https://iris.who.int/server/api/core/bitstreams/3d613749-d5e9-4286-96db-7b3abc5dfdbe/content"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.toxicity",
+  "was": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting. Most recover after stopping, sometimes with steroids, but one patient with underlying liver disease died in a Mumbai series.",
+  "now": "LiverTox likelihood score A (well-established cause of clinically apparent liver injury), with more than 50 published cases, mostly from India and Thailand. Injury is hepatocellular (ALT and AST 10–50 times normal), often with autoantibodies and autoimmune features on biopsy. In a 13-centre Indian study of 43 patients, symptoms began a median of 46 days after starting; four of them died and two needed a liver transplant. Most people recover after stopping, sometimes with steroids, but LiverTox describes several fatal cases, most often in people with existing liver disease, and one patient with cirrhosis died in a Mumbai series.",
+  "reason": "The text mentioned a single death. The 43-patient multicentre study the entry already cites reports that four patients died and two needed a liver transplant, and LiverTox describes 'several fatal cases', mostly in people with existing liver disease.",
+  "severity": "safety",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/35037744/",
+   "https://www.ncbi.nlm.nih.gov/books/NBK608429/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8252698/",
+   "https://europepmc.org/article/PMC/PMC9134809",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": "insufficient data",
+  "now": "avoid",
+  "reason": "There are no pregnancy data, but 'insufficient data' reads as neutral for a plant that LiverTox rates a well-established cause of liver injury, with deaths; the reference summary I opened advises avoiding it in pregnancy and breastfeeding, and the library's own codex sheet already says 'Avoid in pregnancy'.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+   "https://www.ncbi.nlm.nih.gov/books/NBK608429/",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.breastfeeding",
+  "was": "insufficient data",
+  "now": "avoid",
+  "reason": "As for pregnancy: no data, an established and sometimes fatal liver toxicity, and reference advice to avoid use while breastfeeding.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+   "https://www.ncbi.nlm.nih.gov/books/NBK608429/",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/90/6c/lactmed_NBK501922.tar.gz"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "regulatory.notes",
+  "was": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox reports that T. cordifolia itself is occasionally associated with acute liver injury; some authors still dispute this.",
+  "now": "Sold in India as an Ayurvedic medicine and abroad as a supplement. Early liver-injury reports were dismissed as misidentification of the related Tinospora crispa, which causes a similar injury, but LiverTox now rates T. cordifolia itself a well-established cause of acute liver injury; some authors still dispute this.",
+  "reason": "The note was softer than its source and than the entry's own summary. LiverTox gives Tinospora its top likelihood score, A ('well established cause of clinically apparent liver injury'); 'occasional instances' is how it summarises one paper in its bibliography.",
+  "severity": "safety",
+  "sources": [
+   "https://www.ncbi.nlm.nih.gov/books/NBK608429/",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+   "https://pubmed.ncbi.nlm.nih.gov/36400639/"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "immunosuppressants (ciclosporin, tacrolimus, azathioprine, corticosteroids)",
+   "effect": "Theoretical: the herb's immune-stimulating activity may work against these drugs; interaction references advise caution.",
+   "severity": "moderate"
+  },
+  "reason": "The interaction list was empty, although schema rule 4 requires immunosuppressants to be checked and the codex sheet already warns about them. Interaction references list this as a moderate, theoretical interaction.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "diabetes medicines (insulin, sulfonylureas)",
+   "effect": "May lower blood sugar, so could add to their effect; interaction references advise caution and monitoring of blood sugar.",
+   "severity": "moderate"
+  },
+  "reason": "The interaction list was empty, although schema rule 4 requires diabetes drugs to be checked, the entry records its use for diabetes, and the codex sheet already warns about blood sugar. Interaction references list this as a moderate interaction.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/tinospora_cordifolia/supplements.htm",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/29/31/livertox_NBK547852.tar.gz",
+   "https://pubmed.ncbi.nlm.nih.gov/29413979/"
+  ]
+ },
+ {
+  "id": "remedy:tinospora-cordifolia",
+  "kind": "remedy",
+  "label": "Tinospora cordifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "RxList: Tinospora cordifolia (precautions and interactions)",
+   "url": "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+  },
+  "reason": "Source for the pregnancy and breastfeeding advice and the two interactions.",
+  "severity": "citation",
+  "sources": [
+   "https://www.rxlist.com/tinospora_cordifolia/supplements.htm"
+  ]
+ },
+ {
+  "id": "remedy:baliospermum-montanum",
+  "kind": "remedy",
+  "label": "Baliospermum montanum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "preparations[0].amount",
+  "was": "Chaganti & Prasad 2015 (case series): Danti avaleha 10 g, with 5 g repeat doses in some patients, in adults aged 20–40.",
+  "now": "Chaganti & Prasad 2015 (case series, adults aged 20–40): Danti avaleha 10 g for the 7 patients classed as krura koshta ('strong' gut) and 5 g for the 20 classed as madhyama koshta ('moderate' gut), all of whom were then given a second 5 g dose.",
+  "reason": "The dose was described the wrong way round. In the case series only 7 of the 27 patients received 10 g; the other 20 received 5 g, and it was those 20 who were all given a second 5 g dose.",
+  "severity": "factual",
+  "sources": [
+   "https://europepmc.org/article/PMC/PMC4719493"
+  ]
+ },
+ {
+  "id": "remedy:mimosa-tenuiflora",
+  "kind": "remedy",
+  "label": "Mimosa tenuiflora (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].summary",
+  "was": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small and has not been widely replicated.",
+  "now": "In a randomised double-blind placebo-controlled trial in Mexico, a hydrogel with 5% bark extract (standardised to 1.8% tannins) reduced venous leg ulcer size by an average of 92% after 8 weeks, against healing in only one placebo patient; no side effects were seen. The trial was small, and a second randomised, double-blind trial (41 patients, 2012) found the extract hydrogel no better than the hydrogel alone.",
+  "reason": "'Not widely replicated' hid a failed replication. A second placebo-controlled trial of the same kind of gel in venous leg ulcers (Lammoglia-Ordiales 2012) found no difference from the hydrogel alone (P = 0.815). The grade 'limited' (few small trials, mixed results) still fits.",
+  "severity": "evidence",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/22128789/",
+   "https://europepmc.org/article/MED/17088036"
+  ]
+ },
+ {
+  "id": "remedy:mimosa-tenuiflora",
+  "kind": "remedy",
+  "label": "Mimosa tenuiflora (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "summary",
+  "was": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers.",
+  "now": "A tree of the dry Caatinga of north-eastern Brazil whose tannin-rich bark, called tepescohuite in Mexico, is a popular remedy for burns and skin wounds, and whose root and stem bark, rich in the psychedelic DMT, make the sacred 'wine of jurema'. A small Mexican trial found a bark-extract gel healed venous leg ulcers, but a second trial found it no better than the gel alone.",
+  "reason": "The headline gave only the positive trial. The later randomised trial found the extract gel no better than the gel without it.",
+  "severity": "evidence",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+  ]
+ },
+ {
+  "id": "remedy:mimosa-tenuiflora",
+  "kind": "remedy",
+  "label": "Mimosa tenuiflora (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].sources",
+  "was": [
+   0
+  ],
+  "now": [
+   0,
+   6
+  ],
+  "reason": "Adds the 2012 trial to the sources of the wound use.",
+  "severity": "citation",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+  ]
+ },
+ {
+  "id": "remedy:mimosa-tenuiflora",
+  "kind": "remedy",
+  "label": "Mimosa tenuiflora (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "Lammoglia-Ordiales L et al. A randomised comparative trial on the use of a hydrogel with tepescohuite extract (Mimosa tenuiflora cortex extract-2G) in the treatment of venous leg ulcers. Int Wound J 2012",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+  },
+  "reason": "Source for the second, negative leg-ulcer trial.",
+  "severity": "citation",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/22128789/"
+  ]
+ },
+ {
+  "id": "remedy:symphytum-officinale",
+  "kind": "remedy",
+  "label": "Symphytum officinale (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[4].summary",
+  "was": "Folk poultices of root and leaf on wounds and fractures gave it the names knitbone and comfrey (from Latin confirmare, 'to join together'). EMA warns not to apply its products to broken or irritated skin.",
+  "now": "Folk poultices of root and leaf on wounds and fractures gave it the names knitbone and comfrey (through Old French from Latin conferva, from confervere, 'to boil together'). EMA warns not to apply its products to broken or irritated skin.",
+  "reason": "The dictionary etymology of comfrey is Old French cumfirie, from Latin conferva, from confervere, 'to boil together'. 'Confirmare' comes from a history paragraph in the EMA assessment report that draws on a popular encyclopaedia (the same paragraph dates Dioscorides to 'around 200 AD'). The library's codex sheet already gives confervere, so the two records disagreed.",
+  "severity": "factual",
+  "sources": [
+   "https://www.ahdictionary.com/word/search.html?q=comfrey",
+   "https://www.ema.europa.eu/en/documents/herbal-report/final-assessment-report-symphytum-officinale-l-radix_en.pdf",
+   "https://alatius.com/ls/index.php?met=up&ord=conferveo"
+  ]
+ },
+ {
+  "id": "remedy:papaver-somniferum",
+  "kind": "remedy",
+  "label": "Papaver somniferum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": null,
+  "now": "contraindicated",
+  "reason": "The field was empty on an entry rated 'toxic'. Opium and home preparations of the plant are of unknown strength and are ruled out for everyone by the entry's own contraindications; in pregnancy opioids also reach the baby, and the morphine label carries a boxed warning that prolonged use can cause neonatal opioid withdrawal syndrome, which may be life-threatening. (This describes the plant as a remedy; prescribed opioids in pregnancy are a medical decision.)",
+  "severity": "safety",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698"
+  ]
+ },
+ {
+  "id": "remedy:papaver-somniferum",
+  "kind": "remedy",
+  "label": "Papaver somniferum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.breastfeeding",
+  "was": null,
+  "now": "contraindicated",
+  "reason": "The field was empty. Morphine passes into breast milk; its label says breastfeeding is not recommended during treatment because of the risk of excess sedation and depressed breathing in the infant, and the entry already records that maternal opioids can sedate breastfed newborns. Home preparations of unknown strength are ruled out altogether.",
+  "severity": "safety",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698",
+   "https://ftp.ncbi.nlm.nih.gov/pub/litarch/90/6c/lactmed_NBK501922.tar.gz"
+  ]
+ },
+ {
+  "id": "remedy:papaver-somniferum",
+  "kind": "remedy",
+  "label": "Papaver somniferum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.interactions[0].effect",
+  "was": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it.",
+  "now": "Pethidine, tramadol, methadone and dextromethorphan have caused serotonin toxicity with MAOIs, including deaths. Morphine and codeine are not serotonin reuptake inhibitors and do not precipitate it, but morphine's US label still rules out use with an MAOI, or within 14 days of one, because the combination can also cause opioid toxicity (depressed breathing, coma).",
+  "reason": "As written, the entry could be read as saying the poppy's own alkaloids are safe with MAOIs. That is Gillman's conclusion about serotonin toxicity only; the morphine label contraindicates concurrent MAOI use or use within 14 days, warning of serotonin syndrome or opioid toxicity.",
+  "severity": "safety",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a",
+   "https://pubmed.ncbi.nlm.nih.gov/16051647/",
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c354b3bf-86c0-4bb8-8b1f-be2164942698"
+  ]
+ },
+ {
+  "id": "remedy:papaver-somniferum",
+  "kind": "remedy",
+  "label": "Papaver somniferum (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "DailyMed: Morphine sulfate extended-release tablets (US prescribing information: MAOI contraindication, pregnancy, lactation)",
+   "url": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+  },
+  "reason": "Source for the pregnancy and breastfeeding statements and for the label's MAOI contraindication.",
+  "severity": "citation",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=533034fd-c8e7-495b-8874-0db41bd1e65a"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].summary",
+  "was": "Paclitaxel, isolated from Pacific yew bark in 1971 and approved in 1993, is standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma; in an early NCI study 13 of 20 patients with AIDS-associated Kaposi sarcoma had partial responses. Hospital use only.",
+  "now": "Paclitaxel, isolated from Pacific yew bark in 1966 (its structure was published in 1971) and first approved in the United States in December 1992, is standard chemotherapy for ovarian, breast, lung, oesophageal and cervical cancer and Kaposi sarcoma; in an early NCI study 13 of 20 patients with AIDS-associated Kaposi sarcoma had partial responses. Hospital use only.",
+  "reason": "Two dates were wrong. The FDA's own record gives the original approval of Taxol as 29 December 1992, not 1993. And 1971 is the year Wall and Wani published the structure; the compound was isolated in 1966 (the library's codex sheet was corrected on this point in the earlier fact-check).",
+  "severity": "factual",
+  "sources": [
+   "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+   "https://www.cancer.gov/research/progress/discovery/taxol",
+   "https://en.wikipedia.org/wiki/Paclitaxel",
+   "https://pubmed.ncbi.nlm.nih.gov/5553076/",
+   "https://archive.org/details/chroniclesofdrug0003unse",
+   "https://archive.org/details/taxusgenustaxus0000unse"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "history",
+  "was": "In 1962, as part of an NCI-funded screening programme, the botanist Arthur Barclay collected bark from a single Pacific yew in Washington State. Monroe Wall and Mansukh Wani isolated and named taxol and published its structure in 1971; it was approved for medical use in 1993, after a scramble for bark that led to semisynthetic and cell-culture production.",
+  "now": "In 1962, as part of an NCI-funded screening programme, the botanist Arthur Barclay collected bark from a single Pacific yew in Washington State. Monroe Wall and Mansukh Wani isolated and named taxol and published its structure in 1971; it was approved in the United States in December 1992, after a scramble for bark that led to semisynthetic and cell-culture production.",
+  "reason": "The FDA's record gives the original approval of Taxol (for ovarian cancer) as 29 December 1992; the National Cancer Institute's account agrees. '1993' comes from the Wikipedia summary.",
+  "severity": "factual",
+  "sources": [
+   "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262",
+   "https://www.cancer.gov/research/progress/discovery/taxol",
+   "https://archive.org/details/discoveriesinpha0000pati"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[1].sources",
+  "was": [
+   0
+  ],
+  "now": [
+   0,
+   7
+  ],
+  "reason": "Points the stent use at the trial added as a source, so that a 'strong' grade no longer rests on Wikipedia alone.",
+  "severity": "citation",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].sources",
+  "was": [
+   0,
+   1,
+   2
+  ],
+  "now": [
+   0,
+   1,
+   2,
+   8
+  ],
+  "reason": "Adds the FDA record that carries the corrected approval date.",
+  "severity": "citation",
+  "sources": [
+   "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "Stone GW et al. A polymer-based, paclitaxel-eluting stent in patients with coronary artery disease. N Engl J Med 2004",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+  },
+  "reason": "The 'strong' grade for paclitaxel-coated stents rested on a Wikipedia article alone. This randomised trial of 1,314 patients found the paclitaxel stent cut repeat revascularisation at nine months from 12.0% to 4.7% compared with a bare-metal stent.",
+  "severity": "citation",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/14724301/"
+  ]
+ },
+ {
+  "id": "remedy:taxus-brevifolia",
+  "kind": "remedy",
+  "label": "Taxus brevifolia (Apothecary)",
+  "batch": "remedy-003",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "sources",
+  "was": null,
+  "now": {
+   "title": "US FDA, Drugs@FDA: Taxol (paclitaxel), NDA 020262, original approval 29 December 1992",
+   "url": "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+  },
+  "reason": "Source for the corrected approval date.",
+  "severity": "citation",
+  "sources": [
+   "https://www.accessdata.fda.gov/scripts/cder/daf/index.cfm?event=overview.process&ApplNo=020262"
+  ]
+ },
+ {
+  "id": "remedy:ganoderma-lingzhi",
+  "kind": "remedy",
+  "label": "Ganoderma lingzhi (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "family",
+  "was": "Ganodermataceae",
+  "now": "Polyporaceae",
+  "reason": "iNaturalist, GBIF and the Catalogue of Life (which takes its fungi from Species Fungorum) place Ganoderma in Polyporaceae, and the library's own codex sheet for this species says Polyporaceae. Ganodermataceae is still used in much of the literature but is not the family the house standard gives.",
+  "severity": "taxonomy",
+  "sources": [
+   "https://www.inaturalist.org/taxa/480130",
+   "https://www.gbif.org/species/7690471",
+   "https://www.catalogueoflife.org/data/taxon/6JWNR",
+   "https://pubmed.ncbi.nlm.nih.gov/36983491/"
+  ]
+ },
+ {
+  "id": "remedy:ganoderma-lingzhi",
+  "kind": "remedy",
+  "label": "Ganoderma lingzhi (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].summary",
+  "was": "A 2016 Cochrane review (5 trials, 373 participants) found people given G. lucidum alongside chemotherapy or radiotherapy were more likely to respond (RR 1.50), and reported better quality of life in four studies, but the trials were poorly conducted. It found no evidence to justify it as first-line treatment, and it is unknown whether it prolongs survival.",
+  "now": "A 2016 Cochrane review (5 trials, 373 participants) found people given G. lucidum alongside chemotherapy or radiotherapy were more likely to respond (RR 1.50), though the confidence interval (0.90 to 2.51) includes no effect, and reported better quality of life in four studies; the trials were poorly conducted. It found no evidence to justify it as first-line treatment, and it is unknown whether it prolongs survival.",
+  "reason": "The review's pooled result for tumour response is RR 1.50 with a 95% confidence interval of 0.90 to 2.51. An interval that spans 1 means the result is compatible with no benefit, so giving the point estimate alone overstates what the review found.",
+  "severity": "evidence",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/27045603/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353236/"
+  ]
+ },
+ {
+  "id": "remedy:ganoderma-lingzhi",
+  "kind": "remedy",
+  "label": "Ganoderma lingzhi (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "traditions[2].uses",
+  "was": "Standardised extracts studied as adjuncts in cancer care, with no measured effect on cancer outcomes so far.",
+  "now": "Standardised extracts studied as adjuncts in cancer care; no trial in the 2016 Cochrane review recorded long-term survival.",
+  "reason": "'No measured effect on cancer outcomes' misreads the NCI summary, which says there are no studies of G. lucidum with measured cancer outcomes (not that an effect was measured and found absent), and it contradicts the tumour-response figure given in this same entry. What the sources support is that no trial recorded long-term survival.",
+  "severity": "evidence",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/27045603/",
+   "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+  ]
+ },
+ {
+  "id": "remedy:ganoderma-lingzhi",
+  "kind": "remedy",
+  "label": "Ganoderma lingzhi (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "regulatory.notes",
+  "was": "Approved as an adjunct to cancer treatment in China (NCI); a supplement elsewhere. The taxonomy is unsettled: Asian lingzhi is not the European G. lucidum, and its accepted name is now G. sichuanense.",
+  "now": "NCI states that medicinal mushrooms as a group have been approved adjuncts to standard cancer treatments in Japan and China for more than 30 years, and that reishi is used by Chinese physicians to support immune function during chemotherapy or radiotherapy; a supplement elsewhere. The taxonomy is unsettled: Asian lingzhi is not the European G. lucidum, and its accepted name is now G. sichuanense.",
+  "reason": "The NCI summary's statement about approval is made of medicinal mushrooms as a group, in its introduction; of reishi itself it says only that Chinese physicians use it to support immune function during chemotherapy or radiotherapy. The entry turned this into a specific regulatory approval for reishi that the cited source does not state.",
+  "severity": "citation",
+  "sources": [
+   "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+  ]
+ },
+ {
+  "id": "remedy:dysphania-ambrosioides",
+  "kind": "remedy",
+  "label": "Dysphania ambrosioides (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].summary",
+  "was": "In a 2001 randomised trial in 60 children in Huaraz, Peru, paico juice (1–2 ml/kg for 3 days) cleared Ascaris eggs in 86.7% of children, the same rate as a single dose of albendazole, and also cleared dwarf tapeworm (Hymenolepis nana); adverse effects occurred in 23.3% in both groups. In the Dominican Republic and elsewhere it has been used against intestinal worms for centuries. Lab studies attribute the effect mainly to ascaridole.",
+  "now": "In a 2001 randomised trial in 60 children in Huaraz, Peru, paico juice given for 3 days cleared Ascaris eggs in 86.7% of children, the same rate as a single dose of albendazole, and also cleared dwarf tapeworm (Hymenolepis nana); adverse effects occurred in 23.3% in both groups. In the Dominican Republic and elsewhere it has been used against intestinal worms for centuries. Lab studies attribute the effect mainly to ascaridole.",
+  "reason": "An earlier safety review removed the per-kilogram children's dose of this toxic plant from the preparations, where the entry now says 'No dose is given here'. The same dose was still printed in this summary. It is an accurate report of the trial, but it defeats that decision: the entry records deaths of young children from the plant.",
+  "severity": "safety",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/11818981/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11177892/",
+   "https://europepmc.org/article/PMC/PMC11177892",
+   "https://europepmc.org/article/PMC/PMC9773091"
+  ]
+ },
+ {
+  "id": "remedy:conus-magus",
+  "kind": "remedy",
+  "label": "Conus magus (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": "insufficient data",
+  "now": "avoid",
+  "reason": "The EU product information says ziconotide is not recommended during pregnancy or in women of childbearing potential not using contraception, and that animal studies have shown reproductive toxicity. 'Insufficient data' is true of human data but is softer than what the regulator says.",
+  "severity": "safety",
+  "sources": [
+   "https://www.ema.europa.eu/en/documents/product-information/prialt-epar-product-information_en.pdf",
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+   "https://europepmc.org/article/PMC/PMC11110537"
+  ]
+ },
+ {
+  "id": "remedy:conus-magus",
+  "kind": "remedy",
+  "label": "Conus magus (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.sideEffects[2]",
+  "was": "Meningitis from the infusion system (93% of patients with external devices in trials)",
+  "now": "Meningitis from the infusion system (3% of patients in trials; 38 of the 41 cases occurred with external devices)",
+  "reason": "The 93% in the FDA label is the share of meningitis cases that occurred with external infusion devices (38 of 41 cases), not the share of patients with external devices who developed meningitis. Meningitis occurred in 3% of ziconotide patients in trials (40 cases, plus one on placebo).",
+  "severity": "safety",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC2710384/",
+   "https://europepmc.org/article/PMC/PMC2710384"
+  ]
+ },
+ {
+  "id": "remedy:conus-magus",
+  "kind": "remedy",
+  "label": "Conus magus (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "CNS depressants (sedating medicines), including systemic baclofen, clonidine, bupivacaine and propofol",
+   "effect": "The FDA label links CNS depressants with more dizziness and confusion; the EU product information reports more sleepiness with systemic baclofen, clonidine, bupivacaine or propofol and discourages giving them at the same time.",
+   "severity": "moderate"
+  },
+  "reason": "This is the principal interaction in both the FDA label (section 7) and the EU product information (section 4.5), and the entry listed only intrathecal chemotherapy. The schema asks that sedatives always be checked.",
+  "severity": "safety",
+  "sources": [
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+   "https://www.ema.europa.eu/en/documents/product-information/prialt-epar-product-information_en.pdf",
+   "https://europepmc.org/article/PMC/PMC2710384"
+  ]
+ },
+ {
+  "id": "remedy:turbina-corymbosa",
+  "kind": "remedy",
+  "label": "Turbina corymbosa (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "sources[4].title",
+  "was": "Review of 'Plants of the Gods' (Schultes, Hofmann, Rätsch) and 'The Teachings of Don Juan'. Surg Neurol Int 2021",
+  "now": "'Plants of the Gods' and their hallucinogenic powers in neuropharmacology: a review of two books. Surg Neurol Int 2021",
+  "reason": "The address is right but the citation was a description, not the article's title. The article does support the statement it is cited for (it says Zapotec and Aztec people consumed the seeds of Turbina corymbosa, called ololiuqui).",
+  "severity": "citation",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8326085/",
+   "https://europepmc.org/article/PMC/PMC8326085"
+  ]
+ },
+ {
+  "id": "remedy:aconitum-carmichaelii",
+  "kind": "remedy",
+  "label": "Aconitum carmichaelii (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[4].summary",
+  "was": "Aconite is a leading cause of serious herbal poisoning: about 5,000 incidents have been reported in China and Hong Kong, at least 40 fatal cases (53 victims) were documented in China between 2003 and 2015, and in-hospital mortality in a review of cases was 5.5%. Recorded here as a hazard, not a use.",
+  "now": "Aconite is a leading cause of serious herbal poisoning: about 5,000 cases were reported worldwide between 2001 and 2010 (in China, Japan, Germany and elsewhere), at least 40 fatal cases (53 victims) were documented in mainland China between 2003 and 2015, and in-hospital mortality in a review of cases was 5.5%. Recorded here as a hazard, not a use.",
+  "reason": "The cited review gives the figure of about 5,000 as cases reported worldwide between 2001 and 2010, in China, Japan, Germany and other countries; its introduction says only that such incidents are reported 'especially' in China and Hong Kong. The entry gave the figure no period and confined it to China and Hong Kong.",
+  "severity": "precision",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13333762/",
+   "https://europepmc.org/article/PMC/PMC13333762",
+   "https://europepmc.org/article/PMC/PMC6215299",
+   "https://pubmed.ncbi.nlm.nih.gov/19514874/"
+  ]
+ },
+ {
+  "id": "remedy:aconitum-carmichaelii",
+  "kind": "remedy",
+  "label": "Aconitum carmichaelii (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "preparations[0].amount",
+  "was": "Chinese Pharmacopoeia (2025), as reported by Tan et al. 2026: processed fu zi 3–15 g per day, decocted first; chuan wu 1.5–3 g. Recorded for reference only; these limits lack exposure-response evidence and poisonings occur within practice.",
+  "now": "Chinese Pharmacopoeia (2025), as reported by Tan et al. 2026: processed fu zi 3–15 g per day, decocted first. For chuan wu, Tan et al. quote a recommended dose of 1.5–3 g from a Hong Kong review. Recorded for reference only; these limits lack exposure-response evidence and poisonings occur within practice.",
+  "reason": "The entry attributes both figures to the 2025 Chinese Pharmacopoeia as reported by Tan et al. In that review only the fu zi dose is attributed to the pharmacopoeia; the chuan wu figure appears as the recommended dose quoted from a Hong Kong review of poisonings. A dose of a lethal plant should carry the attribution its source gives.",
+  "severity": "citation",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC13333762/",
+   "https://europepmc.org/article/PMC/PMC13333762",
+   "https://europepmc.org/article/PMC/PMC8314510",
+   "https://europepmc.org/article/PMC/PMC6215299"
+  ]
+ },
+ {
+  "id": "remedy:senna-occidentalis",
+  "kind": "remedy",
+  "label": "Senna occidentalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": "insufficient data",
+  "now": "avoid",
+  "reason": "A reproductive study in pregnant rats found dead fetuses at both doses tested and concluded that the plant's use is not recommended during pregnancy; the same paper records its traditional use as an abortifacient. 'Insufficient data' is too soft for a plant the entry rates as toxic.",
+  "severity": "safety",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/19429356/",
+   "https://pubmed.ncbi.nlm.nih.gov/20138744/"
+  ]
+ },
+ {
+  "id": "remedy:hyssopus-officinalis",
+  "kind": "remedy",
+  "label": "Hyssopus officinalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": "insufficient data",
+  "now": "avoid",
+  "reason": "The entry's own toxicity text reports that hyssop might stimulate uterine contraction or menstruation, and consumer monographs advise that people who are or may become pregnant avoid it entirely. 'Insufficient data' understates this.",
+  "severity": "safety",
+  "sources": [
+   "https://www.webmd.com/vitamins/ai/ingredientmono-258/hyssop",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776447/",
+   "https://www.rxlist.com/supplements/hyssop.htm",
+   "https://europepmc.org/article/PMC/PMC8776447"
+  ]
+ },
+ {
+  "id": "remedy:hyssopus-officinalis",
+  "kind": "remedy",
+  "label": "Hyssopus officinalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "uses[0].summary",
+  "was": "In a randomised, placebo-controlled trial in Iran, 60 adults with mild-to-moderate asthma took hyssop syrup (equivalent to 6 g herb per 5 ml, twice daily) or sugar syrup for 4 weeks alongside usual treatment. Those with a productive cough improved in FEV1, peak flow, asthma control and wheezing; those with a dry cough got worse, and five stopped because of more coughing or breathlessness.",
+  "now": "In a randomised, placebo-controlled trial in Iran, 70 adults with mild-to-moderate asthma were enrolled and 60 completed 4 weeks of hyssop syrup (equivalent to 6 g herb per 5 ml, twice daily) or sugar syrup alongside usual treatment. In subgroups defined after the results were seen, those with a productive cough improved in FEV1, peak flow, asthma control and wheezing, while those with a dry cough got worse; five people on hyssop, all with a dry cough, stopped because of more coughing or breathlessness.",
+  "reason": "Two things in the trial report were not carried over. Seventy patients were enrolled and 60 completed; the five who stopped hyssop were among the ten lost, not among the 60. And the split into productive-cough and dry-cough patients was made a posteriori, after the results were known, which is weaker evidence than a planned comparison.",
+  "severity": "evidence",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11825080/",
+   "https://europepmc.org/article/PMC/PMC11825080"
+  ]
+ },
+ {
+  "id": "remedy:hyssopus-officinalis",
+  "kind": "remedy",
+  "label": "Hyssopus officinalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.toxicity",
+  "was": "Hyssop essential oil is one of a group of oils (with sage, thuja, pennyroyal, wormwood and others) known to cause seizures. Commercial essences of sage, hyssop, thuja and cedar caused eight human poisonings, mainly tonic-clonic convulsions. In rats hyssop oil produced subclinical brain spikes from 0.08 g/kg, convulsions above 0.13 g/kg and lethal status above 1.25 g/kg, with cumulative effects on repeated dosing; pinocamphone is the culprit. The herb in culinary amounts is considered relatively safe, but this is not established. A 2022 review notes very little research on hyssop in pregnancy and that it might stimulate uterine contraction or menstruation.",
+  "now": "Hyssop essential oil is one of a group of oils (with sage, thuja, pennyroyal, wormwood and others) known to cause seizures. Commercial essences of sage, hyssop, thuja and cedar caused eight human poisonings, mainly tonic-clonic convulsions. In rats hyssop oil produced subclinical brain spikes from 0.08 g/kg, convulsions above 0.13 g/kg and lethal status above 1.25 g/kg, with cumulative effects on repeated dosing; pinocamphone is the culprit. The herb in culinary amounts is considered relatively safe, but this is not established. A 2022 review notes very little research on hyssop in pregnancy and that it might stimulate uterine contraction or menstruation. The essential oil is not for home use.",
+  "reason": "The entry is rated 'significant risk' on account of the essential oil, a recognised convulsant, and gives a syrup dose. The house rule for such records is a plain statement that the dangerous preparation is not for home use; it was missing.",
+  "severity": "safety",
+  "sources": [
+   "https://pubmed.ncbi.nlm.nih.gov/7333081/",
+   "https://pubmed.ncbi.nlm.nih.gov/10460442/",
+   "https://www.rxlist.com/supplements/hyssop.htm"
+  ]
+ },
+ {
+  "id": "remedy:hyssopus-officinalis",
+  "kind": "remedy",
+  "label": "Hyssopus officinalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "history",
+  "was": "The name is derived from the Hebrew ezob, 'sacred herb'. Hippocrates mentions it, and Avicenna in the Canon of Medicine called lung disease, including asthma, its commonest use. In 1981 Millet and colleagues showed in rats that the convulsions caused by hyssop oil come from its ketone pinocamphone.",
+  "now": "The name comes through Latin from the Greek hyssopos, a word related to the Hebrew ezov (ezob). Hippocrates mentions it, and Avicenna in the Canon of Medicine called lung disease, including asthma, its commonest use. In 1981 Millet and colleagues showed in rats that the convulsions caused by hyssop oil come from its ketone pinocamphone.",
+  "reason": "The gloss 'sacred herb' comes from the cited review, which gives no authority for it, and I could find no dictionary support: Wiktionary derives the word through Latin from Greek and ultimately a Semitic source, with no such meaning, Wikipedia's articles say the Greek and Hebrew words share an origin that is not known, and ezov is simply the Hebrew name of a plant used in purification rites (generally identified as Syrian oregano, not this species). The derivation is kept; the unsupported meaning is dropped.",
+  "severity": "factual",
+  "sources": [
+   "https://en.wiktionary.org/wiki/hyssop",
+   "https://en.wikipedia.org/wiki/Ezov",
+   "https://en.wikipedia.org/wiki/Hyssopus_officinalis",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC8776447/",
+   "https://www.ahdictionary.com/word/search.html?q=hyssop",
+   "https://europepmc.org/article/PMC/PMC8776447"
+  ]
+ },
+ {
+  "id": "remedy:acalypha-indica",
+  "kind": "remedy",
+  "label": "Acalypha indica (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "compounds[0].name",
+  "was": "2-methylanthraquinone, tectoquinone and quinone",
+  "now": "2-methylanthraquinone (tectoquinone)",
+  "reason": "Tectoquinone and 2-methylanthraquinone are two names for one compound (PubChem CID 6773), so the entry listed it twice. The third item, 'quinone', is not in the cited case report, which says 'quinine'; neither reading could be confirmed for this plant, so it is dropped.",
+  "severity": "factual",
+  "sources": [
+   "https://pubchem.ncbi.nlm.nih.gov/compound/6773",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949590/",
+   "https://europepmc.org/article/PMC/PMC10949590"
+  ]
+ },
+ {
+  "id": "remedy:acalypha-indica",
+  "kind": "remedy",
+  "label": "Acalypha indica (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "compounds[0].note",
+  "was": "oxidant constituents blamed for haemolysis and methaemoglobinaemia in susceptible people",
+  "now": "oxidant anthraquinone blamed in the case reports for haemolysis and methaemoglobinaemia in susceptible people (the reports list it under both names)",
+  "reason": "Follows the correction to the compound's name: one constituent, not three.",
+  "severity": "factual",
+  "sources": [
+   "https://pubchem.ncbi.nlm.nih.gov/compound/6773",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949590/",
+   "https://europepmc.org/article/PMC/PMC10949590"
+  ]
+ },
+ {
+  "id": "remedy:acalypha-indica",
+  "kind": "remedy",
+  "label": "Acalypha indica (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "preparations[0].amount",
+  "was": "Pilot study (National Institute of Siddha, 2024): 2 g twice daily for 48 days.",
+  "now": "Pilot study (National Institute of Siddha, 2024): 2 g twice daily for 48 days. Recorded as what the study gave, not a dose for home use: eating the plant has caused severe haemolysis in people with G6PD deficiency, which in the reported cases was usually discovered only afterwards.",
+  "reason": "The entry is rated 'significant risk' and gives a daily amount with no statement that it is not for home use, which the house rule requires. The pilot study reports no screening for G6PD deficiency, and in the poisoning reports the deficiency was found only afterwards.",
+  "severity": "safety",
+  "sources": [
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC11953525/",
+   "https://pmc.ncbi.nlm.nih.gov/articles/PMC10949590/",
+   "https://europepmc.org/article/PMC/PMC11953525",
+   "https://europepmc.org/article/PMC/PMC10949590"
+  ]
+ },
+ {
+  "id": "remedy:strophanthus-kombe",
+  "kind": "remedy",
+  "label": "Strophanthus kombe (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": null,
+  "now": "avoid",
+  "reason": "The field was empty in a record rated toxic. The herbal monograph for strophanthus says it is unsafe in pregnancy. (The field does not exist in the record, so there is no previous value.)",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/supplements/strophanthus.htm",
+   "https://fachinfo.de/fi/pdf/020846/strophanthus-d4-sanum-fluessige-verduennung",
+   "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf"
+  ]
+ },
+ {
+  "id": "remedy:strophanthus-kombe",
+  "kind": "remedy",
+  "label": "Strophanthus kombe (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.breastfeeding",
+  "was": null,
+  "now": "avoid",
+  "reason": "The field was empty. The same monograph says strophanthus is unsafe while breast-feeding. (No previous value.)",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/supplements/strophanthus.htm",
+   "https://fachinfo.de/fi/pdf/020846/strophanthus-d4-sanum-fluessige-verduennung",
+   "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf"
+  ]
+ },
+ {
+  "id": "remedy:strophanthus-kombe",
+  "kind": "remedy",
+  "label": "Strophanthus kombe (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "quinine, quinidine and calcium supplements",
+   "effect": "Listed in the herbal monograph for strophanthus as combinations not to be taken, because of the risk of serious heart problems.",
+   "severity": "major"
+  },
+  "reason": "The entry listed only digoxin. The monograph rates these three as major interactions. RxList reproduces the Natural Medicines consumer monograph, the same text MedlinePlus carries for other herbs.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/supplements/strophanthus.htm",
+   "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf",
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+  ]
+ },
+ {
+  "id": "remedy:strophanthus-kombe",
+  "kind": "remedy",
+  "label": "Strophanthus kombe (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "medicines that lower potassium (diuretics, stimulant laxatives, corticosteroids)",
+   "effect": "Low potassium increases the toxicity of cardiac glycosides; the herbal monograph for strophanthus lists all three.",
+   "severity": "moderate"
+  },
+  "reason": "Potassium loss is the classic aggravating factor in cardiac glycoside poisoning and the monograph lists these medicines (each rated moderate); the entry had none of them.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/supplements/strophanthus.htm",
+   "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf",
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+  ]
+ },
+ {
+  "id": "remedy:convallaria-majalis",
+  "kind": "remedy",
+  "label": "Convallaria majalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "set",
+  "path": "safety.pregnancy",
+  "was": null,
+  "now": "avoid",
+  "reason": "The field was empty in a record rated toxic. The herbal monograph for lily of the valley says it is unsafe in pregnancy except under close medical supervision. (The field does not exist in the record, so there is no previous value.)",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+   "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf"
+  ]
+ },
+ {
+  "id": "remedy:convallaria-majalis",
+  "kind": "remedy",
+  "label": "Convallaria majalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "quinine, quinidine and calcium supplements",
+   "effect": "Herbal monographs list these as increasing the effect of lily-of-the-valley glycosides on the heart, with a risk of serious heart problems.",
+   "severity": "major"
+  },
+  "reason": "The entry listed digoxin and P-glycoprotein inhibitors only. Quinine and calcium are rated major in the Natural Medicines monograph, and quinidine and calcium are among the interactions reported from the Commission E monograph.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+   "https://www.altmeyers.org/en/naturopathy/convallariae-majalis-herba-144126",
+   "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf"
+  ]
+ },
+ {
+  "id": "remedy:convallaria-majalis",
+  "kind": "remedy",
+  "label": "Convallaria majalis (Apothecary)",
+  "batch": "remedy-004",
+  "date": "2026-11-30",
+  "op": "append",
+  "path": "safety.interactions",
+  "was": null,
+  "now": {
+   "with": "medicines that lower potassium (diuretics, stimulant laxatives, corticosteroids)",
+   "effect": "Low potassium increases the toxicity of cardiac glycosides; herbal monographs list all three for lily of the valley, and the Natural Medicines consumer monograph rates corticosteroids as a major interaction and the other two as moderate.",
+   "severity": "moderate"
+  },
+  "reason": "Potassium deficiency is a stated contraindication and these medicines are listed in both monographs consulted. Natural Medicines rates diuretics and stimulant laxatives moderate and corticosteroids major; the lower rating is given for the group.",
+  "severity": "safety",
+  "sources": [
+   "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+   "https://www.altmeyers.org/en/naturopathy/convallariae-majalis-herba-144126",
+   "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf",
+   "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+  ]
+ }
+]

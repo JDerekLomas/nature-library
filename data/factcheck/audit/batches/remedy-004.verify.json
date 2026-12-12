@@ -1,0 +1,562 @@
+{
+  "batch": "remedy-004",
+  "verifier": "naturalist (second check)",
+  "date": "2026-11-29",
+  "sourcesUnavailable": [
+    "cochranelibrary.com refused automated access (403), and the review's full text cannot be downloaded from PMC or Europe PMC; I read it through the page-fetch tool's verbatim quotations of the PMC page, which is a summarising tool, and say so in the note on that change.",
+    "The Commission E monograph for lily-of-the-valley herb was not read as a page: buecher.heilpflanzen-welt.de was down (503) and the Internet Archive's copy of Blumenthal's translation is a lending copy, so I saw only the full-text search extracts, together with the Altmeyers summary and an approved German package leaflet that repeats the monograph's interaction list.",
+    "drugs.com refused automated access (403); its coffee-senna monograph was seen only as a search-engine summary and is not counted as read.",
+    "WebMD's strophanthus page now redirects to an index; the RxList copy of the same Natural Medicines monograph was read instead, with two German product texts as independent support.",
+    "Kew's POWO, Index Fungorum, MycoBank, the OED, Etymonline and Merriam-Webster were not read (refused, or no usable address); names rest on iNaturalist, GBIF and the Catalogue of Life, and the hyssop etymology on the American Heritage Dictionary.",
+    "ncbi.nlm.nih.gov/books (StatPearls, LiverTox) served a browser-verification page.",
+    "The Chinese Pharmacopoeia was not opened; the aconite doses are as reported by three reviews."
+  ],
+  "changes": [
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "The rename is right under the house rule. iNaturalist's active taxon is Ganoderma sichuanense (it shows 'Ganoderma lingzhi' only as the common name), and GBIF and the Catalogue of Life both file G. lingzhi as a synonym of it; Du et al. 2023 sequenced the holotype of G. sichuanense and concluded G. lingzhi 'should be a later synonym'. To be changed with it by hand: the slug (shared with the codex sheet, which is still under Ganoderma lingzhi), synonyms[0] (now 'Ganoderma sichuanense (accepted name per Du et al. 2023)', to become Ganoderma lingzhi as the later synonym), and the last sentence of regulatory.notes, which then repeats the entry's own name. The uses rightly keep 'G. lucidum', the name the Cochrane review and NCI use. Index Fungorum and MycoBank were not reached by me either.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/480130",
+        "https://www.catalogueoflife.org/data/taxon/6JWNR",
+        "https://www.gbif.org/species/7690471",
+        "https://pubmed.ncbi.nlm.nih.gov/36983491/"
+      ]
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "iNaturalist's lineage and the Catalogue of Life both give Polyporaceae, against the entry, which is the house test for changing a family; GBIF agrees and so does the codex sheet. Ganodermataceae is still in wide use (Du et al. 2023 use it in their title), so this is a change of standard, not the correction of a mistake, and the corrections log should say so.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/480130",
+        "https://www.catalogueoflife.org/data/taxon/6JWNR",
+        "https://www.gbif.org/species/7690471",
+        "https://pubmed.ncbi.nlm.nih.gov/36983491/"
+      ]
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "The full text of the review settles the contradiction in its abstract (which prints P = 0.02 beside an interval of 0.90 to 2.51): the results section calls the pooled tumour response 'statistically insignificant (RR 1.50; 95% CI 0.90 to 2.51; P = 0.12)', and the analysis table gives 1.50 [0.90, 2.51]. The new wording is accurate, and 5 trials, 373 participants and quality of life in four studies also check. I read the full text through the page-fetch tool's verbatim quotations of the PMC page, not the raw page; the Cochrane Library itself refused access.",
+      "sources": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353236/",
+        "https://pubmed.ncbi.nlm.nih.gov/27045603/"
+      ]
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "NCI's sentence is 'There are no studies of G. lucidum with measured cancer outcomes', which is an absence of studies, not a measured null. The Cochrane abstract says 'No trial had recorded long-term survival rates', which is what the new text states.",
+      "sources": [
+        "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq",
+        "https://pubmed.ncbi.nlm.nih.gov/27045603/"
+      ]
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "n": 4,
+      "verdict": "confirmed",
+      "note": "Read on the NCI page: 'Medicinal mushrooms have been approved adjuncts to standard cancer treatments in Japan and China for more than 30 years' is in the introduction and is about mushrooms as a group; of reishi it says it 'is used by contemporary Chinese physicians to support immune function in patients undergoing chemotherapy or radiation therapy'. The new text reports both accurately. The same page says the FDA has not approved medicinal mushrooms for any condition, which fits 'a supplement elsewhere'.",
+      "sources": [
+        "https://www.cancer.gov/about-cancer/treatment/cam/hp/mushrooms-pdq"
+      ]
+    },
+    {
+      "id": "remedy:dysphania-ambrosioides",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "The abstract confirms every figure kept (60 children, 3 consecutive days, 86.7%, Hymenolepis nana, 23.3% adverse effects in both groups) and the dose removed (1 ml/kg under 10 kg, 2 ml/kg above). Removing a true figure is justified here: it is a per-kilogram children's dose of a plant with recorded child deaths (a 4-year-old dead within six hours; a 6-month-old), and the earlier safety review had already taken it out of the preparation, where the entry now says 'No dose is given here'. The remaining sentence is accurate.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/11818981/",
+        "https://europepmc.org/article/PMC/PMC11177892",
+        "https://europepmc.org/article/PMC/PMC9773091"
+      ]
+    },
+    {
+      "id": "remedy:conus-magus",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "EU product information, section 4.6, read in the PDF: 'Studies in animals have shown reproductive toxicity' and 'Ziconotide is not recommended during pregnancy and in women of childbearing potential not using contraception'. An independent review (Lin et al. 2024) says the same ('not recommended for use in ... pregnant women'). The current FDA label is milder (human data insufficient; no embryo-fetal toxicity in rats and rabbits at high multiples of the human dose), so the two regulators differ, and 'avoid' is the schema value that matches the stricter one. The reason given is correctly attributed to the EU text.",
+      "sources": [
+        "https://www.ema.europa.eu/en/documents/product-information/prialt-epar-product-information_en.pdf",
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+        "https://europepmc.org/article/PMC/PMC11110537"
+      ]
+    },
+    {
+      "id": "remedy:conus-magus",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "FDA label, section 5.2: meningitis 'occurred in 3% (40) of patients in the PRIALT group ... and 1% (1 case) of patients in the placebo group', and occurred 'in 38 out of 41 patients (93%)' with external devices. The 41 are the meningitis cases (40 + 1), so the 93% is the share of cases, as the first researcher says; a separate safety review reads it the same way ('93% cases (38/41) occurring with external infusion systems'). Small imprecision left in the new text, not enough to amend: the 3% is of ziconotide-treated patients, and one of the 41 cases was on placebo.",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+        "https://europepmc.org/article/PMC/PMC2710384"
+      ]
+    },
+    {
+      "id": "remedy:conus-magus",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Both labels read. FDA section 7: 'The use of drugs with CNS-depressant activities may be associated with an increased incidence of CNS adverse reactions such as dizziness and confusion'. EU section 4.5: 'An increased incidence of somnolence has been observed when ziconotide is administered concomitantly with systemic baclofen, clonidine, bupivacaine or propofol thus for the time being their simultaneous use is discouraged'. The new element reports both faithfully. Bupivacaine is a local anaesthetic, not a sedative, but the EU text groups it with the others for sleepiness and the effect line says so.",
+      "sources": [
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1",
+        "https://www.ema.europa.eu/en/documents/product-information/prialt-epar-product-information_en.pdf",
+        "https://europepmc.org/article/PMC/PMC2710384"
+      ]
+    },
+    {
+      "id": "remedy:turbina-corymbosa",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Right under the house rule: iNaturalist's active taxon is Ipomoea corymbosa and its Turbina corymbosa is inactive; GBIF agrees. The Catalogue of Life still accepts Turbina corymbosa with Ipomoea corymbosa as the synonym, so the registries are split and the corrections log should present this as following the house standard. Kew's POWO was not read. To be changed with it by hand: the slug, synonyms[0] ('Ipomoea corymbosa' becomes 'Turbina corymbosa'), and the first sentence of regulatory.notes ('GBIF treats Turbina corymbosa as a synonym ... the familiar name is kept here'). The title of sources[5] stays true as it is. Lentz et al. 2024, the entry's main source, use Ipomoea corymbosa.",
+      "sources": [
+        "https://www.inaturalist.org/taxa/945610",
+        "https://www.gbif.org/species/5341706",
+        "https://www.catalogueoflife.org/data/taxon/59MNL",
+        "https://europepmc.org/article/PMC/PMC11051596"
+      ]
+    },
+    {
+      "id": "remedy:turbina-corymbosa",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Europe PMC registers PMC8326085 as '“Plants of the Gods” and their hallucinogenic powers in neuropharmacology — A review of two books', Surgical Neurology International 2021, and the article does say the Zapotec and Aztec consumed the seeds of Turbina corymbosa (ololiuqui). It is a book review, so a weak source for the Zapotec statement, but the title correction is right.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC8326085"
+      ]
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "Tan et al. give the figure twice: loosely in the introduction ('about 5,000 ... especially in China and Hong Kong') and precisely later ('Between 2001 and 2010, around 5,000 aconite poisoning cases were reported worldwide, spanning countries like China, Japan, Germany, and others (Yang M. et al., 2018)'). I opened Yang et al. 2018, which says the same and also gives 'Mainland China, at least 40 single or multi-person cases of fatal aconite poisoning ... between 2003 and 2015, involving 53 victims'. The 5.5% in-hospital mortality is in Chan 2009. The new sentence is accurate throughout.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC13333762",
+        "https://europepmc.org/article/PMC/PMC6215299",
+        "https://pubmed.ncbi.nlm.nih.gov/19514874/"
+      ]
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "In Tan et al. only the fu zi dose is attributed to the pharmacopoeia ('Based on the ChP, the safe clinical dosage of Fuzi is 3–15 g/person/day, provided that it is decocted first (Chinese Pharmacopoeia Commission, 2025)'); the chuan wu figure appears once, as the recommended dose quoted from Chan's Hong Kong review ('recommended doses: Chuanwu = 1.5–3g, Fuzi = 3–15 g'). An independent review (Chan, Wang & Feng 2021) gives the same 1.5–3 g for chuan wu from the traditional materia medica, so the figure itself is sound and only its attribution was wrong. The Chinese Pharmacopoeia itself was not opened by either of us.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC13333762",
+        "https://europepmc.org/article/PMC/PMC8314510",
+        "https://europepmc.org/article/PMC/PMC6215299"
+      ]
+    },
+    {
+      "id": "remedy:senna-occidentalis",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "The rat study's abstract says dead fetuses were found at both 250 and 500 mg/kg, that the plant has been used 'as a potent abortifacient', and that its use 'is not recommended during pregnancy'. Independent support: in pregnant goats fed the seeds at 4% of the ration, two had fetal resorption and one dam died (Barbosa-Ferreira et al. 2011). A web search also surfaced the Drugs.com monograph as advising 'avoid use' in pregnancy, but that site refuses automated reading and I did not read it. 'avoid' fits; the rat study did not find significant differences in the other reproductive measures, so 'contraindicated' would overstate it. Breastfeeding remains 'insufficient data' with no source found.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/19429356/",
+        "https://pubmed.ncbi.nlm.nih.gov/20138744/"
+      ]
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "WebMD: 'People who are pregnant or may become pregnant should avoid hyssop entirely. Hyssop may cause the uterus to contract'. The Natural Medicines consumer monograph, as reproduced by RxList and not cited by the first researcher, is stronger: 'It is UNSAFE to use hyssop during pregnancy because it might cause the uterus to contract or start menstruation. These effects could lead to a miscarriage.' The 2022 review says the same of uterine contraction. These are precautionary statements (the review itself says there is 'very little research on how hyssop products may affect pregnancy'), so 'avoid' is the right value and not 'contraindicated'.",
+      "sources": [
+        "https://www.webmd.com/vitamins/ai/ingredientmono-258/hyssop",
+        "https://www.rxlist.com/supplements/hyssop.htm",
+        "https://europepmc.org/article/PMC/PMC8776447"
+      ]
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Full text of the trial: 'A total number of 102 patients were assessed and 70 were enrolled in the study. Among them, 60 participants completed the study. Considering the study results, a posteriori subgrouping was also applied.' In the drug group 'four patients were excluded for worsened coughing and one for increased dyspnea', and 'Five participants in this group (all with dry cough)' stopped. The abstract's '60 ... were randomized' is the completers. The dose (6 g of herb per 5 ml, twice daily, 4 weeks) and the outcome measures also check. The new wording is accurate and makes the evidence no stronger than it is.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC11825080"
+      ]
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "Everything carried over checks against Millet et al. 1981 (eight human poisonings from essences of sage, hyssop, thuja and cedar; 0.08, 0.13 and 1.25 g/kg in rats; cumulative effect; pinocamphone) and Burkhard et al. 1999. The added sentence is the house statement for a record rated 'significant risk', and it has a source of its own: the Natural Medicines monograph says 'do not use the oil product because it has caused seizures in some people'.",
+      "sources": [
+        "https://pubmed.ncbi.nlm.nih.gov/7333081/",
+        "https://pubmed.ncbi.nlm.nih.gov/10460442/",
+        "https://www.rxlist.com/supplements/hyssop.htm"
+      ]
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "Checked against a dictionary, as the first researcher asked. American Heritage Dictionary, 5th edition: 'Middle English ysope, from Old English ȳsōpe, from Latin hȳsōpum, hyssōpus, from Greek hussōpos, probably of Semitic origin; akin to Aramaic 'ezobā.' Wiktionary gives the same route (Latin, from Greek, of Semitic origin), and Wikipedia's article on ezov says the Septuagint renders the Hebrew word as hyssopos and that the two share an origin. Nothing I opened gives ezov the meaning 'sacred herb'; it is a plant name, and the gloss appears in the cited review without authority. The new sentence is sound ('related to' claims no more than the dictionaries do). The OED, Etymonline and Merriam-Webster were not readable for me either.",
+      "sources": [
+        "https://www.ahdictionary.com/word/search.html?q=hyssop",
+        "https://en.wiktionary.org/wiki/hyssop",
+        "https://en.wikipedia.org/wiki/Ezov",
+        "https://europepmc.org/article/PMC/PMC8776447"
+      ]
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "PubChem CID 6773 is 2-methylanthraquinone (2-methylanthracene-9,10-dione) with 'Tectoquinone' among its synonyms, so the entry named one compound twice. The case report's third item is 'quinine', not 'quinone' ('Three constituents, namely quinine, 2-methyl anthraquinone, and tectoquinone have oxidative properties'); neither word is supported for this plant by anything opened, so dropping it is the conservative course. Apply together with change 1.",
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/6773",
+        "https://europepmc.org/article/PMC/PMC10949590"
+      ]
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Follows change 0 and should be applied with it (it speaks of one anthraquinone 'under both names', which only reads correctly beside the corrected compound name). The case report does blame these constituents for 'acute intravascular oxidative haemolysis and methaemoglobinaemia in susceptible individuals'.",
+      "sources": [
+        "https://pubchem.ncbi.nlm.nih.gov/compound/6773",
+        "https://europepmc.org/article/PMC/PMC10949590"
+      ]
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "n": 2,
+      "verdict": "amended",
+      "now": "Pilot study (National Institute of Siddha, 2024): 2 g twice daily for 48 days. Recorded as what the study gave, not a dose for home use: eating the plant has caused severe haemolysis in people with G6PD deficiency, which in the reported cases was usually discovered only afterwards.",
+      "note": "The addition is right and needed: the pilot study gave 2 g twice daily for 48 days, reports no G6PD screening, and the entry is rated 'significant risk'. One clause is amended. 'G6PD deficiency, which is usually undiagnosed beforehand' reads as a general statement about the condition, which neither source makes (the case report says only that most people with it have no symptoms until an oxidant exposure). What the reports do say is that the deficiency was found after the episode ('resulting in the subsequent discovery of G6PD deficiency'), and that is the wording the entry already uses under contraindications. The amended clause says that and no more; the warning is as strong as before.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC11953525",
+        "https://europepmc.org/article/PMC/PMC10949590"
+      ]
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "RxList, read in full: 'It's UNSAFE to use strophanthus if you are pregnant. It might make the uterus contract, and this could cause a miscarriage.' The page is the Natural Medicines Comprehensive Database consumer monograph. Independent support from a regulator-approved text: the German product information for Strophanthus D4 Sanum (S. gratus, a 1:10,000 dilution) lists pregnancy and breastfeeding under contraindications, and the leaflet for Strophanthus-Hevert allows use in pregnancy and breastfeeding only after consulting a doctor. 'avoid' is the right value for a record whose only contraindication is 'Any self-medication'. The monograph should be added to the record's sources list, which the findings do not do.",
+      "sources": [
+        "https://www.rxlist.com/supplements/strophanthus.htm",
+        "https://fachinfo.de/fi/pdf/020846/strophanthus-d4-sanum-fluessige-verduennung",
+        "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf"
+      ]
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "RxList: 'It's also UNSAFE to use strophanthus if you are breast-feeding.' The German product information for Strophanthus D4 Sanum contraindicates it in breastfeeding. Same single consumer monograph as change 0, with the same German corroboration.",
+      "sources": [
+        "https://www.rxlist.com/supplements/strophanthus.htm",
+        "https://fachinfo.de/fi/pdf/020846/strophanthus-d4-sanum-fluessige-verduennung",
+        "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf"
+      ]
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "n": 2,
+      "verdict": "confirmed",
+      "note": "RxList rates calcium supplements, quinidine and quinine each 'Major: Do not take this combination', with 'might cause serious heart problems' for the last two; the new element reports that accurately and says where it comes from. Independent support for two of the three: the approved leaflet for Strophanthus-Hevert warns that quinidine, and medicines that raise blood calcium such as calcium injections, can increase both wanted and unwanted effects; the digoxin label warns that calcium given rapidly by vein 'can produce serious arrhythmias in digitalized patients' and lists quinidine and quinine as raising digoxin levels. Quinine rests on the consumer monograph and on the digoxin analogy only. 'The herbal monograph' is the Natural Medicines consumer monograph as reproduced by RxList; the editor should add it to the record's sources so the attribution can be followed.",
+      "sources": [
+        "https://www.rxlist.com/supplements/strophanthus.htm",
+        "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf",
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+      ]
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "n": 3,
+      "verdict": "confirmed",
+      "note": "RxList lists corticosteroids, stimulant laxatives and diuretics for strophanthus, each rated moderate, each on the ground of potassium loss. The Strophanthus-Hevert leaflet names the same three (potassium-losing diuretics, laxatives, long-term cortisone-type medicines) and asks for medical advice in potassium deficiency; the digoxin label says hypokalaemia 'may predispose to digoxin toxicity'. Accurate as written.",
+      "sources": [
+        "https://www.rxlist.com/supplements/strophanthus.htm",
+        "https://www.medikamente-per-klick.de/images/ecommerce/02/07/02077685_1970-01_de_s.pdf",
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+      ]
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "n": 0,
+      "verdict": "confirmed",
+      "note": "RxList: 'Don't self-medicate with lily-of-the-valley if you are pregnant. It is UNSAFE to use unless you are under close medical supervision.' An approved German leaflet for a medicine containing Convallaria (Convallocor Hevert, 2013) says it should be used in pregnancy and breastfeeding only after consulting a doctor, for want of documented experience. 'avoid' matches both. The same leaflet covers breastfeeding, which the findings leave empty; see 'missed'.",
+      "sources": [
+        "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+        "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf"
+      ]
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "n": 1,
+      "verdict": "confirmed",
+      "note": "Quinine and calcium are each rated 'Major: Do not take this combination' in the Natural Medicines monograph on RxList (quinidine is not in it). Quinidine and calcium come from the Commission E monograph: Altmeyers reports its interactions as 'quinidine, calcium, saluretics, laxatives, glucocorticoids'; the approved leaflet for Convallocor Hevert, a medicine containing Convallaria, repeats that list word for word and adds caution with intravenous calcium; and the Internet Archive's full-text search of Blumenthal's translation of the Commission E monographs and of Kraft's Pocket Guide to Herbal Medicine returns the same list in books that carry the lily-of-the-valley monograph (search extracts only: I could not see the pages, so I cannot say from them alone that the list stands under this herb). So 'herbal monographs list these' is true of the sources taken together, and the major rating is the consumer monograph's.",
+      "sources": [
+        "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+        "https://www.altmeyers.org/en/naturopathy/convallariae-majalis-herba-144126",
+        "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf"
+      ]
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "n": 2,
+      "verdict": "amended",
+      "now": {
+        "with": "medicines that lower potassium (diuretics, stimulant laxatives, corticosteroids)",
+        "effect": "Low potassium increases the toxicity of cardiac glycosides; herbal monographs list all three for lily of the valley, and the Natural Medicines consumer monograph rates corticosteroids as a major interaction and the other two as moderate.",
+        "severity": "moderate"
+      },
+      "note": "Right in substance: all three are in the Natural Medicines monograph and in the Commission E list (saluretics, laxatives, long-term glucocorticoids), and the Convallocor Hevert leaflet repeats them. But the consumer monograph rates corticosteroids 'Major: Do not take this combination' for lily of the valley, and the proposed element gave the whole group 'moderate' without saying so, which is one step softer than its own source for one of the three. The amended effect line states the ratings; the group stays 'moderate', which is the rating of the other two and of all three in the same publisher's strophanthus monograph.",
+      "sources": [
+        "https://www.rxlist.com/lily-of-the-valley/supplements.htm",
+        "https://www.altmeyers.org/en/naturopathy/convallariae-majalis-herba-144126",
+        "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf",
+        "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=d91e3646-4c63-4512-ab22-db39c085c4dc"
+      ]
+    }
+  ],
+  "spotChecks": [
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "claim": "safety.sideEffects[2]: 'Liver injury has been reported with powdered reishi, including one fatal case'",
+      "result": "holds",
+      "note": "MSK: 'Hepatoxicity: With the use of powdered reishi mushroom, leading to death in one instance', citing among others Wanmuang et al. 2007, 'Fatal fulminant hepatitis associated with Ganoderma lucidum (Lingzhi) mushroom powder'.",
+      "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "claim": "safety.interactions: anticoagulants and antiplatelet drugs (bleeding), and immunosuppressants, both 'moderate'",
+      "result": "holds",
+      "note": "MSK lists 'Anticoagulants / Antiplatelets: Reishi can increase the risk of bleeding' and 'Immunosuppressants: Reishi can enhance immune response'. MSK also lists a theoretical interaction with chemotherapy that relies on free radicals and laboratory inhibition of CYP2E1, 1A2 and 3A, 'clinical relevance not known'; their absence from the entry is not an error.",
+      "source": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/reishi-mushroom"
+    },
+    {
+      "id": "remedy:ganoderma-lingzhi",
+      "claim": "uses[0], uses[1]: '5 trials, 373 participants'; quality of life better in four studies; CD3, CD4 and CD8 up by 2–4 percentage points",
+      "result": "holds",
+      "note": "Review: 'A total of five RCTs with 373 subjects'; four studies for quality of life; CD3 +3.91%, CD4 +3.05%, CD8 +2.02%.",
+      "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6353236/"
+    },
+    {
+      "id": "remedy:dysphania-ambrosioides",
+      "claim": "uses[3] and safety.toxicity: a 4-year-old given four cups of infusion plus a whole-body poultice for fever died within hours; a 6-month-old infant also died",
+      "result": "holds",
+      "note": "Case report: '4 cups orally as an infusion', applied 'all over the body as a cataplasm', symptoms four hours after ingestion, 'leading to her death in less than six hours'; and 'a case of toxic encephalopathy in a six-month-old infant, with fatal evolution'.",
+      "source": "https://europepmc.org/article/PMC/PMC11177892"
+    },
+    {
+      "id": "remedy:dysphania-ambrosioides",
+      "claim": "regulatory.notes: Moroccan Poison Control Centre ranked it fourth among plant causes of poisoning deaths, 2009–2020 (6%)",
+      "result": "holds",
+      "note": "'death from Dysphania ambrosioides was ranked fourth (6%) in the distribution of cases of death by plants and traditional pharmacopeia products between 2009 and 2020'.",
+      "source": "https://europepmc.org/article/PMC/PMC11177892"
+    },
+    {
+      "id": "remedy:dysphania-ambrosioides",
+      "claim": "safety.contraindications: pregnancy and breastfeeding, children under 3, liver or kidney disease",
+      "result": "holds",
+      "note": "Dagni et al.: 'contraindicated during pregnancy and breastfeeding for infants under three, and adult patients who are distressed or suffer from liver or renal illnesses'. The sentence is about the essential oil; the entry applies it to the plant, which errs on the safe side.",
+      "source": "https://europepmc.org/article/PMC/PMC9773091"
+    },
+    {
+      "id": "remedy:conus-magus",
+      "claim": "safety.sideEffects[0] and contraindications[0]: hallucinations 12%; contraindicated with a pre-existing history of psychosis; may cause or worsen depression with suicide risk",
+      "result": "holds",
+      "note": "FDA label 5.1: 'hallucinations (12%), paranoid reactions (3%) ... delirium (2%), psychosis (1%)'; 'contraindicated in patients with a pre-existing history of psychosis'; 'may cause or worsen depression with the risk of suicide'. The EU text additionally contraindicates it after a suicide attempt or suicidal ideation on ziconotide, which the entry's contraindications do not list.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1"
+    },
+    {
+      "id": "remedy:conus-magus",
+      "claim": "regulatory.drug: FDA label starts at no more than 2.4 µg/day, maximum 19.2 µg/day by day 21",
+      "result": "holds",
+      "note": "'Initiate PRIALT at no more than 2.4 mcg/day (0.1 mcg/hr) ... up to a recommended maximum of 19.2 mcg/day (0.8 mcg/hr) by Day 21.' The EU maximum is 21.6 µg/day; the entry attributes its figure to the FDA.",
+      "source": "https://dailymed.nlm.nih.gov/dailymed/lookup.cfm?setid=b025d8ed-937d-4597-9ad1-0b2f6e0ee5b1"
+    },
+    {
+      "id": "remedy:conus-magus",
+      "claim": "uses[0], history: three placebo-controlled studies in 589 patients; EU authorisation 21 February 2005; exceptional circumstances ended 2014",
+      "result": "holds",
+      "note": "EMA page: 'compared with placebo ... in 589 patients ... in three main studies'; authorisation issued 21/02/2005; exceptional circumstances 'ended on 17 January 2014'. The pain-score figures (74 to 35 mm and so on) were not re-read by me.",
+      "source": "https://www.ema.europa.eu/en/medicines/human/EPAR/prialt"
+    },
+    {
+      "id": "remedy:turbina-corymbosa",
+      "claim": "summary, safety: 'LSA can cause psychosis, high blood pressure and hospitalisation'; variable seed content makes doses unpredictable",
+      "result": "holds",
+      "note": "Castro et al.: 'Severe adverse outcomes, such as psychosis, hypertension, and hospitalization, have also been documented'; about 12% of 219 patients needed medical attention; 'variability in dosing and misinformation on digital platforms heighten the risks'. safety.pregnancy 'contraindicated' has no source in the record (the review does not mention pregnancy); it is the cautious value for an ergot alkaloid and I leave it.",
+      "source": "https://europepmc.org/article/PMC/PMC12286086"
+    },
+    {
+      "id": "remedy:turbina-corymbosa",
+      "claim": "uses[0]: LSA prevented cluster-headache attacks in some, 'e.g. 20% of 108 respondents'; no controlled trials",
+      "result": "holds",
+      "note": "'A total of 108 patients from the cluster headache (CH) clinic websites'; 'LSA used as a preventive medication for CH; 20% found it effective'; the review stresses the data are observational and self-reported.",
+      "source": "https://europepmc.org/article/PMC/PMC12286086"
+    },
+    {
+      "id": "remedy:turbina-corymbosa",
+      "claim": "traditions[1], history: DNA of the plant in a Late Preclassic deposit beneath a ballcourt at Yaxnohcah; first archaeological evidence from a Maya context; chili linked to divination; coaxihuitl 'snake plant'",
+      "result": "holds",
+      "note": "Lentz et al.: deposit 'beneath the end field of a Late Preclassic ballcourt'; xtabentun 'is reported here from Maya archaeological contexts for the first time'; 'the Aztecs, who called it coaxihuitl or snake plant'; chili and xtabentun 'both used ... in divination ceremonies'. The gloss 'round things' for ololiuhqui is not in this paper and was not checked by me.",
+      "source": "https://europepmc.org/article/PMC/PMC11051596"
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "claim": "safety.toxicity: death from refractory ventricular arrhythmia or asystole; in-hospital mortality 5.5%; atropine, amiodarone or flecainide, cardiopulmonary bypass",
+      "result": "holds",
+      "note": "Chan 2009: 'The main causes of death are refractory ventricular arrhythmias and asystole and the overall in-hospital mortality is 5.5%'; 'atropine should be used to treat bradycardia'; 'amiodarone and flecainide are reasonable first-line treatment'; early cardiopulmonary bypass in refractory cases.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/19514874/"
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "claim": "safety.interactions[0]: ethanol speeds absorption; medicinal liquors the most frequent exposure route (62%)",
+      "result": "holds",
+      "note": "Tan et al.: 'consumption of medicinal liquors containing aconitine was the most frequently reported (62%) exposure route ... as ethanol can prompt aconitine absorption into the blood'.",
+      "source": "https://europepmc.org/article/PMC/PMC13333762"
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "claim": "safety.contraindications[0]: 'Pregnancy (Chinese and Taiwanese pharmacopoeias; classical texts record abortion)'",
+      "result": "fails",
+      "note": "The safety position is sound, but the attribution is stronger than the source: Tan et al. say both pharmacopoeias 'advise caution against the use of processed Fuzi during pregnancy', not that they contraindicate it. A separate review does say physicians 'should avoid administering Aconitum drugs to pregnant women'. The first researcher saw this, listed it as unverified and left it, so it did not pass unnoticed; I list it under 'missed' as a matter of precision only.",
+      "source": "https://europepmc.org/article/PMC/PMC13333762"
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "claim": "history, contraindications[4]: 12 fatal cases published 1992–2011 (poor processing, excess doses, short boiling); aconite absorbed through the skin has caused fatal poisoning",
+      "result": "holds",
+      "note": "Both Chan 2012 abstracts say exactly this ('12 fatal cases ... during 1992 and 2011'; 'aconite tincture and raw aconite roots can be absorbed through the skin ... to cause fatal and non-fatal aconite poisoning').",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/23121891/"
+    },
+    {
+      "id": "remedy:senna-occidentalis",
+      "claim": "safety.children: 'Eating 6–7 pods (250–300 seeds) may cause severe illness, and a child's cupped handful may be fatal'; each of the three children had a sibling who died at home",
+      "result": "holds",
+      "note": "'consumption of 6–7 pods (250–300 seeds) may cause severe symptoms and consumption of seeds equal to cupped hand of a child may be fatal'; 'All cases had a history of sibling death at home.'",
+      "source": "https://europepmc.org/article/PMC/PMC6020631"
+    },
+    {
+      "id": "remedy:senna-occidentalis",
+      "claim": "safety.children, safety.toxicity: mortality up to 76%; death within 48 hours, usually from cardiovascular collapse; no antidote; all parts poisonous",
+      "result": "holds",
+      "note": "Ish et al.: 'almost exclusively in children, with up to 76% mortality'; 'death within 48 hours in most cases, usually due to cardiovascular collapse'; 'All parts of this plant are poisonous'; 'There is no antidote'. The report's patient is a 75-year-old woman with knee osteoarthritis; I did not re-read the passage on the two weeks of leaves or the autopsy.",
+      "source": "https://europepmc.org/article/PMC/PMC6658039"
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "claim": "safety.toxicity: eight human poisonings from essences of sage, hyssop, thuja and cedar; rat thresholds 0.08, 0.13 and 1.25 g/kg; cumulative effect; pinocamphone",
+      "result": "holds",
+      "note": "All in Millet et al. 1981 as stated (the rat doses were given by injection, which the entry does not say).",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/7333081/"
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "claim": "safety.children, read as the entry's statement of the risk to children: one case of generalised tonic status after convulsant essential oils, and nothing more",
+      "result": "fails",
+      "note": "The case is reported accurately (Burkhard et al.: two adults and one child, the child with 'a generalized tonic status' and a less favourable course), but the field stops short of what the consumer monographs say of hyssop itself: Natural Medicines (RxList) says 'It's UNSAFE to give hyssop to children. Convulsions were reported in a child who took 2-3 drops of hyssop oil over several days', and WebMD says children should avoid hyssop products. The same monograph says to avoid use while breastfeeding, where the entry has 'insufficient data'. Listed under 'missed'.",
+      "source": "https://www.rxlist.com/supplements/hyssop.htm"
+    },
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "claim": "compounds[0].note: liver metabolites of the pinanones act as GABA-A receptor antagonists",
+      "result": "holds",
+      "note": "Sharifi-Rad et al., citing Höld et al.: the metabolites 'exhibited reduced toxicity but also acted as GABAA receptor antagonists'.",
+      "source": "https://europepmc.org/article/PMC/PMC8776447"
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "claim": "safety.children: an 8-year-old boy with severe haemolysis and methaemoglobinaemia, oxygen saturation 65%, after the leaf salad",
+      "result": "holds",
+      "note": "'oxygen saturation by peripheral pulse oximetry reading of 65% while breathing room air'; methaemoglobin 30% in the child; salad of shredded leaves and grated coconut for nasal congestion.",
+      "source": "https://europepmc.org/article/PMC/PMC10949590"
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "claim": "safety.toxicity, regulatory.notes: onset 15 minutes to 4 hours in a case series; one death (70-year-old man with heart and lung disease); reports from South India, Sri Lanka, Malaysia and Thailand, mostly Sri Lanka",
+      "result": "holds",
+      "note": "All three statements are in the discussion of the case report, in those terms.",
+      "source": "https://europepmc.org/article/PMC/PMC10949590"
+    },
+    {
+      "id": "remedy:acalypha-indica",
+      "claim": "safety.toxicity: one Thai man had only transiently low G6PD activity that normalised after 4 months",
+      "result": "holds",
+      "note": "'The G6PD level, however, returned to normal after 4 months of follow-up'; tested negative for the common South-East Asian mutations.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/35232731/"
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "claim": "uses[0]: double-blind crossover trial, 22 patients with advanced heart failure from dilated cardiomyopathy, daily intravenous k-strophanthin for 3 months; exercise oxygen uptake improved on k-strophanthin, not on digoxin",
+      "result": "holds",
+      "note": "Abstract: 22 patients, k-strophanthin 0.125 mg intravenously or digoxin 0.25 mg by mouth daily in two 3-month periods, double-blind, crossover; cardiac index and ejection fraction at rest rose with both; peak oxygen consumption rose by 1.4 ml/min/kg on k-strophanthin and not on digoxin.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/8001300/"
+    },
+    {
+      "id": "remedy:strophanthus-kombe",
+      "claim": "traditions[0]: range of S. kombe from south-eastern Kenya and eastern Tanzania to the Caprivi Strip, Botswana, Zimbabwe and Mozambique; strophanthidin in a 7,000-year-old arrow poison from Kruger Cave",
+      "result": "holds",
+      "note": "The Kruger Cave paper gives that range for S. kombe and S. speciosus together (adding south-eastern South Africa); GBIF's checklist distribution for S. kombe alone (Kenya, Tanzania, Zambia, Malawi, Zimbabwe, Mozambique, Namibia's Caprivi Strip, Botswana, Limpopo) bears the entry out. The paper detected 'traces of ... strophanthidin' in the 7,000-year-old femur quiver and says neither Strophanthus species grows near the cave.",
+      "source": "https://europepmc.org/article/PMC/PMC11699280"
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "claim": "traditions[1], safety.toxicity: digoxin-specific antibody fragments do not bind convallatoxin; 'Digoxin Fab antidote is unlikely to work'",
+      "result": "holds",
+      "note": "Fink et al.: 'Convallatoxin demonstrated no binding by digoxin immune Fab' and neutralisation 'is unlikely to provide therapeutic benefit'. This is one laboratory study; the entry's wording ('unlikely') matches it.",
+      "source": "https://pubmed.ncbi.nlm.nih.gov/24980812/"
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "claim": "safety.children, lookalikes, toxicity: most frequent source of plant poisoning in children in Finland; leaves confused with wild garlic and alpine leek; pets have died from vase water; serious harm rare in adults",
+      "result": "holds",
+      "note": "All four statements are in one paragraph of the 2021 paper, each with its own reference (the Finnish finding dates from 1996).",
+      "source": "https://europepmc.org/article/PMC/PMC8604113"
+    }
+  ],
+  "missed": [
+    {
+      "id": "remedy:hyssopus-officinalis",
+      "path": "safety.children",
+      "problem": "The field reports one case and gives no position on children. The Natural Medicines consumer monograph (as reproduced by RxList) says 'It's UNSAFE to give hyssop to children. Convulsions were reported in a child who took 2-3 drops of hyssop oil over several days'; WebMD says children should avoid hyssop products because the seizure-causing effect appears stronger in them. The same monograph says of breastfeeding 'Stay on the safe side and avoid use', while safety.breastfeeding is 'insufficient data'; the first researcher raised pregnancy to 'avoid' on this kind of source and left these two as they were.",
+      "sources": [
+        "https://www.rxlist.com/supplements/hyssop.htm",
+        "https://www.webmd.com/vitamins/ai/ingredientmono-258/hyssop"
+      ],
+      "severity": "safety"
+    },
+    {
+      "id": "remedy:aconitum-carmichaelii",
+      "path": "safety.contraindications[0]",
+      "problem": "Attribution stronger than the source. The entry reads 'Pregnancy (Chinese and Taiwanese pharmacopoeias; classical texts record abortion)'; Tan et al. say the two pharmacopoeias 'advise caution against the use of processed Fuzi during pregnancy'. The contraindication itself should stay (another review says physicians should avoid giving Aconitum drugs to pregnant women); only the words in brackets need to say 'advise caution'.",
+      "sources": [
+        "https://europepmc.org/article/PMC/PMC13333762",
+        "https://europepmc.org/article/PMC/PMC8314510"
+      ],
+      "severity": "precision"
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "path": "safety.breastfeeding",
+      "problem": "Still empty in a record rated toxic, because the first researcher found no source. One exists: the approved German leaflet for Convallocor Hevert (Adonis, Convallaria, Crataegus) says that for want of documented experience it should be used in pregnancy and breastfeeding only after consulting a doctor, and that it should not be used in children under 12. The value should match pregnancy ('avoid').",
+      "sources": [
+        "https://www.medikamente-per-klick.de/images/products/medikamenteperklick/beipackzettel/07628486.pdf"
+      ],
+      "severity": "safety"
+    },
+    {
+      "id": "remedy:convallaria-majalis",
+      "path": "regulatory.commissionE",
+      "problem": "The record has no Commission E value and its notes say only 'Not assessed by EMA or WHO'. There is a Commission E monograph for lily-of-the-valley herb (Convallariae herba; Blumenthal's translation is in the Internet Archive, and Altmeyers summarises it as a 1990 monograph for mild heart failure, now regarded as obsolete), with contraindications 'therapy with digitalis glycosides, potassium deficiency states'. Potassium deficiency is not among the entry's contraindications. I read the monograph only through search extracts and secondary summaries, so a researcher should open the page before setting the value.",
+      "sources": [
+        "https://archive.org/details/completegermanco0000unse",
+        "https://www.altmeyers.org/en/naturopathy/convallariae-majalis-herba-144126",
+        "https://www.rxlist.com/lily-of-the-valley/supplements.htm"
+      ],
+      "severity": "citation"
+    }
+  ],
+  "removals": []
+}

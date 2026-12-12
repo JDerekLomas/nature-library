@@ -398,7 +398,7 @@
   },
   "safety": {
    "rating": "toxic",
-   "pregnancy": "insufficient data",
+   "pregnancy": "avoid",
    "breastfeeding": "insufficient data",
    "children": "Approved for adults only.",
    "interactions": [
@@ -406,6 +406,11 @@
      "with": "intrathecal chemotherapy",
      "effect": "Must not be used at the same time (EMA).",
      "severity": "major"
+    },
+    {
+     "with": "CNS depressants (sedating medicines), including systemic baclofen, clonidine, bupivacaine and propofol",
+     "effect": "The FDA label links CNS depressants with more dizziness and confusion; the EU product information reports more sleepiness with systemic baclofen, clonidine, bupivacaine or propofol and discourages giving them at the same time.",
+     "severity": "moderate"
     }
    ],
    "contraindications": [
@@ -415,7 +420,7 @@
    "sideEffects": [
     "Boxed warning: severe psychiatric symptoms and neurological impairment; hallucinations (12%), paranoia, delirium, psychosis; may cause or worsen depression with suicide risk",
     "Confusion, dizziness, nystagmus, memory impairment, sleepiness, blurred vision, nausea, abnormal gait, weakness",
-    "Meningitis from the infusion system (93% of patients with external devices in trials)",
+    "Meningitis from the infusion system (3% of patients in trials; 38 of the 41 cases occurred with external devices)",
     "Raised creatine kinase"
    ],
    "toxicity": "Cone snails are venomous predators that inject venom through a harpoon-like tooth; their conotoxins act on nerve ion channels. Ziconotide is given only through an implanted or external intrathecal pump under specialist care. Not for home use."
@@ -443,7 +448,7 @@
     "url": "https://www.gbif.org/species/5728208"
    }
   ],
-  "checked": "2026-10-24"
+  "checked": "2026-11-30"
  },
  {
   "slug": "dryopteris-filix-mas",
@@ -3710,7 +3715,7 @@
     "url": "https://europepmc.org/article/PMC/PMC12982482"
    },
    {
-    "title": "Review of 'Plants of the Gods' (Schultes, Hofmann, Rätsch) and 'The Teachings of Don Juan'. Surg Neurol Int 2021",
+    "title": "'Plants of the Gods' and their hallucinogenic powers in neuropharmacology: a review of two books. Surg Neurol Int 2021",
     "url": "https://europepmc.org/article/PMC/PMC8326085"
    },
    {
@@ -3718,7 +3723,7 @@
     "url": "https://www.gbif.org/species/5341706"
    }
   ],
-  "checked": "2026-10-24"
+  "checked": "2026-11-30"
  },
  {
   "slug": "erythrophleum-suaveolens",

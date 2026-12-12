@@ -761,7 +761,7 @@
       {
         "condition": "asthma",
         "evidence": "limited",
-        "summary": "In a randomised, placebo-controlled trial in Iran, 60 adults with mild-to-moderate asthma took hyssop syrup (equivalent to 6 g herb per 5 ml, twice daily) or sugar syrup for 4 weeks alongside usual treatment. Those with a productive cough improved in FEV1, peak flow, asthma control and wheezing; those with a dry cough got worse, and five stopped because of more coughing or breathlessness.",
+        "summary": "In a randomised, placebo-controlled trial in Iran, 70 adults with mild-to-moderate asthma were enrolled and 60 completed 4 weeks of hyssop syrup (equivalent to 6 g herb per 5 ml, twice daily) or sugar syrup alongside usual treatment. In subgroups defined after the results were seen, those with a productive cough improved in FEV1, peak flow, asthma control and wheezing, while those with a dry cough got worse; five people on hyssop, all with a dry cough, stopped because of more coughing or breathlessness.",
         "sources": [
           0
         ]
@@ -872,7 +872,7 @@
     },
     "safety": {
       "rating": "significant risk",
-      "pregnancy": "insufficient data",
+      "pregnancy": "avoid",
       "breastfeeding": "insufficient data",
       "children": "Burkhard et al. report a child who developed generalised tonic status after therapeutic use of convulsant essential oils (the specific oils are not named in the abstract).",
       "interactions": [],
@@ -885,9 +885,9 @@
         "Worse cough and breathlessness in people with a dry cough (syrup trial)",
         "Allergic reactions; airway irritation and bronchospasm attributed to marrubiin"
       ],
-      "toxicity": "Hyssop essential oil is one of a group of oils (with sage, thuja, pennyroyal, wormwood and others) known to cause seizures. Commercial essences of sage, hyssop, thuja and cedar caused eight human poisonings, mainly tonic-clonic convulsions. In rats hyssop oil produced subclinical brain spikes from 0.08 g/kg, convulsions above 0.13 g/kg and lethal status above 1.25 g/kg, with cumulative effects on repeated dosing; pinocamphone is the culprit. The herb in culinary amounts is considered relatively safe, but this is not established. A 2022 review notes very little research on hyssop in pregnancy and that it might stimulate uterine contraction or menstruation."
+      "toxicity": "Hyssop essential oil is one of a group of oils (with sage, thuja, pennyroyal, wormwood and others) known to cause seizures. Commercial essences of sage, hyssop, thuja and cedar caused eight human poisonings, mainly tonic-clonic convulsions. In rats hyssop oil produced subclinical brain spikes from 0.08 g/kg, convulsions above 0.13 g/kg and lethal status above 1.25 g/kg, with cumulative effects on repeated dosing; pinocamphone is the culprit. The herb in culinary amounts is considered relatively safe, but this is not established. A 2022 review notes very little research on hyssop in pregnancy and that it might stimulate uterine contraction or menstruation. The essential oil is not for home use."
     },
-    "history": "The name is derived from the Hebrew ezob, 'sacred herb'. Hippocrates mentions it, and Avicenna in the Canon of Medicine called lung disease, including asthma, its commonest use. In 1981 Millet and colleagues showed in rats that the convulsions caused by hyssop oil come from its ketone pinocamphone.",
+    "history": "The name comes through Latin from the Greek hyssopos, a word related to the Hebrew ezov (ezob). Hippocrates mentions it, and Avicenna in the Canon of Medicine called lung disease, including asthma, its commonest use. In 1981 Millet and colleagues showed in rats that the convulsions caused by hyssop oil come from its ketone pinocamphone.",
     "sources": [
       {
         "title": "Daneshfard B et al. Effect of hyssop (Hyssopus officinalis) syrup on mild to moderate asthma: a randomized double-blind placebo-controlled trial. Tanaffos 2024",
@@ -914,7 +914,7 @@
         "url": "https://api.gbif.org/v1/species/5341387/iucnRedListCategory"
       }
     ],
-    "checked": "2026-10-24"
+    "checked": "2026-11-30"
   },
   {
     "slug": "helichrysum-odoratissimum",
@@ -1180,7 +1180,7 @@
       {
         "form": "powder",
         "how": "Whole plant, shade-dried and powdered (Kuppaimeni samoola chooranam), taken with water.",
-        "amount": "Pilot study (National Institute of Siddha, 2024): 2 g twice daily for 48 days.",
+        "amount": "Pilot study (National Institute of Siddha, 2024): 2 g twice daily for 48 days. Recorded as what the study gave, not a dose for home use: eating the plant has caused severe haemolysis in people with G6PD deficiency, which in the reported cases was usually discovered only afterwards.",
         "for": [
           "haemorrhoids"
         ]
@@ -1192,8 +1192,8 @@
     ],
     "compounds": [
       {
-        "name": "2-methylanthraquinone, tectoquinone and quinone",
-        "note": "oxidant constituents blamed for haemolysis and methaemoglobinaemia in susceptible people"
+        "name": "2-methylanthraquinone (tectoquinone)",
+        "note": "oxidant anthraquinone blamed in the case reports for haemolysis and methaemoglobinaemia in susceptible people (the reports list it under both names)"
       },
       {
         "name": "acalyphin",
@@ -1247,7 +1247,7 @@
         "url": "https://www.gbif.org/species/3056259"
       }
     ],
-    "checked": "2026-10-24"
+    "checked": "2026-11-30"
   },
   {
     "slug": "cinnamomum-tamala",
