@@ -29,12 +29,14 @@ if [ "${1:-}" = preview ]; then
   PORT=3001
   BRANCH=preview                # a preview deploy takes only commits on this branch
   CACHE_CAP_GB="${PREVIEW_CACHE_CAP_GB:-3}"
+  CACHE_CAP_FILES="${PREVIEW_CACHE_CAP_FILES:-300000}"
   BUILD_PRIO=(nice -n 19 ionice -c 3)
 else
   APP="${SITE_APP:-nature-library}"
   PORT="${SITE_PORT:-3000}"
   BRANCH=""                     # production: any branch of the repo (a rollback may name an older commit)
   CACHE_CAP_GB="${CACHE_CAP_GB:-15}"
+  CACHE_CAP_FILES="${CACHE_CAP_FILES:-2000000}"   # the disk has 4.9 million inodes; each release uses ~110,000
   BUILD_PRIO=(nice -n 10)
 fi
 REPO_URL="${SITE_REPO_URL:-https://github.com/JDerekLomas/nature-library.git}"
@@ -168,13 +170,25 @@ cmd_prune_cache() {
   # cache is still over the cap, drop the oldest until it is under. A dropped entry is fetched again on next use.
   local dir="$SHARED_CACHE"
   [ -d "$dir" ] || { say "no fetch cache yet"; return 0; }
+  #
+  # The cap is in bytes AND in files: the entries are small (~6 KB), so on 12 December 2026 a crawler storm used up
+  # the disk's inodes (4.6 million files, 27 GB) while 21 GB were still free; every cache write then failed (ENOSPC).
+  # `sort` runs in memory (-S) with its spill in /dev/shm: with the disk full it could not create its temp file in
+  # /tmp, the trim failed every night, and the cache never came down (v3 #774).
   find "$dir" -type f -mtime +14 -delete
-  local cap=$((CACHE_CAP_GB * 1024 * 1024)) size
+  local cap=$((CACHE_CAP_GB * 1024 * 1024)) size files
   size=$(du -sk "$dir" | cut -f1)
-  if [ "$size" -gt "$cap" ]; then
-    find "$dir" -type f -printf '%T@ %k %p\n' | sort -n | awk -v over=$((size - cap * 8 / 10)) '{ s += $2; print $3; if (s >= over) exit }' | xargs -r rm -f
+  files=$(find "$dir" -type f | wc -l)
+  if [ "$size" -gt "$cap" ] || [ "$files" -gt "$CACHE_CAP_FILES" ]; then
+    local over_k=$((size - cap * 8 / 10)) over_n=$((files - CACHE_CAP_FILES * 8 / 10))
+    say "fetch cache over its cap ($((size / 1024)) MB, $files files): dropping the entries read longest ago"
+    # oldest by last READ (atime; the disk is mounted relatime, so it is right to within a day), not by write: on
+    # 13 December 270,000 entries written on the 10th were still being read. awk reads to the end (no early exit),
+    # so no stage of the pipe dies of SIGPIPE under pipefail.
+    nice -n 19 find "$dir" -type f -printf '%A@ %k %p\n' | nice -n 19 sort -n -S 1G -T /dev/shm \
+      | awk -v ok="$over_k" -v on="$over_n" '(s < ok || n < on) { s += $2; n++; print $3 }' | xargs -r rm -f
   fi
-  say "fetch cache: $(du -sh "$dir" | cut -f1)"
+  say "fetch cache: $(du -sh "$dir" | cut -f1), $(find "$dir" -type f | wc -l) files"
 }
 
 case "${1:-}" in
