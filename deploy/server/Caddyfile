@@ -2,6 +2,7 @@
 # The hostnames come from /etc/small-web/caddy.env:
 #   NL_HOSTS      the public names (thenaturelibrary.org, www.…) once DNS points here
 #   NL_STAGING    a test name, served with noindex
+#   NL_PREVIEW    preview.thenaturelibrary.org: the `preview` branch (app nature-library-preview, port 3001), noindex
 {
 	servers {
 		# Cloudflare sits in front once the zone moves; trust its ranges for the client address
@@ -10,6 +11,7 @@
 	}
 }
 
+# import nature_library <app> <port>: <app> is the folder under /srv/site and the log name, <port> its next start
 (nature_library) {
 	encode zstd gzip
 
@@ -18,11 +20,19 @@
 	@ai_bots header_regexp User-Agent (?i)(GPTBot|ChatGPT-User|OAI-SearchBot|ClaudeBot|Claude-Web|anthropic-ai|CCBot|Bytespider|Amazonbot|PerplexityBot|Perplexity-User|meta-externalagent|meta-externalfetcher|FacebookBot|Google-CloudVertexBot|cohere-ai|cohere-training-data-crawler|Diffbot|ImagesiftBot|Omgilibot|Timpibot|YouBot|AI2Bot|Applebot-Extended|img2dataset|Scrapy)
 	respond @ai_bots "Automated access is not allowed. See /robots.txt." 403
 
+	# 2026-12-10 (sourcelibrary-v3 #1815): one fleet on Tencent Cloud (AS132203) sent 96% of all requests
+	# (about 7,700 a minute, 33 rotating browser names); measured in the 20:16-20:49 UTC log, where the
+	# Next server stalled at 20:29. A hosting network, not readers. no-store so the edge never keeps the 403.
+	# Undo: delete these lines (or restore Caddyfile.bak-2026-12-10-before-tencent-block) and `systemctl reload caddy`.
+	@tencent_fleet client_ip 43.172.192.0/19 43.173.173.0/24 43.173.174.0/24 43.173.175.0/24 43.173.176.0/24 43.173.177.0/24 43.173.178.0/24 43.173.179.0/24 43.173.180.0/24 43.173.181.0/24 43.173.182.0/24 161.120.160.0/19
+	header @tencent_fleet Cache-Control "no-store"
+	respond @tencent_fleet "Automated access is not allowed. See /robots.txt." 403
+
 	# which commit is live (the deploy workflow and DEPLOY.md use it)
 	handle /__version {
 		header Content-Type "text/plain; charset=utf-8"
 		header Cache-Control "no-store"
-		root * /srv/site/nature-library/current
+		root * /srv/site/{args[0]}/current
 		rewrite * /REVISION
 		file_server
 	}
@@ -34,17 +44,17 @@
 	header -Server
 	header X-Origin small-web
 
-	reverse_proxy localhost:3000 {
+	reverse_proxy localhost:{args[1]} {
 		# a restart during a deploy takes a second or two: hold requests instead of failing them
 		lb_try_duration 20s
 		lb_try_interval 250ms
 		# Next builds absolute redirects (the sign-in callback) from the address it listens on, not the
 		# Host header: put the public name back
-		header_down Location "^https?://localhost:3000" "https://{http.request.host}"
+		header_down Location "^https?://localhost:{args[1]}" "https://{http.request.host}"
 	}
 
 	log {
-		output file /var/log/caddy/nature-library.log {
+		output file /var/log/caddy/{args[0]}.log {
 			roll_size 100MiB
 			roll_keep 10
 			roll_keep_for 336h
@@ -63,10 +73,27 @@
 	}
 	@www host www.thenaturelibrary.org
 	redir @www https://thenaturelibrary.org{uri} 308
-	import nature_library
+	import nature_library nature-library 3000
 }
 
 {$NL_STAGING:http://nl-staging.invalid} {
 	header X-Robots-Tag "noindex, nofollow"
-	import nature_library
+	import nature_library nature-library 3000
+}
+
+{$NL_PREVIEW:http://nl-preview.invalid} {
+	# behind Cloudflare like the public names: Caddy's own certificate until Let's Encrypt has issued one
+	tls {
+		issuer acme
+		issuer internal
+	}
+	header X-Robots-Tag "noindex, nofollow"
+	# nothing should crawl the preview: every page it renders cold calls iNaturalist from the live site's address
+	handle /robots.txt {
+		header Content-Type "text/plain; charset=utf-8"
+		respond "User-agent: *
+Disallow: /
+" 200
+	}
+	import nature_library nature-library-preview 3001
 }
