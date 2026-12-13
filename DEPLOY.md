@@ -117,8 +117,9 @@ branch of this repo. It is one preview, not one per pull request.
   commits that are on the `preview` branch, so the preview always shows something you pushed there.
 - Search engines are told not to index it (`X-Robots-Tag: noindex`), and its `robots.txt` disallows everything.
 - The preview has its own data cache, which starts empty. Its first page views call iNaturalist, GBIF and Wikipedia
-  from the same address as the live site, and iNaturalist limits that address (below), so look at a handful of pages,
-  not hundreds.
+  from the same address as the live site, and iNaturalist limits that address (below). So a page that needs
+  iNaturalist (a taxon page, for example) can answer 500 on the preview the first time, while the live site, whose
+  cache is warm, serves it fine. Reload it a minute later. Look at a handful of pages, not hundreds.
 - A preview build waits for a production build that is already running, and the other way round; the server builds one
   at a time. The preview runs with less CPU and memory than the live site, so it cannot slow the live site down.
 
