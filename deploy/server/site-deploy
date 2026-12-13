@@ -156,10 +156,10 @@ cmd_rollback() {
 
 cmd_status() {
   local cur; cur=$(readlink -f "$BASE/current" 2>/dev/null || true)
-  echo "live:     $( [ -n "$cur" ] && cat "$cur/REVISION" || echo none )  built $( [ -n "$cur" ] && cat "$cur/BUILT_AT" 2>/dev/null )"
+  echo "live:     $( [ -f "$cur/REVISION" ] && cat "$cur/REVISION" || echo none )  built $( cat "$cur/BUILT_AT" 2>/dev/null || true )"
   echo "previous: $(cat "$(readlink -f "$BASE/previous" 2>/dev/null)/REVISION" 2>/dev/null || echo none)"
   echo "unit:     $(systemctl is-active "$UNIT" 2>/dev/null || true)"
-  echo "releases on disk:"; ls -1t "$BASE/releases" 2>/dev/null | grep -v '^\.' | sed 's/^/  /'
+  echo "releases on disk:"; ls -1t "$BASE/releases" 2>/dev/null | grep -v '^\.' | sed 's/^/  /' || true
 }
 
 cmd_prune_cache() {
