@@ -13,6 +13,8 @@ import LibraryPlan, { type Room } from "@/components/LibraryPlan";
 import { libraryStats } from "@/lib/stats";
 import { gbifTaxonQuiet } from "@/lib/gbif";
 import { inatFetch, isInat } from "@/lib/inat-gate";
+import { REMEDIES } from "@/lib/apothecary";
+import { MIGRANTS, TRACKED, FACES } from "@/lib/migrations";
 
 export const revalidate = 86400;
 
@@ -95,6 +97,10 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const green = HERBARIUM.map(([form, id]) => ({ form, id, list: CX.filter((e) => e.form === form && (e.kingdom === "Plantae" || e.kingdom === "Fungi")).sort((a, b) => (b.observations ?? 0) - (a.observations ?? 0)) })).filter((g) => g.list.length);
   const IMG: Record<string, string[]> = {
     aviary: birds.slice(0, 4).map((e) => ph(e)!),
+    aquarium: [...classOf("Actinopterygii").slice(0, 3), ...classOf("Elasmobranchii").slice(0, 1)].map((e) => ph(e)!).filter(Boolean),
+    // the four tracked animals that travel farthest
+    migrations: TRACKED.slice().sort((a, b) => b.maxKm - a.maxKm).filter((s) => FACES[s.slug]).slice(0, 4).map((s) => FACES[s.slug].img),
+    apothecary: onShelf("medicinal").filter((e) => e.photos?.length && e.kingdom === "Plantae").sort((a, b) => (b.observations ?? 0) - (a.observations ?? 0)).slice(4, 8).map((e) => ph(e)!),
     bestiary: bestiary.slice(0, 4).map((x) => ph(x.list[0])!).filter(Boolean),
     herbarium: green.slice(0, 4).map((g) => ph(g.list[0])!).filter(Boolean),
     herball: GERARD.filter((g) => g.codex).slice(0, 4).map((g) => gerardPage(g.page).replace(".jpg", "-thumb.jpg")),
@@ -109,13 +115,14 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const COUNT: Record<string, number> = {
     aviary: st.birds, bestiary: st.animals, herbarium: st.plants + st.fungi, herball: st.gerard, plates: Math.round(PLATES.length / 1000), identify: Math.round(st.identify / 1000), grow: 0,
     catalogue: Number((kingdomTotal / 1e6).toFixed(1)), wheel: 0, shelves: st.shelves, exhibitions: st.exhibitions,
+    aquarium: 0, migrations: MIGRANTS.length || TRACKED.length, apothecary: REMEDIES.length,
   };
   // walking order: the living collections, what they do for us, how to find your way, the old books, and the exhibitions by the door
   const ROOM_HREF: Record<string, string> = {
-    bestiary: "/bestiary", aviary: "/aviary", herbarium: "/herbarium", shelves: "/shelves", grow: "/grow", identify: "/identify",
-    wheel: "/wheel", catalogue: "/catalogue", plates: "/plates", herball: "/herball", exhibitions: "/exhibitions",
+    bestiary: "/bestiary", aviary: "/aviary", aquarium: "/aquarium", herbarium: "/herbarium", migrations: "/migrations", shelves: "/shelves", apothecary: "/apothecary",
+    grow: "/grow", identify: "/identify", wheel: "/wheel", catalogue: "/catalogue", plates: "/plates", herball: "/herball", exhibitions: "/exhibitions",
   };
-  const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI"];
+  const NUMERALS = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV"];
   const rooms: Room[] = Object.keys(ROOM_HREF).map((k, i) => {
     const [name, count, blurb] = t.rooms[k];
     return { href: L(ROOM_HREF[k]), numeral: NUMERALS[i], name, count: count(COUNT[k]), blurb, images: IMG[k] };

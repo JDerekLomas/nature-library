@@ -42,7 +42,9 @@ const T = [
     ["mammals", "Mammalia", "class", "Mammals", "Mamíferos", [
       ["primates", "Primates", "order", "Primates", "Primates"],
       ["carnivores", "Carnivora", "order", "Carnivores", "Carnívoros"],
-      ["hoofed", "Artiodactyla", "order", "Deer, cattle & whales", "Ciervos, bóvidos y cetáceos"],
+      ["hoofed", "Artiodactyla", "order", "Deer, cattle & antelope", "Ciervos, bóvidos y antílopes"],
+      // GBIF keeps the whales as an order of their own; iNaturalist ranks them an infraorder inside Artiodactyla
+      ["whales", "Cetacea", "order/infraorder", "Whales & dolphins", "Ballenas y delfines"],
       ["rodents", "Rodentia", "order", "Rodents", "Roedores"],
       ["bats", "Chiroptera", "order", "Bats", "Murciélagos"],
       ["marsupials", "Diprotodontia", "order", "Kangaroos, koalas & wombats", "Canguros, koalas y wómbats"],
@@ -124,10 +126,12 @@ async function json(u) {
 }
 const problems = [];
 async function resolve(n, parentPath = []) {
-  const [id, sci, rank, en, es, kids] = n;
+  const [id, sci, ranks, en, es, kids] = n;
+  // "order/infraorder": the rank in GBIF, then the rank in iNaturalist, where the two disagree
+  const [rank, inatRank = rank] = ranks.split("/");
   const g = await json(`https://api.gbif.org/v1/species/match?name=${encodeURIComponent(sci)}&rank=${rank.toUpperCase()}&strict=true`);
   const gbif = g.matchType === "EXACT" && g.canonicalName === sci ? g.usageKey : 0;
-  const i = await json(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank=${rank}&per_page=10&is_active=true`);
+  const i = await json(`https://api.inaturalist.org/v1/taxa?q=${encodeURIComponent(sci)}&rank=${inatRank}&per_page=10&is_active=true`);
   const hit = (i.results ?? []).find((t) => t.name === sci);
   await sleep(1100);
   if (!gbif || !hit) problems.push(`${sci} gbif=${gbif} inat=${hit?.id}`);

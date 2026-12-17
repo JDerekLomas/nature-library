@@ -8,7 +8,8 @@ A library of living things, built as a sister to the [Source Library](https://so
 
 | Room | Path | What it does |
 |---|---|---|
-| Atlas | `/atlas` | An engraved globe of GBIF occurrence density for all life or one group. Search a country, province, city or village, paste coordinates, or tap anywhere, and get the species recorded there. Countries and provinces use their official boundaries. Every view has a shareable URL. |
+| Atlas | `/atlas` | An engraved globe of GBIF occurrence density for all life or one group: gold for records on land, blue for records at sea. Search a country, province, city or village, paste coordinates, or tap anywhere, and get the species recorded there. Countries and provinces use their official boundaries. A point at sea is named from the Marine Regions gazetteer and lists what ocean surveys have recorded around it (OBIS), since naturalists' photographs stop near the shore (`src/lib/sea.ts`). Every view has a shareable URL. |
+| Migrations | `/migrations` | Where animals go through the year. The opening globe places every tagged animal the library holds where it was on each day of the year. Each species page (`/migrations/<genus-species>`) shows GBIF records month by month, a chart of where each month's records fall by latitude, and the journeys of tagged animals with the study they come from. Nothing is drawn by hand: points are records, lines are fixes. The register (`data/migrations/register.json`, about 5,400 species) holds every species an open dataset lists as migratory, with the dataset that says so; a tracked species is shown if the register lists it or its tagged animals were at some point 500 km apart (`src/lib/migrations.ts`). |
 | Wheel | `/wheel` | The tree of life as a sunburst, live from iNaturalist's taxonomy. |
 | Catalogue of All Life | `/catalogue` | The GBIF Backbone Taxonomy, millions of names, browsable from the kingdoms down, plus every species ever recorded in each country. |
 | Shelves | `/shelves` | The codex by use: medicine cabinet, orchard, granary, poison garden, pollinators, venom cabinet and more. |
@@ -65,6 +66,13 @@ node scripts/pull-gerard.mjs 520         # transcribed pages of Gerard's Herball
 node scripts/enrich-commons.mjs          # seed & fruit photographs from Wikimedia Commons
 npm run data                             # merge codex, enrich (iNat/GBIF/Wikipedia), match plates → data/*.json
 
+# the Migrations room (each step keeps what it has; sources and rules in data/migrations/README.md and scripts/tracks/README.md)
+node scripts/migrations/build-register.mjs   # every species an open dataset lists as migratory → data/migrations/register.json
+#   journeys of tagged animals from open tracking studies: see scripts/tracks/README.md → public/migrations/tracks/<slug>.json
+node scripts/migrations/link-tracks.mjs      # tracked species the register lists under another name → data/migrations/track-links.json
+node scripts/migrations/faces.mjs            # a credited photograph for each tracked species → data/migrations/faces.json
+node scripts/migrations/build-overview.mjs   # all tracked animals by day of the year → public/migrations/overview.json
+
 # identifier label embeddings (separate tool; downloads ~230 MB of models)
 cd tools/identify && npm install
 node fetch-labels.mjs 20 && node embed-labels.mjs                               # core tier
@@ -112,6 +120,9 @@ The site's text and data come from sources with their own licences:
 - Wikipedia text: CC BY-SA 4.0.
 - Source Library transcriptions and images: CC BY-SA 4.0, with public-domain originals.
 - GBIF-mediated data: per dataset.
+- OBIS (ocean survey records in the Atlas): per dataset, read live from api.obis.org. Sea names: Marine Regions (Flanders Marine Institute), CC BY.
+- Animal tracking data (Migrations): each species file names its study, authors, DOI and licence (CC0, CC BY or CC BY-NC).
+- The register of migratory species: AVONET, FishBase and the other sources listed in `data/migrations/README.md`, each under its own licence.
 - BioCLIP: MIT.
 
 Each page credits its sources. Medicinal and edibility content is historical and educational, not advice.

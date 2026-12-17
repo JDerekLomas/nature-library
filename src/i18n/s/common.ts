@@ -5,6 +5,7 @@ export const en = {
     "A library of living things: every plant, animal and fungus on Earth, mapped on the globe, read through the old herbals, and shelved by what they can do.",
   nav: [
     { href: "/atlas", label: "Atlas", sub: "by place" },
+    { href: "/migrations", label: "Migrations", sub: "by season" },
     { href: "/wheel", label: "Wheel", sub: "by kinship" },
     { href: "/bestiary", label: "Bestiary", sub: "animals" },
     { href: "/aviary", label: "Aviary", sub: "birds" },
@@ -47,7 +48,10 @@ export const en = {
   ranks: {
     stateofmatter: "Life", kingdom: "Kingdom", phylum: "Phylum", subphylum: "Subphylum", class: "Class", subclass: "Subclass", order: "Order",
     suborder: "Suborder", superfamily: "Superfamily", family: "Family", subfamily: "Subfamily", tribe: "Tribe", genus: "Genus", species: "Species",
-    subspecies: "Subspecies", variety: "Variety",
+    subspecies: "Subspecies", variety: "Variety", form: "Form", hybrid: "Hybrid", genushybrid: "Hybrid genus",
+    superclass: "Superclass", infraclass: "Infraclass", subterclass: "Subterclass", superorder: "Superorder", infraorder: "Infraorder", parvorder: "Parvorder",
+    epifamily: "Epifamily", subtribe: "Subtribe", supertribe: "Supertribe", subgenus: "Subgenus", section: "Section", subsection: "Subsection",
+    zoosection: "Section", zoosubsection: "Subsection", complex: "Species complex",
   } as Record<string, string>,
   observations: (n: string) => `${n} field observations`,
   obs: "obs.",
@@ -64,6 +68,7 @@ export const es: typeof en = {
     "Una biblioteca de los seres vivos: cada planta, animal y hongo de la Tierra, sobre el globo, leído a través de los viejos herbarios y ordenado por lo que puede hacer.",
   nav: [
     { href: "/atlas", label: "Atlas", sub: "por lugar" },
+    { href: "/migrations", label: "Migraciones", sub: "por estación" },
     { href: "/wheel", label: "Rueda", sub: "por parentesco" },
     { href: "/bestiary", label: "Bestiario", sub: "animales" },
     { href: "/aviary", label: "Aviario", sub: "aves" },
@@ -106,7 +111,10 @@ export const es: typeof en = {
   ranks: {
     stateofmatter: "Vida", kingdom: "Reino", phylum: "Filo", subphylum: "Subfilo", class: "Clase", subclass: "Subclase", order: "Orden",
     suborder: "Suborden", superfamily: "Superfamilia", family: "Familia", subfamily: "Subfamilia", tribe: "Tribu", genus: "Género", species: "Especie",
-    subspecies: "Subespecie", variety: "Variedad",
+    subspecies: "Subespecie", variety: "Variedad", form: "Forma", hybrid: "Híbrido", genushybrid: "Género híbrido",
+    superclass: "Superclase", infraclass: "Infraclase", subterclass: "Subterclase", superorder: "Superorden", infraorder: "Infraorden", parvorder: "Parvorden",
+    epifamily: "Epifamilia", subtribe: "Subtribu", supertribe: "Supertribu", subgenus: "Subgénero", section: "Sección", subsection: "Subsección",
+    zoosection: "Sección", zoosubsection: "Subsección", complex: "Complejo de especies",
   },
   observations: (n: string) => `${n} observaciones de campo`,
   obs: "obs.",

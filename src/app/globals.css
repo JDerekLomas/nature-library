@@ -100,6 +100,21 @@ body {
 .night .rule, .night.rule { border-color: #e8e2cf22; }
 
 .scroll-x { overflow-x: auto; scrollbar-width: thin; }
+/* the header's row of rooms: where it is wider than the screen its right edge fades out, and the last room can scroll clear of the fade */
+@media (max-width: 1279px) {
+  .rooms-row { padding-right: 2.75rem; -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent); mask-image: linear-gradient(to right, #000 calc(100% - 2.75rem), transparent); }
+}
+
+/* keyboard focus: one ring everywhere, ink on paper and gold in the night rooms; a hairline on fields, as on the specimen labels */
+:root { --focus: var(--ink); }
+.night, .bg-night, .bg-night-2 { --focus: var(--glow); }
+:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
+input:not([type="checkbox"], [type="radio"], [type="file"], [type="range"], [type="button"], [type="submit"]):focus-visible,
+textarea:focus-visible,
+select:focus-visible,
+.field input:focus-visible,
+.field select:focus-visible,
+.field textarea:focus-visible { outline: 1px solid var(--focus); outline-offset: 2px; }
 
 @keyframes fade-up { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
 .fade-up { animation: fade-up .6s ease both; }

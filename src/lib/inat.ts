@@ -25,13 +25,24 @@ export interface ITaxon {
   complete_species_count?: number | null;
 }
 
-export async function getTaxon(id: number, locale = "en"): Promise<ITaxon | null> {
-  const j = await fetchJson<{ results?: ITaxon[] }>(`${API}/taxa/${id}?locale=${locale}`);
+/**
+ * How long a page a reader is waiting on gives iNaturalist, in all. The library's server shares one address
+ * among every reader, and iNaturalist turns it away when it is busy; past this point the page hands over to
+ * the reader's own browser, which iNaturalist answers at once (see components/TaxonLive.tsx).
+ */
+export function patience(ms = 7000) {
+  const ctl = new AbortController();
+  const timer = setTimeout(() => ctl.abort(new Error("iNaturalist did not answer in time")), ms);
+  return { signal: ctl.signal, done: () => clearTimeout(timer) };
+}
+
+export async function getTaxon(id: number, locale = "en", signal?: AbortSignal): Promise<ITaxon | null> {
+  const j = await fetchJson<{ results?: ITaxon[] }>(`${API}/taxa/${id}?locale=${locale}`, { signal });
   return j?.results?.[0] ?? null;
 }
 
-export async function getChildren(id: number, perPage = 60, locale = "en"): Promise<ITaxon[]> {
-  const j = await fetchJson<{ results?: ITaxon[] }>(`${API}/taxa?parent_id=${id}&is_active=true&per_page=${perPage}&order_by=observations_count&order=desc&locale=${locale}`);
+export async function getChildren(id: number, perPage = 60, locale = "en", signal?: AbortSignal): Promise<ITaxon[]> {
+  const j = await fetchJson<{ results?: ITaxon[] }>(`${API}/taxa?parent_id=${id}&is_active=true&per_page=${perPage}&order_by=observations_count&order=desc&locale=${locale}`, { signal });
   return j?.results ?? [];
 }
 

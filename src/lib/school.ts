@@ -45,6 +45,17 @@ export const lessonBySlug = (slug: string) => INDEX.get(slug);
 export const ALL_LESSONS = [...INDEX.values()];
 export const LESSON_COUNT = INDEX.size;
 
+// Lessons whose library links open a codex sheet, by that sheet's slug, youngest year first.
+const BY_SPECIES = new Map<string, LessonAt[]>();
+for (const x of INDEX.values())
+  for (const k of x.lesson.library ?? []) {
+    const slug = /^\/species\/([a-z0-9-]+)/.exec(k.href)?.[1];
+    if (!slug) continue;
+    const had = BY_SPECIES.get(slug) ?? [];
+    if (!had.includes(x)) BY_SPECIES.set(slug, [...had, x]);
+  }
+export const lessonsFor = (slug: string) => BY_SPECIES.get(slug) ?? [];
+
 /** What the portal needs to list a grade's lessons, without shipping every lesson plan to the browser. */
 export interface GradeOutline { id: string; label: string; theme: string; units: { id: string; title: string; lessons: { slug: string; title: string; minutes: number; setting: string }[] }[] }
 export const outlineOf = (g: Grade): GradeOutline => ({

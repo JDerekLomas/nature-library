@@ -1,3 +1,4 @@
+import { migrationFor } from "@/lib/migrations";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import type { Metadata } from "next";
@@ -14,6 +15,8 @@ import SaveButton from "@/components/me/SaveButton";
 
 import { groupOfEntry } from "@/lib/me/naturalist";
 import { getRemedy } from "@/lib/apothecary";
+import { lessonsFor } from "@/lib/school";
+import { atlasTree } from "@/lib/atlas-tree";
 import WhereItLives from "@/components/WhereItLives";
 import Stacks from "@/components/Stacks";
 import SpecimenCard from "@/components/SpecimenCard";
@@ -50,6 +53,13 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
   const isAnimal = e.kingdom === "Animalia";
   const isFungus = e.kingdom === "Fungi";
   const rel = relatives(raw).map((x) => localize(x, lang));
+  const remedy = getRemedy(e.slug);
+  const hasMedicine = !!e.medicinal && e.medicinal.uses?.length > 0;
+  const lessons = lessonsFor(e.slug);
+  // the narrowest Atlas layer this species falls under (Birds, Ferns, Beetles…)
+  const lineage = new Set((raw.ancestors ?? []).map((a) => a.id));
+  const migration = e.kingdom === "Animalia" ? migrationFor({ gbif: e.gbifKey, sci: e.scientific }) : null;
+  const atlasLayer = [...atlasTree(lang).values()].filter((x) => x.inat && lineage.has(x.inat)).sort((a, b) => b.depth - a.depth)[0];
   let n = 0;
   const sec = () => String(++n);
 
@@ -179,15 +189,22 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
               </Section>
             )}
 
-            {e.medicinal && e.medicinal.uses?.length > 0 && (
+            {e.medicinal && hasMedicine && (
               <Section n={sec()} title={t.s.medicine}>
                 <Medicinal m={e.medicinal} />
-                {getRemedy(e.slug) && (
+                {remedy && (
                   <Link href={L(`/apothecary/${e.slug}`)} className="btn mt-6 !text-sm">
                     ✚ {T.apothecary.title}: {T.apothecary.r.usedFor.toLowerCase()} →
                   </Link>
                 )}
               </Section>
+            )}
+            {remedy && !hasMedicine && (
+              <p className="pt-10 mt-10 border-t rule first:mt-0 first:border-0 first:pt-0">
+                <Link href={L(`/apothecary/${e.slug}`)} className="btn !text-sm">
+                  ✚ {t.inApothecary}
+                </Link>
+              </p>
             )}
 
             {(e.fruit || e.seed) && (
@@ -197,7 +214,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
             )}
 
             {e.grow && (
-              <Section n={sec()} title={isFungus ? t.s.cultivate : t.s.grow}>
+              <Section n={sec()} title={isFungus ? t.s.cultivate : t.s.grow} id="grow">
                 <Grow g={e.grow} />
                 {e.kingdom === "Plantae" && e.grow.zones && (
                   <div className="mt-8">
@@ -212,6 +229,20 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
 
       <Section n={sec()} title={t.s.where} id="where">
         <WhereItLives gbifKey={e.gbifKey} name={e.scientific} nativeRange={e.nativeRange} />
+        {(atlasLayer || migration) && (
+          <p className="mt-6 flex flex-wrap gap-x-8 gap-y-2">
+            {atlasLayer && (
+              <Link href={L(`/atlas?layer=${atlasLayer.id}`)} className="label text-moss hover:text-rust">
+                {t.onAtlas(atlasLayer.label)}
+              </Link>
+            )}
+            {migration && (
+              <Link href={L(`/migrations/${migration}`)} className="label text-moss hover:text-rust">
+                {T.migrations.onSpecies}: {T.migrations.onSpeciesLink}
+              </Link>
+            )}
+          </p>
+        )}
       </Section>
 
       {e.gerard && (
@@ -256,7 +287,7 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
               <li key={a.id} className="flex items-center">
                 {i > 0 && <span className="mx-2 text-ink-2">›</span>}
                 <Link href={L(`/taxon/${a.id}`)} className="hover:text-moss">
-                  <span className="label text-ink-2 mr-1 !text-[0.55rem]">{a.rank}</span>
+                  <span className="label text-ink-2 mr-1 !text-[0.55rem]">{T.common.ranks[a.rank] ?? a.rank}</span>
                   {a.rank === "genus" || a.rank === "species" ? <i>{a.name}</i> : a.name}
                 </Link>
               </li>
@@ -278,6 +309,22 @@ export default async function SpeciesPage({ params }: { params: Promise<{ lang: 
             </div>
           )}
         </Section>
+      )}
+
+      {lessons.length > 0 && (
+        <div id="taught" className="pt-10 mt-10 border-t rule">
+          <p className="label text-ink-2">{t.taughtIn}</p>
+          <ul className="grid grid-cols-1 sm:grid-cols-2 gap-x-8 mt-2 max-w-[960px]">
+            {lessons.map((x) => (
+              <li key={x.lesson.slug} className="border-b rule">
+                <Link href={L(`/school/lesson/${x.lesson.slug}`)} className="flex items-baseline gap-3 py-2.5 group">
+                  <span className="label text-ink-2 shrink-0 w-24">{x.grade.label}</span>
+                  <span className="group-hover:text-moss">{x.lesson.title}</span>
+                </Link>
+              </li>
+            ))}
+          </ul>
+        </div>
       )}
 
       <p className="mt-16 text-xs text-ink-2 max-w-[90ch] leading-relaxed">

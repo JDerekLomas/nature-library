@@ -75,7 +75,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
                 {t.nav.map((d) => (
                   <Link key={d.href} href={L(d.href)} className="px-2.5 py-1 border-l rule first:border-l-0 hover:text-moss group">
                     <span className="block text-[0.95rem] leading-tight whitespace-nowrap">{d.label}</span>
-                    <span className="block label text-ink-2/70 !text-[0.58rem] group-hover:text-moss">{d.sub}</span>
+                    <span className="block label text-ink-2 !text-[0.58rem] group-hover:text-moss">{d.sub}</span>
                   </Link>
                 ))}
               </nav>
@@ -83,7 +83,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               <div className="ml-auto w-full max-w-[260px] hidden 2xl:block">
                 <SearchBox />
               </div>
-              <Link href={L("/search")} aria-label={t.search.title} title={t.search.title} className="ml-auto 2xl:hidden p-2 -m-2 text-ink-2 hover:text-moss">
+              <Link href={L("/search")} aria-label={t.search.title} title={t.search.title} className="ml-auto 2xl:hidden p-3 -m-3 text-ink-2 hover:text-moss">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden>
                   <circle cx="10.5" cy="10.5" r="6.5" />
                   <path d="M15.5 15.5 21 21" />
@@ -98,16 +98,19 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               </span>
               <AccountButton />
             </div>
-            <nav className="2xl:hidden flex scroll-x border-t rule px-2 xl:justify-center">
-              {t.nav.map((d) => (
-                <Link key={d.href} href={L(d.href)} className="px-3 py-2 text-sm shrink-0">
-                  {d.label}
+            {/* the rooms in one row that scrolls sideways; the row fades at its right edge while there are more rooms beyond it */}
+            <div className="2xl:hidden border-t rule">
+              <nav className="flex scroll-x rooms-row px-2 xl:justify-center">
+                {t.nav.map((d) => (
+                  <Link key={d.href} href={L(d.href)} className="px-3 py-3 md:py-2 text-sm shrink-0">
+                    {d.label}
+                  </Link>
+                ))}
+                <Link href={L("/school")} className="px-3 py-3 md:py-2 text-sm shrink-0 text-moss sm:hidden">
+                  {dict(lang).school.short}
                 </Link>
-              ))}
-              <Link href={L("/school")} className="px-3 py-2 text-sm shrink-0 text-moss sm:hidden">
-                {dict(lang).school.short}
-              </Link>
-            </nav>
+              </nav>
+            </div>
           </header>
           <OfflineKit />
           <main className="flex-1">{children}</main>
@@ -147,7 +150,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
               <span className="label text-ink-2">{t.collaboration}</span>
               <a href="https://sourcelibrary.org" target="_blank" rel="noreferrer" className="inline-flex opacity-85 hover:opacity-100 transition-opacity" aria-label="Source Library">
                 {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src="/brand/source-library.svg" alt="Source Library" width={166} height={26} className="h-[26px] w-auto" />
+                <img src="/brand/source-library.svg" alt="Source Library" width={166} height={26} loading="lazy" decoding="async" className="h-[26px] w-auto" />
               </a>
               <a
                 href="https://wisdom-frontiers.com/"
@@ -180,7 +183,7 @@ export default async function RootLayout({ children, params }: Readonly<{ childr
                   Qasim Anwar
                 </a>
               </p>
-              <p className="label text-ink-2/70 sm:text-right sm:max-w-[60ch]">{t.disclaimer}</p>
+              <p className="label text-ink-2 sm:text-right sm:max-w-[60ch]">{t.disclaimer}</p>
             </div>
           </footer>
           <AppBar />

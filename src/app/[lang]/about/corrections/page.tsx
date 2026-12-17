@@ -18,6 +18,14 @@ export default async function Corrections({ params }: { params: Promise<{ lang: 
   const logs = correctionLogs().filter((l) => l.changes.length > 0);
   const total = logs.reduce((s, l) => s + l.changes.length, 0);
   const resolve = makeResolver(CODEX);
+  // a sheet's first correction carries its slug as the anchor (species pages link to it); later ones are numbered so no id repeats
+  const seen = new Map<string, number>();
+  const anchor = (slug?: string | null) => {
+    if (!slug) return undefined;
+    const n = (seen.get(slug) ?? 0) + 1;
+    seen.set(slug, n);
+    return n === 1 ? slug : `${slug}-${n}`;
+  };
   return (
     <div className="mx-auto max-w-[1100px] px-4 sm:px-6 pt-10">
       <Link href={L("/about")} className="label text-ink-2 hover:text-moss">{t.back}</Link>
@@ -30,7 +38,7 @@ export default async function Corrections({ params }: { params: Promise<{ lang: 
           {log.summary && <p className="label text-ink-2 mt-3">{log.summary}</p>}
           <ol className="mt-4 space-y-4">
             {log.changes.map((c, i) => (
-              <li key={i} className="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-x-6 gap-y-1 border-b rule pb-4" id={resolve(c.species)}>
+              <li key={i} className="grid grid-cols-1 md:grid-cols-[220px_1fr] gap-x-6 gap-y-1 border-b rule pb-4" id={anchor(resolve(c.species))}>
                 <div>
                   {resolve(c.species) ? (
                     <Link href={L(`/species/${resolve(c.species)}`)} className="hover:text-moss">

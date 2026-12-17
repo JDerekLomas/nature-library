@@ -138,15 +138,26 @@ function hash(s: string) {
 
 /** Every species recorded in a country, most-recorded first, via GBIF occurrence facets. */
 export async function speciesInCountry(iso2: string, offset = 0, limit = 60, taxonKey?: number, language = "eng") {
-  const r = await get<{ count: number; facets: { counts: { name: string; count: number }[] }[] }>(
-    `/occurrence/search?country=${iso2}${taxonKey ? `&taxonKey=${taxonKey}` : ""}&limit=0&facet=speciesKey&speciesKey.facetLimit=${limit}&speciesKey.facetOffset=${offset}`,
-    604800
+  // the list itself is asked for loudly: if GBIF is down this throws, so an outage is never shown (or cached) as "0 records"
+  const r = await fetchJson<{ count: number; facets: { counts: { name: string; count: number }[] }[] }>(
+    // facetLimit and facetOffset for the one facet asked for: GBIF no longer honours the per-field form (speciesKey.facetLimit) and answered with its default ten
+    `${API}/occurrence/search?country=${iso2}${taxonKey ? `&taxonKey=${taxonKey}` : ""}&limit=0&facet=speciesKey&facetLimit=${limit}&facetOffset=${offset}`,
+    { revalidate: 604800, tries: 2 }
   );
   const counts = r?.facets?.[0]?.counts ?? [];
-  const [taxa, english] = await Promise.all([
-    Promise.all(counts.map((c) => gbifTaxonQuiet(Number(c.name)))),
-    Promise.all(counts.map((c) => gbifEnglishName(Number(c.name), language))),
-  ]);
+  // each species needs its name and its common name: four species at a time, so GBIF sees at most eight requests at once
+  const taxa: (GTaxon | null)[] = new Array(counts.length).fill(null);
+  const english: (string | undefined)[] = new Array(counts.length).fill(undefined);
+  let next = 0;
+  await Promise.all(
+    Array.from({ length: Math.min(4, counts.length) }, async () => {
+      while (next < counts.length) {
+        const i = next++;
+        const key = Number(counts[i].name);
+        [taxa[i], english[i]] = await Promise.all([gbifTaxonQuiet(key), gbifEnglishName(key, language)]);
+      }
+    })
+  );
   return {
     records: r?.count ?? 0,
     // how many species this page of the facet held, before any failed lookups were dropped (decides whether there is a next page)
@@ -157,9 +168,40 @@ export async function speciesInCountry(iso2: string, offset = 0, limit = 60, tax
   };
 }
 
+/**
+ * Names in the backbone a query matches: scientific and common names only, never the free text of descriptions.
+ * GBIF also matches the author of a name ("salmon" finds springtails described by J. T. Salmon); those are dropped.
+ */
 export async function gbifSearch(q: string, limit = 20) {
-  const r = await get<{ results: GTaxon[] }>(`/species/search?q=${encodeURIComponent(q)}&datasetKey=${BACKBONE}&status=ACCEPTED&limit=${limit}`, 86400);
-  return r?.results ?? [];
+  const r = await get<{ results: (GTaxon & { vernacularNames?: { vernacularName: string }[] })[] }>(
+    `/species/search?q=${encodeURIComponent(q)}&datasetKey=${BACKBONE}&status=ACCEPTED&qField=SCIENTIFIC&qField=VERNACULAR&limit=${limit}`,
+    86400
+  );
+  const fold = (x: string) => x.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+  const words = fold(q).split(/\s+/).filter((w) => w.length > 1);
+  if (!words.length) return [];
+  const out: GTaxon[] = [];
+  for (const { vernacularNames, ...t } of r?.results ?? []) {
+    const sci = fold(t.canonicalName ?? "");
+    const common = (vernacularNames ?? []).map((v) => v.vernacularName).find((v) => words.every((w) => fold(v).includes(w)));
+    if (!common && !words.every((w) => sci.includes(w))) continue;
+    out.push({ ...t, vernacularName: common ?? t.vernacularName });
+  }
+  return out;
+}
+
+/**
+ * The backbone key of the accepted taxon a scientific name belongs to, when GBIF is sure of it.
+ * Throws when GBIF is out of reach, so a page cannot cache "no such name" for a name that exists.
+ */
+export async function gbifMatch(name: string, kingdom?: string): Promise<number | null> {
+  const r = await fetchJson<{ usageKey?: number; acceptedUsageKey?: number; matchType?: string; confidence?: number }>(
+    `${API}/species/match?name=${encodeURIComponent(name)}${kingdom ? `&kingdom=${encodeURIComponent(kingdom)}` : ""}`,
+    { revalidate: 2592000, tries: 2 }
+  );
+  if (!r?.usageKey) return null;
+  if (r.matchType !== "EXACT" && !(r.matchType === "FUZZY" && (r.confidence ?? 0) >= 92)) return null;
+  return r.acceptedUsageKey ?? r.usageKey;
 }
 
 export async function occurrenceCount(key: number) {

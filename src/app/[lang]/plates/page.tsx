@@ -59,7 +59,7 @@ export default async function PlatesPage({ params, searchParams }: { params: Pro
         </div>
         <form action={L("/plates")} className="ml-auto flex border-b border-ink/60">
           {c && <input type="hidden" name="c" value={c} />}
-          <input name="q" defaultValue={q} placeholder={t.placeholder} className="bg-transparent outline-none py-1 px-1 text-sm w-56" />
+          <input name="q" defaultValue={q} placeholder={t.placeholder} aria-label={lang === "es" ? "Buscar en las láminas" : "Search the plates"} className="bg-transparent outline-none py-1 px-1 text-sm w-56" />
           <button className="label px-2">{t.find}</button>
         </form>
         <span className="label text-ink-2 w-full">{t.count(filtered.length.toLocaleString(LOCALE[lang]))} {t.descNote}</span>

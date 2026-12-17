@@ -7,7 +7,17 @@ import { getTaxon } from "@/lib/inat";
 // only what the article says about uses, edibility, medicine, cultivation and behaviour.
 export const maxDuration = 120;
 
+// notes already written, newest last; only the newest KEEP are held so the memory cannot grow without end
+const KEEP = 500;
 const cache = new Map<number, unknown>();
+function remember(id: number, notes: unknown) {
+  cache.delete(id);
+  cache.set(id, notes);
+  for (const old of cache.keys()) {
+    if (cache.size <= KEEP) break;
+    cache.delete(old);
+  }
+}
 
 const str = { type: ["string", "null"] } as const;
 const strArr = { type: "array", items: { type: "string" } } as const;
@@ -77,7 +87,7 @@ export async function GET(req: Request) {
     if (!t || !title) return NextResponse.json({ error: "no-article" }, { status: 404 });
     const wr = await fetch(
       `https://en.wikipedia.org/w/api.php?action=query&prop=extracts&explaintext=1&redirects=1&format=json&titles=${title}`,
-      { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 604800 }, signal: AbortSignal.timeout(12000) }
+      { headers: { "User-Agent": "NatureLibrary/1.0 (https://thenaturelibrary.org)" }, next: { revalidate: 604800 }, signal: AbortSignal.timeout(12000) }
     );
     const wj = wr.ok ? await wr.json().catch(() => ({})) : {};
     page = Object.values(wj.query?.pages ?? {})[0] as { extract?: string; title?: string } | undefined;
@@ -110,7 +120,7 @@ export async function GET(req: Request) {
     const text = msg.content.find((b) => b.type === "text");
     if (!text || text.type !== "text") return NextResponse.json({ error: "empty" }, { status: 502 });
     const notes = { ...JSON.parse(text.text), source: { title: page?.title, url: t.wikipedia_url } };
-    cache.set(id, notes);
+    remember(id, notes);
     return NextResponse.json(notes, { headers: cacheHeaders });
   } catch (err) {
     if (err instanceof Anthropic.AuthenticationError) return NextResponse.json({ error: "The desk needs a valid ANTHROPIC_API_KEY." }, { status: 503 });

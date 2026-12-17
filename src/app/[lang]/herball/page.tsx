@@ -33,7 +33,7 @@ export default async function HerballRoom({ params, searchParams }: { params: Pr
         </div>
       </div>
       <form action={L("/herball")} className="double-rule mt-8 pt-4 flex gap-3 max-w-[560px]">
-        <input name="q" defaultValue={q} placeholder={t.placeholder} className="flex-1 bg-transparent border-b border-ink/60 py-2 outline-none focus:border-moss font-display text-lg" />
+        <input name="q" defaultValue={q} placeholder={t.placeholder} aria-label={lang === "es" ? "Buscar en el Herball de Gerard" : "Search Gerard’s Herball"} className="flex-1 bg-transparent border-b border-ink/60 py-2 outline-none focus:border-moss font-display text-lg" />
         <button className="label px-3">{t.search}</button>
       </form>
       {q && <p className="label text-ink-2 mt-4">{t.mentions(list.length, q)}</p>}

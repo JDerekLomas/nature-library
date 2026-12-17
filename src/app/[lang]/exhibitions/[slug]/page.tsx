@@ -69,7 +69,7 @@ export default async function ExhibitionPage({ params }: { params: Promise<{ lan
           {missing.map((m, i) => (
             <span key={m}>
               {i > 0 && ", "}
-              <Link href={L(`/search?q=${encodeURIComponent(m)}`)} className="link-ink italic">
+              <Link href={L(`/name/${encodeURIComponent(m.replace(/ /g, "_"))}`)} prefetch={false} className="link-ink italic">
                 {m}
               </Link>
             </span>

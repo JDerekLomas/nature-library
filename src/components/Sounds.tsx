@@ -17,10 +17,15 @@ interface Rec {
 export default function Sounds({ inatId, name }: { inatId?: number; name: string }) {
   const t = useT().widgets;
   const [recs, setRecs] = useState<Rec[] | null>(null);
+  // iNaturalist did not answer: that is not the same as there being no recordings
+  const [failed, setFailed] = useState(false);
   useEffect(() => {
     if (!inatId) return setRecs([]);
     fetch(`https://api.inaturalist.org/v1/observations?taxon_id=${inatId}&sounds=true&quality_grade=research&per_page=30&order_by=votes`)
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error(String(r.status));
+        return r.json();
+      })
       .then((j) => {
         const out: Rec[] = [];
         for (const o of j.results ?? [])
@@ -29,9 +34,10 @@ export default function Sounds({ inatId, name }: { inatId?: number; name: string
               out.push({ url: s.file_url, type: s.file_content_type, attribution: s.attribution, license: s.license_code, place: o.place_guess, date: o.observed_on, obs: o.id });
         setRecs(out);
       })
-      .catch(() => setRecs([]));
+      .catch(() => setFailed(true));
   }, [inatId]);
 
+  if (failed) return null;
   if (recs === null) return <p className="label text-ink-2">{t.lookingRecordings}</p>;
   if (!recs.length) return <p className="text-sm text-ink-2">{t.noRecordings(name.toLowerCase())}</p>;
   return (

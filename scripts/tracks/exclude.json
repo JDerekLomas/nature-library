@@ -1,0 +1,45 @@
+[
+ {
+  "dataset": "DFO-NL Atlantic Cod Telemetry",
+  "ids": "*",
+  "why": "acoustic detections of Newfoundland cod reported from California and Hawaii: tag codes shared with other studies"
+ },
+ {
+  "dataset": "2004_Gudena: Silver eel migration in the Gudena River, Denmark",
+  "ids": [
+   "5916"
+  ],
+  "why": "one detection at the Azores eight months after release in Denmark, nothing between: taken as another study's tag with the same code"
+ },
+ {
+  "dataset": "2015_PHD_VERHELST_EEL",
+  "ids": "*",
+  "why": "at least eleven of its eels are reported once, months or years after leaving the Scheldt, from southern Norway, north-west Spain or inland France (one there and back within a day): taken as other studies' tags with the same codes, and the dataset is left out whole"
+ },
+ {
+  "dataset": "Maritimes Conservation Network: St. Anns Bank",
+  "ids": [
+   "SABMPA-1283925-2022-12-05"
+  ],
+  "why": "Atlantic halibut reported off South Carolina three weeks after Nova Scotia, outside the species' range"
+ },
+ {
+  "dataset": "/ACADIA Minas Passage of the Bay of Fundy fish Acoustic Telemetry",
+  "ids": [
+   "NSP-1089107",
+   "NSP-1089105"
+  ],
+  "why": "striped bass reported from north-east Newfoundland and back in the Bay of Fundy two days later"
+ },
+ {
+  "dataset": "*",
+  "species": "Coregonus huntsmani",
+  "ids": "*",
+  "why": "Atlantic whitefish, critically endangered and confined to one Nova Scotia river system; its one long track is a detection in Rhode Island, taken as another study's tag"
+ },
+ {
+  "dataset": "IMOS - Animal Tracking Facility - Acoustic Tracking - Quality Controlled Detections",
+  "ids": "*",
+  "why": "the only individual identifier is the transmitter code, which is reused: fishes, a freshwater bass and a nautilus among them, appear to cross Australia within days"
+ }
+]

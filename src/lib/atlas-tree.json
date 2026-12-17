@@ -266,10 +266,18 @@
      {
       "id": "hoofed",
       "sci": "Artiodactyla",
-      "en": "Deer, cattle & whales",
-      "es": "Ciervos, bóvidos y cetáceos",
+      "en": "Deer, cattle & antelope",
+      "es": "Ciervos, bóvidos y antílopes",
       "gbif": "taxonKey=731",
       "inat": 152870
+     },
+     {
+      "id": "whales",
+      "sci": "Cetacea",
+      "en": "Whales & dolphins",
+      "es": "Ballenas y delfines",
+      "gbif": "taxonKey=733",
+      "inat": 152871
      },
      {
       "id": "rodents",

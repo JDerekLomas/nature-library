@@ -11,7 +11,9 @@ export async function GET(request: NextRequest) {
   const next = searchParams.get("next") ?? "/me";
   const safeNext = next.startsWith("/") && !next.startsWith("//") ? next : "/me";
   const res = NextResponse.redirect(`${origin}${safeNext}`);
-  if (!code && !tokenHash) return NextResponse.redirect(`${origin}/signin?error=link`);
+  // the sign-in page sends its own language in `next` (/es/me), so a failed link returns to the same edition
+  const failed = `${origin}${/^\/es(?=[/?#]|$)/.test(safeNext) ? "/es" : ""}/signin?error=link`;
+  if (!code && !tokenHash) return NextResponse.redirect(failed);
 
   const supabase = createServerClient(
     process.env.NEXT_PUBLIC_SUPABASE_URL!,
@@ -26,6 +28,6 @@ export async function GET(request: NextRequest) {
   const { error } = tokenHash
     ? await supabase.auth.verifyOtp({ token_hash: tokenHash, type: type ?? "email" })
     : await supabase.auth.exchangeCodeForSession(code!);
-  if (error) return NextResponse.redirect(`${origin}/signin?error=link`);
+  if (error) return NextResponse.redirect(failed);
   return res;
 }

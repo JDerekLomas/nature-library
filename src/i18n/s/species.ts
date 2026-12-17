@@ -34,6 +34,15 @@ export const en = {
   curiosity: "Curiosity",
   openBranch: "Open its branch on the Wheel of Life →",
   neighbours: "Neighbours on the shelf",
+  inApothecary: "In the Apothecary →",
+  taughtIn: "Taught in",
+  onAtlas: (group: string) => `On the Atlas: ${group} →`,
+  notes: {
+    failed: "Field notes could not be prepared just now.",
+    reading: (name: string) => `The librarian is reading the article on ${name}…`,
+    from: "Field notes, extracted by the librarian from",
+    silent: "Blank where the article is silent.",
+  },
   factChecked: "Fact-checked:",
   corrections: (n: number) => `${n} correction${n > 1 ? "s" : ""} made to this sheet`,
   credits:
@@ -77,6 +86,15 @@ export const es: typeof en = {
   curiosity: "Curiosidad",
   openBranch: "Abrir su rama en la Rueda de la Vida →",
   neighbours: "Vecinos de estante",
+  inApothecary: "En la Botica →",
+  taughtIn: "Se enseña en",
+  onAtlas: (group: string) => `En el Atlas: ${group} →`,
+  notes: {
+    failed: "Las notas de campo no se han podido preparar ahora.",
+    reading: (name: string) => `El bibliotecario está leyendo el artículo sobre ${name}…`,
+    from: "Notas de campo, extraídas por el bibliotecario de",
+    silent: "En blanco donde el artículo calla.",
+  },
   factChecked: "Verificada:",
   corrections: (n: number) => `${n} ${n > 1 ? "correcciones hechas" : "corrección hecha"} en esta ficha`,
   credits:

@@ -1,0 +1,3932 @@
+{
+ "built": "2026-12-17",
+ "about": "Side notes to register.json: what was folded together, what GBIF could not place, and what each source left out. Not needed to show the register.",
+ "sources_left_out": {},
+ "folded": [
+  {
+   "sci": "Acanthosepion esculentum",
+   "gbif": 12193375,
+   "source_names": {
+    "sealifebase": [
+     "Sepia esculenta"
+    ]
+   }
+  },
+  {
+   "sci": "Uncia uncia",
+   "gbif": 2435238,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Panthera uncia"
+    ]
+   }
+  },
+  {
+   "sci": "Bos grunniens",
+   "gbif": 2441019,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Bos mutus"
+    ]
+   }
+  },
+  {
+   "sci": "Capra caucasica",
+   "gbif": 2441051,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Capra cylindricornis"
+    ]
+   }
+  },
+  {
+   "sci": "Taurotragus oryx",
+   "gbif": 5220167,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Tragelaphus oryx"
+    ]
+   }
+  },
+  {
+   "sci": "Lama glama",
+   "gbif": 5220190,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Lama guanicoe"
+    ]
+   }
+  },
+  {
+   "sci": "Przewalskium albirostre",
+   "gbif": 7447820,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Przewalskium albirostris"
+    ]
+   }
+  },
+  {
+   "sci": "Macronycteris commersonii",
+   "gbif": 10810698,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Hipposideros commersoni"
+    ]
+   }
+  },
+  {
+   "sci": "Austronomus australis",
+   "gbif": 10774765,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Tadarida australis"
+    ]
+   }
+  },
+  {
+   "sci": "Rhyneptesicus nasutus",
+   "gbif": 10892071,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Eptesicus nasutus"
+    ]
+   }
+  },
+  {
+   "sci": "Aeorestes cinereus",
+   "gbif": 11138256,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Lasiurus cinereus"
+    ],
+    "bisson2009": [
+     "Lasiurus cinereus"
+    ]
+   }
+  },
+  {
+   "sci": "Dasypterus intermedius",
+   "gbif": 11140075,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Lasiurus intermedius"
+    ],
+    "bisson2009": [
+     "Lasiurus intermedius"
+    ]
+   }
+  },
+  {
+   "sci": "Miniopterus schreibersii",
+   "gbif": 9796816,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Miniopterus oceanensis",
+     "Miniopterus schreibersii"
+    ],
+    "soriano2020": [
+     "Miniopterus schreibersii"
+    ],
+    "bisson2009": [
+     "Miniopterus schreibersi"
+    ]
+   }
+  },
+  {
+   "sci": "Myotis brandtii",
+   "gbif": 7261875,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Myotis brandtii"
+    ],
+    "bisson2009": [
+     "Myotis brandti"
+    ]
+   }
+  },
+  {
+   "sci": "Myotis daubentonii",
+   "gbif": 2432439,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Myotis daubentonii"
+    ],
+    "soriano2020": [
+     "Myotis daubentonii"
+    ],
+    "bisson2009": [
+     "Myotis daubentoni"
+    ]
+   }
+  },
+  {
+   "sci": "Parastrellus hesperus",
+   "gbif": 8397398,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Pipistrellus hesperus"
+    ]
+   }
+  },
+  {
+   "sci": "Perimyotis subflavus",
+   "gbif": 7665644,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Pipistrellus subflavus"
+    ],
+    "soriano2020": [
+     "Pipistrellus subflavus"
+    ],
+    "bisson2009": [
+     "Pipistrellus subflavus"
+    ]
+   }
+  },
+  {
+   "sci": "Lagothrix lagothricha",
+   "gbif": 5786085,
+   "source_names": {
+    "gnanadesikan2017": [
+     "Lagothrix cana"
+    ]
+   }
+  },
+  {
+   "sci": "Dasypterus ega",
+   "gbif": 10686174,
+   "source_names": {
+    "bisson2009": [
+     "Lasiurus ega"
+    ]
+   }
+  },
+  {
+   "sci": "Diplacodes lefebvrii",
+   "gbif": 1428418,
+   "source_names": {
+    "hedlund2026": [
+     "Diplacodes lefebvrei"
+    ]
+   }
+  },
+  {
+   "sci": "Pantala hymenaea",
+   "gbif": 1427861,
+   "source_names": {
+    "hedlund2026": [
+     "Pantala hymanea"
+    ]
+   }
+  },
+  {
+   "sci": "Sympetrum sinaiticum",
+   "gbif": 1428287,
+   "source_names": {
+    "hedlund2026": [
+     "Sympetrum sinaicticum"
+    ]
+   }
+  },
+  {
+   "sci": "Tramea darwini",
+   "gbif": 1428487,
+   "source_names": {
+    "hedlund2026": [
+     "Tramea calverti"
+    ]
+   }
+  },
+  {
+   "sci": "Gomphaeschna antilope",
+   "gbif": 1424683,
+   "source_names": {
+    "hedlund2026": [
+     "Gomphaeschna antelope"
+    ]
+   }
+  },
+  {
+   "sci": "Anax ephippiger",
+   "gbif": 5791733,
+   "source_names": {
+    "hedlund2026": [
+     "Hemianax ephippiger"
+    ]
+   }
+  },
+  {
+   "sci": "Anax papuensis",
+   "gbif": 9308837,
+   "source_names": {
+    "hedlund2026": [
+     "Hemianax papuensis"
+    ]
+   }
+  },
+  {
+   "sci": "Phytomyza horticola",
+   "gbif": 4517534,
+   "source_names": {
+    "hawkes2025": [
+     "Chromatomyia horticola"
+    ]
+   }
+  },
+  {
+   "sci": "Phytomyza immanis",
+   "gbif": 11162724,
+   "source_names": {
+    "hawkes2025": [
+     "Napomyza immanis"
+    ]
+   }
+  },
+  {
+   "sci": "Lastaurus anthracinus",
+   "gbif": 1662317,
+   "source_names": {
+    "hawkes2025": [
+     "Lastaurus anthracmus"
+    ]
+   }
+  },
+  {
+   "sci": "Calliphora grahami",
+   "gbif": 1502536,
+   "source_names": {
+    "hawkes2025": [
+     "Aldrichina grahami"
+    ]
+   }
+  },
+  {
+   "sci": "Neurolyga sylvestris",
+   "gbif": 4521904,
+   "source_names": {
+    "hawkes2025": [
+     "Cordylomyia sylvestris"
+    ]
+   }
+  },
+  {
+   "sci": "Ceratopogon punctatus",
+   "gbif": 1632883,
+   "source_names": {
+    "hawkes2025": [
+     "Culicoides punctatus"
+    ]
+   }
+  },
+  {
+   "sci": "Culicoides variipennis",
+   "gbif": 1632282,
+   "source_names": {
+    "hawkes2025": [
+     "Culicoides variipenis"
+    ]
+   }
+  },
+  {
+   "sci": "Forcipomyia pergandei",
+   "gbif": 1633670,
+   "source_names": {
+    "hawkes2025": [
+     "Forcipomyia peergandei"
+    ]
+   }
+  },
+  {
+   "sci": "Palpomyia subaspera",
+   "gbif": 1637566,
+   "source_names": {
+    "hawkes2025": [
+     "Palpomyia subasper"
+    ]
+   }
+  },
+  {
+   "sci": "Stilobezzia coquilletti",
+   "gbif": 1636367,
+   "source_names": {
+    "hawkes2025": [
+     "Stilobezzia coquilleti"
+    ]
+   }
+  },
+  {
+   "sci": "Alluaudomyia splendida",
+   "gbif": 8278030,
+   "source_names": {
+    "hawkes2025": [
+     "Alluaudomyia splendula"
+    ]
+   }
+  },
+  {
+   "sci": "Polypedilum halterale",
+   "gbif": 1455903,
+   "source_names": {
+    "hawkes2025": [
+     "Chironomus halteralis"
+    ]
+   }
+  },
+  {
+   "sci": "Polypedilum scalaenum",
+   "gbif": 1455797,
+   "source_names": {
+    "hawkes2025": [
+     "Chrionomus needhami"
+    ]
+   }
+  },
+  {
+   "sci": "Stelechomyia perpulchra",
+   "gbif": 1446842,
+   "source_names": {
+    "hawkes2025": [
+     "Chironomus perpulcher"
+    ]
+   }
+  },
+  {
+   "sci": "Liohippelates pallipes",
+   "gbif": 1492504,
+   "source_names": {
+    "hawkes2025": [
+     "Liohipelates pallipes"
+    ]
+   }
+  },
+  {
+   "sci": "Condylostylus dimidiatus",
+   "gbif": 4294699,
+   "source_names": {
+    "hawkes2025": [
+     "Condylostalus dimidiatus"
+    ]
+   }
+  },
+  {
+   "sci": "Lordiphosa andalusiaca",
+   "gbif": 1560830,
+   "source_names": {
+    "hawkes2025": [
+     "Drosophila andalusiaca"
+    ]
+   }
+  },
+  {
+   "sci": "Chymomyza amoena",
+   "gbif": 1557713,
+   "source_names": {
+    "hawkes2025": [
+     "Chymomyza ammoena"
+    ]
+   }
+  },
+  {
+   "sci": "Dryomyza anilis",
+   "gbif": 1568118,
+   "source_names": {
+    "hawkes2025": [
+     "Dryomyza melanacme"
+    ]
+   }
+  },
+  {
+   "sci": "Empis lucida",
+   "gbif": 1583418,
+   "source_names": {
+    "hawkes2025": [
+     "Empis lucidus"
+    ]
+   }
+  },
+  {
+   "sci": "Glossina longipennis",
+   "gbif": 5056004,
+   "source_names": {
+    "hawkes2025": [
+     "Glossina longipenis"
+    ]
+   }
+  },
+  {
+   "sci": "Polietes lardaria",
+   "gbif": 1530455,
+   "source_names": {
+    "hawkes2025": [
+     "Polietes lardaria",
+     "Polietes lardarius"
+    ]
+   }
+  },
+  {
+   "sci": "Helina impuncta",
+   "gbif": 5069511,
+   "source_names": {
+    "hawkes2025": [
+     "Helina impunctata"
+    ]
+   }
+  },
+  {
+   "sci": "Dasyphora albofasciata",
+   "gbif": 1524492,
+   "source_names": {
+    "hawkes2025": [
+     "Dasyphora salticum"
+    ]
+   }
+  },
+  {
+   "sci": "Allopiophila vulgaris",
+   "gbif": 1522395,
+   "source_names": {
+    "hawkes2025": [
+     "Piophila vulgaris"
+    ]
+   }
+  },
+  {
+   "sci": "Psychoda phalaenoides",
+   "gbif": 1639964,
+   "source_names": {
+    "hawkes2025": [
+     "Pyschoda phalaenoides"
+    ]
+   }
+  },
+  {
+   "sci": "Blaesoxipha opifera",
+   "gbif": 1482050,
+   "source_names": {
+    "hawkes2025": [
+     "Sarcophaga opifera"
+    ]
+   }
+  },
+  {
+   "sci": "Mecynocorpus salvum",
+   "gbif": 1482742,
+   "source_names": {
+    "hawkes2025": [
+     "Sarcophaga salta"
+    ]
+   }
+  },
+  {
+   "sci": "Helicobia rapax",
+   "gbif": 1483520,
+   "source_names": {
+    "hawkes2025": [
+     "Sarcophaga rapax"
+    ]
+   }
+  },
+  {
+   "sci": "Sarcophaga langi",
+   "gbif": 5061465,
+   "source_names": {
+    "hawkes2025": [
+     "Sarcophaga lankei"
+    ]
+   }
+  },
+  {
+   "sci": "Oxysarcodexia ventricosa",
+   "gbif": 1482425,
+   "source_names": {
+    "hawkes2025": [
+     "Oxysarcodexia ventricosa",
+     "Sarcophaga tenuicentris"
+    ]
+   }
+  },
+  {
+   "sci": "Pseudolycoriella jucunda",
+   "gbif": 10592023,
+   "source_names": {
+    "hawkes2025": [
+     "Sciara jucunda"
+    ]
+   }
+  },
+  {
+   "sci": "Bradysia tilicola",
+   "gbif": 1488558,
+   "source_names": {
+    "hawkes2025": [
+     "Sciara coprophila"
+    ]
+   }
+  },
+  {
+   "sci": "Sepsis violacea",
+   "gbif": 10945166,
+   "source_names": {
+    "hawkes2025": [
+     "Sepsis violacia"
+    ]
+   }
+  },
+  {
+   "sci": "Simulium meridionale",
+   "gbif": 1644169,
+   "source_names": {
+    "hawkes2025": [
+     "Simulium meridonale"
+    ]
+   }
+  },
+  {
+   "sci": "Lotophila atra",
+   "gbif": 1588220,
+   "source_names": {
+    "hawkes2025": [
+     "Copromyza atra"
+    ]
+   }
+  },
+  {
+   "sci": "Leptocera fontinalis",
+   "gbif": 5080407,
+   "source_names": {
+    "hawkes2025": [
+     "Leptocera frontinalis"
+    ]
+   }
+  },
+  {
+   "sci": "Caenacantha pulchripennis",
+   "gbif": 1581245,
+   "source_names": {
+    "hawkes2025": [
+     "Spaniomyia pulchripennis"
+    ]
+   }
+  },
+  {
+   "sci": "Sericomyia bombiformis",
+   "gbif": 1538796,
+   "source_names": {
+    "hawkes2025": [
+     "Arctophila bombyforimis"
+    ]
+   }
+  },
+  {
+   "sci": "Dioprosopa clavatus",
+   "gbif": 9944668,
+   "source_names": {
+    "hawkes2025": [
+     "Baccha clavata"
+    ]
+   }
+  },
+  {
+   "sci": "Hypocritanus fascipennis",
+   "gbif": 10880717,
+   "source_names": {
+    "hawkes2025": [
+     "Baccha fascipennis"
+    ]
+   }
+  },
+  {
+   "sci": "Baccha perexilis",
+   "gbif": 1536555,
+   "source_names": {
+    "hawkes2025": [
+     "Baccha obscuripenis"
+    ]
+   }
+  },
+  {
+   "sci": "Brachypalpus valgus",
+   "gbif": 1536381,
+   "source_names": {
+    "hawkes2025": [
+     "Brachypalpus bimaculatus"
+    ]
+   }
+  },
+  {
+   "sci": "Caliprobola speciosa",
+   "gbif": 1533005,
+   "source_names": {
+    "hawkes2025": [
+     "Calliprobola speciosa"
+    ]
+   }
+  },
+  {
+   "sci": "Cheilosia himantopus",
+   "gbif": 1540362,
+   "source_names": {
+    "hawkes2025": [
+     "Cheilosia canicularis"
+    ]
+   }
+  },
+  {
+   "sci": "Cheilosia gigantea",
+   "gbif": 1539953,
+   "source_names": {
+    "hawkes2025": [
+     "Cheilosia gigantiea"
+    ]
+   }
+  },
+  {
+   "sci": "Cheilosia pilifer",
+   "gbif": 1539907,
+   "source_names": {
+    "hawkes2025": [
+     "Cheilosia pilifera"
+    ]
+   }
+  },
+  {
+   "sci": "Chrysotoxum bicincta",
+   "gbif": 1536009,
+   "source_names": {
+    "hawkes2025": [
+     "Chrysotoxum bicinctum"
+    ]
+   }
+  },
+  {
+   "sci": "Criorhina berberina",
+   "gbif": 5070993,
+   "source_names": {
+    "hawkes2025": [
+     "Criorrhina berberina"
+    ]
+   }
+  },
+  {
+   "sci": "Sericomyia silentis",
+   "gbif": 1538798,
+   "source_names": {
+    "hawkes2025": [
+     "Sericomyia borealis"
+    ]
+   }
+  },
+  {
+   "sci": "Dasysyrphus venustus",
+   "gbif": 1542093,
+   "source_names": {
+    "hawkes2025": [
+     "Dasysyrphus lunulatus",
+     "Dasysyrphus venustus"
+    ]
+   }
+  },
+  {
+   "sci": "Dasysyrphus intrudens",
+   "gbif": 1542118,
+   "source_names": {
+    "hawkes2025": [
+     "Dasysyrphus postclaviger"
+    ]
+   }
+  },
+  {
+   "sci": "Epistrophe nitidicollis",
+   "gbif": 5766579,
+   "source_names": {
+    "hawkes2025": [
+     "Epistrophe nitidicolis"
+    ]
+   }
+  },
+  {
+   "sci": "Eristalinus sepulchralis",
+   "gbif": 1542852,
+   "source_names": {
+    "hawkes2025": [
+     "Eristalinus sepuchralis"
+    ]
+   }
+  },
+  {
+   "sci": "Cheilosia morio",
+   "gbif": 1540231,
+   "source_names": {
+    "hawkes2025": [
+     "Eristalis horticola"
+    ]
+   }
+  },
+  {
+   "sci": "Eristalis intricaria",
+   "gbif": 1541262,
+   "source_names": {
+    "hawkes2025": [
+     "Eristalis intricarius"
+    ]
+   }
+  },
+  {
+   "sci": "Eristalis pertinax",
+   "gbif": 1541116,
+   "source_names": {
+    "hawkes2025": [
+     "Eristalis pertinax",
+     "Eristalis siimilis"
+    ]
+   }
+  },
+  {
+   "sci": "Lapposyrphus lapponicus",
+   "gbif": 8183385,
+   "source_names": {
+    "hawkes2025": [
+     "Eupeodes lapponicus"
+    ]
+   }
+  },
+  {
+   "sci": "Helophilus trivittatus",
+   "gbif": 5071382,
+   "source_names": {
+    "hawkes2025": [
+     "Helophilus parallelus",
+     "Helophilus trivittatus"
+    ]
+   }
+  },
+  {
+   "sci": "Merodon avidus",
+   "gbif": 1544230,
+   "source_names": {
+    "hawkes2025": [
+     "Merodon spinipes"
+    ]
+   }
+  },
+  {
+   "sci": "Megasyrphus erratica",
+   "gbif": 6098357,
+   "source_names": {
+    "hawkes2025": [
+     "Megasyrphus annulipes"
+    ]
+   }
+  },
+  {
+   "sci": "Fagisyrphus cincta",
+   "gbif": 8168242,
+   "source_names": {
+    "hawkes2025": [
+     "Melangyna cincta"
+    ]
+   }
+  },
+  {
+   "sci": "Meligramma guttata",
+   "gbif": 4516813,
+   "source_names": {
+    "hawkes2025": [
+     "Melangyna guttata"
+    ]
+   }
+  },
+  {
+   "sci": "Melangyna lasiophthalma",
+   "gbif": 1536675,
+   "source_names": {
+    "hawkes2025": [
+     "Melangyna lasiopthalma"
+    ]
+   }
+  },
+  {
+   "sci": "Meligramma triangulifera",
+   "gbif": 4516815,
+   "source_names": {
+    "hawkes2025": [
+     "Melangyna triangulifera"
+    ]
+   }
+  },
+  {
+   "sci": "Melanostoma mellina",
+   "gbif": 5766554,
+   "source_names": {
+    "hawkes2025": [
+     "Melanostoma dubium",
+     "Melanostoma mellinum"
+    ]
+   }
+  },
+  {
+   "sci": "Meliscaeva auricollis",
+   "gbif": 1535529,
+   "source_names": {
+    "hawkes2025": [
+     "Meliscaeva auricolis"
+    ]
+   }
+  },
+  {
+   "sci": "Meliscaeva cinctella",
+   "gbif": 1535521,
+   "source_names": {
+    "hawkes2025": [
+     "Meliscaeva cinctellus"
+    ]
+   }
+  },
+  {
+   "sci": "Neoascia meticulosa",
+   "gbif": 1536817,
+   "source_names": {
+    "hawkes2025": [
+     "Neoascia dispar"
+    ]
+   }
+  },
+  {
+   "sci": "Orthonevra tristis",
+   "gbif": 1537511,
+   "source_names": {
+    "hawkes2025": [
+     "Orthonevra onytes"
+    ]
+   }
+  },
+  {
+   "sci": "Parasyrphus annulatus",
+   "gbif": 1533046,
+   "source_names": {
+    "hawkes2025": [
+     "Parasyrphus annulata"
+    ]
+   }
+  },
+  {
+   "sci": "Parasyrphus lineolus",
+   "gbif": 1533081,
+   "source_names": {
+    "hawkes2025": [
+     "Parasyrphus lineola"
+    ]
+   }
+  },
+  {
+   "sci": "Parasyrphus tarsatus",
+   "gbif": 1533023,
+   "source_names": {
+    "hawkes2025": [
+     "Parasyrphus tarsata"
+    ]
+   }
+  },
+  {
+   "sci": "Parasyrphus vittiger",
+   "gbif": 4516588,
+   "source_names": {
+    "hawkes2025": [
+     "Parasyrphus vittigera"
+    ]
+   }
+  },
+  {
+   "sci": "Pipiza festiva",
+   "gbif": 1536318,
+   "source_names": {
+    "hawkes2025": [
+     "Pipiza austriaca"
+    ]
+   }
+  },
+  {
+   "sci": "Platycheirus ambiguum",
+   "gbif": 4516766,
+   "source_names": {
+    "hawkes2025": [
+     "Platycheirus ambiguus"
+    ]
+   }
+  },
+  {
+   "sci": "Platycheirus fulviventris",
+   "gbif": 1543011,
+   "source_names": {
+    "hawkes2025": [
+     "Platycheirus fulviventria"
+    ]
+   }
+  },
+  {
+   "sci": "Platycheirus parmatus",
+   "gbif": 1543031,
+   "source_names": {
+    "hawkes2025": [
+     "Platycheirus ovalis"
+    ]
+   }
+  },
+  {
+   "sci": "Platycheirus ciliger",
+   "gbif": 1543211,
+   "source_names": {
+    "hawkes2025": [
+     "Platycheirus tarsalis"
+    ]
+   }
+  },
+  {
+   "sci": "Sphaerophoria abbreviata",
+   "gbif": 1539150,
+   "source_names": {
+    "hawkes2025": [
+     "Sphaerophoria abreviata"
+    ]
+   }
+  },
+  {
+   "sci": "Sphaerophoria rueppellii",
+   "gbif": 4516745,
+   "source_names": {
+    "hawkes2025": [
+     "Sphaerophoria ruepelli"
+    ]
+   }
+  },
+  {
+   "sci": "Sphaerophoria scripta",
+   "gbif": 1539177,
+   "source_names": {
+    "hawkes2025": [
+     "Sphaerphoria scripta"
+    ]
+   }
+  },
+  {
+   "sci": "Toxomerus politus",
+   "gbif": 1534097,
+   "source_names": {
+    "hawkes2025": [
+     "Toxomerus polita"
+    ]
+   }
+  },
+  {
+   "sci": "Brachypalpoides lenta",
+   "gbif": 4516805,
+   "source_names": {
+    "hawkes2025": [
+     "Xylota lenta"
+    ]
+   }
+  },
+  {
+   "sci": "Paracantha culta",
+   "gbif": 5087995,
+   "source_names": {
+    "hawkes2025": [
+     "Paracantha culia"
+    ]
+   }
+  },
+  {
+   "sci": "Trupanea daphne",
+   "gbif": 5087766,
+   "source_names": {
+    "hawkes2025": [
+     "Trypanea daphne"
+    ]
+   }
+  },
+  {
+   "sci": "Dicranomyia angustifasciata",
+   "gbif": 5065153,
+   "source_names": {
+    "hawkes2025": [
+     "Limonia angustifasciata"
+    ]
+   }
+  },
+  {
+   "sci": "Neolimonia rara",
+   "gbif": 1517122,
+   "source_names": {
+    "hawkes2025": [
+     "Limonia rara"
+    ]
+   }
+  },
+  {
+   "sci": "Glutophrissa drusilla",
+   "gbif": 1920803,
+   "source_names": {
+    "chowdhury2023": [
+     "Appias drusilla"
+    ]
+   }
+  },
+  {
+   "sci": "Colias alfacariensis",
+   "gbif": 8203812,
+   "source_names": {
+    "chowdhury2023": [
+     "Colias sareptensis"
+    ]
+   }
+  },
+  {
+   "sci": "Heliconius aliphera",
+   "gbif": 1900175,
+   "source_names": {
+    "chowdhury2023": [
+     "Eueides aliphera"
+    ]
+   }
+  },
+  {
+   "sci": "Occidryas editha",
+   "gbif": 1908011,
+   "source_names": {
+    "chowdhury2023": [
+     "Euphydryas editha"
+    ]
+   }
+  },
+  {
+   "sci": "Abaeis nicippe",
+   "gbif": 1920621,
+   "source_names": {
+    "chowdhury2023": [
+     "Eurema nicippe"
+    ]
+   }
+  },
+  {
+   "sci": "Cyaniris semiargus",
+   "gbif": 5139156,
+   "source_names": {
+    "chowdhury2023": [
+     "Polyommatus semiargus"
+    ]
+   }
+  }
+ ],
+ "kept_apart": [
+  {
+   "gbif": 2480487,
+   "gbif_name": "Circus cyaneus",
+   "checklist": "avonet",
+   "names": [
+    "Circus cyaneus",
+    "Circus hudsonius"
+   ],
+   "key_goes_to": "Circus cyaneus"
+  },
+  {
+   "gbif": 2480305,
+   "gbif_name": "Charadrius obscurus",
+   "checklist": "avonet",
+   "names": [
+    "Charadrius aquilonius",
+    "Charadrius obscurus"
+   ],
+   "key_goes_to": "Charadrius obscurus"
+  },
+  {
+   "gbif": 2481213,
+   "gbif_name": "Gygis alba",
+   "checklist": "avonet",
+   "names": [
+    "Gygis alba",
+    "Gygis microrhyncha"
+   ],
+   "key_goes_to": "Gygis alba"
+  },
+  {
+   "gbif": 2495783,
+   "gbif_name": "Treron calvus",
+   "checklist": "avonet",
+   "names": [
+    "Treron calvus",
+    "Treron delalandii"
+   ],
+   "key_goes_to": "Treron calvus"
+  },
+  {
+   "gbif": 2496305,
+   "gbif_name": "Saurothera merlini",
+   "checklist": "avonet",
+   "names": [
+    "Coccyzus bahamensis",
+    "Coccyzus merlini"
+   ],
+   "key_goes_to": "Coccyzus merlini"
+  },
+  {
+   "gbif": 5231900,
+   "gbif_name": "Cuculus sparverioides",
+   "checklist": "avonet",
+   "names": [
+    "Hierococcyx bocki",
+    "Hierococcyx sparverioides"
+   ],
+   "key_goes_to": "Hierococcyx sparverioides"
+  },
+  {
+   "gbif": 5230990,
+   "gbif_name": "Calandrella blanfordi",
+   "checklist": "avonet",
+   "names": [
+    "Calandrella blanfordi",
+    "Calandrella eremica"
+   ],
+   "key_goes_to": "Calandrella blanfordi"
+  },
+  {
+   "gbif": 2490681,
+   "gbif_name": "Calandrella brachydactyla",
+   "checklist": "avonet",
+   "names": [
+    "Calandrella brachydactyla",
+    "Calandrella dukhunensis"
+   ],
+   "key_goes_to": "Calandrella brachydactyla"
+  },
+  {
+   "gbif": 9389539,
+   "gbif_name": "Mirafra africana",
+   "checklist": "avonet",
+   "names": [
+    "Mirafra africana",
+    "Mirafra sharpii"
+   ],
+   "key_goes_to": "Mirafra africana"
+  },
+  {
+   "gbif": 5230728,
+   "gbif_name": "Chloropsis hardwickii",
+   "checklist": "avonet",
+   "names": [
+    "Chloropsis hardwickii",
+    "Chloropsis lazulina"
+   ],
+   "key_goes_to": "Chloropsis hardwickii"
+  },
+  {
+   "gbif": 2484700,
+   "gbif_name": "Dicaeum hirundinaceum",
+   "checklist": "avonet",
+   "names": [
+    "Dicaeum hirundinaceum",
+    "Dicaeum keiense"
+   ],
+   "key_goes_to": "Dicaeum hirundinaceum"
+  },
+  {
+   "gbif": 2493633,
+   "gbif_name": "Taeniopygia guttata",
+   "checklist": "avonet",
+   "names": [
+    "Taeniopygia castanotis",
+    "Taeniopygia guttata"
+   ],
+   "key_goes_to": "Taeniopygia guttata"
+  },
+  {
+   "gbif": 2489214,
+   "gbif_name": "Delichon urbicum",
+   "checklist": "avonet",
+   "names": [
+    "Delichon lagopodum",
+    "Delichon urbicum"
+   ],
+   "key_goes_to": "Delichon urbicum"
+  },
+  {
+   "gbif": 7340285,
+   "gbif_name": "Ptyonoprogne fuligula",
+   "checklist": "avonet",
+   "names": [
+    "Ptyonoprogne fuligula",
+    "Ptyonoprogne rufigula"
+   ],
+   "key_goes_to": "Ptyonoprogne fuligula"
+  },
+  {
+   "gbif": 5230750,
+   "gbif_name": "Riparia paludicola",
+   "checklist": "avonet",
+   "names": [
+    "Riparia cowani",
+    "Riparia paludicola"
+   ],
+   "key_goes_to": "Riparia paludicola"
+  },
+  {
+   "gbif": 2486687,
+   "gbif_name": "Terpsiphone paradisi",
+   "checklist": "avonet",
+   "names": [
+    "Terpsiphone affinis",
+    "Terpsiphone incei",
+    "Terpsiphone paradisi"
+   ],
+   "key_goes_to": "Terpsiphone paradisi"
+  },
+  {
+   "gbif": 5231288,
+   "gbif_name": "Ficedula narcissina",
+   "checklist": "avonet",
+   "names": [
+    "Ficedula narcissina",
+    "Ficedula owstoni"
+   ],
+   "key_goes_to": "Ficedula narcissina"
+  },
+  {
+   "gbif": 5231250,
+   "gbif_name": "Oenanthe bottae",
+   "checklist": "avonet",
+   "names": [
+    "Oenanthe bottae",
+    "Oenanthe frenata"
+   ],
+   "key_goes_to": "Oenanthe bottae"
+  },
+  {
+   "gbif": 5231240,
+   "gbif_name": "Oenanthe oenanthe",
+   "checklist": "avonet",
+   "names": [
+    "Oenanthe oenanthe",
+    "Oenanthe seebohmi"
+   ],
+   "key_goes_to": "Oenanthe oenanthe"
+  },
+  {
+   "gbif": 2491414,
+   "gbif_name": "Atlapetes leucopterus",
+   "checklist": "avonet",
+   "names": [
+    "Atlapetes leucopterus",
+    "Atlapetes paynteri"
+   ],
+   "key_goes_to": "Atlapetes leucopterus"
+  },
+  {
+   "gbif": 5231142,
+   "gbif_name": "Passerculus sandwichensis",
+   "checklist": "avonet",
+   "names": [
+    "Passerculus guttatus",
+    "Passerculus rostratus",
+    "Passerculus sanctorum",
+    "Passerculus sandwichensis"
+   ],
+   "key_goes_to": "Passerculus sandwichensis"
+  },
+  {
+   "gbif": 9709230,
+   "gbif_name": "Pipilo maculatus",
+   "checklist": "avonet",
+   "names": [
+    "Pipilo maculatus",
+    "Pipilo socorroensis"
+   ],
+   "key_goes_to": "Pipilo maculatus"
+  },
+  {
+   "gbif": 2489323,
+   "gbif_name": "Petroica australis",
+   "checklist": "avonet",
+   "names": [
+    "Petroica australis",
+    "Petroica longipes"
+   ],
+   "key_goes_to": "Petroica australis"
+  },
+  {
+   "gbif": 5846115,
+   "gbif_name": "Hemixos cinereus",
+   "checklist": "avonet",
+   "names": [
+    "Hemixos cinereus",
+    "Hemixos connectens"
+   ],
+   "key_goes_to": "Hemixos cinereus"
+  },
+  {
+   "gbif": 5845376,
+   "gbif_name": "Acridotheres melanopterus",
+   "checklist": "avonet",
+   "names": [
+    "Acridotheres tertius",
+    "Acridotheres tricolor"
+   ],
+   "key_goes_to": null
+  },
+  {
+   "gbif": 9487122,
+   "gbif_name": "Microspingus torquatus",
+   "checklist": "avonet",
+   "names": [
+    "Microspingus pectoralis",
+    "Microspingus torquatus"
+   ],
+   "key_goes_to": "Microspingus torquatus"
+  },
+  {
+   "gbif": 11345373,
+   "gbif_name": "Rauenia bonariensis",
+   "checklist": "avonet",
+   "names": [
+    "Pipraeidea bonariensis",
+    "Pipraeidea darwinii"
+   ],
+   "key_goes_to": "Pipraeidea bonariensis"
+  },
+  {
+   "gbif": 2491356,
+   "gbif_name": "Sporophila corvina",
+   "checklist": "avonet",
+   "names": [
+    "Sporophila corvina",
+    "Sporophila ophthalmica"
+   ],
+   "key_goes_to": "Sporophila corvina"
+  },
+  {
+   "gbif": 2493890,
+   "gbif_name": "Cistothorus platensis",
+   "checklist": "avonet",
+   "names": [
+    "Cistothorus platensis",
+    "Cistothorus stellaris"
+   ],
+   "key_goes_to": "Cistothorus platensis"
+  },
+  {
+   "gbif": 2490821,
+   "gbif_name": "Catharus ustulatus",
+   "checklist": "avonet",
+   "names": [
+    "Catharus swainsoni",
+    "Catharus ustulatus"
+   ],
+   "key_goes_to": "Catharus ustulatus"
+  },
+  {
+   "gbif": 5229745,
+   "gbif_name": "Contopus cinereus",
+   "checklist": "avonet",
+   "names": [
+    "Contopus bogotensis",
+    "Contopus cinereus"
+   ],
+   "key_goes_to": "Contopus cinereus"
+  },
+  {
+   "gbif": 5229564,
+   "gbif_name": "Fluvicola pica",
+   "checklist": "avonet",
+   "names": [
+    "Fluvicola albiventer",
+    "Fluvicola pica"
+   ],
+   "key_goes_to": "Fluvicola pica"
+  },
+  {
+   "gbif": 2483242,
+   "gbif_name": "Hirundinea ferruginea",
+   "checklist": "avonet",
+   "names": [
+    "Hirundinea bellicosa",
+    "Hirundinea ferruginea"
+   ],
+   "key_goes_to": "Hirundinea ferruginea"
+  },
+  {
+   "gbif": 2483497,
+   "gbif_name": "Myiodynastes maculatus",
+   "checklist": "avonet",
+   "names": [
+    "Myiodynastes maculatus",
+    "Myiodynastes solitarius"
+   ],
+   "key_goes_to": "Myiodynastes maculatus"
+  },
+  {
+   "gbif": 5229801,
+   "gbif_name": "Myiophobus fasciatus",
+   "checklist": "avonet",
+   "names": [
+    "Myiophobus crypterythrus",
+    "Myiophobus fasciatus",
+    "Myiophobus rufescens"
+   ],
+   "key_goes_to": "Myiophobus fasciatus"
+  },
+  {
+   "gbif": 2483647,
+   "gbif_name": "Pyrocephalus rubinus",
+   "checklist": "avonet",
+   "names": [
+    "Pyrocephalus nanus",
+    "Pyrocephalus rubinus"
+   ],
+   "key_goes_to": "Pyrocephalus rubinus"
+  },
+  {
+   "gbif": 2487430,
+   "gbif_name": "Vireo olivaceus",
+   "checklist": "avonet",
+   "names": [
+    "Vireo chivi",
+    "Vireo olivaceus"
+   ],
+   "key_goes_to": "Vireo olivaceus"
+  },
+  {
+   "gbif": 2480880,
+   "gbif_name": "Egretta intermedia",
+   "checklist": "avonet",
+   "names": [
+    "Ardea brachyrhyncha",
+    "Ardea intermedia",
+    "Ardea plumifera"
+   ],
+   "key_goes_to": "Ardea intermedia"
+  },
+  {
+   "gbif": 2480786,
+   "gbif_name": "Theristicus melanopis",
+   "checklist": "avonet",
+   "names": [
+    "Theristicus branickii",
+    "Theristicus melanopis"
+   ],
+   "key_goes_to": "Theristicus melanopis"
+  },
+  {
+   "gbif": 2478259,
+   "gbif_name": "Colaptes auratus",
+   "checklist": "avonet",
+   "names": [
+    "Colaptes auratus",
+    "Colaptes cafer"
+   ],
+   "key_goes_to": "Colaptes auratus"
+  },
+  {
+   "gbif": 2482012,
+   "gbif_name": "Oceanodroma leucorhoa",
+   "checklist": "avonet",
+   "names": [
+    "Hydrobates leucorhous",
+    "Hydrobates socorroensis"
+   ],
+   "key_goes_to": "Hydrobates leucorhous"
+  },
+  {
+   "gbif": 2481521,
+   "gbif_name": "Calonectris diomedea",
+   "checklist": "avonet",
+   "names": [
+    "Calonectris borealis",
+    "Calonectris diomedea"
+   ],
+   "key_goes_to": "Calonectris diomedea"
+  },
+  {
+   "gbif": 5229328,
+   "gbif_name": "Pachyptila salvini",
+   "checklist": "avonet",
+   "names": [
+    "Pachyptila macgillivrayi",
+    "Pachyptila salvini"
+   ],
+   "key_goes_to": "Pachyptila salvini"
+  },
+  {
+   "gbif": 2481481,
+   "gbif_name": "Pterodroma macroptera",
+   "checklist": "avonet",
+   "names": [
+    "Pterodroma gouldi",
+    "Pterodroma macroptera"
+   ],
+   "key_goes_to": "Pterodroma macroptera"
+  },
+  {
+   "gbif": 5739275,
+   "gbif_name": "Puffinus assimilis",
+   "checklist": "avonet",
+   "names": [
+    "Puffinus assimilis",
+    "Puffinus elegans"
+   ],
+   "key_goes_to": "Puffinus assimilis"
+  },
+  {
+   "gbif": 2497817,
+   "gbif_name": "Ninox novaeseelandiae",
+   "checklist": "avonet",
+   "names": [
+    "Ninox leucopsis",
+    "Ninox novaeseelandiae"
+   ],
+   "key_goes_to": "Ninox novaeseelandiae"
+  },
+  {
+   "gbif": 2391548,
+   "gbif_name": "Channa marulius",
+   "checklist": "fishbase",
+   "names": [
+    "Channa aurolineata",
+    "Channa marulius"
+   ],
+   "key_goes_to": "Channa marulius"
+  },
+  {
+   "gbif": 5712301,
+   "gbif_name": "Cheilopogon pinnatibarbatus",
+   "checklist": "fishbase",
+   "names": [
+    "Cheilopogon californicus",
+    "Cheilopogon pinnatibarbatus"
+   ],
+   "key_goes_to": "Cheilopogon pinnatibarbatus"
+  },
+  {
+   "gbif": 2386201,
+   "gbif_name": "Ophiocara porocephala",
+   "checklist": "fishbase",
+   "names": [
+    "Ophiocara ophicephalus",
+    "Ophiocara porocephala"
+   ],
+   "key_goes_to": "Ophiocara porocephala"
+  },
+  {
+   "gbif": 9329330,
+   "gbif_name": "Planiliza alata",
+   "checklist": "fishbase",
+   "names": [
+    "Planiliza alata",
+    "Planiliza ordensis"
+   ],
+   "key_goes_to": "Planiliza alata"
+  }
+ ],
+ "two_gbif_keys_for_one_name": [
+  {
+   "name": "Miniopterus schreibersii",
+   "keys": [
+    2432509,
+    9796816
+   ],
+   "used": 9796816
+  }
+ ],
+ "no_gbif_match": [
+  {
+   "sci": "Brachyalestes lateralis",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Cyphomyrus grahami",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Deveximentum ruconius",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Dotsugobius bleekeri",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Kyataphisa caelata",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Moolgarda heterocheilos",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Occidentis ayresii",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Ophiocara gigas",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Ophiocara macrostoma",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Pseudosciades sona",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Rhinogobius phuocbinhensis",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Rubricatochromis bimaculatus",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Stiphodon chlorestes",
+   "group": "fishes",
+   "src": [
+    "fishbase"
+   ]
+  },
+  {
+   "sci": "Camelus ferus",
+   "group": "mammals",
+   "src": [
+    "gnanadesikan2017"
+   ]
+  },
+  {
+   "sci": "Orethrum trincaria",
+   "group": "insects",
+   "src": [
+    "hedlund2026"
+   ]
+  },
+  {
+   "sci": "Calliphora macellaria",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Contarinia sitodiplosis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Clinotanypus concinnus",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Clinotanypus scapularis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Pentaneura illinoiensis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Liohipellates texanus",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Oscinella corendix",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Elachiptera nigricornis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Uranotaenia loewi",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Leptostilopa altrimana",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Paralima decepiens",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Typopsila atra",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Dasyphora versicolor",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Dasyphora pratoria",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Pollenia varia",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Sarcophaga quadrisetosa",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Sarcophaga thermineri",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Simulium occidentale",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Baccha dimidiata",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Cheilosia claviventis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Chrysogaster viridis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Epistrophe liopthalma",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Melangyna macularis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Parasyrphus monticola",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Parasyrphus unifasciata",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Gonia texana",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Trypanea bisclosa",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Trypanea bisctosa",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Trypanea merarna",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Tipula olacera",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Helobia hybrida",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Epiphragna jascipennis",
+   "group": "insects",
+   "src": [
+    "hawkes2025"
+   ]
+  },
+  {
+   "sci": "Colias eurymus",
+   "group": "insects",
+   "src": [
+    "chowdhury2023"
+   ]
+  },
+  {
+   "sci": "Lycaena hippothoe",
+   "group": "insects",
+   "src": [
+    "chowdhury2023"
+   ]
+  }
+ ],
+ "gbif_matches_rejected": [
+  {
+   "sci": "Camelus ferus",
+   "src": "gnanadesikan2017",
+   "why": "rank GENUS"
+  },
+  {
+   "sci": "Pollenia varia",
+   "src": "hawkes2025",
+   "why": "rank GENUS"
+  },
+  {
+   "sci": "Simulium occidentale",
+   "src": "hawkes2025",
+   "why": "rank GENUS"
+  },
+  {
+   "sci": "Lycaena hippothoe",
+   "src": "chowdhury2023",
+   "why": "rank FAMILY"
+  }
+ ],
+ "matched_on_second_pass": [
+  {
+   "sci": "Pantala hymanea",
+   "src": "hedlund2026",
+   "gbif_name": "Pantala hymenaea",
+   "matched": "Pantala hymenaea",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Sympetrum sinaicticum",
+   "src": "hedlund2026",
+   "gbif_name": "Sympetrum sinaiticum",
+   "matched": "Sympetrum sinaiticum",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Gomphaeschna antelope",
+   "src": "hedlund2026",
+   "gbif_name": "Gomphaeschna antilope",
+   "matched": "Gomphaeschna antilope",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Lastaurus anthracmus",
+   "src": "hawkes2025",
+   "gbif_name": "Lastaurus anthracinus",
+   "matched": "Lastaurus anthracinus",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Alluaudomyia splendula",
+   "src": "hawkes2025",
+   "gbif_name": "Alluaudomyia splendida",
+   "matched": "Alluaudomyia splendida",
+   "matchType": "FUZZY",
+   "confidence": 98
+  },
+  {
+   "sci": "Chrionomus needhami",
+   "src": "hawkes2025",
+   "gbif_name": "Polypedilum scalaenum",
+   "matched": "Chironomus needhamii",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Liohipelates pallipes",
+   "src": "hawkes2025",
+   "gbif_name": "Liohippelates pallipes",
+   "matched": "Liohippelates pallipes",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Condylostalus dimidiatus",
+   "src": "hawkes2025",
+   "gbif_name": "Condylostylus dimidiatus",
+   "matched": "Condylostylus dimidiatus",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Helina impunctata",
+   "src": "hawkes2025",
+   "gbif_name": "Helina impuncta",
+   "matched": "Helina impuncta",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Dasyphora salticum",
+   "src": "hawkes2025",
+   "gbif_name": "Dasyphora albofasciata",
+   "matched": "Dasyphora saltuum",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Pyschoda phalaenoides",
+   "src": "hawkes2025",
+   "gbif_name": "Psychoda phalaenoides",
+   "matched": "Psychoda phalaenoides",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Sarcophaga salta",
+   "src": "hawkes2025",
+   "gbif_name": "Mecynocorpus salvum",
+   "matched": "Sarcophaga salva",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Sarcophaga lankei",
+   "src": "hawkes2025",
+   "gbif_name": "Sarcophaga langi",
+   "matched": "Sarcophaga langi",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Sarcophaga tenuicentris",
+   "src": "hawkes2025",
+   "gbif_name": "Oxysarcodexia ventricosa",
+   "matched": "Sarcophaga tenuiventris",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Sepsis violacia",
+   "src": "hawkes2025",
+   "gbif_name": "Sepsis violacea",
+   "matched": "Sepsis violacea",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Simulium meridonale",
+   "src": "hawkes2025",
+   "gbif_name": "Simulium meridionale",
+   "matched": "Simulium meridionale",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Leptocera frontinalis",
+   "src": "hawkes2025",
+   "gbif_name": "Leptocera fontinalis",
+   "matched": "Leptocera fontinalis",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Arctophila bombyforimis",
+   "src": "hawkes2025",
+   "gbif_name": "Sericomyia bombiformis",
+   "matched": "Arctophila bombiformis",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Calliprobola speciosa",
+   "src": "hawkes2025",
+   "gbif_name": "Caliprobola speciosa",
+   "matched": "Caliprobola speciosa",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Cheilosia gigantiea",
+   "src": "hawkes2025",
+   "gbif_name": "Cheilosia gigantea",
+   "matched": "Cheilosia gigantea",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Criorrhina berberina",
+   "src": "hawkes2025",
+   "gbif_name": "Criorhina berberina",
+   "matched": "Criorhina berberina",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Eristalinus sepuchralis",
+   "src": "hawkes2025",
+   "gbif_name": "Eristalinus sepulchralis",
+   "matched": "Eristalinus sepulchralis",
+   "matchType": "FUZZY",
+   "confidence": 99
+  },
+  {
+   "sci": "Melangyna lasiopthalma",
+   "src": "hawkes2025",
+   "gbif_name": "Melangyna lasiophthalma",
+   "matched": "Melangyna lasiophthalma",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Platycheirus fulviventria",
+   "src": "hawkes2025",
+   "gbif_name": "Platycheirus fulviventris",
+   "matched": "Platycheirus fulviventris",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Sphaerphoria scripta",
+   "src": "hawkes2025",
+   "gbif_name": "Sphaerophoria scripta",
+   "matched": "Sphaerophoria scripta",
+   "matchType": "FUZZY",
+   "confidence": 95
+  },
+  {
+   "sci": "Paracantha culia",
+   "src": "hawkes2025",
+   "gbif_name": "Paracantha culta",
+   "matched": "Paracantha culta",
+   "matchType": "FUZZY",
+   "confidence": 100
+  },
+  {
+   "sci": "Trypanea daphne",
+   "src": "hawkes2025",
+   "gbif_name": "Trupanea daphne",
+   "matched": "Trypanea dapne",
+   "matchType": "FUZZY",
+   "confidence": 100
+  }
+ ],
+ "group_conflicts": [],
+ "names_from_gbif": {
+  "en": [
+   "milvus-aegyptius",
+   "otidiphaps-aruensis",
+   "otidiphaps-cervicalis",
+   "otidiphaps-insularis",
+   "corvus-caurinus",
+   "garrulus-bispecularis",
+   "garrulus-leucotis",
+   "dicaeum-ignicolle",
+   "rhodopechys-alienus",
+   "cinclodes-maculirostris",
+   "stelgidopteryx-ridgwayi",
+   "icterus-fuertesi",
+   "actinodura-radcliffei",
+   "pachycephala-fulvotincta",
+   "phylloscopus-tristis",
+   "sporophila-murallae",
+   "pachyramphus-griseigularis",
+   "pachyramphus-uropygialis",
+   "pachyramphus-xanthogenys",
+   "turdus-confinis",
+   "empidonax-occidentalis",
+   "knipolegus-heterogyna",
+   "muscisaxicola-occipitalis",
+   "ardea-occidentalis",
+   "gymnobucco-cinereiceps",
+   "gymnobucco-vernayi",
+   "thalassarche-steadi",
+   "pelecanoides-whenuahouensis",
+   "leucocarbo-verrucosus",
+   "acanthogobius-hasta",
+   "acanthogobius-lactipes",
+   "acanthogobius-luridus",
+   "acentrogobius-masoni",
+   "acnodon-oligacanthus",
+   "acrossocheilus-paradoxus",
+   "alburnus-sava",
+   "anguilla-luzonensis",
+   "argyropelecus-olfersii",
+   "astronesthes-gemmifer",
+   "auchenoglanis-biscutatus",
+   "awaous-guamensis",
+   "awaous-ocellaris",
+   "barbus-plebejus",
+   "belodontichthys-dinema",
+   "boleophthalmus-dussumieri",
+   "brachygobius-nunus",
+   "brachymystax-savinovi",
+   "brycinus-leuciscus",
+   "brycon-melanopterus",
+   "brycon-whitei",
+   "butis-humeralis",
+   "catathyridium-garmani",
+   "cheilopogon-doederleinii",
+   "chonerhinos-naritus",
+   "chrysichthys-maurus",
+   "citharinus-eburneensis",
+   "clarias-agboyiensis",
+   "clupisoma-sinense",
+   "coregonus-pallasii",
+   "collichthys-lucidus",
+   "collichthys-niveatus",
+   "cottus-hangiongensis",
+   "cosmocampus-retropinnis",
+   "cottus-nozawae",
+   "ctenopoma-petherici",
+   "cyclocheilichthys-furcatus",
+   "cyphocharax-voga",
+   "diaphus-aliciae",
+   "diaphus-antonbruuni",
+   "diaphus-richardsoni",
+   "diaphus-vanhoeffeni",
+   "dormitator-lebretonis",
+   "dysalotus-oligoscolus",
+   "eleotris-tecta",
+   "enteromius-liberiensis",
+   "enteromius-stigmatopygus",
+   "epiplatys-spilargyreius",
+   "eugnathogobius-illotus",
+   "eustomias-curtifilis",
+   "exocoetus-peruvianus",
+   "galaxias-platei",
+   "glossogobius-olivaceus",
+   "glyptothorax-telchitta",
+   "gymnogobius-petschiliensis",
+   "gymnogobius-urotaenia",
+   "gobioides-sagitta",
+   "gobiopterus-chuno",
+   "gogangra-viridescens",
+   "gonorynchus-forsteri",
+   "hampala-dispar",
+   "haplochromis-aeneocolor",
+   "hemibagrus-wyckii",
+   "hemibagrus-wyckioides",
+   "helicophagus-waandersii",
+   "hemibagrus-microphthalmus",
+   "hemisilurus-mekongensis",
+   "hepsetus-odoe",
+   "hoplias-aimara",
+   "hucho-bleekeri",
+   "hyperopisus-bebe",
+   "ichthyocampus-carce",
+   "hypomesus-japonicus",
+   "hypseleotris-guentheri",
+   "hypsibarbus-pierrei",
+   "hypsibarbus-wetmorei",
+   "labeo-horie",
+   "labeo-kawrus",
+   "kryptopterus-cryptopterus",
+   "labeo-angra",
+   "labeo-boga",
+   "labeo-nandina",
+   "labeo-pangusia",
+   "labeo-parvus",
+   "labeo-rosae",
+   "labiobarbus-ocellatus",
+   "lampadena-atlantica",
+   "lampanyctus-lineatus",
+   "lampanyctus-photonotus",
+   "lampanyctus-turneri",
+   "lampanyctus-vadulus",
+   "lepidotrigla-microptera",
+   "leporinus-octofasciatus",
+   "leporinus-striatus",
+   "leptocypris-niloticus",
+   "liopropoma-dorsoluteum",
+   "loweina-interrupta",
+   "luciogobius-pallidus",
+   "macrospinosa-cuja",
+   "mangarinus-waterousi",
+   "marcusenius-cyprinoides",
+   "marcusenius-senegalensis",
+   "marcusenius-ussheri",
+   "mastacembelus-nigromarginatus",
+   "mekongina-erythrospila",
+   "micralestes-comoensis",
+   "mystus-bocourti",
+   "mormyrus-macrophthalmus",
+   "mugilogobius-cavifrons",
+   "mugilogobius-tagala",
+   "myleus-pacu",
+   "mylossoma-duriventre",
+   "mystus-malabaricus",
+   "mystus-mysticetus",
+   "mystus-singaringan",
+   "nannocharax-fasciatus",
+   "nemacheilus-corica",
+   "neolebias-ansorgii",
+   "neosalangichthys-ishikawae",
+   "neosalanx-brevirostris",
+   "neosalanx-reganius",
+   "notoscopelus-bolini",
+   "notoscopelus-elongatus",
+   "odontamblyopus-rubicundus",
+   "oligosarcus-robustus",
+   "opsarius-bendelisis",
+   "osteochilus-lini",
+   "osteochilus-waandersii",
+   "oxyurichthys-tentacularis",
+   "pangasius-bocourti",
+   "pangasius-conchophilus",
+   "parablennius-yatabei",
+   "paralaubuca-typus",
+   "paralichthys-orbignyanus",
+   "parapimelodus-nigribarbis",
+   "parapocryptes-serperaster",
+   "pareutropius-buffei",
+   "petrocephalus-simus",
+   "periophthalmodon-septemradiatus",
+   "petrocephalus-bane",
+   "petrocephalus-bovei",
+   "phalacronotus-apogon",
+   "phalacronotus-bleekeri",
+   "pollimyrus-petricolus",
+   "pimelodus-maculatus",
+   "podothecus-sturioides",
+   "poropuntius-deauratus",
+   "prochilodus-rubrotaeniatus",
+   "pseudapocryptes-elongatus",
+   "pseudeutropius-mitchelli",
+   "pseudoblennius-cottoides",
+   "pseudolais-pleurotaenia",
+   "puntioplites-falcifer",
+   "puntioplites-proctozystron",
+   "redigobius-tambujon",
+   "raiamas-nigeriensis",
+   "rhabdalestes-septentrionalis",
+   "rhinogobius-formosanus",
+   "rhinogobius-giurinus",
+   "rita-chrysea",
+   "rita-gogra",
+   "rita-kuturnee",
+   "salmo-abanticus",
+   "salmo-macrostigma",
+   "salmo-marmoratus",
+   "salvelinus-levanidovi",
+   "salvelinus-taranetzi",
+   "scaphognathops-bandanensis",
+   "scaphognathops-stejnegeri",
+   "schilbe-uranoscopus",
+   "schizothorax-plagiostomus",
+   "semaprochilodus-varii",
+   "serrasalmus-altispinis",
+   "sicydium-salvini",
+   "sicyopterus-calliochromus",
+   "sicyopterus-erythropterus",
+   "sicyopterus-eudentatus",
+   "sicyopterus-lengguru",
+   "sicyopterus-lividus",
+   "sicyopterus-macrostetholepis",
+   "sicyopterus-ocellaris",
+   "sicyopterus-stiphodonoides",
+   "sicyopus-nigriradiatus",
+   "sicyopus-zosterophorus",
+   "siluranodon-auritus",
+   "smilosicyopus-fehlmanni",
+   "stenodus-nelma",
+   "synodontis-ocellifer",
+   "spirinchus-lanceolatus",
+   "stenogobius-fehlmanni",
+   "stigmatogobius-sadanundio",
+   "stiphodon-annieae",
+   "stiphodon-atropurpureus",
+   "stiphodon-caeruleus",
+   "stiphodon-elegans",
+   "stiphodon-hydoreibatus",
+   "stiphodon-larson",
+   "stiphodon-maculidorsalis",
+   "stiphodon-martenstyni",
+   "stiphodon-ornatus",
+   "stiphodon-pelewensis",
+   "stiphodon-percnopterygionus",
+   "stiphodon-semoni",
+   "stiphodon-zebrinus",
+   "symbolophorus-kreffti",
+   "symbolophorus-rufinus",
+   "synodontis-bastiani",
+   "synodontis-membranaceus",
+   "synodontis-nigrita",
+   "takifugu-ocellatus",
+   "tetraroge-nigra",
+   "thynnichthys-thynnoides",
+   "toxotes-blythii",
+   "tridentiger-brevispinis",
+   "trinectes-fluviatilis",
+   "triportheus-angulatus",
+   "trypauchen-vagina",
+   "yarrella-blackfordi",
+   "vieja-fenestrata",
+   "zoarces-elongatus",
+   "zoarchias-veneficus",
+   "eriocheir-japonica",
+   "brachymesia-herbida",
+   "celithemis-eponina",
+   "crocothemis-erythraea",
+   "diplacodes-lefebvrii",
+   "diplacodes-luminans",
+   "diplacodes-trivialis",
+   "erythemis-simplicicollis",
+   "erythemis-vesiculosa",
+   "erythrodiplax-berenice",
+   "erythrodiplax-funerea",
+   "erythrodiplax-umbrata",
+   "libellula-axilena",
+   "libellula-depressa",
+   "libellula-quadrimaculata",
+   "libellula-pulchella",
+   "libellula-semifasciata",
+   "libellula-vibrans",
+   "leucorrhinia-pectoralis",
+   "leucorrhinia-rubicunda",
+   "macrodiplax-cora",
+   "miathyria-marcella",
+   "pachydiplax-longipennis",
+   "paltothemis-lineatipes",
+   "pantala-flavescens",
+   "pantala-hymenaea",
+   "potamarcha-congener",
+   "rhyothemis-obsolescens",
+   "rhyothemis-semihyalina",
+   "rhyothemis-variegata",
+   "selysiothemis-nigra",
+   "sympetrum-corruptum",
+   "sympetrum-danae",
+   "sympetrum-depressiusculum",
+   "sympetrum-eroticum",
+   "sympetrum-flaveolum",
+   "sympetrum-fonscolombii",
+   "sympetrum-frequens",
+   "sympetrum-meridionale",
+   "sympetrum-nigrifemur",
+   "sympetrum-pedemontanum",
+   "sympetrum-sanguineum",
+   "sympetrum-sinaiticum",
+   "sympetrum-striolatum",
+   "sympetrum-vicinum",
+   "sympetrum-vulgatum",
+   "tholymis-tillarga",
+   "tramea-basilaris",
+   "tramea-darwini",
+   "tramea-carolina",
+   "tramea-insularis",
+   "tramea-lacerata",
+   "tramea-limbata",
+   "tramea-loewii",
+   "tramea-onusta",
+   "tramea-transmarina",
+   "trithemis-annulata",
+   "trithemis-arteriosa",
+   "trithemis-kirbyi",
+   "zygonyx-torridus",
+   "aeshna-affinis",
+   "aeshna-canadensis",
+   "aeshna-constricta",
+   "aeshna-interrupta",
+   "aeshna-mixta",
+   "anax-amazili",
+   "anax-imperator",
+   "anax-junius",
+   "anax-guttatus",
+   "anax-parthenope",
+   "anax-tristis",
+   "epiaeschna-heros",
+   "gomphaeschna-antilope",
+   "anax-ephippiger",
+   "anax-papuensis",
+   "cordulia-aenea",
+   "epitheca-cynosura",
+   "hemicordulia-australiae",
+   "hemicordulia-tau",
+   "lindenia-tetraphylla",
+   "ophiogomphus-cecilia",
+   "aciagrion-occidentale",
+   "erythromma-viridulum",
+   "ischnura-evansi",
+   "ischnura-hastata",
+   "ischnura-pumilio",
+   "ischnura-ramburii",
+   "ischnura-senegalensis",
+   "chalcolestes-viridis",
+   "lestes-australis",
+   "lestes-barbarus",
+   "lestes-numidicus",
+   "sympecma-fusca",
+   "sympecma-paedisca",
+   "delia-radicum",
+   "delia-platura",
+   "bibio-johannis",
+   "bibio-marci",
+   "dilophus-febrilis",
+   "bibio-pomonae",
+   "lucilia-caesar",
+   "calliphora-vomitoria",
+   "cynomya-mortuorum",
+   "calliphora-vicina",
+   "calliphora-croceipalpis",
+   "lucilia-sericata",
+   "chrysomya-albiceps",
+   "calliphora-loewi",
+   "chrysomya-megacephala",
+   "stomorhina-lunata",
+   "cochliomyia-macellaria",
+   "calliphora-grahami",
+   "lucilia-illustris",
+   "lestremia-cinerea",
+   "sitodiplosis-mosellana",
+   "contarinia-tritici",
+   "atrichopogon-levis",
+   "oscinella-frit",
+   "aedes-albopictus",
+   "anopheles-quadrimaculatus",
+   "uranotaenia-sapphirina",
+   "aedes-vexans",
+   "aedes-taeniorhynchus",
+   "bactrocera-aquilonis",
+   "drosophila-melanogaster",
+   "drosophila-suzukii",
+   "scaptomyza-pallida",
+   "drosophila-immigrans",
+   "dryomyza-anilis",
+   "lonchoptera-bifurcata",
+   "lonchoptera-lutea",
+   "milichiella-lacteipennis",
+   "helina-evecta",
+   "muscina-prolapsa",
+   "mesembrina-meridiana",
+   "musca-autumnalis",
+   "musca-domestica",
+   "stomoxys-calcitrans",
+   "haematobia-irritans",
+   "hypoderma-tarandi",
+   "cephenemyia-trompe",
+   "pollenia-angustigena",
+   "pollenia-pediculata",
+   "pollenia-rudis",
+   "scathophaga-furcata",
+   "scathophaga-stercoraria",
+   "bradysia-odoriphaga",
+   "hermetia-illucens",
+   "allograpta-obliqua",
+   "dioprosopa-clavatus",
+   "baccha-elongata",
+   "hypocritanus-fascipennis",
+   "caliprobola-speciosa",
+   "cheilosia-albitarsis",
+   "cheilosia-fasciata",
+   "cheilosia-illustrata",
+   "cheilosia-laevis",
+   "cheilosia-pagana",
+   "chrysotoxum-bicincta",
+   "chrysotoxum-elegans",
+   "chrysotoxum-festivum",
+   "chrysotoxum-octomaculatum",
+   "chrysotoxum-vernale",
+   "sericomyia-silentis",
+   "sericomyia-lappona",
+   "dasysyrphus-albostriatus",
+   "dasysyrphus-venustus",
+   "dasysyrphus-intrudens",
+   "dasysyrphus-tricinctus",
+   "didea-alneti",
+   "epistrophe-eligans",
+   "epistrophe-grossulariae",
+   "epistrophe-nitidicollis",
+   "episyrphus-balteatus",
+   "eristalinus-megacephalus",
+   "eristalinus-punctulatus",
+   "eristalinus-sepulchralis",
+   "eristalinus-taeniops",
+   "eristalis-arbustorum",
+   "eristalis-intricaria",
+   "eristalis-nemorum",
+   "eristalis-pertinax",
+   "eristalis-rupium",
+   "eristalis-stipator",
+   "eristalis-tenax",
+   "eumerus-strigatus",
+   "eupeodes-americanus",
+   "eupeodes-corollae",
+   "lapposyrphus-lapponicus",
+   "eupeodes-latifasciatus",
+   "eupeodes-luniger",
+   "ferdinandea-cuprea",
+   "helophilus-pendulus",
+   "helophilus-trivittatus",
+   "leucozona-laternaria",
+   "leucozona-glaucia",
+   "leucozona-lucorum",
+   "meligramma-guttata",
+   "melangyna-labiatarum",
+   "melangyna-lasiophthalma",
+   "meligramma-triangulifera",
+   "melangyna-umbellatarum",
+   "melangyna-viridiceps",
+   "melanostoma-mellina",
+   "melanostoma-scalare",
+   "meliscaeva-auricollis",
+   "meliscaeva-cinctella",
+   "myathropa-florea",
+   "neoascia-meticulosa",
+   "neoascia-podagrica",
+   "parasyrphus-nigritarsis",
+   "parasyrphus-tarsatus",
+   "pipiza-festiva",
+   "pipiza-quadrimaculata",
+   "platycheirus-albimanus",
+   "platycheirus-angustatus",
+   "platycheirus-clypeatus",
+   "platycheirus-discimanus",
+   "platycheirus-immarginatus",
+   "platycheirus-manicatus",
+   "platycheirus-parmatus",
+   "platycheirus-peltatus",
+   "platycheirus-podagratus",
+   "platycheirus-scutatus",
+   "rhingia-rostrata",
+   "scaeva-pyrastri",
+   "scaeva-selenitica",
+   "simosyrphus-grandicornis",
+   "sphaerophoria-rueppellii",
+   "sphaerophoria-scripta",
+   "syritta-pipiens",
+   "syrphus-ribesii",
+   "syrphus-torvus",
+   "toxomerus-marginatus",
+   "toxomerus-politus",
+   "volucella-bombylans",
+   "volucella-inanis",
+   "volucella-zonaria",
+   "xylota-segnis",
+   "brachypalpoides-lenta",
+   "xylota-sylvarum",
+   "tabanus-atratus",
+   "tabanus-lineola",
+   "gymnosoma-rotundatum",
+   "archytas-apicifer",
+   "bactrocera-cucurbitae",
+   "bactrocera-dorsalis",
+   "ceratitis-capitata",
+   "rhagoletis-pomonella",
+   "bactrocera-tryoni",
+   "anastrepha-ludens",
+   "euxesta-notata",
+   "acraea-neobule",
+   "acraea-terpsicore",
+   "acytolepis-puspa",
+   "aeria-eurimedia",
+   "aglais-milberti",
+   "aglais-urticae",
+   "anteos-clorinde",
+   "anteos-maerula",
+   "anthene-amarah",
+   "aphrissa-statira",
+   "aporia-crataegi",
+   "appias-albina",
+   "glutophrissa-drusilla",
+   "appias-indra",
+   "appias-lalage",
+   "appias-libythea",
+   "appias-lyncida",
+   "appias-melania",
+   "appias-paulina",
+   "araschnia-levana",
+   "argynnis-hyperbius",
+   "arhopala-centaurus",
+   "ariadne-ariadne",
+   "ariadne-merione",
+   "ascia-monuste",
+   "asterocampa-celtis",
+   "asterocampa-clyton",
+   "atalopedes-campestris",
+   "azanus-jesous",
+   "azanus-ubaldus",
+   "badamia-exclamationis",
+   "battus-crassus",
+   "battus-philenor",
+   "battus-polydamas",
+   "belenois-aurota",
+   "belenois-calypso",
+   "belenois-creona",
+   "belenois-gidica",
+   "belenois-java",
+   "belenois-zochalia",
+   "biblis-hyperia",
+   "bindahara-phocides",
+   "boloria-epithore",
+   "boloria-selene",
+   "borbo-borbonica",
+   "borbo-cinnara",
+   "byblia-anvatara",
+   "byblia-ilithyia",
+   "cacyreus-marshalli",
+   "calpodes-ethlius",
+   "castalius-rosimon",
+   "catasticta-nimbice",
+   "catopsilia-gorgophone",
+   "catopsilia-pomona",
+   "catopsilia-pyranthe",
+   "catopsilia-scylla",
+   "celastrina-argiolus",
+   "cepora-nadina",
+   "cepora-nerissa",
+   "cepora-perimale",
+   "charaxes-candiope",
+   "charaxes-psaphon",
+   "charaxes-varanes",
+   "chioides-catillus",
+   "cirrochroa-emalea",
+   "cirrochroa-thais",
+   "coeliades-forestan",
+   "colias-alexandra",
+   "colias-croceus",
+   "colias-electo",
+   "colias-erate",
+   "colias-eurytheme",
+   "colias-fieldii",
+   "colias-hyale",
+   "colias-lesbia",
+   "colias-palaeno",
+   "colias-philodice",
+   "colias-alfacariensis",
+   "colotis-amata",
+   "colotis-chrysonome",
+   "colotis-eris",
+   "colotis-etrida",
+   "colotis-evagore",
+   "colotis-evenina",
+   "colotis-fausta",
+   "colotis-phisadia",
+   "cupha-erymanthis",
+   "cyllopsis-pertepida",
+   "cymothoe-caenis",
+   "cyrestis-cocles",
+   "danaus-chrysippus",
+   "danaus-eresimus",
+   "danaus-erippus",
+   "danaus-genutia",
+   "danaus-gilippus",
+   "danaus-plexippus",
+   "delias-acalis",
+   "delias-aganippe",
+   "delias-eucharis",
+   "delias-harpalyce",
+   "delias-nigrina",
+   "delias-ninus",
+   "delias-pasithoe",
+   "deudorix-antalus",
+   "dione-juno",
+   "dione-moneta",
+   "dircenna-dero",
+   "dixeia-charina",
+   "dixeia-pigea",
+   "doleschallia-bisaltide",
+   "dryadula-phaetusa",
+   "dryas-iulia",
+   "dynastor-darius",
+   "echinargus-isola",
+   "elodina-angulipennis",
+   "elodina-padusa",
+   "epargyreus-clarus",
+   "euchrysops-malathana",
+   "eueides-isabella",
+   "eueides-procula",
+   "eueides-vibilia",
+   "eunica-alcmena",
+   "eunica-caelina",
+   "eunica-malvina",
+   "eunica-monima",
+   "eunica-tatila",
+   "euphydryas-maturna",
+   "euploea-alcathoe",
+   "euploea-core",
+   "euploea-eyndhovii",
+   "euploea-klugii",
+   "euploea-midamus",
+   "euploea-mulciber",
+   "euploea-phaenareta",
+   "euploea-sylvester",
+   "euploea-tulliolus",
+   "euptoieta-claudia",
+   "euptoieta-hortensia",
+   "eurema-albula",
+   "eurema-alitha",
+   "eurema-brigitta",
+   "eurema-daira",
+   "eurema-desjardinsii",
+   "eurema-elathea",
+   "eurema-hecabe",
+   "eurema-herla",
+   "eurema-laeta",
+   "eurema-lisa",
+   "eurema-mexicana",
+   "abaeis-nicippe",
+   "eurema-senegalensis",
+   "eurema-smilax",
+   "eurytela-dryope",
+   "euthalia-lubentina",
+   "gegenes-nostrodamus",
+   "gegenes-pumilio",
+   "gonepteryx-farinosa",
+   "gonepteryx-rhamni",
+   "graphium-agamemnon",
+   "graphium-angolanus",
+   "graphium-antiphates",
+   "graphium-doson",
+   "graphium-eurypylus",
+   "graphium-leonidas",
+   "graphium-nomius",
+   "graphium-policenes",
+   "greta-andromica",
+   "hamadryas-iphthime",
+   "hamanumida-daedalus",
+   "hasora-chromus",
+   "hasora-discolor",
+   "hasora-taminatus",
+   "hebomoia-glaucippe",
+   "heliconius-charithonia",
+   "heliconius-cydno",
+   "heliconius-doris",
+   "heliconius-hecale",
+   "heliconius-melpomene",
+   "heliconius-pachinus",
+   "heliconius-sara",
+   "heliopetes-arsalte",
+   "heliopetes-ericetorum",
+   "hermeuptychia-hermes",
+   "hesperia-attalus",
+   "hesperia-leonardus",
+   "hesperia-ottoe",
+   "hesperia-uncas",
+   "heteronympha-merope",
+   "hipparchia-semele",
+   "historis-odius",
+   "hypolimnas-bolina",
+   "hypolimnas-misippus",
+   "hypolimnas-salmacis",
+   "hypothyris-euclea",
+   "ideopsis-similis",
+   "iphiclides-podalirius",
+   "issoria-lathonia",
+   "ithomia-agnosia",
+   "ixias-marianne",
+   "ixias-pyrene",
+   "jamides-bochus",
+   "jamides-phaseli",
+   "junonia-almana",
+   "junonia-atlites",
+   "junonia-coenia",
+   "junonia-evarete",
+   "junonia-hedonia",
+   "junonia-hierta",
+   "junonia-iphita",
+   "junonia-lemonias",
+   "junonia-oenone",
+   "junonia-orithya",
+   "kallima-inachus",
+   "lachnoptera-ayresii",
+   "lampides-boeticus",
+   "lasiommata-megera",
+   "leptotes-marina",
+   "leptotes-pirithous",
+   "leptotes-plinius",
+   "lerodea-eufala",
+   "libythea-celtis",
+   "libythea-labdaca",
+   "libythea-laius",
+   "libythea-lepita",
+   "libythea-myrrha",
+   "libytheana-carinenta",
+   "limenitis-archippus",
+   "lycaena-helloides",
+   "lycaena-phlaeas",
+   "lycaena-rubidus",
+   "lycorea-ilione",
+   "manataria-hercyna",
+   "maniola-jurtina",
+   "marpesia-berania",
+   "marpesia-chiron",
+   "marpesia-marcella",
+   "marpesia-merops",
+   "marpesia-petreus",
+   "mechanitis-menapis",
+   "melanitis-leda",
+   "melitaea-athalia",
+   "melitaea-cinxia",
+   "moduza-procris",
+   "morpho-achilles",
+   "mycalesis-mineus",
+   "mycalesis-patnia",
+   "mycalesis-perseus",
+   "mylothris-chloris",
+   "mylothris-rueppellii",
+   "myscelia-cyananthe",
+   "myscelia-ethusa",
+   "nacaduba-beroe",
+   "nacaduba-calauria",
+   "nacaduba-kurava",
+   "nathalis-iole",
+   "neopithecops-zalmora",
+   "nepheronia-argia",
+   "nepheronia-thalassina",
+   "neptis-hylas",
+   "neptis-jumbah",
+   "nymphalis-antiopa",
+   "nymphalis-californica",
+   "nymphalis-polychloros",
+   "nymphalis-xanthomelas",
+   "pachliopta-aristolochiae",
+   "pachliopta-hector",
+   "panoquina-ocola",
+   "papilio-aegeus",
+   "papilio-anchisiades",
+   "papilio-cresphontes",
+   "papilio-crino",
+   "papilio-dardanus",
+   "papilio-demodocus",
+   "papilio-demoleus",
+   "papilio-fuscus",
+   "papilio-helenus",
+   "papilio-machaon",
+   "papilio-memnon",
+   "papilio-menatius",
+   "papilio-polymnestor",
+   "papilio-polytes",
+   "papilio-polyxenes",
+   "papilio-thoas",
+   "papilio-troilus",
+   "papilio-ulysses",
+   "papilio-xuthus",
+   "parantica-aglea",
+   "parantica-melaneus",
+   "parantica-sita",
+   "pararge-aegeria",
+   "pareronia-valeria",
+   "parides-anchises",
+   "parides-erithalion",
+   "parides-sesostris",
+   "parnara-guttatus",
+   "parnassius-apollo",
+   "parnassius-mnemosyne",
+   "parnassius-smintheus",
+   "pelopidas-agna",
+   "pelopidas-mathias",
+   "pelopidas-thrax",
+   "phalanta-phalantha",
+   "philaethria-dido",
+   "phoebis-agarithe",
+   "phoebis-argante",
+   "phoebis-neocypris",
+   "phoebis-philea",
+   "phoebis-sennae",
+   "pholisora-catullus",
+   "phyciodes-picta",
+   "pieris-brassicae",
+   "pieris-canidia",
+   "pieris-melete",
+   "pieris-napi",
+   "pieris-rapae",
+   "plebejus-acmon",
+   "polygonia-c-album",
+   "polygonia-comma",
+   "polygonia-interrogationis",
+   "polygonia-progne",
+   "polygonus-leo",
+   "polyommatus-icarus",
+   "cyaniris-semiargus",
+   "pontia-chloridice",
+   "pontia-daplidice",
+   "pontia-edusa",
+   "pontia-glauconome",
+   "pontia-helice",
+   "pontia-occidentalis",
+   "pontia-protodice",
+   "prosotas-dubiosa",
+   "protographium-agesilaus",
+   "protographium-leosthenes",
+   "protographium-philolaus",
+   "pseudolycaena-marsyas",
+   "psychonotis-caelius",
+   "pyrgus-communis",
+   "pyrgus-malvae",
+   "pyrgus-scriptura",
+   "pyronia-tithonus",
+   "rapala-manea",
+   "salamis-cacta",
+   "sarangesa-dasahara",
+   "siproeta-stelenes",
+   "smyrna-blomfildia",
+   "smyrna-karwinskii",
+   "speyeria-callippe",
+   "strymon-melinus",
+   "tagiades-japetus",
+   "tagiades-litigiosa",
+   "taractrocera-ceramas",
+   "tarucus-theophrastus",
+   "theclinesthes-onycha",
+   "thymelicus-lineola",
+   "thyridia-psidii",
+   "tirumala-formosa",
+   "tirumala-hamata",
+   "tirumala-limniace",
+   "tirumala-petiverana",
+   "tirumala-septentrionis",
+   "tithorea-harmonia",
+   "urbanus-dorantes",
+   "urbanus-proteus",
+   "urbanus-simplicius",
+   "vagrans-egista",
+   "vanessa-annabella",
+   "vanessa-atalanta",
+   "vanessa-cardui",
+   "vanessa-carye",
+   "vanessa-indica",
+   "vanessa-itea",
+   "vanessa-kershawi",
+   "vanessa-virginiensis",
+   "vindula-erota",
+   "yoma-sabina",
+   "ypthima-asterope",
+   "ypthima-huebneri",
+   "zegris-eupheme",
+   "zerene-cesonia",
+   "zizeeria-karsandra",
+   "zizina-otis",
+   "zizula-hylax"
+  ],
+  "es": [
+   "rhodopechys-alienus",
+   "pachycephala-fulvotincta",
+   "sporophila-murallae",
+   "pachyramphus-xanthogenys",
+   "empidonax-occidentalis",
+   "leucocarbo-verrucosus",
+   "abudefduf-vaigiensis",
+   "aetobatus-flagellum",
+   "alburnoides-bipunctatus",
+   "aldrichetta-forsteri",
+   "allocyttus-folletti",
+   "allocyttus-niger",
+   "allocyttus-verrucosus",
+   "alosa-mediocris",
+   "ambassis-gymnocephalus",
+   "amniataba-percoides",
+   "anguilla-megastoma",
+   "anguilla-obscura",
+   "apocryptodon-madurensis",
+   "awaous-commersoni",
+   "barbonymus-schwanefeldii",
+   "benthalbella-infans",
+   "bidyanus-bidyanus",
+   "boleophthalmus-boddarti",
+   "brachygobius-nunus",
+   "brachymystax-lenok",
+   "carassius-gibelio",
+   "callorhinchus-milii",
+   "caspiomyzon-wagneri",
+   "chaetodon-daedalma",
+   "cheilopogon-unicolor",
+   "chelon-bandialensis",
+   "chitala-blanci",
+   "clarias-batrachus",
+   "coccorella-atlantica",
+   "cypselurus-simus",
+   "datnioides-undecimradiatus",
+   "dormitator-lebretonis",
+   "eudontomyzon-mariae",
+   "gerres-erythrourus",
+   "girella-punctata",
+   "gymnothorax-polyuranodon",
+   "gyrinocheilus-aymonieri",
+   "hucho-taimen",
+   "hydrocynus-vittatus",
+   "hygophum-macrochir",
+   "hypentelium-nigricans",
+   "hypomesus-japonicus",
+   "hypomesus-nipponensis",
+   "hypomesus-transpacificus",
+   "kuhlia-rupestris",
+   "kuhlia-sandvicensis",
+   "labeo-congoro",
+   "lampanyctus-alatus",
+   "lampanyctus-nobilis",
+   "leiopotherapon-unicolor",
+   "lepomis-gibbosus",
+   "lethenteron-camtschaticum",
+   "leucaspius-delineatus",
+   "lutjanus-ophuysenii",
+   "mesopristes-argenteus",
+   "microcanthus-strigatus",
+   "mordacia-lapicida",
+   "morone-chrysops",
+   "myxus-elongatus",
+   "neoceratodus-forsteri",
+   "neocyttus-rhomboidalis",
+   "notoscopelus-bolini",
+   "oplegnathus-punctatus",
+   "oxuderces-dentatus",
+   "parahucho-perryi",
+   "paralepis-coregonoides",
+   "paralichthys-orbignyanus",
+   "parapocryptes-serperaster",
+   "periophthalmodon-schlosseri",
+   "periophthalmodon-septemradiatus",
+   "periophthalmus-argentilineatus",
+   "periophthalmus-modestus",
+   "periophthalmus-novemradiatus",
+   "periophthalmus-weberi",
+   "platax-teira",
+   "pomacentrus-nagasakiensis",
+   "pomacentrus-amboinensis",
+   "protopterus-annectens",
+   "psenes-maculatus",
+   "psephurus-gladius",
+   "pseudapocryptes-elongatus",
+   "pseudomyxus-capensis",
+   "pungitius-pungitius",
+   "roeboides-dayi",
+   "salmo-labrax",
+   "sarotherodon-galilaeus",
+   "scaphirhynchus-platorynchus",
+   "scartelaos-histophorus",
+   "scopelarchoides-danae",
+   "scopelarchus-guentheri",
+   "scopelarchus-michaelsarsi",
+   "scopelengys-tristis",
+   "sebastiscus-marmoratus",
+   "sicydium-cocoense",
+   "sicydium-hildebrandi",
+   "sphyrna-gilberti",
+   "symbolophorus-rufinus",
+   "takifugu-obscurus",
+   "takifugu-ocellatus",
+   "thamnaconus-modestus",
+   "tridentiger-bifasciatus",
+   "triphoturus-nigrescens",
+   "vimba-vimba",
+   "canis-lupus",
+   "cerdocyon-thous",
+   "acinonyx-jubatus",
+   "puma-concolor",
+   "histriophoca-fasciata",
+   "lobodon-carcinophaga",
+   "pagophilus-groenlandicus",
+   "pusa-caspica",
+   "pusa-sibirica",
+   "ursus-thibetanus",
+   "antilocapra-americana",
+   "eubalaena-japonica",
+   "addax-nasomaculatus",
+   "alcelaphus-buselaphus",
+   "ammotragus-lervia",
+   "bison-bison",
+   "budorcas-taxicolor",
+   "capra-caucasica",
+   "capra-falconeri",
+   "capra-sibirica",
+   "connochaetes-taurinus",
+   "damaliscus-lunatus",
+   "eudorcas-thomsonii",
+   "gazella-cuvieri",
+   "gazella-dorcas",
+   "gazella-gazella",
+   "gazella-subgutturosa",
+   "hemitragus-jemlahicus",
+   "kobus-leche",
+   "nanger-granti",
+   "oreamnos-americanus",
+   "oryx-gazella",
+   "ovibos-moschatus",
+   "ovis-ammon",
+   "ovis-canadensis",
+   "ovis-dalli",
+   "pantholops-hodgsonii",
+   "procapra-gutturosa",
+   "pseudois-nayaur",
+   "rupicapra-pyrenaica",
+   "rupicapra-rupicapra",
+   "saiga-tatarica",
+   "syncerus-caffer",
+   "tragelaphus-scriptus",
+   "lama-glama",
+   "alces-alces",
+   "axis-porcinus",
+   "blastocerus-dichotomus",
+   "capreolus-capreolus",
+   "capreolus-pygargus",
+   "cervus-elaphus",
+   "cervus-nippon",
+   "dama-dama",
+   "hippocamelus-antisensis",
+   "hippocamelus-bisulcus",
+   "odocoileus-hemionus",
+   "odocoileus-virginianus",
+   "rangifer-tarandus",
+   "rucervus-eldii",
+   "hippopotamus-amphibius",
+   "sus-barbatus",
+   "diclidurus-albus",
+   "taphozous-nudiventris",
+   "asellia-tridens",
+   "hipposideros-armiger",
+   "nyctinomops-macrotis",
+   "tadarida-brasiliensis",
+   "natalus-stramineus",
+   "choeronycteris-mexicana",
+   "leptonycteris-curasoae",
+   "leptonycteris-nivalis",
+   "leptonycteris-yerbabuenae",
+   "eidolon-helvum",
+   "pteropus-conspicillatus",
+   "pteropus-poliocephalus",
+   "pteropus-scapulatus",
+   "rousettus-aegyptiacus",
+   "rhinolophus-euryale",
+   "rhinolophus-mehelyi",
+   "rhinopoma-microphyllum",
+   "antrozous-pallidus",
+   "eptesicus-fuscus",
+   "lasionycteris-noctivagans",
+   "lasiurus-blossevillii",
+   "lasiurus-borealis",
+   "aeorestes-cinereus",
+   "dasypterus-intermedius",
+   "miniopterus-schreibersii",
+   "myotis-auriculus",
+   "myotis-blythii",
+   "myotis-brandtii",
+   "myotis-capaccinii",
+   "myotis-dasycneme",
+   "myotis-daubentonii",
+   "myotis-emarginatus",
+   "myotis-lucifugus",
+   "myotis-myotis",
+   "myotis-mystacinus",
+   "myotis-nattereri",
+   "myotis-septentrionalis",
+   "myotis-velifer",
+   "nyctalus-lasiopterus",
+   "nyctalus-leisleri",
+   "nyctalus-noctula",
+   "nycticeius-humeralis",
+   "parastrellus-hesperus",
+   "pipistrellus-nathusii",
+   "perimyotis-subflavus",
+   "vespertilio-murinus",
+   "dasypus-novemcinctus",
+   "burramys-parvus",
+   "cercartetus-lepidus",
+   "lepus-californicus",
+   "lepus-timidus",
+   "equus-grevyi",
+   "equus-quagga",
+   "equus-zebra",
+   "ceratotherium-simum",
+   "dicerorhinus-sumatrensis",
+   "lagothrix-lagothricha",
+   "cebus-albifrons",
+   "macaca-fuscata",
+   "rhinopithecus-bieti",
+   "rhinopithecus-roxellana",
+   "gorilla-beringei",
+   "homo-sapiens",
+   "pongo-pygmaeus",
+   "eulemur-fulvus",
+   "eulemur-rufifrons",
+   "cacajao-calvus",
+   "cacajao-melanocephalus",
+   "loxodonta-africana",
+   "lemmus-lemmus",
+   "lemmus-sibiricus",
+   "microtus-montanus",
+   "peromyscus-maniculatus",
+   "dipodomys-ordii",
+   "apodemus-flavicollis",
+   "apodemus-sylvaticus",
+   "meriones-libycus",
+   "micromys-minutus",
+   "rattus-rattus",
+   "sciurus-arizonensis",
+   "sciurus-niger",
+   "dasypterus-ega",
+   "lasiurus-seminolus",
+   "pipistrellus-pipistrellus",
+   "brachymesia-herbida",
+   "celithemis-eponina",
+   "crocothemis-erythraea",
+   "diplacodes-lefebvrii",
+   "erythemis-simplicicollis",
+   "erythemis-vesiculosa",
+   "erythrodiplax-berenice",
+   "erythrodiplax-funerea",
+   "erythrodiplax-umbrata",
+   "libellula-depressa",
+   "libellula-quadrimaculata",
+   "libellula-pulchella",
+   "libellula-semifasciata",
+   "leucorrhinia-pectoralis",
+   "miathyria-marcella",
+   "miathyria-simplex",
+   "pachydiplax-longipennis",
+   "paltothemis-lineatipes",
+   "pantala-flavescens",
+   "pantala-hymenaea",
+   "selysiothemis-nigra",
+   "sympetrum-arenicolor",
+   "sympetrum-corruptum",
+   "sympetrum-danae",
+   "sympetrum-flaveolum",
+   "sympetrum-fonscolombii",
+   "sympetrum-meridionale",
+   "sympetrum-nigrifemur",
+   "sympetrum-pedemontanum",
+   "sympetrum-sanguineum",
+   "sympetrum-sinaiticum",
+   "sympetrum-striolatum",
+   "sympetrum-vicinum",
+   "sympetrum-vulgatum",
+   "tramea-darwini",
+   "tramea-carolina",
+   "tramea-insularis",
+   "tramea-lacerata",
+   "tramea-onusta",
+   "trithemis-annulata",
+   "trithemis-arteriosa",
+   "trithemis-kirbyi",
+   "zygonyx-torridus",
+   "aeshna-affinis",
+   "aeshna-mixta",
+   "anax-amazili",
+   "anax-imperator",
+   "anax-junius",
+   "anax-parthenope",
+   "epiaeschna-heros",
+   "gomphaeschna-antilope",
+   "anax-ephippiger",
+   "rhionaeschna-bonariensis",
+   "cordulia-aenea",
+   "epitheca-cynosura",
+   "erythromma-viridulum",
+   "ischnura-hastata",
+   "ischnura-pumilio",
+   "ischnura-ramburii",
+   "ischnura-senegalensis",
+   "chalcolestes-viridis",
+   "lestes-barbarus",
+   "sympecma-fusca",
+   "lucilia-sericata",
+   "chrysomya-megacephala",
+   "aedes-albopictus",
+   "aedes-vexans",
+   "drosophila-suzukii",
+   "taeniaptera-trivittata",
+   "musca-autumnalis",
+   "stomoxys-calcitrans",
+   "scathophaga-stercoraria",
+   "hermetia-illucens",
+   "allograpta-obliqua",
+   "dioprosopa-clavatus",
+   "episyrphus-balteatus",
+   "eristalinus-sepulchralis",
+   "eristalis-tenax",
+   "sphaerophoria-scripta",
+   "syritta-pipiens",
+   "toxomerus-marginatus",
+   "toxomerus-politus",
+   "archytas-apicifer",
+   "ceratitis-capitata",
+   "aeria-eurimedia",
+   "aglais-urticae",
+   "anteos-clorinde",
+   "anteos-maerula",
+   "aporia-crataegi",
+   "glutophrissa-drusilla",
+   "araschnia-levana",
+   "ascia-monuste",
+   "asterocampa-celtis",
+   "asterocampa-clyton",
+   "atalopedes-campestris",
+   "azanus-jesous",
+   "azanus-ubaldus",
+   "battus-crassus",
+   "battus-philenor",
+   "battus-polydamas",
+   "belenois-java",
+   "biblis-hyperia",
+   "boloria-selene",
+   "borbo-borbonica",
+   "cacyreus-marshalli",
+   "calpodes-ethlius",
+   "castalius-rosimon",
+   "celastrina-argiolus",
+   "ceratinia-tutia",
+   "chioides-catillus",
+   "coeliades-forestan",
+   "colias-croceus",
+   "colias-erate",
+   "colias-eurytheme",
+   "colias-hyale",
+   "colias-lesbia",
+   "colias-palaeno",
+   "colias-philodice",
+   "colias-alfacariensis",
+   "colotis-evagore",
+   "cyllopsis-pertepida",
+   "danaus-chrysippus",
+   "danaus-eresimus",
+   "danaus-erippus",
+   "danaus-genutia",
+   "danaus-gilippus",
+   "danaus-plexippus",
+   "delias-nigrina",
+   "dione-juno",
+   "dione-moneta",
+   "dircenna-dero",
+   "dircenna-jemina",
+   "doleschallia-bisaltide",
+   "dryadula-phaetusa",
+   "dryas-iulia",
+   "dynastor-darius",
+   "echinargus-isola",
+   "epargyreus-clarus",
+   "eueides-isabella",
+   "eunica-alcmena",
+   "eunica-caelina",
+   "eunica-monima",
+   "eunica-tatila",
+   "euploea-core",
+   "euploea-mulciber",
+   "euploea-tulliolus",
+   "euptoieta-claudia",
+   "euptoieta-hortensia",
+   "eurema-albula",
+   "eurema-daira",
+   "eurema-elathea",
+   "eurema-hecabe",
+   "eurema-lisa",
+   "eurema-mexicana",
+   "gegenes-nostrodamus",
+   "gegenes-pumilio",
+   "gonepteryx-farinosa",
+   "gonepteryx-rhamni",
+   "greta-andromica",
+   "hamadryas-iphthime",
+   "hebomoia-glaucippe",
+   "heliconius-charithonia",
+   "heliconius-cydno",
+   "heliconius-doris",
+   "heliconius-hecale",
+   "heliconius-sara",
+   "heliopetes-arsalte",
+   "heliopetes-ericetorum",
+   "hermeuptychia-hermes",
+   "hipparchia-semele",
+   "historis-odius",
+   "hypolimnas-bolina",
+   "hypolimnas-misippus",
+   "hypolimnas-salmacis",
+   "hypothyris-euclea",
+   "iphiclides-podalirius",
+   "issoria-lathonia",
+   "ithomia-agnosia",
+   "junonia-almana",
+   "junonia-atlites",
+   "junonia-coenia",
+   "junonia-evarete",
+   "junonia-hedonia",
+   "junonia-hierta",
+   "junonia-iphita",
+   "junonia-lemonias",
+   "junonia-oenone",
+   "junonia-orithya",
+   "kallima-inachus",
+   "lampides-boeticus",
+   "lasiommata-megera",
+   "leptotes-marina",
+   "leptotes-pirithous",
+   "leptotes-plinius",
+   "lerodea-eufala",
+   "libythea-celtis",
+   "libytheana-carinenta",
+   "limenitis-archippus",
+   "lycaena-phlaeas",
+   "lycorea-ilione",
+   "manataria-hercyna",
+   "maniola-jurtina",
+   "marpesia-chiron",
+   "marpesia-petreus",
+   "mechanitis-menapis",
+   "melitaea-cinxia",
+   "morpho-achilles",
+   "myscelia-cyananthe",
+   "myscelia-ethusa",
+   "nathalis-iole",
+   "nymphalis-antiopa",
+   "nymphalis-californica",
+   "nymphalis-polychloros",
+   "panoquina-ocola",
+   "papilio-aegeus",
+   "papilio-demodocus",
+   "papilio-demoleus",
+   "papilio-machaon",
+   "papilio-memnon",
+   "papilio-polyxenes",
+   "papilio-xuthus",
+   "pararge-aegeria",
+   "parides-anchises",
+   "parides-erithalion",
+   "parides-sesostris",
+   "parnassius-apollo",
+   "parnassius-mnemosyne",
+   "philaethria-dido",
+   "phoebis-agarithe",
+   "phoebis-argante",
+   "phoebis-neocypris",
+   "phoebis-philea",
+   "phoebis-sennae",
+   "pholisora-catullus",
+   "phyciodes-picta",
+   "pieris-brassicae",
+   "pieris-napi",
+   "pieris-rapae",
+   "polygonia-c-album",
+   "polygonia-interrogationis",
+   "polyommatus-icarus",
+   "cyaniris-semiargus",
+   "pontia-chloridice",
+   "pontia-daplidice",
+   "pontia-protodice",
+   "pseudolycaena-marsyas",
+   "psychonotis-caelius",
+   "pyronia-tithonus",
+   "siproeta-stelenes",
+   "smyrna-blomfildia",
+   "smyrna-karwinskii",
+   "strymon-melinus",
+   "tarucus-theophrastus",
+   "thymelicus-lineola",
+   "thyridia-psidii",
+   "tirumala-formosa",
+   "tirumala-hamata",
+   "tirumala-petiverana",
+   "tirumala-septentrionis",
+   "tithorea-harmonia",
+   "urbanus-proteus",
+   "vanessa-annabella",
+   "vanessa-atalanta",
+   "vanessa-cardui",
+   "vanessa-carye",
+   "vanessa-indica",
+   "vanessa-virginiensis",
+   "ypthima-asterope",
+   "zegris-eupheme",
+   "zerene-cesonia"
+  ]
+ },
+ "prep": {
+  "avonet_migration_codes": {
+   "1": 8804,
+   "2": 1196,
+   "3": 986,
+   "NA": 23
+  },
+  "fishbase_AnaCat_values": {
+   "(blank)": 32087,
+   "potamodromous": 576,
+   "amphidromous": 491,
+   "non-migratory": 2000,
+   "oceanodromous": 724,
+   "anadromous": 168,
+   "catadromous": 77,
+   "oceano-estuarine": 3,
+   "diadromous": 1,
+   "potamodromous?": 1,
+   "unknown": 1,
+   "anadromous?": 2,
+   "amphidromous?": 1
+  },
+  "fishbase_uncertain_left_out": [
+   "Eudontomyzon morii (potamodromous?)",
+   "Gymnothorax tile (anadromous?)",
+   "Marilyna pleurosticta (anadromous?)",
+   "Syngnathus abaster (amphidromous?)"
+  ],
+  "sealifebase_AnaCat_values": {
+   "(blank)": 102656,
+   "non-migratory": 133,
+   "oceanodromous": 27,
+   "catadromous": 2,
+   "potamodromous": 1,
+   "amphidromous": 2,
+   "anadromous": 1
+  },
+  "sealifebase_uncertain_left_out": [],
+  "gnanadesikan2017_left_out": [],
+  "bisson2009_migration_codes": {
+   "0": 293,
+   "1": 11,
+   "2": 12
+  },
+  "hedlund2026_possible_migrants_left_out": [
+   "Brachythemis impartita",
+   "Brachythemis leucosticta",
+   "Celithemis elisa",
+   "Diplacodes bipunctata",
+   "Leucorrhinia dubia",
+   "Olpogastra lugubris",
+   "Orthemis ferruginea",
+   "Orthetrum albistylum",
+   "Orthetrum brachimale",
+   "Orthetrum brunneum",
+   "Orthetrum chrysostigma",
+   "Orthetrum coerulescens",
+   "Orthetrum nitidinerve",
+   "Orthetrum sabina",
+   "Orthetrum stemmale",
+   "Orthetrum taeniolatum",
+   "Palpopleura lucia",
+   "Palpopleura portia",
+   "Perithemis tenera",
+   "Sympetrum commixtum",
+   "Sympetrum rubicondulum",
+   "Sympetrum speciosum",
+   "Tholymis citrina",
+   "Tramea bionata",
+   "Tramea rustica",
+   "Tramea virginia",
+   "Trithemis aurora",
+   "Trithemis hecate",
+   "Trithemis morrisoni",
+   "Trithemis pallidinervis",
+   "Trithemis palustris",
+   "Trithemis werneri",
+   "Urothemis assignata",
+   "Urothemis edwardsii",
+   "Urothemis luciana",
+   "Urothemis thomasi",
+   "Zyxomma petiolatum",
+   "Adversaeschna brevistyla",
+   "Aeshna cyanea",
+   "Aeshna eremita",
+   "Aeshna isoceles",
+   "Aeshna juncea",
+   "Aeshna sitchensis",
+   "Aeshna verticalis",
+   "Anaciaeschna jaspidea",
+   "Anax gibbosulus",
+   "Anax longipes",
+   "Anax rutherfordi",
+   "Anax speratus",
+   "Gomphaeschna furcillata",
+   "Gynacantha nervosa",
+   "Nasiaeschna pentacantha",
+   "Rhionaeschna marchali",
+   "Rhionaeschna multicolor",
+   "Triacanthagyna trifida",
+   "Hemicordulia asiatica",
+   "Somatochlora arctica",
+   "Somatochlora flavomaculata",
+   "Somatochlora meridionalis",
+   "Somatochlora metallica",
+   "Somatochlora sahlbergi",
+   "Gomphus vulgatissimus",
+   "Paragomphus genei",
+   "Calopteryx virgo",
+   "Aciagrion pallidum",
+   "Aciagrion zambiense",
+   "Africallagma glaucum",
+   "Agriocnemis exilis",
+   "Agriocnemis pygmaea",
+   "Agriocnemis zerafica",
+   "Ischnura aurora",
+   "Ischnura elegans",
+   "Ischnura fountaineae",
+   "Pseudagrion decorum",
+   "Pseudagrion glaucescens",
+   "Pseudagrion microcephalum",
+   "Pseudagrion sublateum",
+   "Chalcolestes parvidens",
+   "Lestes elata",
+   "Lestes macrostigma",
+   "Lestes malabaricus",
+   "Lestes pallidus",
+   "Lestes praemorsus",
+   "Lestes sponsa",
+   "Onychargia atrocyana"
+  ],
+  "hawkes2025_not_identified_to_species_left_out": [
+   "Agromyzidae: Agromyza sp.",
+   "Agromyzidae: Liriomyza",
+   "Anisopdidae: Unknown",
+   "Anthomyiidae: Gimnomeura",
+   "Anthomyiidae: Lispa",
+   "Anthomyiidae: Hylemyia",
+   "Anthomyiidae: Pegomya",
+   "Asilidae: Atomosia",
+   "Bibionidae: Bibio sp.",
+   "Bibionidae: Plecia",
+   "Bombyliidae: Anthrax",
+   "Bombyliidae: Systoechus",
+   "Bombyliidae: Sparnopolius",
+   "Cecidomyidae: Micromyia",
+   "Cecidomyidae: Porricondyla",
+   "Cecidomyidae: Clinodiplosis",
+   "Cecidomyidae: Mayetiola",
+   "Cecidomyidae: Thomasiniana",
+   "Cecidomyidae: Dasyneura",
+   "Cecidomyidae: Ceratomyia",
+   "Cecidomyidae: Colpodia",
+   "Cecidomyidae: Asphondylla",
+   "Cecidomyidae: Diopsid",
+   "Ceratopogonidae: Dasyhelea",
+   "Ceratopogonidae: Forcipomyia",
+   "Ceratopogonidae: Ceratopogon",
+   "Ceratopogonidae: Atrichopogon sp.",
+   "Ceratopogonidae: Palpomyia sp",
+   "Chamaemyiidae: Leucopis sp.",
+   "Chironomidae: Psectrocladius",
+   "Chironomidae: Chironomus",
+   "Chironomidae: Micropsectra",
+   "Chironomidae: Microtendipes sp.",
+   "Chironomidae: Tanytarsini sp.",
+   "Chironomidae: Tanypus",
+   "Chironomidae: Clinotanypus",
+   "Chironomidae: Cricotopus",
+   "Chironomidae: Tanytarsus",
+   "Chironomidae: Spaniotoma",
+   "Chloropidae: Elachiptera",
+   "Chloropidae: Epimadiza",
+   "Chloropidae: Meromyza",
+   "Chloropidae: Chloropisca",
+   "Chloropidae: Chlorops",
+   "Chloropidae: Madiza",
+   "Culicidae: Culex sp.",
+   "Culicidae: Mansonia sp.",
+   "Culicidae: Psorophora",
+   "Culicidae: Aedes",
+   "Diopsidae: Diopsis",
+   "Dolichopodidae: Chrysotus",
+   "Dolichopodidae: Sciapus",
+   "Dolichopodidae: Chrysotus",
+   "Dolichopodidae: Argyra",
+   "Dolichopodidae: Raphium",
+   "Dolichopodidae: Calyxochaetus",
+   "Dolichopodidae: Thrypticus",
+   "Dolichopodidae: Hydrophorus",
+   "Dolichopodidae: Gymnopternus",
+   "Dolichopodidae: Hydrophorus",
+   "Drosophilidae: Drosophila sp",
+   "Drosophilidae: Leucophenga",
+   "Empididae: Ramphomyia sp",
+   "Empididae: Tachydromia",
+   "Empididae: Platypalpus",
+   "Empididae: Hybos",
+   "Empididae: Empis",
+   "Empididae: Drapetis",
+   "Ephydridae: Axysta",
+   "Ephydridae: Psitola",
+   "Ephydridae: Notiphila",
+   "Ephydridae: Dichacta",
+   "Ephydridae: Scutella",
+   "Heleomyzidae: Unknown",
+   "Heleomyzidae: Unknown",
+   "Lauxanidae: Pseudocaliope",
+   "Lauxanidae: Homoneura",
+   "Lauxanidae: Minettia sp.",
+   "Lauxanidae: Pseudogyrphoneura sp.",
+   "Lonchaeidae: Silba",
+   "Micropezidae: Scipopus sp",
+   "Milichiidae: Phyllomyza",
+   "Muscidae: Morellia sp",
+   "Muscidae: Cocnosia",
+   "Muscidae: Fannia",
+   "Muscidae: Atherigona",
+   "Muscidae: Helina",
+   "Muscidae: Limnophora",
+   "Mycetophilidae: Mycetophila sp",
+   "Mycetophilidae: Exechia",
+   "Mycetophilidae: Rhymosia",
+   "Mycetophilidae: Epicypta",
+   "Mycetophilidae: Cordyla",
+   "Mycetophilidae: Leucopis",
+   "Mycetophilidae: Platyura",
+   "Pallopteridae: Unknown",
+   "Phoriidae: Megaselia",
+   "Phoriidae: Phora",
+   "Piophilidae: Piophila",
+   "Pipinculidae: Pipinculus",
+   "Platypezidae: Platypeza",
+   "Platystomatidae: Unknown",
+   "Psychodidae: Psychoda",
+   "Pyrgotidae: Unknown",
+   "Rhagionidae: Chrysophilus sp.",
+   "Rhiniidae: Unknown",
+   "Sarcophagidae: Macronichia",
+   "Scatopsidae: Reichtella",
+   "Scatopsidae: Unknown",
+   "Scenopinidae: Scenopinus",
+   "Sciaridae: Bradysia",
+   "Sciomyzidae: Telanocera",
+   "Sciomyzidae: Pherbellia nana nana",
+   "Sepsidae: Nemopoda",
+   "Simuliidae: Cnephia",
+   "Sphaeroceridae: Leptocera",
+   "Sphaeroceridae: Sphaerocera",
+   "Sphaeroceridae: Leptocera",
+   "Stratiomyidae: Aloipha sp",
+   "Stratiomyidae: Anatella sp.",
+   "Stratiomyidae: Merosargus sp.",
+   "Stratiomyidae: Odontomyia",
+   "Stratiomyidae: Nemotelus",
+   "Syrphidae: Allograpta",
+   "Syrphidae: Baccha sp",
+   "Syrphidae: Brachyopa sp",
+   "Syrphidae: Cheilosia sp.",
+   "Syrphidae: Chrysogaster",
+   "Syrphidae: Heringia sp",
+   "Syrphidae: Paragus sp.",
+   "Syrphidae: Sphaerophoria",
+   "Syrphidae: Xanthogramma sp",
+   "Tabanidae: Tabanus subsimilis subsimilis",
+   "Tachinidae: Rhynchiodexia sp.",
+   "Tachinidae: Sturmia",
+   "Tachinidae: Phasia",
+   "Tephritidae: Tephritis",
+   "Tephritidae: Bactrocera spp.",
+   "Tephritidae: Tomoplagia",
+   "Tephritidae: Neaspilota",
+   "Therevidae: Psilocephala sp.",
+   "Tipulidae: Dactylolabis",
+   "Tipulidae: Limonia",
+   "Tipulidae: Erioptera",
+   "Tipulidae: Gonomyia",
+   "Ulidiidae: Homalocephala sp",
+   "Ulidiidae: Euxista sp."
+  ],
+  "chowdhury2023_files_in_zip": 1615,
+  "chowdhury2023_unparsed_rasters": [],
+  "name_tables": {
+   "ioc": 11227,
+   "ioc_alias": 5923,
+   "ebird": 11167,
+   "fishbase": 36132,
+   "sealifebase": 102822,
+   "mdd": 6904,
+   "col_reptiles": 9414
+  }
+ }
+}

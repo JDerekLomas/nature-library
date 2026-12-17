@@ -12,7 +12,7 @@ export const EXHIBITIONS: Exhibition[] = [
   {
     slug: "the-herbalists-were-right",
     title: "The Herbalists Were Right",
-    dek: "Seven plants from the old herbals that became modern drugs.",
+    dek: "Plants from the old herbals that became modern drugs.",
     essay: [
       "Most of what the herbals claimed has not survived scrutiny. Some of it has, and spectacularly. Willow bark, prescribed for fevers and aches since Sumer, led to salicylic acid and then aspirin. A Shropshire herbalist's foxglove recipe for dropsy became digoxin, still used for heart failure.",
       "Cinchona bark from the Andes gave quinine. Sweet wormwood, listed for fevers in a 4th-century Chinese handbook, gave artemisinin and a Nobel Prize in 2015. The Madagascar periwinkle and the Pacific yew gave vincristine and paclitaxel, two of the most important cancer drugs ever made.",
@@ -93,7 +93,7 @@ export const getExhibition = (slug: string) => EXHIBITIONS.find((x) => x.slug ==
 const ES: Record<string, { title: string; dek: string; essay: string[] }> = {
   "the-herbalists-were-right": {
     title: "Los herbolarios tenían razón",
-    dek: "Siete plantas de los viejos herbarios que se convirtieron en fármacos modernos.",
+    dek: "Plantas de los viejos herbarios que se convirtieron en fármacos modernos.",
     essay: [
       "La mayor parte de lo que afirmaban los herbarios no ha resistido el examen. Algo sí, y de forma espectacular. La corteza de sauce, recetada contra fiebres y dolores desde Sumer, condujo al ácido salicílico y después a la aspirina. La receta de dedalera de una herbolaria de Shropshire contra la hidropesía se convirtió en la digoxina, que aún se usa para la insuficiencia cardiaca.",
       "La corteza de quina de los Andes dio la quinina. La artemisa dulce, citada contra las fiebres en un manual chino del siglo IV, dio la artemisinina y un Premio Nobel en 2015. La vinca de Madagascar y el tejo del Pacífico dieron la vincristina y el paclitaxel, dos de los fármacos contra el cáncer más importantes jamás creados.",

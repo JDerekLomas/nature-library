@@ -1,3 +1,4 @@
+import { migrationFor } from "@/lib/migrations";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
@@ -5,6 +6,7 @@ import { gbifTaxon, gbifParents, gbifChildren, gbifVernacular, gbifEnglishName, 
 import { getByInat } from "@/lib/codex";
 import { wikiSections } from "@/lib/wikipedia";
 import { findImages } from "@/lib/images";
+import { remedyFor } from "@/lib/apothecary";
 import FoundGallery from "@/components/FoundGallery";
 import ShareButton from "@/components/ShareButton";
 import SeenIt from "@/components/me/SeenIt";
@@ -88,6 +90,8 @@ export default async function GbifPage({ params, searchParams }: { params: Promi
   // no record images and no Wikidata picture: look for the name on iNaturalist and Wikimedia Commons
   const found = !images.length && !wd && ["SPECIES", "SUBSPECIES", "VARIETY", "GENUS"].includes(t.rank) ? await findImages(name, 6) : [];
   const homeLang = lang === "es" ? "spa" : "eng";
+  const remedy = isSpecies ? remedyFor(name) : undefined;
+  const migration = isSpecies ? migrationFor({ gbif: Number(key), sci: name }) : null;
   const otherNames = vern.filter((v) => v.lang && v.lang !== homeLang && !/^[A-Z]{3,6}$/.test(v.name)).slice(0, 14);
 
   return (
@@ -161,6 +165,20 @@ export default async function GbifPage({ params, searchParams }: { params: Promi
           <p className="latin text-2xl mt-2 text-moss">
             {name} <span className="not-italic font-serif text-base text-ink-2">{t.authorship}</span>
           </p>
+          {remedy && (
+            <p className="mt-4">
+              <Link href={L(`/apothecary/${remedy.slug}`)} className="label text-moss hover:text-rust">
+                ✚ {T.species.inApothecary}
+              </Link>
+            </p>
+          )}
+          {migration && (
+            <p className="mt-4">
+              <Link href={L(`/migrations/${migration}`)} className="label text-moss hover:text-rust">
+                {T.migrations.onSpecies}: {T.migrations.onSpeciesLink}
+              </Link>
+            </p>
+          )}
           {otherNames.length > 0 && (
             <p className="mt-4 text-ink-2 leading-relaxed">
               <span className="label mr-2">{g.alsoCalled}</span>

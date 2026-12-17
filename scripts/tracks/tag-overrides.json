@@ -1,0 +1,46 @@
+{
+ "Year-round at-sea movements of fairy prions (Pachyptila turtur)": {
+  "tag": "gps",
+  "why": "abstract: miniaturised GPS loggers; the geolocator data are not in the dataset"
+ },
+ "Great and Scalloped hammerhead sharks tracking study": {
+  "tag": "other",
+  "why": "pop-up archival and SPOT satellite tags mixed, not told apart on the records"
+ },
+ "WAMSI Node 3.2.1": {
+  "tag": "other",
+  "why": "acoustic and satellite tags mixed, not told apart on the records"
+ },
+ "Maine Department of Marine Resources Atlantic Halibut Tagging": {
+  "tag": "acoustic",
+  "why": "Ocean Tracking Network detection events"
+ },
+ "Soft-plumaged Petrel (Pterodroma mollis) tracking from Antipodes Island": {
+  "tag": "geolocator",
+  "why": "no tag named in the metadata; year-round daily positions of a small petrel with a day-to-day scatter of 200 to 300 km are light-level geolocator positions"
+ },
+ "Tracks of breeding and non-breeding Chatham Island taiko": {
+  "tag": "geolocator",
+  "why": "as above; year-round daily positions, scatter 300 km a day"
+ },
+ "Tracking of fairy prions (Pachyptila vittata) from colony on cliffs by Dunedin": {
+  "tag": "geolocator",
+  "why": "as above; year-round daily positions, scatter 200 km a day"
+ },
+ "IMOS Animal Tracking Facility - Near-realtime seal activity": {
+  "tag": "argos",
+  "why": "satellite relay data loggers"
+ },
+ "SMRU Elephant Seal Pup Tracking 1995-1996": {
+  "tag": "argos",
+  "why": "Sea Mammal Research Unit satellite relay tags"
+ },
+ "Ascension Island green turtles migrations": {
+  "tag": "argos",
+  "why": "satellite telemetry (Luschi, Hays and others)"
+ },
+ "Data from: Study \"Migration routes of the Common Kestrel": {
+  "tag": "gps",
+  "why": "sensor type GNSS"
+ }
+}

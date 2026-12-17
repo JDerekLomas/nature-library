@@ -38,7 +38,10 @@ export default async function ChecklistSpecies({ params }: { params: Promise<{ l
   const t = T.rooms.checklists;
   const L = (p: string) => lp(lang, p);
   const src = loadGroup(g)!.source;
-  const [images, wiki] = await Promise.all([findImages(s.sci, 6), wikiSections(`https://en.wikipedia.org/wiki/${encodeURIComponent(s.sci.replace(/ /g, "_"))}`).catch(() => null)]);
+  const enWiki = `https://en.wikipedia.org/wiki/${encodeURIComponent(s.sci.replace(/ /g, "_"))}`;
+  // the article in the reader's language when there is one, the English article otherwise
+  const article = async () => (lang !== "en" ? await wikiSections(enWiki, lang).catch(() => null) : null) ?? (await wikiSections(enWiki).catch(() => null));
+  const [images, wiki] = await Promise.all([findImages(s.sci, 6), article()]);
   const epithet = s.sci.split(" ").at(-1)!;
   const where = s.countries || [...s.habitat].map((h) => t.habitat[h]).join(", ");
   return (

@@ -244,9 +244,9 @@ export default function LifeNear({
         <>
           <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
             {groups.length > 1 && (
-              <div className="flex gap-2 scroll-x max-w-full pb-1" role="tablist">
+              <div className="flex gap-2 scroll-x max-w-full pb-1" role="group">
                 {groups.map((g) => (
-                  <button key={g} type="button" role="tab" aria-selected={group === g} aria-pressed={group === g} className={chip(group === g)} onClick={() => setGroup(g)}>
+                  <button key={g} type="button" aria-pressed={group === g} className={chip(group === g)} onClick={() => setGroup(g)}>
                     {t.groups[g]}
                   </button>
                 ))}
@@ -334,9 +334,13 @@ export default function LifeNear({
                         type="button"
                         onClick={() => play(s.inat_id)}
                         aria-label={t.play(name)}
-                        className={`absolute top-1.5 right-1.5 w-7 h-7 rounded-full text-sm ${playing === s.inat_id ? "bg-glow text-night" : "bg-night/70 text-glow"}`}
+                        aria-pressed={playing === s.inat_id}
+                        className="absolute top-0 right-0 w-10 h-10 flex items-center justify-center"
                       >
-                        {playing === s.inat_id ? "■" : "♪"}
+                        {/* the disc keeps its size; the button around it is a full fingertip */}
+                        <span aria-hidden className={`w-7 h-7 rounded-full text-sm flex items-center justify-center ${playing === s.inat_id ? "bg-glow text-night" : "bg-night/70 text-glow"}`}>
+                          {playing === s.inat_id ? "■" : "♪"}
+                        </span>
                       </button>
                     )}
                   </li>

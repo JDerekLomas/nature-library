@@ -1,9 +1,10 @@
+import { migrationFor } from "@/lib/migrations";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { getByInat } from "@/lib/codex";
 import { PLATES } from "@/lib/plates";
-import { getTaxon, getChildren, photosOf, stripHtml } from "@/lib/inat";
+import { getTaxon, getChildren, patience, photosOf, stripHtml } from "@/lib/inat";
 import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
 import PhotoPlate from "@/components/PhotoPlate";
@@ -21,13 +22,17 @@ import FieldNotes from "@/components/FieldNotes";
 import Sounds from "@/components/Sounds";
 import { Section, Plates, IucnStamp } from "@/components/Sheet";
 import { wikiSections } from "@/lib/wikipedia";
+import { remedyFor } from "@/lib/apothecary";
 import type { Plate } from "@/lib/types";
 
 export const revalidate = 604800;
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string; id: string }> }): Promise<Metadata> {
   const pr = await params;
-  const t = await getTaxon(Number(pr.id), asLang(pr.lang));
+  const wait = patience();
+  // the title is not worth an error page: if iNaturalist is slow the page itself decides what to do
+  const t = await getTaxon(Number(pr.id), asLang(pr.lang), wait.signal).catch(() => null);
+  wait.done();
   if (!t) return {};
   return { title: `${t.preferred_common_name ?? t.name} (${t.name})`, description: stripHtml(t.wikipedia_summary).slice(0, 200) };
 }
@@ -52,7 +57,9 @@ export default async function TaxonPage({ params }: { params: Promise<{ lang: st
   if (!Number.isFinite(id)) notFound();
   const codex = getByInat(id);
   if (codex) redirect(L(`/species/${codex.slug}`));
-  const t = await getTaxon(id, lang);
+  // iNaturalist gets a few seconds; if it does not answer, the error beside this page asks it from the reader's browser instead
+  const wait = patience();
+  const t = await getTaxon(id, lang, wait.signal);
   if (!t) notFound();
 
   const isSpecies = t.rank_level <= 10;
@@ -62,13 +69,16 @@ export default async function TaxonPage({ params }: { params: Promise<{ lang: st
   const photos = own.length ? own : (await commonsImages(t.name, 6)).map((f) => ({ url: f.url, square: f.thumb, medium: f.url, attribution: f.attribution, source: "Wikimedia" as const }));
   const summary = stripHtml(t.wikipedia_summary);
   const ancestors = (t.ancestors ?? []).filter((a) => a.rank !== "stateofmatter");
-  const children = isSpecies ? [] : await getChildren(id, 60, lang);
+  const children = isSpecies ? [] : await getChildren(id, 60, lang, wait.signal);
+  wait.done();
   const plates = platesFor([t.name, isSpecies ? t.preferred_common_name ?? "" : ""]);
   // iNaturalist omits wikipedia_url for non-English locales; the scientific name finds the English article, and langlinks the rest
   const enWiki = t.wikipedia_url || `https://en.wikipedia.org/wiki/${encodeURIComponent(t.name.replace(/ /g, "_"))}`;
   const wiki = (lang !== "en" ? await wikiSections(enWiki, lang) : null) ?? (await wikiSections(enWiki));
   const aiOn = !!process.env.ANTHROPIC_API_KEY;
   const iucn = t.conservation_status?.authority?.includes("IUCN") ? statusCode(t.conservation_status.status) : undefined;
+  const remedy = isSpecies ? remedyFor(t.name, t.id) : undefined;
+  const migration = isSpecies ? migrationFor({ sci: t.name }) : null;
 
   return (
     <article className="mx-auto max-w-[1320px] px-4 sm:px-6 pt-8">
@@ -110,6 +120,20 @@ export default async function TaxonPage({ params }: { params: Promise<{ lang: st
         <div className="min-w-0">
           <h1 className="font-display text-[clamp(2.4rem,6vw,4.6rem)] leading-[0.95] tracking-tight">{name}</h1>
           {t.preferred_common_name && <p className="latin text-2xl mt-2 text-moss">{t.name}</p>}
+          {remedy && (
+            <p className="mt-4">
+              <Link href={L(`/apothecary/${remedy.slug}`)} className="label text-moss hover:text-rust">
+                ✚ {T.species.inApothecary}
+              </Link>
+            </p>
+          )}
+          {migration && (
+            <p className="mt-4">
+              <Link href={L(`/migrations/${migration}`)} className="label text-moss hover:text-rust">
+                {T.migrations.onSpecies}: {T.migrations.onSpeciesLink}
+              </Link>
+            </p>
+          )}
           {isSpecies && (
             <div className="mt-6">
               <SeenIt taxon={{ ...toHit(t), common: name, iucn: iucn ?? null }}>

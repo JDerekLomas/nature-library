@@ -14,20 +14,22 @@ interface Hit {
   default_photo?: { square_url: string };
 }
 
-export default function SearchBox({ autoFocus = false, big = false }: { autoFocus?: boolean; big?: boolean }) {
+export default function SearchBox({ autoFocus = false, big = false, initial = "" }: { autoFocus?: boolean; big?: boolean; initial?: string }) {
   const router = useRouter();
   const lang = useLang();
   const TC = useT().common;
   const t = TC.search;
   const ranks = TC.ranks;
-  const [q, setQ] = useState("");
+  const [q, setQ] = useState(initial);
+  // the box on the results page arrives holding the query: no suggestions until the reader types
+  const typed = useRef(false);
   const [hits, setHits] = useState<Hit[]>([]);
   const [open, setOpen] = useState(false);
   const [active, setActive] = useState(-1);
   const box = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    if (q.trim().length < 2) {
+    if (q.trim().length < 2 || !typed.current) {
       setHits([]);
       return;
     }
@@ -78,7 +80,10 @@ export default function SearchBox({ autoFocus = false, big = false }: { autoFocu
         <input
           value={q}
           autoFocus={autoFocus}
-          onChange={(e) => setQ(e.target.value)}
+          onChange={(e) => {
+            typed.current = true;
+            setQ(e.target.value);
+          }}
           onFocus={() => hits.length && setOpen(true)}
           onKeyDown={(e) => {
             if (e.key === "ArrowDown") {

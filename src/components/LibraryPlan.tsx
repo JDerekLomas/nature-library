@@ -35,6 +35,9 @@ export default function LibraryPlan({ rooms }: { rooms: Room[] }) {
   const start = Math.PI + 0.22;
   const span = 2 * Math.PI - 0.44;
   const each = span / n;
+  // more rooms make narrower rooms: the lettering shrinks so a name stays inside its own walls
+  const nameSize = n > 12 ? 23 : 27;
+  const countSize = n > 12 ? 10 : 12;
   const arcGen = d3arc<{ a0: number; a1: number; r0: number; r1: number }>()
     .startAngle((d) => d.a0)
     .endAngle((d) => d.a1)
@@ -80,10 +83,10 @@ export default function LibraryPlan({ rooms }: { rooms: Room[] }) {
                     {rm.numeral}
                   </text>
                   <g transform={`translate(${x},${y}) rotate(${r2(flip ? deg - 180 : deg)})`}>
-                    <text textAnchor="middle" y={-6} style={{ font: "27px var(--font-fell), serif" }} fill={on ? "#2e4a32" : "#1b1d16"}>
+                    <text textAnchor="middle" y={-6} style={{ font: `${nameSize}px var(--font-fell), serif` }} fill={on ? "#2e4a32" : "#1b1d16"}>
                       {rm.name}
                     </text>
-                    <text textAnchor="middle" y={20} style={{ font: "12px var(--font-plex-mono), monospace", letterSpacing: "0.1em", textTransform: "uppercase" }} fill="#45463a">
+                    <text textAnchor="middle" y={n > 12 ? 16 : 20} style={{ font: `${countSize}px var(--font-plex-mono), monospace`, letterSpacing: n > 12 ? "0.06em" : "0.1em", textTransform: "uppercase" }} fill="#45463a">
                       {rm.count}
                     </text>
                   </g>
@@ -113,7 +116,7 @@ export default function LibraryPlan({ rooms }: { rooms: Room[] }) {
         </svg>
         {/* the live globe under the dome */}
         <Link href={lp(lang, "/atlas")} className="absolute" style={{ left: "35.5%", top: "35.5%", width: "29%", height: "29%" }} aria-label={t.atlas} onMouseEnter={() => setActive(null)}>
-          <Globe gbif="" palette="green" step={2} ring={false} initial={[60, 15]} />
+          <Globe gbif="" palette="green" step={2} ring={false} initial={[60, 15]} ocean />
         </Link>
       </div>
 

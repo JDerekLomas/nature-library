@@ -22,3 +22,5 @@ ios-app/ios/DerivedData
 ios-app/ios/App/App/public
 # fact-check working copies handed to researchers (rebuilt by scripts/audit/ledger.mjs next)
 data/factcheck/audit/packets
+# listings and API answers cached while collecting animal tracks (rebuilt by scripts/tracks)
+scripts/tracks/cache

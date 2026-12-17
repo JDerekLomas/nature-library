@@ -6,6 +6,7 @@ import { geoOrthographic, geoPath, geoGraticule10 } from "d3-geo";
 import { feature } from "topojson-client";
 import type { Topology, GeometryCollection } from "topojson-specification";
 import land110 from "world-atlas/land-110m.json";
+import { seaFlags } from "@/lib/sea";
 
 type Theme = "paper" | "night";
 
@@ -28,6 +29,8 @@ interface Props {
   autoCenter?: boolean;
   /** dot colour: the default (rust on paper, gold at night) or "green", the living-planet palette of the entrance */
   palette?: "default" | "green";
+  /** draw records over water in sea-light, bright enough to read: the ocean's records are far sparser than the land's */
+  ocean?: boolean;
 }
 
 const LAND = feature(
@@ -99,6 +102,7 @@ export default function Globe({
   onStats,
   autoCenter = false,
   palette = "default",
+  ocean = false,
 }: Props) {
   const lang = useLang();
   const wrap = useRef<HTMLDivElement>(null);
@@ -109,6 +113,7 @@ export default function Globe({
     vel: 0,
     idleUntil: 0,
     pts: null as Float32Array | null,
+    sea: null as Uint8Array | null,
     size: 400,
     marker: marker ?? null,
     target: null as null | [number, number],
@@ -132,6 +137,7 @@ export default function Globe({
     let cancelled = false;
     if (gbif === null) {
       state.current.pts = null;
+      state.current.sea = null;
       return;
     }
     setLoading(true);
@@ -139,6 +145,7 @@ export default function Globe({
       .then((pts) => {
         if (cancelled) return;
         state.current.pts = pts;
+        state.current.sea = ocean ? seaFlags(pts) : null;
         state.current.sparse = pts.length / 3 < 40000;
         onStats?.({ cells: pts.length / 3 });
         if (autoCenter && pts.length) {
@@ -162,7 +169,7 @@ export default function Globe({
       cancelled = true;
     };
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [gbif, step]);
+  }, [gbif, step, ocean]);
 
   // render loop
   useEffect(() => {
@@ -278,7 +285,12 @@ export default function Globe({
           if (!p) continue;
           const v = pts[i + 2];
           const size = dot * (s.sparse ? 1.5 : 0.7 + v * 0.9) * dpr;
-          if (palette === "green" && night) {
+          if (s.sea && s.sea[i / 3]) {
+            // sea-light: even one record in a cell of open water is drawn to be seen
+            ctx.fillStyle = night
+              ? `rgba(${Math.round(96 + v * 90)},${Math.round(196 + v * 40)},${Math.round(222 + v * 20)},${(s.sparse ? 0.6 : 0.2) + Math.pow(v, 0.8) * 0.5})`
+              : `rgba(${Math.round(46 - v * 20)},${Math.round(118 - v * 40)},${Math.round(140 - v * 30)},${(s.sparse ? 0.6 : 0.22) + Math.pow(v, 0.9) * 0.6})`;
+          } else if (palette === "green" && night) {
             // pale leaf-light: sparse records dim, dense ones glowing
             ctx.fillStyle = `rgba(${Math.round(120 + v * 70)},${Math.round(205 + v * 35)},${Math.round(110 + v * 40)},${(s.sparse ? 0.5 : 0.05) + Math.pow(v, 1.3) * 0.55})`;
           } else if (palette === "green") {

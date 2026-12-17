@@ -50,7 +50,7 @@ export default function WhereItLives({ gbifKey, name, nativeRange, kingdom, rank
     <div className="grid grid-cols-1 md:grid-cols-[minmax(0,1fr)_260px] gap-8 items-center">
       <div className="max-w-[560px] w-full mx-auto">
         {key ? (
-          <Globe gbif={`taxonKey=${key}`} initial={[20, 25]} step={2} autoRotate autoCenter />
+          <Globe gbif={`taxonKey=${key}`} initial={[20, 25]} step={2} autoRotate autoCenter ocean />
         ) : (
           <Globe gbif={null} autoRotate />
         )}

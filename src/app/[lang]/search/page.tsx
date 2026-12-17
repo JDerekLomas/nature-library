@@ -1,41 +1,63 @@
-import Link from "next/link";
 import type { Metadata } from "next";
-import { searchCodex, codexIn } from "@/lib/codex";
-import { asLang, lp, LOCALE } from "@/i18n/config";
+import { searchCodexRanked, codexIn, CODEX_IDS } from "@/lib/codex";
+import { asLang } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
-import { searchTaxa } from "@/lib/inat";
 import { gbifSearch } from "@/lib/gbif";
 import { colSearch } from "@/lib/col";
 import SpecimenCard from "@/components/SpecimenCard";
 import { toCard } from "@/lib/cards";
 import SearchBox from "@/components/SearchBox";
+import SearchLive from "@/components/SearchLive";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
   return { title: dict(asLang((await params).lang)).rooms.search.title };
 }
 
+/** A catalogue that has not answered in time gives up its place: the page is never held for it. */
+const within = <T,>(ms: number, p: Promise<T[]>): Promise<T[]> => Promise.race([p.catch(() => [] as T[]), new Promise<T[]>((res) => setTimeout(() => res([]), ms))]);
+
+const fold = (s: string) => s.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
 export default async function SearchPage({ params, searchParams }: { params: Promise<{ lang: string }>; searchParams: Promise<{ q?: string }> }) {
   const lang = asLang((await params).lang);
   const T = dict(lang);
   const tt = T.rooms.search;
-  const R = T.common.ranks;
-  const L = (p: string) => lp(lang, p);
-  const q = ((await searchParams).q ?? "").trim();
-  const local = q ? searchCodex(q, codexIn(lang)) : [];
-  const [live, gb, col] = q ? await Promise.all([searchTaxa(q, 40, lang), gbifSearch(q, 40), colSearch(q, 30)]) : [[], [], []];
-  const localIds = new Set(local.map((e) => e.inatId));
-  const open = live.filter((t) => !localIds.has(t.id));
-  const inatNames = new Set(live.map((t) => t.name.toLowerCase()));
-  const catalogued = gb.filter((g) => g.canonicalName && !inatNames.has(g.canonicalName.toLowerCase()) && ["SPECIES", "GENUS", "FAMILY", "SUBSPECIES"].includes(g.rank));
+  const q = ((await searchParams).q ?? "").trim().slice(0, 120);
+  const ranked = q ? searchCodexRanked(q, codexIn(lang)) : { hits: [], named: 0 };
+  const local = ranked.hits.slice(0, ranked.named);
+  // entries that only mention the word among their uses ("oak" in a tanning recipe): shown apart, after the names
+  const mentions = ranked.hits.slice(ranked.named);
+  // iNaturalist is asked by the reader's browser (SearchLive); only the two catalogues are asked from here
+  const [gb, col] = q ? await Promise.all([within(7000, gbifSearch(q, 40)), within(7000, colSearch(q, 30))]) : [[], []];
+  const fq = fold(q);
+  const have = new Set(ranked.hits.map((e) => e.scientific.toLowerCase()));
+  const words = fq.split(/\s+/).filter((w) => w.length > 1);
+  // a name that is the query itself, or begins with it, goes before names that merely contain it
+  const closeness = (name: string, common?: string) => {
+    const n = fold(name);
+    const c = common ? fold(common) : "";
+    return n === fq || c === fq ? 0 : n.startsWith(fq) || c.startsWith(fq) ? 1 : 2;
+  };
+  const gbif = gb
+    .filter((g) => g.canonicalName && !have.has(g.canonicalName.toLowerCase()) && ["SPECIES", "GENUS", "FAMILY", "SUBSPECIES", "ORDER", "CLASS", "PHYLUM"].includes(g.rank))
+    .map((g, i) => ({ g, i, c: closeness(g.canonicalName!, g.vernacularName) }))
+    // closest names first; of two equally close, the species before its subspecies
+    .sort((a, b) => a.c - b.c || Number(a.g.rank === "SUBSPECIES") - Number(b.g.rank === "SUBSPECIES") || a.i - b.i)
+    .map(({ g }) => ({ key: g.key, name: g.canonicalName!, authorship: g.authorship, rank: g.rank, path: [g.kingdom, g.class, g.family].filter(Boolean).join(" › ") }));
   // more from the current Catalogue of Life: its pages hand over to GBIF/iNaturalist when they know the species too
-  const known = new Set([...inatNames, ...catalogued.map((g) => g.canonicalName!.toLowerCase()), ...local.map((e) => e.scientific.toLowerCase())]);
-  const recent = col.filter((c) => !c.acceptedId && !known.has(c.name.toLowerCase()) && !gb.some((g) => g.canonicalName?.toLowerCase() === c.name.toLowerCase()));
+  const inGbif = new Set(gb.map((g) => g.canonicalName?.toLowerCase()));
+  const recent = col
+    // the Catalogue of Life also answers with look-alikes ("monarch butterfly" → Monarchidae): keep names that hold every word asked for
+    .filter((c) => !c.acceptedId && !have.has(c.name.toLowerCase()) && !inGbif.has(c.name.toLowerCase()) && words.every((w) => fold(c.name).includes(w)))
+    .map((c, i) => ({ c, i, k: closeness(c.name) }))
+    .sort((a, b) => a.k - b.k || a.i - b.i)
+    .map(({ c }) => ({ id: c.id, name: c.name, authorship: c.authorship, rank: c.rank, path: c.path }));
 
   return (
     <div className="mx-auto max-w-[1320px] px-4 sm:px-6 pt-10">
       <p className="label text-ink-2">{tt.kicker}</p>
       <div className="max-w-[720px] mt-3">
-        <SearchBox big />
+        <SearchBox big initial={q} />
       </div>
       {q && (
         <>
@@ -52,65 +74,15 @@ export default async function SearchPage({ params, searchParams }: { params: Pro
               </div>
             </section>
           )}
-          <section className="mt-12">
-            <p className="label text-ink-2 border-b border-ink pb-2">{tt.inInat(open.length)}</p>
-            <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 mt-2">
-              {open.map((t) => (
-                <li key={t.id} className="border-b rule">
-                  <Link href={L(`/taxon/${t.id}`)} className="flex items-center gap-4 py-3 group">
-                    <span className="w-14 h-14 bg-paper-3 shrink-0 overflow-hidden">
-                      {t.default_photo && (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={t.default_photo.square_url} alt="" className="w-full h-full object-cover" />
-                      )}
-                    </span>
-                    <span className="min-w-0">
-                      <span className="block group-hover:text-moss truncate">{t.preferred_common_name || t.name}</span>
-                      <span className="block text-sm text-ink-2 truncate">
-                        <i>{t.name}</i> · {(R[t.rank] ?? t.rank).toLowerCase()} · {T.common.observations(t.observations_count.toLocaleString(LOCALE[lang]))}
-                      </span>
-                    </span>
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </section>
-          {catalogued.length > 0 && (
+          <SearchLive q={q} codex={CODEX_IDS} gbif={gbif} col={recent} hasCodex={ranked.hits.length > 0} />
+          {mentions.length > 0 && (
             <section className="mt-12">
-              <p className="label text-ink-2 border-b border-ink pb-2">{tt.inGbif(catalogued.length)}</p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 mt-2">
-                {catalogued.map((g) => (
-                  <li key={g.key} className="border-b rule">
-                    <Link href={L(`/gbif/${g.key}?stay=1`)} className="block py-3 group">
-                      <span className="block group-hover:text-moss">
-                        <i>{g.canonicalName}</i> <span className="text-ink-2 text-sm">{g.authorship}</span>
-                      </span>
-                      <span className="block text-sm text-ink-2">
-                        {(R[g.rank.toLowerCase()] ?? g.rank).toLowerCase()} · {[g.kingdom, g.class, g.family].filter(Boolean).join(" › ")}
-                      </span>
-                    </Link>
-                  </li>
+              <p className="label text-ink-2 border-b border-ink pb-2">{tt.mentioned(mentions.length)}</p>
+              <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-10 mt-6">
+                {mentions.map((e) => (
+                  <SpecimenCard key={e.slug} e={toCard(e)} />
                 ))}
-              </ul>
-            </section>
-          )}
-          {recent.length > 0 && (
-            <section className="mt-12">
-              <p className="label text-ink-2 border-b border-ink pb-2">{tt.inCol(recent.length)}</p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8 mt-2">
-                {recent.map((c) => (
-                  <li key={c.id} className="border-b rule">
-                    <Link href={L(`/col/${encodeURIComponent(c.id)}${["species", "subspecies", "variety", "form"].includes(c.rank) ? "" : "?stay=1"}`)} className="block py-3 group">
-                      <span className="block group-hover:text-moss">
-                        <i>{c.name}</i> <span className="text-ink-2 text-sm">{c.authorship}</span>
-                      </span>
-                      <span className="block text-sm text-ink-2">
-                        {(R[c.rank] ?? c.rank).toLowerCase()} · {c.path}
-                      </span>
-                    </Link>
-                  </li>
-                ))}
-              </ul>
+              </div>
             </section>
           )}
         </>

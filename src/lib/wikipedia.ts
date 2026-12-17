@@ -27,12 +27,25 @@ const trim = (t: string) => {
   return s.slice(0, cut > MAX * 0.6 ? cut + 1 : MAX) + " …";
 };
 
+// Wikimedia asks every client to say who it is and where to write
+const UA = "NatureLibrary/1.0 (https://thenaturelibrary.org)";
+
+/** One request to Wikipedia, asked once more after a short wait when it is busy (429), failing (5xx) or silent. Null when both tries fail. */
+async function wikiGet(url: string, revalidate: number, ms: number): Promise<Response | null> {
+  for (let i = 0; i < 2; i++) {
+    if (i) await new Promise((res) => setTimeout(res, 1200));
+    // the second try is kept short so a Wikipedia outage cannot hold a page for long
+    const r = await fetch(url, { headers: { "User-Agent": UA }, next: { revalidate }, signal: AbortSignal.timeout(i ? Math.min(ms, 4000) : ms) }).catch(() => null);
+    if (r && r.status !== 429 && r.status < 500) return r;
+  }
+  return null;
+}
+
 async function langTitle(enTitle: string, lang: string) {
   try {
-    const ll = await fetch(
-      `https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=${lang}&redirects=1&format=json&titles=${enTitle}`,
-      { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 2592000 }, signal: AbortSignal.timeout(6000) }
-    ).then((r) => r.json());
+    const r = await wikiGet(`https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=${lang}&redirects=1&format=json&titles=${enTitle}`, 2592000, 6000);
+    if (!r?.ok) return null;
+    const ll = await r.json();
     const page = Object.values(ll.query?.pages ?? {})[0] as { langlinks?: { "*": string }[] } | undefined;
     const t = page?.langlinks?.[0]?.["*"];
     return t ? encodeURIComponent(t.replace(/ /g, "_")) : null;
@@ -51,12 +64,10 @@ export async function wikiSections(articleUrl?: string | null, lang = "en"): Pro
     title = lt;
     host = `${lang}.wikipedia.org`;
   }
-  const r = await fetch(
-    `https://${host}/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&titles=${title}`,
-    { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 604800 }, signal: AbortSignal.timeout(8000) }
-  ).catch(() => null);
+  const r = await wikiGet(`https://${host}/w/api.php?action=query&prop=extracts&explaintext=1&exsectionformat=wiki&redirects=1&format=json&titles=${title}`, 604800, 8000);
   if (!r?.ok) return null;
-  const j = await r.json();
+  const j = await r.json().catch(() => null);
+  if (!j) return null;
   const page = Object.values(j.query?.pages ?? {})[0] as { extract?: string; title?: string } | undefined;
   if (!page?.extract) return null;
   // split on "== Heading ==" (any level)
@@ -88,18 +99,14 @@ export async function wikiSummaryIn(lang: string, enUrl?: string | null): Promis
   const title = enUrl?.split("/wiki/")[1];
   if (!title || lang === "en") return null;
   try {
-    const ll = await fetch(
-      `https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=${lang}&redirects=1&format=json&titles=${title}`,
-      { headers: { "User-Agent": "NatureLibrary/0.1 (educational)" }, next: { revalidate: 2592000 }, signal: AbortSignal.timeout(6000) }
-    ).then((r) => r.json());
+    const lr = await wikiGet(`https://en.wikipedia.org/w/api.php?action=query&prop=langlinks&lllang=${lang}&redirects=1&format=json&titles=${title}`, 2592000, 6000);
+    if (!lr?.ok) return null;
+    const ll = await lr.json();
     const page = Object.values(ll.query?.pages ?? {})[0] as { langlinks?: { "*": string }[] } | undefined;
     const t = page?.langlinks?.[0]?.["*"];
     if (!t) return null;
-    const sum = await fetch(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(t.replace(/ /g, "_"))}`, {
-      headers: { "User-Agent": "NatureLibrary/0.1 (educational)" },
-      next: { revalidate: 2592000 },
-      signal: AbortSignal.timeout(6000),
-    }).then((r) => (r.ok ? r.json() : null));
+    const sr = await wikiGet(`https://${lang}.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(t.replace(/ /g, "_"))}`, 2592000, 6000);
+    const sum = sr?.ok ? await sr.json() : null;
     return sum?.extract ? { extract: sum.extract, url: sum.content_urls?.desktop?.page ?? `https://${lang}.wikipedia.org/wiki/${encodeURIComponent(t)}` } : null;
   } catch {
     return null;

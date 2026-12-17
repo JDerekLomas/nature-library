@@ -57,6 +57,39 @@ const condById = new Map(CONDITIONS.map((c) => [c.id, c]));
 export const getRemedy = (slug: string) => bySlug.get(slug);
 export const getCondition = (id: string) => condById.get(id);
 
+// Genus and species, lower case; "Mentha × piperita" keeps its cross. Authors and varieties are left off.
+const sciKey = (name: string) => {
+  const w = name.toLowerCase().replace(/×\s*/g, "x ").trim().split(/\s+/);
+  return w.length < 2 ? "" : w.slice(0, w[1] === "x" ? 3 : 2).join(" ");
+};
+const bySci = new Map<string, Remedy>();
+const byInat = new Map<number, Remedy>();
+{
+  const put = (k: string, r: Remedy) => {
+    if (!k) return;
+    if (!bySci.has(k)) bySci.set(k, r);
+    // catalogues write hybrids without the cross: Mentha piperita
+    const plain = k.replace(/ x /, " ");
+    if (plain !== k && !bySci.has(plain)) bySci.set(plain, r);
+  };
+  for (const r of REMEDIES) {
+    put(sciKey(r.scientific), r);
+    if (r.inatId) byInat.set(r.inatId, r);
+  }
+  // a synonym counts only when it points at one remedy and is nobody's accepted name
+  const syn = new Map<string, Remedy | null>();
+  for (const r of REMEDIES)
+    for (const s of r.synonyms ?? []) {
+      const k = sciKey(s);
+      if (!k || bySci.has(k)) continue;
+      const had = syn.get(k);
+      syn.set(k, had === undefined || had === r ? r : null);
+    }
+  for (const [k, r] of syn) if (r) put(k, r);
+}
+/** The remedy made from this species, found by its iNaturalist id or its scientific name (species rank or below). */
+export const remedyFor = (scientific?: string, inatId?: number): Remedy | undefined => (inatId ? byInat.get(inatId) : undefined) ?? (scientific ? bySci.get(sciKey(scientific)) : undefined);
+
 export const SYSTEMS = ["nervous", "mind", "digestive", "liver", "respiratory", "mouth-throat", "immune", "skin", "musculoskeletal", "cardiovascular", "endocrine", "urinary", "reproductive", "eyes-ears", "whole-body"] as const;
 
 export const EVIDENCE_ORDER: Evidence[] = ["strong", "moderate", "limited", "traditional", "against"];

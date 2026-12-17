@@ -207,8 +207,8 @@ export default function IdentifyDesk({ ai }: { ai: boolean }) {
           )}
         </div>
         {/* two inputs: the library (no capture, so phones offer existing photos) and the camera */}
-        <input ref={input} type="file" accept="image/*,.heic,.heif" className="hidden" onChange={(e) => take(e.target.files?.[0])} />
-        <input ref={camera} type="file" accept="image/*" capture="environment" className="hidden" onChange={(e) => take(e.target.files?.[0])} />
+        <input ref={input} type="file" accept="image/*,.heic,.heif" aria-label={t.choose} className="hidden" onChange={(e) => take(e.target.files?.[0])} />
+        <input ref={camera} type="file" accept="image/*" capture="environment" aria-label={t.takePhoto} className="hidden" onChange={(e) => take(e.target.files?.[0])} />
         {modelFailed && (
           <p className="mt-4 text-stamp">
             {t.modelFailed}{" "}

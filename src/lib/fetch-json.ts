@@ -5,20 +5,26 @@ import { inatFetch, isInat } from "./inat-gate";
 
 export class UpstreamError extends Error {}
 
-export async function fetchJson<T>(url: string, opts: { revalidate?: number; timeout?: number; tries?: number; headers?: Record<string, string> } = {}): Promise<T | null> {
-  const { revalidate = 604800, timeout = 10000, tries = 3, headers } = opts;
+export async function fetchJson<T>(
+  url: string,
+  opts: { revalidate?: number; timeout?: number; tries?: number; headers?: Record<string, string>; /** stop waiting (and retrying) when this fires */ signal?: AbortSignal } = {}
+): Promise<T | null> {
+  const { revalidate = 604800, timeout = 10000, tries = 3, headers, signal } = opts;
   const inat = isInat(url);
   let last = "";
   for (let i = 0; i < tries; i++) {
     try {
-      const r = inat ? await inatFetch(url, { next: { revalidate }, timeout, headers }) : await fetch(url, { next: { revalidate }, signal: AbortSignal.timeout(timeout), headers });
+      const r = inat
+        ? await inatFetch(url, { next: { revalidate }, timeout, headers, signal })
+        : await fetch(url, { next: { revalidate }, signal: signal ? AbortSignal.any([signal, AbortSignal.timeout(timeout)]) : AbortSignal.timeout(timeout), headers });
       if (r.ok) return (await r.json()) as T;
       if (r.status === 404 || r.status === 400 || r.status === 422) return null;
       last = `HTTP ${r.status}`;
     } catch (e) {
       last = e instanceof Error ? e.message : String(e);
     }
-    await new Promise((res) => setTimeout(res, 600 * 2 ** i));
+    if (signal?.aborted) break;
+    if (i < tries - 1) await new Promise((res) => setTimeout(res, 600 * 2 ** i));
   }
   throw new UpstreamError(`${new URL(url).host} unavailable (${last})`);
 }

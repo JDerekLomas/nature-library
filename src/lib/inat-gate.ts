@@ -70,5 +70,15 @@ export function inatFetch(url: string | URL, init: Init = {}): Promise<Response>
     return r;
   });
   gate.tail = turn.catch(() => {});
-  return turn;
+  // a caller with a signal stops waiting the moment it fires, even while still in the line
+  // (the call itself is dropped when its turn comes: see throwIfAborted above)
+  const signal = rest.signal;
+  if (!signal) return turn;
+  return Promise.race([
+    turn,
+    new Promise<never>((_, reject) => {
+      if (signal.aborted) return reject(signal.reason);
+      signal.addEventListener("abort", () => reject(signal.reason), { once: true });
+    }),
+  ]);
 }

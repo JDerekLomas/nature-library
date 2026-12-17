@@ -132,7 +132,7 @@ function Body({ plants }: { plants: GrowablePlant[] }) {
                 const f = fit(p?.zones);
                 return (
                   <li key={b.id} className="bg-card border rule p-3 flex gap-3">
-                    <Link href={lp(lang, b.slug ? `/species/${b.slug}` : `/search?q=${b.sci}`)} className="w-24 h-28 shrink-0 bg-paper-3 overflow-hidden">
+                    <Link href={lp(lang, b.slug ? `/species/${b.slug}` : `/search?q=${encodeURIComponent(b.sci)}`)} aria-label={b.common ?? b.sci} className="w-24 h-28 shrink-0 bg-paper-3 overflow-hidden">
                       {b.img && <img src={b.img} alt="" className="w-full h-full object-cover" />}
                     </Link>
                     <div className="min-w-0 flex-1 grid gap-2">

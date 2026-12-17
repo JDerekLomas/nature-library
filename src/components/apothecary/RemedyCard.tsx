@@ -8,7 +8,7 @@ export default function RemedyCard({ r, href, evidence, evidenceLabel, note }: {
   return (
     <Link href={href} className="group block bg-card border rule hover:border-ink transition-colors">
       <div className="aspect-[4/3] bg-paper-3 overflow-hidden">
-        {r.img && <img src={r.img} alt={r.common} loading="lazy" className="w-full h-full object-cover saturate-[.85] group-hover:saturate-100 group-hover:scale-[1.03] transition duration-500" />}
+        {r.img && <img src={r.img} alt={r.common} loading="lazy" decoding="async" className="w-full h-full object-cover saturate-[.85] group-hover:saturate-100 group-hover:scale-[1.03] transition duration-500" />}
       </div>
       <div className="p-3">
         <p className="leading-tight group-hover:text-moss">{r.common}</p>

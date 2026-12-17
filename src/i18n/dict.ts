@@ -11,8 +11,9 @@ import * as apothecary from "./s/apothecary";
 import * as aquarium from "./s/aquarium";
 import * as near from "./s/near";
 import * as school from "./s/school";
+import * as migrations from "./s/migrations";
 
-const SECTIONS = { common, sheet, widgets, identify, home, species, rooms, me, apothecary, aquarium, near, school } as const;
+const SECTIONS = { common, sheet, widgets, identify, home, species, rooms, me, apothecary, aquarium, near, school, migrations } as const;
 
 type Sections = typeof SECTIONS;
 export type Dict = { [K in keyof Sections]: Sections[K]["en"] };
