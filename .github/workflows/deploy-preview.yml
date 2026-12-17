@@ -1,0 +1,69 @@
+# Deploy the preview site: every push to the `preview` branch appears at https://preview.thenaturelibrary.org
+# about three minutes later. How to use it: DEPLOY.md, "Previews".
+#
+# Same server, same key and same switch as the production workflow (deploy.yml): it sends "preview deploy <commit>",
+# which the server builds into a second copy of the site on port 3001. The server refuses a commit that is not on
+# the `preview` branch, so this key cannot put an arbitrary commit on the preview, and nothing here touches production.
+#
+# Repository settings (shared with deploy.yml): secrets DEPLOY_SSH_KEY, DEPLOY_HOST, DEPLOY_KNOWN_HOSTS;
+# variable DEPLOY_ENABLED = "true" (anything else and the job is skipped).
+name: Deploy preview
+
+on:
+  push:
+    branches: [preview]
+  workflow_dispatch: {}
+
+# one preview build at a time; a second push waits for the first instead of cancelling it half-way
+concurrency:
+  group: deploy-preview
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  deploy:
+    if: vars.DEPLOY_ENABLED == 'true' && github.ref == 'refs/heads/preview'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Set up the deploy key
+        env:
+          KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          KNOWN: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          [ -n "$KEY" ] && [ -n "$KNOWN" ] || { echo "::error::the DEPLOY_* secrets are not set (see DEPLOY.md)"; exit 1; }
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$KEY" > ~/.ssh/deploy_key && chmod 600 ~/.ssh/deploy_key
+          printf '%s\n' "$KNOWN" > ~/.ssh/known_hosts
+
+      - name: Build and switch the preview on the server
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          SHA: ${{ github.sha }}
+        run: |
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes -o ServerAliveInterval=30 \
+            "site@${HOST}" preview deploy "$SHA"
+
+      - name: Check what the preview serves
+        env:
+          HOST: ${{ secrets.DEPLOY_HOST }}
+          SHA: ${{ github.sha }}
+        run: |
+          out=$(ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o BatchMode=yes "site@${HOST}" preview status)
+          echo "$out"
+          live=$(printf '%s\n' "$out" | awk '/^live:/ {print $2}')
+          {
+            echo "### preview.thenaturelibrary.org"
+            echo
+            echo '```'
+            echo "$out"
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+          [ "$live" = "$SHA" ] || { echo "::error::the server reports ${live} on the preview, not ${SHA}"; exit 1; }
+          echo "Preview: https://preview.thenaturelibrary.org (commit https://github.com/${GITHUB_REPOSITORY}/commit/${SHA})"
+
+      - name: Remove the key from the runner
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

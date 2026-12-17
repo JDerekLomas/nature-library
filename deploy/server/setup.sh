@@ -1,7 +1,8 @@
 #!/usr/bin/env bash
 # One-time (idempotent) setup of a small-sites web box. Run as root on the box from this folder:  bash setup.sh
 # Installs Node 24, Caddy, git, ufw, fail2ban, unattended upgrades; the `site` user; the unit, timer, Caddyfile,
-# sshd and sudoers rules. It does NOT write the secrets: /etc/small-web/nature-library.env and caddy.env are
+# sshd and sudoers rules, for the site and its preview. It does NOT write the secrets: /etc/small-web/nature-library.env,
+# nature-library-preview.env and caddy.env are
 # written by an admin, and the deploy key's public half goes in /srv/site/.ssh/authorized_keys.
 #
 # PRIOR ART: sourcelibrary's infrastructure/web-box/setup.sh (Node + Caddy + a system user + ufw). This box is
@@ -50,10 +51,13 @@ fi
 id site >/dev/null 2>&1 || useradd --system --create-home --home-dir /srv/site --shell /bin/bash site
 chmod 0755 /srv/site
 install -d -o site -g site -m 0755 /srv/site/nature-library /srv/site/nature-library/releases /srv/site/nature-library/shared /srv/site/nature-library/shared/fetch-cache
+# the preview (preview.thenaturelibrary.org, the `preview` branch): a second copy with its own releases and data cache
+install -d -o site -g site -m 0755 /srv/site/nature-library-preview /srv/site/nature-library-preview/releases /srv/site/nature-library-preview/shared /srv/site/nature-library-preview/shared/fetch-cache
 install -d -o site -g site -m 0700 /srv/site/.ssh
 [ -f /srv/site/.ssh/authorized_keys ] || install -o site -g site -m 0600 /dev/null /srv/site/.ssh/authorized_keys
 install -d -o root -g site -m 0750 /etc/small-web
 [ -f /etc/small-web/nature-library.env ] || install -o root -g site -m 0640 /dev/null /etc/small-web/nature-library.env
+[ -f /etc/small-web/nature-library-preview.env ] || install -o root -g site -m 0640 /dev/null /etc/small-web/nature-library-preview.env
 [ -f /etc/small-web/caddy.env ] || install -o root -g caddy -m 0640 /dev/null /etc/small-web/caddy.env
 
 install -m 0755 "$HERE/site-deploy" /usr/local/bin/site-deploy
@@ -63,13 +67,14 @@ install -m 0440 "$HERE/sudoers-site" /etc/sudoers.d/site && visudo -cf /etc/sudo
 
 # --- systemd ---------------------------------------------------------------------------
 install -m 0644 "$HERE/nature-library.service" /etc/systemd/system/nature-library.service
+install -m 0644 "$HERE/nature-library-preview.service" /etc/systemd/system/nature-library-preview.service
 install -m 0644 "$HERE/site-prune-cache.service" /etc/systemd/system/site-prune-cache.service
 install -m 0644 "$HERE/site-prune-cache.timer" /etc/systemd/system/site-prune-cache.timer
 install -d /etc/systemd/journald.conf.d
 printf '[Journal]\nSystemMaxUse=1G\nMaxRetentionSec=30day\n' > /etc/systemd/journald.conf.d/small-web.conf
 systemctl daemon-reload
 systemctl restart systemd-journald
-systemctl enable nature-library.service site-prune-cache.timer >/dev/null
+systemctl enable nature-library.service nature-library-preview.service site-prune-cache.timer >/dev/null
 systemctl start site-prune-cache.timer
 
 # --- Caddy -------------------------------------------------------------------------------
@@ -96,7 +101,8 @@ ufw allow 80/tcp comment 'http' >/dev/null
 ufw allow 443/tcp comment 'https' >/dev/null
 ufw --force enable >/dev/null
 
-echo "setup done. Next: write /etc/small-web/nature-library.env and caddy.env, add the deploy key, then"
-echo "  sudo -u site site-deploy deploy <sha> && systemctl restart caddy"
+echo "setup done. Next: write /etc/small-web/nature-library.env, nature-library-preview.env (the same values, with"
+echo "NEXT_PUBLIC_SITE_URL=https://preview.thenaturelibrary.org) and caddy.env (NL_HOSTS, NL_PREVIEW), add the deploy key, then"
+echo "  sudo -u site site-deploy deploy <sha> && sudo -u site site-deploy preview deploy <sha on preview> && systemctl restart caddy"
 echo "To apply a Caddyfile change use: systemctl reload caddy (a bad file is refused and the old one keeps serving)."
 echo "Do not run caddy validate as root: it creates the log file owned by root, and Caddy then cannot write its log."

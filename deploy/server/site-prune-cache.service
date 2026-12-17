@@ -1,7 +1,9 @@
 [Unit]
-Description=Trim the nature-library data cache
+Description=Trim the nature-library data cache (and the preview's)
 
 [Service]
 Type=oneshot
 User=site
+# the preview first, and its failure ignored (-), so production's trim runs as it always has
+ExecStart=-/usr/local/bin/site-deploy preview prune-cache
 ExecStart=/usr/local/bin/site-deploy prune-cache

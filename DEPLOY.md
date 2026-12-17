@@ -4,6 +4,7 @@ This page is for whoever works on the site, and for their Claude Code. It explai
 from this repo onto thenaturelibrary.org now that the site runs on its own server and no longer on Vercel.
 
 **In one line:** once deploys are turned on, push to `main` and the site updates about three minutes later.
+Push to `preview` and <https://preview.thenaturelibrary.org> updates instead (see "Previews").
 
 ## Where things stand (3 December 2026)
 
@@ -93,7 +94,7 @@ The server's values live in one file on the server, which only Derek can change.
 | Instant rollback | **Run workflow** with an older commit (above). |
 | Env vars in the dashboard, `vercel env pull` | A file on the server, changed by Derek. No pull command: you keep your own `.env.local`. |
 | Runtime logs | Not self-serve yet. Ask Derek for the log around a time and a URL, soon after: at December's traffic the server's request log covers only a few hours. |
-| Preview deployments | **None yet.** See below. |
+| Preview deployments | One shared preview: push to `preview`, see it at preview.thenaturelibrary.org (below). |
 | Firewall: AI bots blocked, other bots challenged | Cloudflare in front of the site ("Block AI bots", Bot Fight Mode, which also challenges scripts such as `curl` from servers), the same AI user-agents refused by the server, and `robots.txt` (`src/app/robots.ts`) listing them. |
 | CDN caching | Cloudflare caches pages at the edge; `/_next/static` files are cached forever. Signed-in visitors are never served a cached page. |
 | Data cache (ISR / `fetch` revalidate) | Same Next.js behaviour, on the server's disk. The cache is kept across deploys and trimmed daily. |
@@ -101,10 +102,46 @@ The server's values live in one file on the server, which only Derek can change.
 
 ### Previews
 
-If you want previews, the simplest option is a `preview` branch: every push to it would build on the same server and
-appear at a second address such as `preview.thenaturelibrary.org` (marked noindex). It costs nothing extra (the
-server has room for a second copy of the site), only a DNS record and a second workflow. Ask Derek if you want it.
-It would be one shared preview, not one per pull request.
+There is one shared preview site: **<https://preview.thenaturelibrary.org>**. It shows whatever is on the `preview`
+branch of this repo. It is one preview, not one per pull request.
+
+- **To preview a change:** push it to `preview`. For example, from your feature branch:
+  `git push -f origin HEAD:preview`. The **Deploy preview** workflow (`.github/workflows/deploy-preview.yml`)
+  builds it on the same server as the live site, and it appears at the preview address about three minutes later.
+  The live site is not touched: the preview is a second copy of the site with its own builds, on its own port.
+- **Which commit is on the preview:** <https://preview.thenaturelibrary.org/__version>, or the workflow run's summary.
+- **To reset the preview to the live code:** `git push -f origin main:preview`.
+- **To go back one preview build:** push the older commit to `preview` again (the last three builds are kept, so it
+  takes seconds).
+- The preview is switched on and off together with production deploys (`DEPLOY_ENABLED`). The server only builds
+  commits that are on the `preview` branch, so the preview always shows something you pushed there.
+- Search engines are told not to index it (`X-Robots-Tag: noindex`), and its `robots.txt` disallows everything.
+- The preview has its own data cache, which starts empty. Its first page views call iNaturalist, GBIF and Wikipedia
+  from the same address as the live site, and iNaturalist limits that address (below). So a page that needs
+  iNaturalist (a taxon page, for example) can answer 500 on the preview the first time, while the live site, whose
+  cache is warm, serves it fine. Reload it a minute later. Look at a handful of pages, not hundreds.
+- A preview build waits for a production build that is already running, and the other way round; the server builds one
+  at a time. The preview runs with less CPU and memory than the live site, so it cannot slow the live site down.
+
+**The preview uses the same database as the live site** (your Supabase project). Anything you do on the preview
+that writes (a journal entry, a sign-up, a deletion) is real and shows up on thenaturelibrary.org too. There is no
+separate test database. If you need one, say so and it can be added.
+
+**Sign-in on the preview** works only after you add the preview address to your auth settings. Until then, signing in
+on the preview sends you back to the live site (or fails), and nothing else on the preview is affected. The live code
+signs in with Supabase Auth, by Google (Google's own button, and the redirect fallback) and by email link or code. Two places:
+
+1. **Supabase** → your project → Authentication → URL Configuration → **Redirect URLs**: add
+   `https://preview.thenaturelibrary.org/**`. Both Google (redirect) and the email link come back through
+   `/api/auth/callback?next=…` on the address you signed in from; without this entry Supabase sends the reader to the
+   Site URL (the live site) instead.
+2. **Google Cloud** → APIs & Services → Credentials → the OAuth client whose ID is `NEXT_PUBLIC_GOOGLE_CLIENT_ID` →
+   **Authorized JavaScript origins**: add `https://preview.thenaturelibrary.org`. Google's sign-in button refuses to
+   load on an origin that is not listed. The **Authorized redirect URIs** stay as they are (they point at Supabase,
+   not at the site).
+
+The preview's env values are the live site's, except `NEXT_PUBLIC_SITE_URL=https://preview.thenaturelibrary.org`.
+If you change an env var for the live site and want it on the preview too, say so: they are two files on the server.
 
 ## Things to know when changing the code
 
