@@ -4,7 +4,7 @@ to data/raw/migrations/work/records.jsonl, plus work/prep-report.json (what was 
 
 Run from the project root, after fetch.mjs:   python3 scripts/migrations/prep.py
 Needs pandas + pyarrow (parquet) and openpyxl (xlsx), the same as scripts/checklists/.
-build-register.mjs runs this for you.
+build-register.mjs runs this for you. Two supplements are PDFs and are read with poppler's `pdftotext`.
 
 Every record: {src, sci, group, order, family, kinds[], hint, en, es, enSrc, esSrc}
 Nothing here comes from memory: a species is written only if a downloaded file lists it as migratory.
@@ -160,13 +160,16 @@ if have("fishbase/species.parquet", "fishbase/families.parquet", "fishbase/comna
 if have("sealifebase/species.parquet", "sealifebase/families.parquet", "sealifebase/comnames.parquet"):
     slb_sp, slb_fam, slb_name = fb_names("sealifebase", "sealifebase")
 
-# Mammals and reptiles: English names from the repo's own checklists (Mammal Diversity Database; Catalogue of Life).
-mdd, coln = {}, {}
-for fname, store in (("mammals.json", mdd), ("reptiles.json", coln)):
+# Mammals, reptiles and amphibians: English names from the repo's own checklists (Mammal Diversity Database; Catalogue of Life).
+mdd, coln, cola = {}, {}, {}
+amph_taxon = {}  # amphibian name -> (order, family) in the repo's checklist
+for fname, store in (("mammals.json", mdd), ("reptiles.json", coln), ("amphibians.json", cola)):
     try:
         for s in json.load(open(os.path.join(ROOT, "data", "checklists", fname), encoding="utf-8"))["species"]:
             if s[2]:
                 store[s[0]] = s[2]
+            if store is cola:
+                amph_taxon[s[0]] = (s[4], s[3])
     except Exception as e:
         report["notes"][fname] = f"not read: {e!r}"
 
@@ -181,6 +184,8 @@ def other_names(sci, group, own_en=None, own_src=None):
         en, enSrc = s_en, "sealifebase"
     elif group == "reptiles" and sci in coln:
         en, enSrc = coln[sci], "col"
+    elif group == "amphibians" and sci in cola:
+        en, enSrc = cola[sci], "col"
     elif own_en:
         en, enSrc = own_en, own_src
     return en, s_es, enSrc, ("sealifebase" if s_es else None)
@@ -397,10 +402,183 @@ def _chowdhury():
     report["notes"]["chowdhury2023_unparsed_rasters"] = odd
 
 
+# ───────────────────────── 4g. Butterflies: Li et al. 2026 (Zenodo) ─────────────────────────
+@source("li2026", ["li2026/species_and_season_tables.zip"])
+def _li():
+    import io, zipfile
+    z = zipfile.ZipFile(raw("li2026/species_and_season_tables.zip"))
+    member = next(n for n in z.namelist() if n.endswith("/species_table_all.csv") or n == "species_table_all.csv")
+    roles, not_binomial = collections.Counter(), []
+    for r in csv.DictReader(io.TextIOWrapper(z.open(member), encoding="utf-8-sig")):
+        role = ws(r["role"])
+        roles[role] += 1
+        if role != "migratory":  # the other rows are the non-migratory congeners the study compares them with
+            continue
+        sci = ws(r["species"])
+        if not BINOMIAL.match(sci):
+            not_binomial.append(sci)
+            continue
+        add("li2026", sci, "insects", "Lepidoptera", ws(r["family"]), [], hint="Insecta")
+    report["notes"]["li2026_roles"] = dict(roles)
+    report["notes"]["li2026_not_binomial_left_out"] = not_binomial
+    if roles["migratory"] < 400:
+        raise ValueError(f"only {roles['migratory']} migratory rows in the butterfly table")
+
+
+def pdf_text(rel):
+    """Text of a PDF supplement, laid out as on the page (poppler's pdftotext); converted once and kept beside the PDF."""
+    txt = raw(rel[:-4] + ".txt")
+    if not os.path.exists(txt) or os.path.getsize(txt) == 0:
+        subprocess.run(["pdftotext", "-layout", raw(rel), txt], check=True)
+    return open(txt, encoding="utf-8", errors="replace").read().split("\n")
+
+
+# ───────────────────────── 4h. Night-flying insects over the Bohai Strait: Zhou et al. 2023 ─────────────────────────
+@source("zhou2023", ["zhou2023/sciadv.ade9341_sm.pdf"])
+def _zhou():
+    lines = pdf_text("zhou2023/sciadv.ade9341_sm.pdf")
+    a = next(i for i, l in enumerate(lines) if l.strip().startswith("Table S1"))
+    b = next(i for i, l in enumerate(lines) if l.strip().startswith("Table S2"))
+    # The table runs over three pages in two columns: numbers 1 to 56 down the left, 57 to 98 down the right.
+    left, right, split = [], [], None
+    for l in lines[a + 1:b]:
+        if "Latin name" in l:
+            split = l.index("No.", l.index("No.") + 3) - 2
+            continue
+        if split is None:
+            continue
+        left.append(l[:split])
+        right.append(l[split:])
+    ENTRY = re.compile(r"^\s*(\d{1,2})\s+([A-Z][a-z]+)\s+([a-z][a-z-]+)(?:\s+([a-z]+))?")
+    order = family = ""
+    numbers, seen, subspecies = [], set(), []
+    for cell in left + right:
+        t = ws(cell)
+        m = ENTRY.match(cell)
+        if m:
+            numbers.append(int(m.group(1)))
+            sci = f"{m.group(2)} {m.group(3)}"
+            if m.group(4):
+                subspecies.append(f"{sci} {m.group(4)}")
+            if sci not in seen and BINOMIAL.match(sci):
+                seen.add(sci)
+                add("zhou2023", sci, "insects", order, family, [], hint="Insecta")
+        elif re.match(r"^[A-Z][a-z]+(ptera|ata)$", t):
+            order, family = t, ""
+        elif re.match(r"^[A-Z][a-z]+idae$", t):
+            family = t
+    if numbers != list(range(1, 99)):
+        raise ValueError(f"Table S1 should number its species 1 to 98; read {len(numbers)}: {numbers[:5]}…{numbers[-5:]}")
+    report["notes"]["zhou2023_rows"] = len(numbers)
+    report["notes"]["zhou2023_subspecies_read_as_their_species"] = subspecies
+
+
+# ───────────────────────── 4i. Marine mammals, sea turtles and fishes: Dunn et al. 2019 ─────────────────────────
+@source("dunn2019", ["dunn2019/rspb20191472supp1.pdf"])
+def _dunn():
+    lines = pdf_text("dunn2019/rspb20191472supp1.pdf")
+    a = next(i for i, l in enumerate(lines) if l.strip().startswith("Appendix 2"))
+    b = next(i for i, l in enumerate(lines) if l.strip().startswith("Appendix 3"))
+    # Only the row number, family and scientific name are read. The table's other columns (common name,
+    # CMS annex, Red List status) are not read and nothing from them reaches the register.
+    ROW = re.compile(r"^\s*(\d{1,3})\s+([A-Z][a-z]+)\s+([A-Z][a-z]+)\s+([a-z][a-z-]+)(?=\s|$)")
+    tables = []  # the numbering starts again at 1 for each of the four lists
+    for l in lines[a:b]:
+        m = ROW.match(l)
+        if not m:
+            continue
+        n = int(m.group(1))
+        if n == 1:
+            tables.append([])
+        if not tables or n != len(tables[-1]) + 1:
+            raise ValueError(f"species list out of sequence at: {ws(l)[:80]}")
+        tables[-1].append((m.group(2), f"{m.group(3)} {m.group(4)}"))
+    sizes = [len(t) for t in tables]
+    if len(tables) != 4 or sizes[0] < 90 or sizes[1] < 300 or sizes[2] != 7 or sizes[3] < 400:
+        raise ValueError(f"expected four lists (marine mammals, seabirds, sea turtles, fishes); read {sizes}")
+    mammals, seabirds, turtles, fishes = tables
+    if not all(f in ("Cheloniidae", "Dermochelyidae") for f, _ in turtles) or not any(f == "Balaenopteridae" for f, _ in mammals):
+        raise ValueError("the four lists are not in the expected order")
+    for fam, sci in mammals:
+        en, es, a_, b_ = other_names(sci, "mammals")
+        add("dunn2019", sci, "mammals", "", fam, [], hint="Mammalia", en=en, es=es, enSrc=a_, esSrc=b_)
+    for fam, sci in turtles:
+        en, es, a_, b_ = other_names(sci, "reptiles")
+        add("dunn2019", sci, "reptiles", "Testudines", fam, [], en=en, es=es, enSrc=a_, esSrc=b_)
+    # Fishes rest on FishBase: a fish FishBase marks 'non-migratory' is left out, and the FishBase order and family
+    # are used wherever FishBase has the name as Dunn et al. spell it.
+    fb = {}
+    if fb_sp is not None:
+        for r in fb_sp.itertuples():
+            fb[ws(f"{r.Genus} {r.Species}")] = (r.FamCode, ws(r.AnaCat).lower() if isinstance(r.AnaCat, str) else "")
+    contradicted, not_in_fishbase = [], []
+    for fam, sci in fishes:
+        order = ""
+        if sci in fb:
+            code, ana = fb[sci]
+            if ana == "non-migratory":
+                contradicted.append(sci)
+                continue
+            if code in fb_fam.index:
+                order, fam = ws(fb_fam.loc[code].Order), ws(fb_fam.loc[code].Family)
+        else:
+            not_in_fishbase.append(sci)
+        en, es, a_, b_ = fish_names(sci)
+        add("dunn2019", sci, "fishes", order, fam, [], en=en, es=es, enSrc=a_, esSrc=b_)
+    # Birds rest on AVONET, which codes every species; the seabird list takes in nearly every seabird, so it is not used.
+    report["notes"]["dunn2019_rows"] = {"marine mammals": len(mammals), "seabirds (not used)": len(seabirds), "sea turtles": len(turtles), "fishes": len(fishes)}
+    report["notes"]["dunn2019_seabirds_not_used"] = {
+        "rows": len(seabirds),
+        "avonet_migratory": sum(1 for _, n in seabirds if avonet_all.get(n, ("", "", ""))[2] in ("2", "3")),
+        "avonet_sedentary": sorted(n for _, n in seabirds if avonet_all.get(n, ("", "", ""))[2] == "1"),
+        "name_not_in_avonet": sorted(n for _, n in seabirds if n not in avonet_all),
+    }
+    report["notes"]["dunn2019_fishes_fishbase_marks_non_migratory_left_out"] = contradicted
+    report["notes"]["dunn2019_fish_names_not_spelt_as_in_fishbase"] = not_in_fishbase
+
+
+# ───────────────────────── 4j. European amphibians: Trochet et al. 2014 ─────────────────────────
+@source("trochet2014", ["trochet2014/biodiversity_data_journal-2-e4123-s001.xlsx"])
+def _trochet():
+    import openpyxl
+    wb = openpyxl.load_workbook(raw("trochet2014/biodiversity_data_journal-2-e4123-s001.xlsx"), read_only=True, data_only=True)
+    rows = list(wb[wb.sheetnames[0]].iter_rows(values_only=True))
+    wb.close()
+    h = next(i for i, r in enumerate(rows) if ws(r[0]) == "Species")
+    head = [ws(c) for c in rows[h]]
+    FLAGS = ["Migration stage adult", "Migration stage during breeding season"]
+    DISTANCES = ["Mean migration distance", "Maximum migration distance", "Minimal migration distance"]
+    col = {name: head.index(name) for name in FLAGS + DISTANCES}
+
+    def number(v):
+        try:
+            return float(ws(v)) > 0
+        except ValueError:
+            return False
+
+    no_record, flagged_only, distance_only = [], [], []
+    for r in rows[h + 1:]:
+        sci = ws(r[0])
+        if not BINOMIAL.match(sci):
+            continue
+        flag = any(ws(r[col[f]]) == "1" for f in FLAGS)
+        dist = any(number(r[col[d]]) for d in DISTANCES)
+        if not flag and not dist:
+            no_record.append(sci)
+            continue
+        (flagged_only if not dist else distance_only if not flag else []).append(sci)
+        order, family = amph_taxon.get(sci, ("", ""))
+        en, es, a_, b_ = other_names(sci, "amphibians")
+        add("trochet2014", sci, "amphibians", order, family, [], hint="Amphibia", en=en, es=es, enSrc=a_, esSrc=b_)
+    report["notes"]["trochet2014_no_migration_recorded_left_out"] = no_record
+    report["notes"]["trochet2014_entered_on_a_migration_flag_alone"] = flagged_only
+    report["notes"]["trochet2014_entered_on_a_migration_distance_alone"] = distance_only
+
+
 # ───────────────────────── write ─────────────────────────
 with open(os.path.join(WORK, "records.jsonl"), "w", encoding="utf-8") as fo:
     for r in records:
         fo.write(json.dumps(r, ensure_ascii=False) + "\n")
-report["notes"]["name_tables"] = {"ioc": len(ioc), "ioc_alias": len(ioc_alias), "ebird": len(ebird), "fishbase": len(fb_name), "sealifebase": len(slb_name), "mdd": len(mdd), "col_reptiles": len(coln)}
+report["notes"]["name_tables"] = {"ioc": len(ioc), "ioc_alias": len(ioc_alias), "ebird": len(ebird), "fishbase": len(fb_name), "sealifebase": len(slb_name), "mdd": len(mdd), "col_reptiles": len(coln), "col_amphibians": len(cola)}
 json.dump(report, open(os.path.join(WORK, "prep-report.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 print(f"  {len(records)} records -> {os.path.relpath(os.path.join(WORK, 'records.jsonl'), ROOT)}")

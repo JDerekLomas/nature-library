@@ -70,7 +70,7 @@ npm run data                             # merge codex, enrich (iNat/GBIF/Wikipe
 node scripts/migrations/build-register.mjs   # every species an open dataset lists as migratory → data/migrations/register.json
 #   journeys of tagged animals from open tracking studies: see scripts/tracks/README.md → public/migrations/tracks/<slug>.json
 node scripts/migrations/link-tracks.mjs      # tracked species the register lists under another name → data/migrations/track-links.json
-node scripts/migrations/faces.mjs            # a credited photograph for each tracked species → data/migrations/faces.json
+node scripts/migrations/faces.mjs --check    # a credited, openly licensed picture for every species in the room (iNaturalist, Wikimedia Commons, GBIF) → data/migrations/faces.json
 node scripts/migrations/build-overview.mjs   # all tracked animals by day of the year → public/migrations/overview.json
 
 # identifier label embeddings (separate tool; downloads ~230 MB of models)
@@ -123,6 +123,7 @@ The site's text and data come from sources with their own licences:
 - OBIS (ocean survey records in the Atlas): per dataset, read live from api.obis.org. Sea names: Marine Regions (Flanders Marine Institute), CC BY.
 - Animal tracking data (Migrations): each species file names its study, authors, DOI and licence (CC0, CC BY or CC BY-NC).
 - The register of migratory species: AVONET, FishBase and the other sources listed in `data/migrations/README.md`, each under its own licence.
+- Pictures in the Migrations room: iNaturalist photographs, Wikimedia Commons images and GBIF occurrence images, each under an open licence and credited on the species' page.
 - BioCLIP: MIT.
 
 Each page credits its sources. Medicinal and edibility content is historical and educational, not advice.

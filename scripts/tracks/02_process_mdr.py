@@ -53,6 +53,11 @@ LICENCE = {
     "Attribution-NonCommercial 4.0 International": "CC BY-NC 4.0",
 }
 
+# Packages whose positions are model output, not fixes: never read.
+MODELLED = {
+    "10.5441/001/1.hm5nk220": "readme: the tracks were resampled to one hour and the Argos data smoothed with a state-space model (R package crawl) to hourly position estimates",
+}
+
 lock = threading.Lock()
 
 
@@ -263,6 +268,9 @@ def main():
         if not p.get("doi") or not p.get("files"):
             continue
         if a.doi and p["doi"] not in a.doi:
+            continue
+        if p["doi"] in MODELLED:
+            log[p["doi"]] = {"status": "modelled", "why": MODELLED[p["doi"]], "title": p["title"]}
             continue
         if not LICENCE.get(p["rights"]):
             log[p["doi"]] = {"status": "rejected", "why": "licence: %r" % p["rights"], "title": p["title"]}

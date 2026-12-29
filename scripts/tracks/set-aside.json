@@ -1,0 +1,32 @@
+[
+ {
+  "title": "Pop-up satellite archival tagging data of Atlantic bluefin tuna in the Gulf of Lions, Northwestern Mediterranean Sea (Zenodo, CC BY 4.0)",
+  "url": "https://doi.org/10.5281/zenodo.6477701",
+  "why": "the fish positions are GPE3 output (the tag maker's state-space geolocation model); the only fixes in the archive are Argos locations of the tags after they came off"
+ },
+ {
+  "title": "Tracking Data for Black Brant (Branta bernicla nigricans), light-level geolocator child item (USGS, CC0)",
+  "url": "https://doi.org/10.5066/P134RIKG",
+  "why": "estimated locations given as minimum, median, mean and maximum with credible limits: model estimates"
+ },
+ {
+  "title": "Polar Bear Continuous Time-Correlated Random Walk (CTCRW) Location Data, Chukchi and Southern Beaufort Seas (USGS)",
+  "url": "https://www.sciencebase.gov/catalog/item/6442f19cd34ee8d4ade8eb13",
+  "why": "random-walk model output by title; the observed Argos and GPS fixes of the same bears were read instead"
+ },
+ {
+  "title": "Walrus Bayesian State-space Model Output from the Bering Sea and Chukchi Sea, 2008-2012 (USGS)",
+  "url": "https://www.sciencebase.gov/catalog/item/57a27e0de4b006cb455540b1",
+  "why": "state-space model output by title; the observed Argos fixes were read instead"
+ },
+ {
+  "title": "Satellite tracking data for post-nesting green turtles from Northwest Florida (2002-2020) (USGS)",
+  "url": "https://doi.org/10.5066/P9V4TIUB",
+  "why": "the table is state-space model output (C_mydas_SSM.csv); the record also carries no licence statement"
+ },
+ {
+  "title": "Master GeoLocator Data Package and other GeoLocator Data Packages (Zenodo, CC BY 4.0)",
+  "url": "https://doi.org/10.5281/zenodo.18187093",
+  "why": "not opened: in this package format the positions are in paths.csv, paths reconstructed by a pressure and light model, not fixes"
+ }
+]

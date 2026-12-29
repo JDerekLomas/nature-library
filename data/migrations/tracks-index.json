@@ -1,5 +1,5 @@
 {
- "built": "2026-12-12",
+ "built": "2026-12-29",
  "species": [
   {
    "slug": "acipenser-oxyrinchus",
@@ -48,11 +48,11 @@
    "sci": "Anas acuta",
    "en": "Northern Pintail",
    "group": "birds",
-   "individuals": 1,
-   "points": 16,
-   "from": "2017-10-14",
-   "to": "2017-10-29",
-   "maxKm": 190,
+   "individuals": 8,
+   "points": 1703,
+   "from": "2008-02-12",
+   "to": "2010-07-19",
+   "maxKm": 4500,
    "licences": [
     "CC0"
    ]
@@ -119,10 +119,10 @@
    "en": "Greater White-fronted Goose",
    "group": "birds",
    "individuals": 8,
-   "points": 1890,
-   "from": "2006-03-22",
+   "points": 1965,
+   "from": "2013-03-01",
    "to": "2017-11-15",
-   "maxKm": 4920,
+   "maxKm": 6330,
    "licences": [
     "CC0"
    ]
@@ -153,6 +153,20 @@
    "maxKm": 3690,
    "licences": [
     "CC BY-NC 4.0"
+   ]
+  },
+  {
+   "slug": "anser-canagicus",
+   "sci": "Anser canagicus",
+   "en": "Emperor Goose",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1128,
+   "from": "1999-07-28",
+   "to": "2004-10-25",
+   "maxKm": 1920,
+   "licences": [
+    "CC0"
    ]
   },
   {
@@ -368,6 +382,20 @@
    ]
   },
   {
+   "slug": "balaena-mysticetus",
+   "sci": "Balaena mysticetus",
+   "en": "Bowhead Whale",
+   "group": "mammals",
+   "individuals": 8,
+   "points": 810,
+   "from": "2009-08-01",
+   "to": "2011-03-31",
+   "maxKm": 2240,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "balaenoptera-borealis",
    "sci": "Balaenoptera borealis",
    "en": "Sei Whale",
@@ -435,6 +463,20 @@
    "maxKm": 5710,
    "licences": [
     "CC BY-NC 4.0"
+   ]
+  },
+  {
+   "slug": "brachyramphus-brevirostris",
+   "sci": "Brachyramphus brevirostris",
+   "en": "Kittlitz's Murrelet",
+   "group": "birds",
+   "individuals": 8,
+   "points": 459,
+   "from": "2010-05-24",
+   "to": "2012-10-01",
+   "maxKm": 1840,
+   "licences": [
+    "CC0"
    ]
   },
   {
@@ -562,6 +604,20 @@
    "maxKm": 12230,
    "licences": [
     "CC BY-NC 4.0",
+    "CC0"
+   ]
+  },
+  {
+   "slug": "calidris-subruficollis",
+   "sci": "Calidris subruficollis",
+   "en": "Buff-breasted Sandpiper",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1719,
+   "from": "2016-09-03",
+   "to": "2019-09-30",
+   "maxKm": 13710,
+   "licences": [
     "CC0"
    ]
   },
@@ -698,11 +754,11 @@
    "sci": "Carcharodon carcharias",
    "en": "Great White Shark",
    "group": "fishes",
-   "individuals": 1,
-   "points": 15,
-   "from": "2016-08-17",
-   "to": "2017-01-16",
-   "maxKm": 450,
+   "individuals": 8,
+   "points": 538,
+   "from": "2012-04-09",
+   "to": "2014-04-08",
+   "maxKm": 6110,
    "licences": [
     "CC BY 4.0"
    ]
@@ -741,11 +797,11 @@
    "sci": "Cathartes aura",
    "en": "Turkey Vulture",
    "group": "birds",
-   "individuals": 2,
-   "points": 672,
-   "from": "2004-11-05",
-   "to": "2007-01-31",
-   "maxKm": 1470,
+   "individuals": 8,
+   "points": 2729,
+   "from": "2007-03-24",
+   "to": "2016-03-09",
+   "maxKm": 6180,
    "licences": [
     "CC0"
    ]
@@ -967,10 +1023,24 @@
    "en": "Blue Wildebeest",
    "group": "mammals",
    "individuals": 8,
-   "points": 2628,
-   "from": "2010-05-29",
-   "to": "2012-10-10",
-   "maxKm": 200,
+   "points": 2826,
+   "from": "2015-04-02",
+   "to": "2019-05-21",
+   "maxKm": 260,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "coragyps-atratus",
+   "sci": "Coragyps atratus",
+   "en": "Black Vulture",
+   "group": "birds",
+   "individuals": 2,
+   "points": 616,
+   "from": "2009-03-04",
+   "to": "2011-03-04",
+   "maxKm": 1020,
    "licences": [
     "CC0"
    ]
@@ -1037,10 +1107,10 @@
    "en": "Tundra Swan",
    "group": "birds",
    "individuals": 8,
-   "points": 960,
-   "from": "2017-02-01",
-   "to": "2017-05-31",
-   "maxKm": 3150,
+   "points": 2592,
+   "from": "2008-09-28",
+   "to": "2011-05-22",
+   "maxKm": 5950,
    "licences": [
     "CC0"
    ]
@@ -1050,11 +1120,25 @@
    "sci": "Cygnus cygnus",
    "en": "Whooper Swan",
    "group": "birds",
-   "individuals": 7,
-   "points": 1785,
-   "from": "2016-07-27",
-   "to": "2019-11-01",
-   "maxKm": 3200,
+   "individuals": 8,
+   "points": 1993,
+   "from": "2009-02-12",
+   "to": "2018-06-21",
+   "maxKm": 3430,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "delphinapterus-leucas",
+   "sci": "Delphinapterus leucas",
+   "en": "Beluga",
+   "group": "mammals",
+   "individuals": 8,
+   "points": 241,
+   "from": "1995-09-14",
+   "to": "2001-09-30",
+   "maxKm": 710,
    "licences": [
     "CC0"
    ]
@@ -1331,6 +1415,20 @@
    ]
   },
   {
+   "slug": "fratercula-cirrhata",
+   "sci": "Fratercula cirrhata",
+   "en": "Tufted Puffin",
+   "group": "birds",
+   "individuals": 1,
+   "points": 25,
+   "from": "1995-07-19",
+   "to": "1995-09-21",
+   "maxKm": 210,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "fregata-magnificens",
    "sci": "Fregata magnificens",
    "en": "Magnificent Frigatebird",
@@ -1342,6 +1440,20 @@
    "maxKm": 240,
    "licences": [
     "CC BY-NC 4.0"
+   ]
+  },
+  {
+   "slug": "fulmarus-glacialis",
+   "sci": "Fulmarus glacialis",
+   "en": "Northern Fulmar",
+   "group": "birds",
+   "individuals": 8,
+   "points": 581,
+   "from": "2002-06-12",
+   "to": "2006-08-31",
+   "maxKm": 4370,
+   "licences": [
+    "CC0"
    ]
   },
   {
@@ -1371,6 +1483,48 @@
    "licences": [
     "CC BY 4.0",
     "CC BY-NC 4.0"
+   ]
+  },
+  {
+   "slug": "gavia-adamsii",
+   "sci": "Gavia adamsii",
+   "en": "Yellow-billed Loon",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1969,
+   "from": "2002-07-04",
+   "to": "2014-09-25",
+   "maxKm": 6360,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "gavia-pacifica",
+   "sci": "Gavia pacifica",
+   "en": "Pacific Loon",
+   "group": "birds",
+   "individuals": 8,
+   "points": 527,
+   "from": "2015-07-13",
+   "to": "2018-09-18",
+   "maxKm": 780,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "gavia-stellata",
+   "sci": "Gavia stellata",
+   "en": "Red-throated Loon",
+   "group": "birds",
+   "individuals": 8,
+   "points": 917,
+   "from": "2000-08-02",
+   "to": "2011-09-02",
+   "maxKm": 6530,
+   "licences": [
+    "CC0"
    ]
   },
   {
@@ -1714,14 +1868,28 @@
    ]
   },
   {
+   "slug": "larus-glaucescens",
+   "sci": "Larus glaucescens",
+   "en": "Glaucous-winged Gull",
+   "group": "birds",
+   "individuals": 8,
+   "points": 981,
+   "from": "2000-07-18",
+   "to": "2019-03-27",
+   "maxKm": 3320,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "larus-hyperboreus",
    "sci": "Larus hyperboreus",
    "en": "Glaucous Gull",
    "group": "birds",
-   "individuals": 7,
-   "points": 2132,
-   "from": "2017-07-16",
-   "to": "2019-07-30",
+   "individuals": 8,
+   "points": 2413,
+   "from": "2017-07-24",
+   "to": "2019-10-11",
    "maxKm": 6710,
    "licences": [
     "CC0"
@@ -1799,6 +1967,20 @@
    ]
   },
   {
+   "slug": "limosa-fedoa",
+   "sci": "Limosa fedoa",
+   "en": "Marbled Godwit",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1504,
+   "from": "2008-06-16",
+   "to": "2012-07-20",
+   "maxKm": 3510,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "limosa-haemastica",
    "sci": "Limosa haemastica",
    "en": "Hudsonian Godwit",
@@ -1818,12 +2000,12 @@
    "en": "Bar-tailed Godwit",
    "group": "birds",
    "individuals": 8,
-   "points": 134,
-   "from": "2015-04-10",
-   "to": "2017-11-16",
-   "maxKm": 9590,
+   "points": 1074,
+   "from": "2007-02-02",
+   "to": "2008-12-14",
+   "maxKm": 11530,
    "licences": [
-    "CC BY-NC 4.0"
+    "CC0"
    ]
   },
   {
@@ -1955,6 +2137,34 @@
    ]
   },
   {
+   "slug": "melanitta-americana",
+   "sci": "Melanitta americana",
+   "en": "Black Scoter",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1212,
+   "from": "2004-04-23",
+   "to": "2009-04-10",
+   "maxKm": 3120,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "melanitta-perspicillata",
+   "sci": "Melanitta perspicillata",
+   "en": "Surf Scoter",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1007,
+   "from": "2005-02-19",
+   "to": "2010-11-24",
+   "maxKm": 4320,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "mergus-merganser",
    "sci": "Mergus merganser",
    "en": "Common Merganser",
@@ -2036,6 +2246,20 @@
    "maxKm": 820,
    "licences": [
     "CC BY 4.0"
+   ]
+  },
+  {
+   "slug": "monodon-monoceros",
+   "sci": "Monodon monoceros",
+   "en": "Narwhal",
+   "group": "mammals",
+   "individuals": 8,
+   "points": 572,
+   "from": "2000-08-25",
+   "to": "2006-03-24",
+   "maxKm": 1700,
+   "licences": [
+    "CC0"
    ]
   },
   {
@@ -2170,13 +2394,14 @@
    "sci": "Numenius americanus",
    "en": "Long-billed Curlew",
    "group": "birds",
-   "individuals": 4,
-   "points": 1141,
-   "from": "2020-05-28",
+   "individuals": 8,
+   "points": 2387,
+   "from": "2009-05-19",
    "to": "2023-07-04",
-   "maxKm": 2790,
+   "maxKm": 2960,
    "licences": [
-    "CC BY-NC 4.0"
+    "CC BY-NC 4.0",
+    "CC0"
    ]
   },
   {
@@ -2205,6 +2430,20 @@
    "maxKm": 9710,
    "licences": [
     "CC BY-NC 4.0",
+    "CC0"
+   ]
+  },
+  {
+   "slug": "numenius-phaeopus",
+   "sci": "Numenius phaeopus",
+   "en": "Whimbrel",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1775,
+   "from": "2009-06-08",
+   "to": "2014-08-19",
+   "maxKm": 14060,
+   "licences": [
     "CC0"
    ]
   },
@@ -2246,6 +2485,20 @@
    "from": "2021-08-09",
    "to": "2021-08-30",
    "maxKm": 600,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "odobenus-rosmarus",
+   "sci": "Odobenus rosmarus",
+   "en": "Walrus",
+   "group": "mammals",
+   "individuals": 8,
+   "points": 552,
+   "from": "1991-04-08",
+   "to": "2018-12-31",
+   "maxKm": 1630,
    "licences": [
     "CC0"
    ]
@@ -2479,6 +2732,20 @@
    ]
   },
   {
+   "slug": "phalacrocorax-pelagicus",
+   "sci": "Phalacrocorax pelagicus",
+   "en": "Pelagic Cormorant",
+   "group": "birds",
+   "individuals": 6,
+   "points": 376,
+   "from": "2000-07-18",
+   "to": "2003-07-04",
+   "maxKm": 1190,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "phoca-largha",
    "sci": "Phoca largha",
    "en": "Spotted Seal",
@@ -2536,6 +2803,20 @@
    ]
   },
   {
+   "slug": "phoebastria-immutabilis",
+   "sci": "Phoebastria immutabilis",
+   "en": "Laysan Albatross",
+   "group": "birds",
+   "individuals": 8,
+   "points": 807,
+   "from": "1998-02-08",
+   "to": "1999-06-10",
+   "maxKm": 7530,
+   "licences": [
+    "CC BY-NC 4.0"
+   ]
+  },
+  {
    "slug": "phoebastria-irrorata",
    "sci": "Phoebastria irrorata",
    "en": "Waved Albatross",
@@ -2547,6 +2828,20 @@
    "maxKm": 1880,
    "licences": [
     "CC0"
+   ]
+  },
+  {
+   "slug": "phoebastria-nigripes",
+   "sci": "Phoebastria nigripes",
+   "en": "Black-footed Albatross",
+   "group": "birds",
+   "individuals": 8,
+   "points": 541,
+   "from": "1998-02-04",
+   "to": "1999-05-12",
+   "maxKm": 4610,
+   "licences": [
+    "CC BY-NC 4.0"
    ]
   },
   {
@@ -3006,10 +3301,10 @@
    "en": "Reindeer",
    "group": "mammals",
    "individuals": 8,
-   "points": 1665,
-   "from": "1988-06-14",
-   "to": "2012-10-26",
-   "maxKm": 130,
+   "points": 2385,
+   "from": "1999-10-07",
+   "to": "2002-09-27",
+   "maxKm": 430,
    "licences": [
     "CC0"
    ]
@@ -3226,6 +3521,20 @@
    ]
   },
   {
+   "slug": "spatula-discors",
+   "sci": "Spatula discors",
+   "en": "Blue-winged Teal",
+   "group": "birds",
+   "individuals": 8,
+   "points": 1762,
+   "from": "2013-08-12",
+   "to": "2016-12-23",
+   "maxKm": 4030,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "sphyrna-lewini",
    "sci": "Sphyrna lewini",
    "en": "Scalloped Hammerhead",
@@ -3410,6 +3719,20 @@
    ]
   },
   {
+   "slug": "tringa-flavipes",
+   "sci": "Tringa flavipes",
+   "en": "Lesser Yellowlegs",
+   "group": "birds",
+   "individuals": 8,
+   "points": 542,
+   "from": "2018-06-14",
+   "to": "2021-04-17",
+   "maxKm": 13660,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
    "slug": "tyrannus-savana",
    "sci": "Tyrannus savana",
    "en": "Fork-tailed Flycatcher",
@@ -3419,6 +3742,20 @@
    "from": "2009-12-22",
    "to": "2014-12-26",
    "maxKm": 6090,
+   "licences": [
+    "CC0"
+   ]
+  },
+  {
+   "slug": "uria-aalge",
+   "sci": "Uria aalge",
+   "en": "Common Murre",
+   "group": "birds",
+   "individuals": 8,
+   "points": 315,
+   "from": "1995-08-03",
+   "to": "1996-11-26",
+   "maxKm": 1540,
    "licences": [
     "CC0"
    ]
@@ -3449,6 +3786,20 @@
    "maxKm": 60,
    "licences": [
     "CC BY 4.0"
+   ]
+  },
+  {
+   "slug": "ursus-maritimus",
+   "sci": "Ursus maritimus",
+   "en": "Polar Bear",
+   "group": "mammals",
+   "individuals": 8,
+   "points": 1773,
+   "from": "1990-04-24",
+   "to": "2012-05-01",
+   "maxKm": 2090,
+   "licences": [
+    "CC0"
    ]
   },
   {

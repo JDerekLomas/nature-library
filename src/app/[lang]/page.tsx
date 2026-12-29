@@ -12,32 +12,10 @@ import { toCard } from "@/lib/cards";
 import LibraryPlan, { type Room } from "@/components/LibraryPlan";
 import { libraryStats } from "@/lib/stats";
 import { gbifTaxonQuiet } from "@/lib/gbif";
-import { inatFetch, isInat } from "@/lib/inat-gate";
 import { REMEDIES } from "@/lib/apothecary";
 import { MIGRANTS, TRACKED, FACES } from "@/lib/migrations";
 
 export const revalidate = 86400;
-
-async function counts() {
-  const safe = async (url: string, pick: (j: unknown) => number) => {
-    try {
-      const r = isInat(url) ? await inatFetch(url, { next: { revalidate: 86400 }, timeout: 5000 }) : await fetch(url, { next: { revalidate: 86400 }, signal: AbortSignal.timeout(5000) });
-      if (!r.ok) return null;
-      return pick(await r.json());
-    } catch {
-      return null;
-    }
-  };
-  const [occ, species, obs] = await Promise.all([
-    safe("https://api.gbif.org/v1/occurrence/count", (j) => j as number),
-    safe("https://api.gbif.org/v1/species/search?rank=SPECIES&status=ACCEPTED&datasetKey=d7dddbf4-2cf0-4f39-9b2a-bb099caae36c&limit=0", (j) => (j as { count: number }).count),
-    safe("https://api.inaturalist.org/v1/observations?per_page=0&verifiable=true", (j) => (j as { total_results: number }).total_results),
-  ]);
-  return { occ, species, obs };
-}
-
-const big = (n: number | null, unit: "B" | "M", words: { million: string; billion: string }, locale = "en-GB") =>
-  n == null ? "—" : unit === "B" ? `${(n / 1e9).toLocaleString(locale, { maximumFractionDigits: 2 })} ${words.billion}` : `${(n / 1e6).toLocaleString(locale, { maximumFractionDigits: 2 })} ${words.million}`;
 
 function specimenOfTheDay() {
   const withPlates = CODEX.filter((e) => e.photos?.length && e.plates?.[0]?.m === "named");
@@ -83,7 +61,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
   const SHELVES = shelvesFor(lang);
   const EXHIBITIONS = exhibitionsFor(lang);
   const onShelf = (id: string) => CX.filter((e) => e.shelves?.includes(id));
-  const c = await counts();
   const shown = new Set<string>();
   const st = libraryStats();
   const kingdoms = await Promise.all(KINGDOMS.map(([k]) => gbifTaxonQuiet(k)));
@@ -150,20 +127,6 @@ export default async function Home({ params }: { params: Promise<{ lang: string 
           <div className="mt-8 max-w-[560px]">
             <SearchBox big />
           </div>
-          <dl className="mt-10 grid grid-cols-3 gap-6 max-w-[620px] border-t border-ink pt-4">
-            <div>
-              <dt className="label text-ink-2">{t.speciesNamed}</dt>
-              <dd className="font-display text-[1.7rem] leading-tight mt-1">{big(c.species, "M", t, LOCALE[lang])}</dd>
-            </div>
-            <div>
-              <dt className="label text-ink-2">{t.recordsOnGlobe}</dt>
-              <dd className="font-display text-[1.7rem] leading-tight mt-1">{big(c.occ, "B", t, LOCALE[lang])}</dd>
-            </div>
-            <div>
-              <dt className="label text-ink-2">{t.fieldPhotos}</dt>
-              <dd className="font-display text-[1.7rem] leading-tight mt-1">{big(c.obs, "M", t, LOCALE[lang])}</dd>
-            </div>
-          </dl>
         </div>
         <div className="relative">
           <HomeGlobe />

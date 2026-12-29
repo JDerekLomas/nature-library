@@ -55,7 +55,13 @@ export interface Tracked {
 export interface Face {
   img: string;
   attribution: string;
+  /** where the picture comes from: iNaturalist, Wikimedia Commons, or a GBIF occurrence record */
+  src?: "inaturalist" | "commons" | "gbif";
   inat?: number;
+  /** the picture's own page, where the source has one */
+  link?: string;
+  /** a museum specimen, not a living animal */
+  specimen?: boolean;
 }
 
 const reg = registerData as unknown as { built: string; sources: Record<string, Source>; species: Migrant[] };
@@ -63,6 +69,11 @@ export const SOURCES = reg.sources;
 export const MIGRANTS = reg.species;
 export const FACES = facesData as unknown as Record<string, Face>;
 export const FAR_KM = 500;
+/** A species' picture: filed under the page's slug, or under the slug of its track file. */
+export const faceOf = (page: string, trackSlug?: string | null): Face | undefined => FACES[page] ?? (trackSlug ? FACES[trackSlug] : undefined);
+/** The same picture at list-row size. Each source serves sizes by address. */
+export const smallFace = (img: string) =>
+  img.replace(/\/large\.(\w+)$/, "/small.$1").replace("/1280px-", "/330px-").replace("/image/cache/1024x/", "/image/cache/330x/");
 
 const LINKS = linksData as Record<string, string | null>;
 const bySlug = new Map(MIGRANTS.map((m) => [m.slug, m]));

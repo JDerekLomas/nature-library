@@ -1,0 +1,66 @@
+[
+ {
+  "key": "zenodo-5575189",
+  "record": 5575189,
+  "file": "south_african_white_shark_ARGOS_tracks.csv",
+  "species": "Carcharodon carcharias",
+  "tag": "argos",
+  "why_tag": "record: SPOT5 transmitters, locations via Argos",
+  "cols": {
+   "id": "DeployID",
+   "ts": "date",
+   "lat": "latitude",
+   "lon": "longitude",
+   "lc": "quality"
+  },
+  "dates": "ymd",
+  "lc_keep": [
+   "3",
+   "2",
+   "1"
+  ],
+  "note": "the table is raw Argos output with no plausibility flag; read whole it gave sharks in mid-Atlantic and gulls in Siberia within days. Only fixes of Argos location class 3, 2 or 1 (stated error under 1,500 m) are read."
+ },
+ {
+  "key": "dryad-tqjq2bw2c",
+  "record": 6617267,
+  "file": "Locations_3species_West-East_Greenland.csv",
+  "delimiter": ";",
+  "species_col": "species",
+  "species_map": {
+   "Bel": "Delphinapterus leucas",
+   "Nar": "Monodon monoceros",
+   "Bw": "Balaena mysticetus",
+   "Bow": "Balaena mysticetus"
+  },
+  "tag": "argos",
+  "why_tag": "readme: each row is one Argos location for one animal (filtered individual tracks)",
+  "cols": {
+   "id": "id",
+   "ts": "dateTime",
+   "lat": "lat",
+   "lon": "lon"
+  },
+  "dates": "dmy"
+ },
+ {
+  "key": "dryad-5tb2rbp76",
+  "record": 7114688,
+  "file": "wildebeest_env_data.csv",
+  "species": "Connochaetes taurinus",
+  "tag": "gps",
+  "why_tag": "readme: GPS locations of wildebeest tracked in the Serengeti between 1999 and 2016",
+  "cols": {
+   "id": "AID",
+   "ts": "Date",
+   "x": "x",
+   "y": "y"
+  },
+  "dates": "mdy",
+  "utm": {
+   "zone": 36,
+   "south": true
+  },
+  "note": "positions are given as UTM eastings and northings; the readme does not name the zone. Zone 36 south (WGS84) is assumed, the only zone the Serengeti lies in, and the coordinates are converted to longitude and latitude."
+ }
+]

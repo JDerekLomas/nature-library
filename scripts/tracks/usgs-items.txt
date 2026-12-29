@@ -1,0 +1,38 @@
+# U.S. Geological Survey tracking data releases on ScienceBase (item id), each marked CC0 on its record.
+# Alaska Science Center "Tracking Data for ..." series and related releases. Read by 08_process_usgs.py.
+66f97becd34ec4a45157a703  # Bar-tailed Godwits (Alaska - New Zealand birds among them), Argos
+5d4473cde4b01d82ce8dbbb0  # Marbled Godwit, Argos
+66fadd57d34e6d68f514c55b  # Whimbrels, Argos
+66fb3cb4d34e6d68f515c401  # Long-billed Curlews, Argos
+652edf43d34edd15305a9aa2  # Buff-breasted Sandpipers, Argos and GPS
+66159fb5d34e7eb9eb7d5562  # Lesser Yellowlegs (U.S. Fish and Wildlife Service), Argos GPS
+5e4f083be4b0ff554f70cca5  # Pacific Loons, Argos
+5e4f05b9e4b0ff554f70cc88  # Red-throated Loons, Argos
+5de6f04de4b02caea0eaeecd  # Yellow-billed Loons, Argos
+5e794c20e4b01d509270e67f  # Black Scoters, Argos
+5e78fa06e4b01d509270e4e2  # Surf Scoters, Argos
+5d8a48e7e4b0c4f70d0ae636  # Blue-winged Teal, Argos
+5d8a516ce4b0c4f70d0ae6df  # Northern Pintails, Argos
+6701997cd34ec29b849b179a  # Emperor Geese, Argos (the light-level geolocator child is raw light data, not read)
+676b3a1ad34e3ce2f6084839  # Black Brant: VHF triangulation only; the geolocator child gives modelled positions (median with credible limits), not read
+5a441b1de4b0d05ee8bd6e0a  # Greater White-fronted Geese captured on the Arctic Coastal Plain, satellite telemetry
+5e346f0de4b0a79317db3bd1  # Tundra Swans, Argos
+670da462d34edd269209552e  # Whooper Swans, Argos
+5f21a8ca82cef313ed93ff7d  # Three large gull species and hybrids, Argos and GPS
+66f5b943d34e791ae5dfd32b  # Northern Fulmars, Argos
+67000b13d34e80be174ae8d9  # Common Murres, Argos
+66fc9b58d34edc655a853cb3  # Thick-billed Murres, Argos
+670060a7d34e80be174aeb7c  # Kittlitz's Murrelets, Argos
+670098d8d34e80be174aec51  # Tufted Puffins, Argos
+66fe21e0d34e5fcd6608fc2c  # Pelagic Cormorants, Argos
+66fda26ad34edc655a85f28b  # Red-faced Cormorants, Argos
+6713d72dd34e761f56feb4ed  # Pacific Walrus, Argos and GPS (zip)
+65d67114d34ec3e1801d2835 tag=gps  # Caribou: Fortymile, Nelchina and Denali herds, GPS collars
+57a282bae4b006cb45554249 tag=argos species=Ursus_maritimus  # Chukchi Sea polar bear locations 1985-1996, Argos
+5a94aeb7e4b069906068fd9b prefix=SB-bear-  # Southern Beaufort Sea female polar bears 1985-2015, Argos and GPS
+65b99666d34e18c6baf2c297  # Lesser Scaup (no licence statement on the record: logged as rejected)
+5b6cded4e4b0f5d578752dcf  # Seabirds breeding in the main Hawaiian Islands (authors ask to be contacted; no licence: logged as rejected)
+625eef59d34e85fa62b7f891  # Post-nesting green turtles, north-west Florida (state-space model output, no licence: logged as rejected)
+59710ed2e4b0d1f9f065c3cf  # Brown Pelican, Gulf of Mexico (authors ask to be contacted; no licence: logged as rejected)
+67ae5070d34e3f09c0e0f2dc  # Alaska Landbird Program migratory tracking collection (no licence statement: logged as rejected)
+663ac815d34e77890839b2c3  # Alaska Shorebird Migration Tracking Study (no licence statement: logged as rejected)

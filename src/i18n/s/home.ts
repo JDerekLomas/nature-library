@@ -3,11 +3,6 @@ export const en = {
   titleLines: ["The Nature", "Library"],
   intro:
     "Every plant, animal and fungus that people have recorded, on one turning planet. Read each one as the old herbalists did, by what it can heal, feed or poison, and as naturalists do now, by where it lives and what it is kin to.",
-  speciesNamed: "Species named",
-  recordsOnGlobe: "Records on the globe",
-  fieldPhotos: "Field photographs",
-  million: "million",
-  billion: "billion",
   holdings: "The holdings",
   register: "Accession register",
   ledger: [
@@ -117,11 +112,6 @@ export const es: typeof en = {
   titleLines: ["La Biblioteca de", "la Naturaleza"],
   intro:
     "Cada planta, animal y hongo que la gente ha registrado, sobre un solo planeta que gira. Lee cada uno como lo hacían los viejos herbolarios, por lo que puede curar, alimentar o envenenar, y como lo hacen hoy los naturalistas, por dónde vive y con quién está emparentado.",
-  speciesNamed: "Especies con nombre",
-  recordsOnGlobe: "Registros en el globo",
-  fieldPhotos: "Fotografías de campo",
-  million: "millones",
-  billion: "mil millones",
   holdings: "Los fondos",
   register: "Registro de entradas",
   ledger: [

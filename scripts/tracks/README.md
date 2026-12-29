@@ -2,13 +2,13 @@
 
 Real journeys of tagged animals for the Migrations room, taken from openly licensed tracking datasets. One JSON file per species in `public/migrations/tracks/`, an index in `data/migrations/tracks-index.json`. Every point is a fix published in the cited dataset, thinned and cleaned as described below; nothing is drawn or modelled, and no point is added. The one exception to "as published" is light-level geolocator tracks, whose positions are five-day running medians of the published fixes (marked `smoothed`).
 
-Built 2026-12-12: 247 species, 1493 individuals (birds 159 species / 1035 individuals, fishes 34 species / 165 individuals, mammals 46 species / 236 individuals, other 1 species / 1 individuals, reptiles 7 species / 56 individuals).
+Built 2026-12-29: 272 species, 1704 individuals (birds 179 species / 1199 individuals, fishes 34 species / 172 individuals, mammals 51 species / 276 individuals, other 1 species / 1 individuals, reptiles 7 species / 56 individuals).
 
 This file is written by `07_readme.py` from the logs in `cache/`; the hand-written notes come from `notes.md`.
 
 ## Rerun
 
-Python 3.9+ and curl; no other dependencies. Movebank, Zenodo and OBIS files are streamed through curl and reduced on the fly, never stored; a GBIF Darwin Core archive is downloaded to `data/raw/tracks/`, read and deleted. Small per-dataset results go to `data/raw/tracks/parts/` (gitignored); `05_build.py` needs them, so keep them until the build is final.
+Python 3.9+ and curl; no other dependencies. Movebank, Zenodo and OBIS files are streamed through curl and reduced on the fly, never stored; USGS ScienceBase and single Zenodo / Dryad tables are streamed the same way; a GBIF Darwin Core archive (and a zipped USGS table) is downloaded to `data/raw/tracks/`, read and deleted. Small per-dataset results go to `data/raw/tracks/parts/` (gitignored); `05_build.py` needs them, so keep them until the build is final.
 
 ```sh
 cd scripts/tracks
@@ -21,7 +21,10 @@ python3 04a_list_obis.py          # tracking datasets in OBIS (cache/obis-datase
 python3 04_process_obis.py        # read them
 python3 04b_obis_tags.py          # tag type from the OBIS abstract where the title gives none (cache/obis-tags.json)
 python3 03a_list_gbif.py          # tracking datasets on GBIF (cache/gbif-datasets.json)
+python3 03c_list_gbif_tracking.py # GBIF datasets in the category Tracking: licence, organism ids (cache/gbif-tracking.json)
 python3 03b_process_gbif.py <dataset keys>   # read named GBIF datasets (gbif-datasets.txt)
+python3 08_process_usgs.py        # USGS tracking data releases on ScienceBase (usgs-items.txt)
+python3 09_process_files.py       # single tables on Zenodo / Dryad (extra-datasets.json)
 python3 05_build.py               # clean, pick individuals, write one file per species + index (asks GBIF for latitude bands, cached)
 python3 06_check.py               # contract and cleaning-rule checker
 python3 07_readme.py              # this file
@@ -71,9 +74,11 @@ Up to 8 individuals per species are written, ranked by greatest distance between
 - **Movebank public API**. `direct-read?entity_type=study` answers 401 without a login, so studies cannot be listed or their licence checked. Not used.
 - **Zenodo**: the INBO / LifeWatch bird tracking series (community `oscibio`), Movebank-format `csv.gz`, CC0. Worked; the record ids read are in `zenodo-records.txt`. The multi-gigabyte gull and oystercatcher colony datasets were left out, the species being covered by smaller records.
 - **OBIS** (api.obis.org v3). Worked. All 7,274 datasets were listed and those with tracking words in the title kept (`04a_list_obis.py`); a dataset is usable when its occurrence records carry an `organismID`. Read 10,000 records a request with a field list; a dataset is read up to 100,000 records (OBIS pages in id order, which is random with respect to animal and time, so a capped read is an even sample). The SCAR Retrospective Analysis of Antarctic Tracking Data (standardised version, CC BY 4.0) has no `organismID`; the individual is the first part of `occurrenceID` and the device is in `samplingProtocol`; it was read whole. Dataset paging uses `skip`, not `offset`; `eventid` is not a working filter.
-- **GBIF**. The occurrence API returns about 5 KB a record and was too slow here for whole datasets; the datasets named in `gbif-datasets.txt` were read from their Darwin Core archives instead. `03a_list_gbif.py` only searches titles; its facet pass (which datasets carry organism ids) was stopped before it finished.
+- **GBIF**. The occurrence API returns about 5 KB a record and was too slow here for whole datasets; the datasets named in `gbif-datasets.txt` were read from their Darwin Core archives instead. `03a_list_gbif.py` only searches titles; its facet pass (which datasets carry organism ids) was stopped before it finished. Second pass (2026-12-29, `03c_list_gbif_tracking.py`): GBIF now files datasets under a category, and the category "Tracking" was listed whole; those with an open licence that OBIS does not also serve were checked for an `organismID` on the records (`cache/gbif-tracking.json`), and what that found is said under "Second round" below.
 - **Australian Antarctic Data Centre** direct download of the Antarctic tracking data: the portal is a JavaScript application with no plain file link found; the same data were read through OBIS.
-- **Dryad / other Zenodo records**: not searched systematically.
+- **USGS ScienceBase** (sciencebase.gov catalog, JSON). Worked; second round, 2026-12-29 (`08_process_usgs.py`, items in `usgs-items.txt`). The Alaska Science Center "Tracking Data for ..." series gives one CSV of Argos or GPS fixes per species, each row with the animal, a plausibility flag from the publisher's own filter (Douglas Argos Filter: 0 plausible, 1 implausible) and whether the animal was alive, dead or had shed its tag. Only rows flagged plausible and alive are read. Every record used states "Creative Commons Zero v1.0 (CC0-1.0) Universal public domain dedication" in its rights field; a record with no such statement is rejected even though it is a US Government release (Lesser Scaup; the Alaska landbird and shorebird collections; green turtles of north-west Florida; Hawaiian seabirds and Gulf of Mexico brown pelicans, whose authors ask to be contacted before use). The "Raw Data" children are not read (same fixes without the flags). Not read because the positions are modelled or are not fixes: the Black Brant light-level geolocator child (positions given as a median with credible limits), the Emperor Goose geolocator child (a zip of light-level data, not opened), the polar bear CTCRW releases (random-walk model output), the walrus state-space model output, and the goose migration-altitude table (its rows repeat each fix by altitude band with a used/available mark; not pursued). The Black Brant VHF table did not have the animal, time and position columns the reader looks for and was not pursued (radio triangulation around one lagoon). The 2014 polar bear release and the ear-tag release were left out: the 1985-2015 release covers the same subpopulation.
+- **Zenodo and Dryad, single tables** (`09_process_files.py`, tables named in `extra-datasets.json`). Searched by species and keyword through the Zenodo and Dryad search APIs (Dryad datasets are mirrored as Zenodo records, where the files were read). Used: white sharks of the south-west Indian Ocean (CC BY 4.0), beluga, narwhal and bowhead whale off Greenland (CC0), Serengeti wildebeest (CC0). The licence is read from the record at run time. Looked at and not used: see "Set aside" and "Second round".
+- **US Animal Telemetry Network** (portal.atn.ioos.us). The portal is a JavaScript application with no plain listing or file links found. Its deployments reach OBIS, where they were read in the first round; nothing was taken from the portal itself.
 
 ## Known limits
 
@@ -86,13 +91,30 @@ Up to 8 individuals per species are written, ranked by greatest distance between
 - Many files are of animals that move but do not migrate (deer, carnivores, some vultures and ducks with a greatest distance of 50 to 300 km). They pass the 50 km rule and are kept; `maxKm` in the index tells them apart.
 - Tracks of released, rehabilitated or translocated animals are not separated from wild ones.
 
+## Second round (2026-12-29)
+
+Aim: famous migrants that were missing or thin. What the round added is in the tables below (USGS ScienceBase, three Zenodo / Dryad tables, one Movebank package left unread before). Notes on it:
+
+- **Bar-tailed godwit.** The file now holds Alaska - New Zealand birds (*Limosa lapponica baueri*, E7 among them) and Siberia - Australia birds (*menzbieri*) from the USGS release; they outrank the earlier Australian stop-site dataset, which is listed under "read and not used".
+- **Laysan and black-footed albatrosses** come from two OBIS-SEAMAP datasets of birds tracked from Tern Island in 1998 and 1999 (CC BY-NC), found by listing GBIF's "Tracking" category; the OBIS title search of the first round had missed them because their titles carry no tracking word. They were added to the OBIS list by id (`04a_list_obis.py --ids`) and read through OBIS, because the archive host GBIF points to (ipt.env.duke.edu) did not answer. These are breeding birds on feeding trips from the colony, not a seasonal migration, though the trips reach the Aleutians and California. The identifiers (302, 513, 552 ...) are taken to be one bird each within a season; this was not checked against the publications. The larger TOPP dataset of the same colony is left out by hand: see "Tracks left out by hand".
+- **A Movebank package set aside as modelled.** "Suite of simple metrics reveals common movement syndromes across vertebrate taxa" (northern elephant seal, California sea lion, springbok and others) was read in this round and then removed: its readme says the tracks were resampled to one hour and the Argos data smoothed with a state-space model. It is now refused by `02_process_mdr.py` (`MODELLED`). The first round had never read it, so nothing already published came from it.
+- **Raw Argos tables with no filter of the publisher's** (the white sharks). Read whole, the table gave sharks in mid-Atlantic within a week: mirror-image and other gross Argos errors that the speed rules do not catch, because a few thousand kilometres in a week is not too fast. Only fixes of location class 3, 2 or 1 are read from such a table (`lc_keep` in `extra-datasets.json`). This is stricter than the general rule, which keeps every class but Z, and it thins the tracks: some sharks are left with a dozen fixes. One shark (Kathryn) has three class 1-3 fixes over 17 days near 7 S 70 E, close to the Chagos Archipelago, before returning to Madagascar; this was not checked against the publication.
+- **Ivory gull** (Dryad doi:10.5061/dryad.539m2, CC0) was read and then left out: even with classes 3, 2, 1 only, three of the twelve birds jump two to three thousand kilometres and back within days. The table is raw Argos output.
+- **Serengeti wildebeest** positions are published as UTM eastings and northings without naming the zone. Zone 36 south on WGS84 is assumed, the only zone the Serengeti lies in; the converted tracks run from the Ngorongoro plains to the Mara, as they should. If the original datum was Arc 1960 the positions are off by up to a few hundred metres.
+- **Caribou** timestamps are Alaska local time, so the "first fix of the day" is of the local day. The herds (Nelchina, Fortymile, Denali) move a few hundred kilometres; the long barren-ground migrations (Western Arctic, Porcupine) are not in an open dataset found here.
+- **Polar bear** animals of the Southern Beaufort release are numbered 1, 2, 3 ... in the table and carry the prefix `SB-bear-` here.
+- **Pacific loon, bowhead, narwhal**: the tags or the published tables cover part of the year, so a track can step several hundred kilometres across a gap of months.
+- **Not found with an open licence and real fixes**: any insect (monarch, painted lady, green darner, hawkmoths: no open dataset of tracked individuals turned up in the Zenodo and Dryad searches; a track of one night could not pass the ten-days rule in any case), bluefin tunas (the one open dataset found gives model estimates), gray whale, saiga, eels at sea, common swift (one record under the Open Database Licence, which is not on the list of licences used), northern elephant seal (the one open Movebank package is modelled; the OBIS and GBIF datasets are cell summaries or carry no animal identifier).
+- **Red knot** stays thin: the Movebank package on Kiawah and Seabrook islands holds radio detections without coordinates.
+- **Duplicates seen while checking, from the first round, not changed**: three king eiders appear twice in `somateria-spectabilis.json`, once from the Movebank package and once from the OBIS dataset of the same study (the animal ids differ, so the build does not see they are the same).
+
 ## What the cleaning removed in this build
 
-Without the build-stage rules the files would hold 255 species, 1604 tracks, 262239 fixes; with them 247 species, 1493 tracks, 241916 fixes. Fixes dropped from the written tracks: equinox 17695, range 576, speed 363. 309 geolocator tracks carry running-median positions. 133 candidate tracks fell under 10 fixes.
+Without the build-stage rules the files would hold 280 species, 1814 tracks, 294442 fixes; with them 272 species, 1704 tracks, 274194 fixes. Fixes dropped from the written tracks: equinox 17609, range 576, speed 382. 308 geolocator tracks carry running-median positions. 132 candidate tracks fell under 10 fixes.
 
 The range rule was applied to every geolocator species.
 
-Species whose greatest distance changed by more than 20%: *Anas platyrhynchos* 390 to 300 km; *Anguilla anguilla* 2030 to 240 km; *Carcharhinus leucas* 2250 to 910 km; *Carcharodon carcharias* 1420 to 450 km; *Elaenia albiceps* 19560 to 6510 km; *Fratercula arctica* 14260 to 3870 km; *Fregata magnificens* 890 to 240 km; *Gadus morhua* 5570 to 760 km; *Lanius collurio* 17260 to 10370 km; *Oenanthe oenanthe* 7480 to 5580 km; *Oncorhynchus kisutch* 780 to 200 km; *Oncorhynchus mykiss* 470 to 330 km; *Oncorhynchus nerka* 860 to 420 km; *Oncorhynchus tshawytscha* 2300 to 270 km; *Phylloscopus sibillatrix* 18070 to 6030 km; *Prionace glauca* 1120 to 220 km; *Protonotaria citrea* 12570 to 5890 km; *Rallus aquaticus* 16170 to 5840 km; *Salmo salar* 1570 to 860 km; *Saxicola rubetra* 13600 to 8960 km; *Scomber scombrus* 2690 to 830 km.
+Species whose greatest distance changed by more than 20%: *Anas platyrhynchos* 390 to 300 km; *Anguilla anguilla* 2030 to 240 km; *Carcharhinus leucas* 2250 to 910 km; *Elaenia albiceps* 19560 to 6510 km; *Fratercula arctica* 14260 to 3870 km; *Fregata magnificens* 890 to 240 km; *Gadus morhua* 5570 to 760 km; *Lanius collurio* 17260 to 10370 km; *Oenanthe oenanthe* 7480 to 5580 km; *Oncorhynchus kisutch* 780 to 200 km; *Oncorhynchus mykiss* 470 to 330 km; *Oncorhynchus nerka* 860 to 420 km; *Oncorhynchus tshawytscha* 2300 to 270 km; *Phylloscopus sibillatrix* 18070 to 6030 km; *Prionace glauca* 1120 to 220 km; *Protonotaria citrea* 12570 to 5890 km; *Rallus aquaticus* 16170 to 5840 km; *Salmo salar* 1570 to 860 km; *Saxicola rubetra* 13600 to 8960 km; *Scomber scombrus* 2690 to 830 km.
 
 Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*, *Eidolon helvum*, *Steatornis caripensis*, *Sula dactylatra*, *Sula leucogaster*, *Sylvia atricapilla*, *Xiphias gladius*.
 
@@ -105,6 +127,8 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 - /ACADIA Minas Passage of the Bay of Fundy fish Acoustic Telemetry — individuals NSP-1089107, NSP-1089105: striped bass reported from north-east Newfoundland and back in the Bay of Fundy two days later.
 - *Coregonus huntsmani*, any dataset — all individuals: Atlantic whitefish, critically endangered and confined to one Nova Scotia river system; its one long track is a detection in Rhode Island, taken as another study's tag.
 - IMOS - Animal Tracking Facility - Acoustic Tracking - Quality Controlled Detections — all individuals: the only individual identifier is the transmitter code, which is reused: fishes, a freshwater bass and a nautilus among them, appear to cross Australia within days.
+- Tracking Data for Pacific Walrus — individuals 94: last heard in the Bering Sea in January 2003, then five fixes nine months later in Avacha Bay, Kamchatka, south of the walrus's range and all at one spot: taken as a tag brought ashore, though the publisher marks it alive.
+- TOPP Albatrosses 2002-06 — all individuals: each bird carried a tag for one trip, but the identifier on the records is reused: several identifiers run over two breeding seasons, so one track would join two birds. The Tern Island datasets of 1998 and 1999 cover the same two species.
 
 ## Tag types ruled by hand
 
@@ -127,18 +151,18 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Acipenser oxyrinchus* | Atlantic Sturgeon | [Large Scale Movements of Sturgeon in the St. Lawrence River System](https://doi.org/10.14286/wvoglt) | CC BY 4.0 | 8 |
 | *Aegypius monachus* | Cinereous Vulture | [BirdMap Data - GPS tracking of Storks, Cranes and birds of prey, breeding in Northern and Eastern Europe](https://doi.org/10.15468/vnwmrx) | CC BY-NC 4.0 | 1 |
 | *Ammodramus savannarum* | Grasshopper Sparrow | [Data from: Migratory patterns and connectivity of two North American grassland bird species [grasshopper sparrows]](https://doi.org/10.5441/001/1.c6b47s0r) | CC0 | 8 |
-| *Anas acuta* | Northern Pintail | [Data from: As the duck flies: estimating the dispersal of low-pathogenic avian influenza viruses by migrating mallards](https://doi.org/10.5441/001/1.3fv21n7m) | CC0 | 1 |
+| *Anas acuta* | Northern Pintail | [Tracking Data for Northern Pintails (Anas acuta)](https://doi.org/10.5066/P90A6HW3) | CC0 | 8 |
 | *Anas crecca* | Eurasian Teal | [Data from: Study "Eurasian teal, Giunchi, Italy"](https://doi.org/10.5441/001/1.250) | CC0 | 8 |
 | *Anas platyrhynchos* | Mallard | [Data from: As the duck flies: estimating the dispersal of low-pathogenic avian influenza viruses by migrating mallards](https://doi.org/10.5441/001/1.3fv21n7m) | CC0 | 4 |
 | *Anas platyrhynchos* | Mallard | [Data from: Tracking domestic ducks: a novel approach for documenting poultry market chains in the context of avian influenza transmission](https://doi.org/10.5441/001/1.38f467s7) | CC0 | 1 |
 | *Anastomus oscitans* | Asian Openbill | [Data from: Satellite telemetry tracks flyways of Asian Openbill storks in relation to H5N1 avian influenza spread and ecological change](https://doi.org/10.5441/001/1.1j802v05) | CC0 | 5 |
 | *Anguilla anguilla* | European Eel | [2013_ALBERTKANAAL - Acoustic telemetry data for European eel (Anguilla anguilla) and hatched Salmon (Salmo salar) in the Albert canal (Belgi](https://doi.org/10.14284/431) | CC0 | 7 |
 | *Anguilla anguilla* | European Eel | [2012_LEOPOLDKANAAL - Acoustic telemetry data for European eel (Anguilla anguilla) in a polder area in Flanders (Belgium)](https://doi.org/10.14284/428) | CC0 | 1 |
-| *Anser albifrons* | Greater White-fronted Goose | [Data from: Flyway connectivity and exchange primarily driven by moult migration in geese [Pannonic population]](https://doi.org/10.5441/001/1.46b0mq21) | CC0 | 6 |
-| *Anser albifrons* | Greater White-fronted Goose | [Data from: Towards a new understanding of migration timing: slower spring than autumn migration in geese reflects different decision rules f](https://doi.org/10.5441/001/1.31c2v92f) | CC0 | 1 |
-| *Anser albifrons* | Greater White-fronted Goose | [Data from: A periodic Markov model to formalise animal migration on a network [white-fronted goose data]](https://doi.org/10.5441/001/1.kk38017f) | CC0 | 1 |
+| *Anser albifrons* | Greater White-fronted Goose | [Satellite Telemetry Data for Greater White-fronted Geese (Anser albifrons) Captured on the Arctic Coastal Plain of Alaska, 2013-2017](https://doi.org/10.5066/F7CV4GX2) | CC0 | 4 |
+| *Anser albifrons* | Greater White-fronted Goose | [Data from: Flyway connectivity and exchange primarily driven by moult migration in geese [Pannonic population]](https://doi.org/10.5441/001/1.46b0mq21) | CC0 | 4 |
 | *Anser brachyrhynchus* | Pink-footed Goose | [Data from: Foraging behaviour and fuel accumulation of capital breeders during spring migration as derived from a combination of satellite- ](https://doi.org/10.5441/001/1.s9s86319) | CC BY 4.0 | 8 |
 | *Anser caerulescens* | Snow Goose | [Data from: Study "Greater snow goose migration" [part]](https://doi.org/10.5441/001/1.707) | CC BY-NC 4.0 | 1 |
+| *Anser canagicus* | Emperor Goose | [Tracking Data for Emperor Geese (Anser canagicus) (ver 2.0, April 2026)](https://doi.org/10.5066/P9GJQ6LF) | CC0 | 8 |
 | *Anser fabalis* | Bean Goose | [Data from: Birds of three worlds: moult migration to high Arctic expands a boreal‑temperate flyway to a third biome](https://doi.org/10.5441/001/1.22kk5126) | CC0 | 8 |
 | *Anthropoides virgo* | Demoiselle Crane | [Data from: Study "1000 Cranes. Russia. Transbaikalia."](https://doi.org/10.5441/001/1.592) | CC BY 4.0 | 3 |
 | *Anthropoides virgo* | Demoiselle Crane | [Data from: Study "1000 Cranes. Mongolia."](https://doi.org/10.5441/001/1.598) | CC BY-NC 4.0 | 3 |
@@ -159,6 +183,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Artemisiospiza nevadensis* | Sagebrush Sparrow | [Data from: Migratory, molting, and overwintering strategies of sagebrush-associated songbirds are diverse and flexible](https://doi.org/https://doi.org/10.5441/001/1.749) | CC0 | 8 |
 | *Asio flammeus* | Short-eared Owl | [BOP_RODENT - Rodent specialized birds of prey (Circus, Asio, Buteo) in Flanders (Belgium)](https://doi.org/10.5281/zenodo.23340023) | CC0 | 5 |
 | *Asio flammeus* | Short-eared Owl | [Data from: New York State bald eagle report 2010](https://doi.org/10.5441/001/1.s65q50j0) | CC0 | 3 |
+| *Balaena mysticetus* | Bowhead Whale | [Future seasonal changes in habitat for Arctic whales during predicted ocean warming](https://doi.org/10.5061/dryad.tqjq2bw2c) | CC0 | 8 |
 | *Balaenoptera borealis* | Sei Whale | [Long-Distance Movement of a Sei Whale in the North Atlantic, 2005](https://doi.org/10.82144/23db2128) | CC BY 4.0 | 1 |
 | *Balaenoptera musculus* | Blue Whale | [Data from: Behavioural estimation of blue whale movements in the Northeast Pacific from state-space model analysis of satellite tracks](https://doi.org/10.5441/001/1.5ph88fk2) | CC0 | 8 |
 | *Balaenoptera physalus* | Fin Whale | [Data from: Fin whale movements in the Gulf of California, Mexico, from satellite telemetry](https://doi.org/10.5441/001/1.65h5s5p2) | CC0 | 4 |
@@ -166,6 +191,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Balaenoptera physalus* | Fin Whale | [Data from: Scales of blue and fin whale feeding behavior off California, USA, with implications for prey patchiness](https://doi.org/10.5441/001/1.47h576f2) | CC0 | 1 |
 | *Bartramia longicauda* | Upland Sandpiper | [Data from: Migration patterns of upland sandpipers in the western hemisphere](https://doi.org/10.5441/001/1.3pt25757) | CC0 | 8 |
 | *Botaurus stellaris* | Eurasian Bittern | [BirdMap Data - GPS tracking of Storks, Cranes and birds of prey, breeding in Northern and Eastern Europe](https://doi.org/10.15468/vnwmrx) | CC BY-NC 4.0 | 8 |
+| *Brachyramphus brevirostris* | Kittlitz's Murrelet | [Tracking Data for Kittlitz's Murrelets (Brachyramphus brevirostris)](https://doi.org/10.5066/P9MMVP9I) | CC0 | 8 |
 | *Brachyramphus marmoratus* | Marbled Murrelet | [Data from: Study "Marbled Murrelet satellite tracking data from British Columbia, Canada 2014-2016"](https://doi.org/10.5441/001/1.j0d889f0) | CC0 | 3 |
 | *Brachyramphus marmoratus* | Marbled Murrelet | [Data from: Study "Marbled Murrelets at Clayoquot Sound, British Columbia, Canada (2000-2002)"](https://doi.org/10.5441/001/1.kg210889) | CC0 | 5 |
 | *Branta leucopsis* | Barnacle Goose | [Data from: Forecasting spring from afar? Timing of migration and predictability of phenology along different migration routes of an avian he](https://doi.org/10.5441/001/1.ps244r11) | CC0 | 8 |
@@ -178,6 +204,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Calidris ferruginea* | Curlew Sandpiper | [Tracking Red-necked stints (Calidris ruficollis) and Curlew sandpipers (Calidris ferruginea)  along the  East Asian-Australasian Flyway (EAA](https://obis.org/dataset/f47b3e69-0124-4fb8-b6fd-a655dd2c935a) | CC BY-NC 4.0 | 1 |
 | *Calidris ruficollis* | Red-necked Stint | [Data from: Migration strategy as an indicator of resilience to change in two shorebird species with contrasting population trajectories [red](https://doi.org/10.5441/001/1.s07tk38d) | CC0 | 6 |
 | *Calidris ruficollis* | Red-necked Stint | [Tracking Red-necked stints (Calidris ruficollis) and Curlew sandpipers (Calidris ferruginea)  along the  East Asian-Australasian Flyway (EAA](https://obis.org/dataset/f47b3e69-0124-4fb8-b6fd-a655dd2c935a) | CC BY-NC 4.0 | 2 |
+| *Calidris subruficollis* | Buff-breasted Sandpiper | [Tracking Data for Buff-breasted Sandpipers (Calidris subruficollis)](https://doi.org/10.5066/P9TYMUID) | CC0 | 8 |
 | *Calidris tenuirostris* | Great Knot | [Location of  stopping sites from satellite tracking of 32 Great Knots (Calidris tenuirostris)  in the East Asian–Australasian Flyway (EAAF).](https://obis.org/dataset/f4b07adc-cd2a-4b82-89d4-acb8155e2115) | CC0 | 5 |
 | *Calonectris diomedea* | Scopoli's Shearwater | [Data from: Pre-laying movements of male and female Scopoli's Shearwaters Calonectris diomedea in the Central Mediterranean](https://doi.org/https://doi.org/10.5441/001/1.734) | CC BY-NC 4.0 | 7 |
 | *Calonectris diomedea* | Scopoli's Shearwater | [Data from: Olfaction and topography, but not magnetic cues, control navigation in a pelagic seabird: displacements with shearwaters in the M](https://doi.org/10.5441/001/1.tc76g560) | CC BY-NC 4.0 | 1 |
@@ -192,11 +219,11 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Carcharhinus leucas* | Bull Shark | [Ponta do Ouro zambezi shark tracking](https://doi.org/10.14286/sjgvzw) | CC BY 4.0 | 6 |
 | *Carcharhinus leucas* | Bull Shark | [BTSNP Tags and Array- Natal philopatry in blacktip sharks](https://obis.org/dataset/c5e06e5d-7775-4df2-a24f-18babe51fc28) | CC BY 4.0 | 2 |
 | *Carcharhinus limbatus* | Blacktip Shark | [BTSNP Tags and Array- Natal philopatry in blacktip sharks](https://obis.org/dataset/c5e06e5d-7775-4df2-a24f-18babe51fc28) | CC BY 4.0 | 8 |
-| *Carcharodon carcharias* | Great White Shark | [Shark Spotters shark tracking](https://doi.org/10.14286/mxy7zz) | CC BY 4.0 | 1 |
+| *Carcharodon carcharias* | Great White Shark | [Satellite tracking data of white sharks in the southwest Indian Ocean (2012-2014)](https://doi.org/10.5281/zenodo.5575189) | CC BY 4.0 | 8 |
 | *Caretta caretta* | Loggerhead Sea Turtle | [NMFS Turtle Tracking](https://doi.org/10.82144/a625ffd3) | CC BY-NC 4.0 | 7 |
 | *Caretta caretta* | Loggerhead Sea Turtle | [Data from: Latitudinal cline in the ratio of foraging dichotomy in the North Pacific population of loggerhead turtles revealed a priority co](https://doi.org/10.5441/001/1.m3c90703) | CC0 | 1 |
 | *Carpodacus erythrinus* | Common Rosefinch | [Data from: The Indo-European Flyway: opportunities and constraints reflected by common rosefinches breeding across Europe](https://doi.org/10.5441/001/1.034jj41h) | CC0 | 8 |
-| *Cathartes aura* | Turkey Vulture | [Data from: Environmental drivers of variability in the movement ecology of turkey vultures (Cathartes aura) in North and South America](https://doi.org/10.5441/001/1.46ft1k05) | CC0 | 2 |
+| *Cathartes aura* | Turkey Vulture | [Data from: Wing size but not wing shape is related to migratory behavior in a soaring bird](https://doi.org/10.5441/001/1.37r2b884) | CC0 | 8 |
 | *Cathartes melambrotus* | Greater Yellow-headed Vulture | [Data from: Scouts vs usurpers: alternative foraging strategies facilitate coexistence between Neotropical cathartid vultures](https://doi.org/10.5441/001/1.320) | CC0 | 4 |
 | *Cerorhinca monocerata* | Rhinoceros Auklet | [Data from: Study "Rhinoceros Auklet North American Pacific Coast (GLS)"](https://doi.org/10.5441/001/1.618) | CC BY-NC 4.0 | 8 |
 | *Cervus elaphus* | Red Deer | [Data from: A multi-scale test of the forage maturation hypothesis in a partially migratory ungulate population](https://doi.org/10.5441/001/1.k8s2g5v7) | CC0 | 8 |
@@ -216,13 +243,16 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Circus pygargus* | Montagu's Harrier | [Data from: Migratory connectivity and population specific migration routes in a long-distance migratory bird](https://doi.org/10.5441/001/1.tb272jc1) | CC0 | 8 |
 | *Clangula hyemalis* | Long-tailed Duck | [Data from: Movement of long-tailed ducks marked on the Yukon-Kuskokwim Delta, Alaska 1998-2000 (data from Petersen et al. 2003)](https://doi.org/10.5441/001/1.1rc3hj8d) | CC0 | 8 |
 | *Clupea harengus* | Atlantic Herring | [Quoddy Region Pelagics Telemetry](https://obis.org/dataset/a390823a-2a59-4680-9f42-c34af84eeae8) | CC BY 4.0 | 4 |
-| *Connochaetes taurinus* | Blue Wildebeest | [Data from: Comparison of movement strategies of three populations of white-bearded wildebeest](https://doi.org/10.5441/001/1.h0t27719) | CC0 | 8 |
+| *Connochaetes taurinus* | Blue Wildebeest | [Data for: Inferring spatially-varying animal movement characteristics using a hierarchical continuous-time velocity model](https://doi.org/10.5061/dryad.5tb2rbp76) | CC0 | 8 |
+| *Coragyps atratus* | Black Vulture | [Data from: Wing size but not wing shape is related to migratory behavior in a soaring bird](https://doi.org/10.5441/001/1.37r2b884) | CC0 | 2 |
 | *Crex crex* | Corn Crake | [CREX_VLAANDEREN - Corn crakes (Crex crex, Rallidae) in Flanders (Belgium)](https://doi.org/10.5281/zenodo.23097283) | CC0 | 4 |
 | *Crocodylus porosus* | Estuarine Crocodile | [Tracking saltwater crocodiles on the Wenlock River, Cape York, Queensland, Australia (2009 - 2016)](https://obis.org/dataset/432ed34a-7efd-4a5b-be77-d4719d68c391) | CC BY-NC 4.0 | 8 |
 | *Cuculus canorus* | Common Cuckoo | [Data from: Flying on their own wings: young and adult cuckoos respond similarly to long-distance displacement during migration](https://doi.org/10.5441/001/1.vk36vq82) | CC0 | 8 |
 | *Cuculus gularis* | African Cuckoo | [Data from: Intra-African movements of the African Cuckoo Cuculus gularis as revealed by satellite telemetry](https://doi.org/10.5441/001/1.b800b7c3) | CC0 | 3 |
-| *Cygnus columbianus* | Tundra Swan | [Data from: Less is more: on-board lossy compression of accelerometer data increases biologging capacity](https://doi.org/10.5441/001/1.8ms7mm80) | CC0 | 8 |
-| *Cygnus cygnus* | Whooper Swan | [Data from: Moulting sites of Latvian whooper swan Cygnus cygnus cygnets fitted with GPS-GSM transmitters](https://doi.org/10.5441/001/1.f89984gn) | CC0 | 7 |
+| *Cygnus columbianus* | Tundra Swan | [Tracking Data for Tundra Swans (Cygnus columbianus)](https://doi.org/10.5066/P9KBR79C) | CC0 | 8 |
+| *Cygnus cygnus* | Whooper Swan | [Tracking Data for Whooper Swans (Cygnus cygnus)](https://doi.org/10.5066/P9ELFTSV) | CC0 | 7 |
+| *Cygnus cygnus* | Whooper Swan | [Data from: Moulting sites of Latvian whooper swan Cygnus cygnus cygnets fitted with GPS-GSM transmitters](https://doi.org/10.5441/001/1.f89984gn) | CC0 | 1 |
+| *Delphinapterus leucas* | Beluga | [Future seasonal changes in habitat for Arctic whales during predicted ocean warming](https://doi.org/10.5061/dryad.tqjq2bw2c) | CC0 | 8 |
 | *Dermochelys coriacea* | Leatherback Sea Turtle | [Revealing migratory behaviour of South African leatherback turtles](https://doi.org/10.82144/cf4235bc) | CC BY-NC 4.0 | 5 |
 | *Dermochelys coriacea* | Leatherback Sea Turtle | [Leatherback Tracking in South Africa](https://doi.org/10.82144/e379e535) | CC BY 4.0 | 3 |
 | *Diomedea exulans* | Wandering Albatross | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
@@ -250,10 +280,15 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Falco tinnunculus* | Eurasian Kestrel | [Data from: Study "Migration routes of the Common Kestrel passing through Guiyang, China"](https://doi.org/10.5441/001/1.606) | CC0 | 1 |
 | *Ficedula hypoleuca* | European Pied Flycatcher | [Data from: Geolocators reveal variation and sex-specific differences in the migratory strategies of a long-distance migrant](https://doi.org/10.5441/001/1.1732qn7j) | CC0 | 6 |
 | *Fratercula arctica* | Atlantic Puffin | [Data from: Migratory movements of Atlantic puffins Fratercula arctica naumanni from High Arctic Greenland](https://doi.org/10.5441/001/1.nr8qv005) | CC0 | 8 |
+| *Fratercula cirrhata* | Tufted Puffin | [Tracking Data for Tufted Puffins (Fratercula cirrhata)](https://doi.org/10.5066/P9L9EIUI) | CC0 | 1 |
 | *Fregata magnificens* | Magnificent Frigatebird | [University of Liverpool seabird tracking in Anguilla 2012-2015](https://doi.org/10.82144/aef3a0fc) | CC BY-NC 4.0 | 3 |
+| *Fulmarus glacialis* | Northern Fulmar | [Tracking Data for Northern Fulmars (Fulmarus glacialis)](https://doi.org/10.5066/P992BR5E) | CC0 | 8 |
 | *Gadus morhua* | Atlantic Cod | [Estimation of Cod Movements in the Northern Gulf (3Pn, 4RS) in the Strait of Belle Isle](https://doi.org/10.14286/puocme) | CC BY 4.0 | 8 |
 | *Galeocerdo cuvier* | Tiger Shark | [WAMSI Node 3.2.1 - Diversity, abundance and habitat utilisation of sharks and rays, Ningaloo Marine Park, Western Australia (2007-2009) - tr](https://obis.org/dataset/2d66275a-72b3-49cf-bd5d-974a53477f20) | CC BY-NC 4.0 | 3 |
 | *Galeocerdo cuvier* | Tiger Shark | [Ponta do Ouro zambezi shark tracking](https://doi.org/10.14286/sjgvzw) | CC BY 4.0 | 5 |
+| *Gavia adamsii* | Yellow-billed Loon | [Tracking Data for Yellow-billed Loons (Gavia adamsii)](https://doi.org/10.5066/P9UKHJ22) | CC0 | 8 |
+| *Gavia pacifica* | Pacific Loon | [Tracking Data for Pacific Loons (Gavia pacifica)](https://doi.org/10.5066/P9NNN2XY) | CC0 | 8 |
+| *Gavia stellata* | Red-throated Loon | [Tracking Data for Red-throated Loons (Gavia stellata) (ver 2.0, February 2020)](https://doi.org/10.5066/F7TH8KVH) | CC0 | 8 |
 | *Gelochelidon nilotica* | Gull-billed Tern | [Data from: Satellite telemetry reveals strong fidelity to migration routes and wintering grounds for the gull-billed tern (Gelochelidon nilo](https://doi.org/10.5441/001/1.d73t7vt8) | CC0 | 6 |
 | *Globicephala macrorhynchus* | Short-finned Pilot Whale | [Short-finned pilot whale (Globicephala macrorhynchus) location data from a satellite telemetry tag (ptt id 85568) deployed in the Hawaiian I](https://obis.org/dataset/365e598d-e1ed-4265-bbbd-859985a00233) | CC0 | 1 |
 | *Grus americana* | Whooping Crane | [Data from: Ontogenetic shifts from social to experiential learning drive avian migration timing](https://doi.org/10.5441/001/1.t23vm852) | CC0 | 8 |
@@ -284,7 +319,9 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Larus argentatus* | European Herring Gull | [Data from: Study "Herring Gulls (Larus Argentatus); Gilchrist; East Bay Island, Canada"](https://doi.org/10.5441/001/1.1r1s4v8d) | CC0 | 8 |
 | *Larus armenicus* | Armenian Gull | [ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (Armenia)](https://doi.org/10.5281/zenodo.21391781) | CC0 | 8 |
 | *Larus fuscus* | Lesser Black-backed Gull | [Data from: True navigation in migrating gulls requires intact olfactory nerves](https://doi.org/10.5441/001/1.q986rc29) | CC0 | 8 |
-| *Larus hyperboreus* | Glaucous Gull | [Data from: First evidence of diverging migration and overwintering strategies in glaucous gulls (Larus hyperboreus) from the Canadian Arctic](https://doi.org/10.5441/001/1.tj948m64) | CC0 | 7 |
+| *Larus glaucescens* | Glaucous-winged Gull | [Tracking Data for Three Large-Bodied Gull Species and Hybrids (Larus spp.) (ver 2.0, March 2021)](https://doi.org/10.5066/P9FZ4OJW) | CC0 | 8 |
+| *Larus hyperboreus* | Glaucous Gull | [Data from: First evidence of diverging migration and overwintering strategies in glaucous gulls (Larus hyperboreus) from the Canadian Arctic](https://doi.org/10.5441/001/1.tj948m64) | CC0 | 6 |
+| *Larus hyperboreus* | Glaucous Gull | [Tracking Data for Three Large-Bodied Gull Species and Hybrids (Larus spp.) (ver 2.0, March 2021)](https://doi.org/10.5066/P9FZ4OJW) | CC0 | 2 |
 | *Lepidochelys kempii* | Kemp's Ridley Sea Turtle | [Satellite tracking of rehabilitated juvenile loggerhead, green, and Kemp's ridley turtles in the northeastern USA](https://doi.org/10.82144/4517674b) | CC BY-NC 4.0 | 5 |
 | *Lepidochelys kempii* | Kemp's Ridley Sea Turtle | [Movement patterns of Kemp’s ridley sea turtles in the northwestern Gulf of Mexico 2004-2007](https://doi.org/10.82144/8ea8f089) | CC BY-NC 4.0 | 3 |
 | *Lepidochelys olivacea* | Olive Ridley Sea Turtle | [NMFS Turtle Tracking](https://doi.org/10.82144/a625ffd3) | CC BY-NC 4.0 | 6 |
@@ -293,8 +330,9 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Leptonychotes weddellii* | Weddell Seal | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Lepus arcticus* | Arctic Hare | [Data from: Study "Arctic hare Alert - Argos tracking"](https://doi.org/10.5441/001/1.d5d912c4) | CC0 | 8 |
 | *Lichia amia* | Leerfish | [Goukou Estuary fish tracking](https://doi.org/10.14286/aquya3) | CC BY 4.0 | 1 |
+| *Limosa fedoa* | Marbled Godwit | [Tracking Data for Marbled Godwit (Limosa fedoa)](https://doi.org/10.5066/P9NORY48) | CC0 | 8 |
 | *Limosa haemastica* | Hudsonian Godwit | [Data from: Compensation for wind drift prevails for a shorebird on a long-distance, transoceanic flight](https://doi.org/10.5441/001/1.t81488n5) | CC0 | 8 |
-| *Limosa lapponica* | Bar-tailed Godwit | [Location of  stopping sites from satellite tracking of 25 bar-tailed godwits (Limosa lapponica)  in the East Asian–Australasian Flyway (EAAF](https://obis.org/dataset/562af5fe-eb3e-451a-8c1b-fc8165f76da2) | CC BY-NC 4.0 | 8 |
+| *Limosa lapponica* | Bar-tailed Godwit | [Tracking Data for Bar-tailed Godwits (Limosa lapponica)](https://doi.org/10.5066/P9A9BYQW) | CC0 | 8 |
 | *Limosa limosa* | Black-tailed Godwit | [Data from: When Siberia came to The Netherlands: the response of continental black-tailed godwits to a rare spring weather event](https://doi.org/10.5441/001/1.m3b75054) | CC0 | 8 |
 | *Lobodon carcinophaga* | Crabeater Seal | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Loxodonta africana* | African Bush Elephant | [Data from: Elliptical Time-Density model to estimate wildlife utilization distributions](https://doi.org/10.5441/001/1.f321pf80) | CC0 | 1 |
@@ -307,6 +345,8 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Lynx rufus* | Bobcat | [Data from: Study "GPS tracking of bobcats and coyotes in northern Washington"](https://doi.org/10.5441/001/1.gm93267b) | CC0 | 4 |
 | *Mareca penelope* | Eurasian Wigeon | [Data from: Study "Eurasian wigeon (Mareca penelope) Netherlands Lithuania 2018-2019"](https://doi.org/10.5441/001/1.dv5mm289) | CC0 | 3 |
 | *Megaptera novaeangliae* | Humpback Whale | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
+| *Melanitta americana* | Black Scoter | [Tracking Data for Black Scoters (Melanitta americana)](https://doi.org/10.5066/P93EF3TH) | CC0 | 8 |
+| *Melanitta perspicillata* | Surf Scoter | [Tracking Data for Surf Scoters (Melanitta perspicillata)](https://doi.org/10.5066/P9LUFGEF) | CC0 | 8 |
 | *Mergus merganser* | Common Merganser | [Data from: Post-fledging movements of juvenile common mergansers (Mergus merganser) in Alaska as inferred by satellite telemetry](https://doi.org/10.5441/001/1.3gc013f3) | CC0 | 8 |
 | *Mesoplodon densirostris* | Blainville's Beaked Whale | [Blainville's beaked whale (Mesoplodon densirostris) location data from a satellite telemetry tag (ptt id 94821) deployed in the Hawaiian Isl](https://obis.org/dataset/6dac6f7c-ff71-40de-97ed-bdc4189e91a1) | CC0 | 1 |
 | *Milvus migrans* | Black Kite | [Data from: Black kites of different age and sex show similar avoidance responses to wind turbines during migration](https://doi.org/10.5441/001/1.23n2m412) | CC0 | 3 |
@@ -315,6 +355,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Mirounga leonina* | Southern Elephant Seal | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 6 |
 | *Mirounga leonina* | Southern Elephant Seal | [IMOS Animal Tracking Facility - Near-realtime seal activity in the southern ocean - Campaign: ct189](https://obis.org/dataset/92b0080d-1b23-4ed9-9a31-ae1197ce131f) | CC BY 4.0 | 1 |
 | *Mobula birostris* | Giant Manta Ray | [MANGA - (Tag) Habitat use of oceanic manta rays](https://obis.org/dataset/bba874cd-919e-4e4c-86c7-c69aa38ad4a7) | CC BY 4.0 | 2 |
+| *Monodon monoceros* | Narwhal | [Future seasonal changes in habitat for Arctic whales during predicted ocean warming](https://doi.org/10.5061/dryad.tqjq2bw2c) | CC0 | 8 |
 | *Morone saxatilis* | Striped Bass | [Striped Bass tagging in PEI](https://obis.org/dataset/1e8788a5-70bc-46e7-9f4f-53e6f7cedb52) | CC BY 4.0 | 1 |
 | *Morone saxatilis* | Striped Bass | [/ACADIA Minas Passage of the Bay of Fundy fish Acoustic Telemetry](https://obis.org/dataset/b1ac5f36-3546-4bcf-942c-75032472290d) | CC BY 4.0 | 7 |
 | *Morus bassanus* | Northern Gannet | [Data from: HPAIV outbreak triggers short‐term colony connectivity in a seabird metapopulation](https://doi.org/10.5441/001/1.607) | CC BY-NC 4.0 | 6 |
@@ -328,15 +369,18 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Neophron percnopterus* | Egyptian Vulture | [Data from: Satellite tracking a wide‐ranging endangered vulture species to target conservation actions in the Middle East and East Africa](https://doi.org/10.5441/001/1.385gk270) | CC0 | 8 |
 | *Ninox japonica* | Northern Boobook | [Data from: Case Report: Long-distance overwater migration of the Northern Boobook, Ninox japonica, revealed by year-round GPS tracking](https://doi.org/10.5441/001/1.745) | CC BY 4.0 | 1 |
 | *Notorynchus cepedianus* | Broadnose Sevengill Shark | [Shark Spotters shark tracking](https://doi.org/10.14286/mxy7zz) | CC BY 4.0 | 7 |
-| *Numenius americanus* | Long-billed Curlew | [Data from: Study "Full annual cycle movements of Long-billed Curlews breeding in Montana USA (Boyce SBCI)"](https://doi.org/10.5441/001/1.698) | CC BY-NC 4.0 | 4 |
+| *Numenius americanus* | Long-billed Curlew | [Tracking Data for Long-billed Curlews (Numenius americanus)](https://doi.org/10.5066/P9Q85XOM) | CC0 | 7 |
+| *Numenius americanus* | Long-billed Curlew | [Data from: Study "Full annual cycle movements of Long-billed Curlews breeding in Montana USA (Boyce SBCI)"](https://doi.org/10.5441/001/1.698) | CC BY-NC 4.0 | 1 |
 | *Numenius arquata* | Eurasian Curlew | [CURLEW_VLAANDEREN - Eurasian curlews (Numenius arquata, Scolopacidae) breeding in Flanders (Belgium)](https://doi.org/10.5281/zenodo.24005684) | CC0 | 7 |
 | *Numenius madagascariensis* | Eastern Curlew | [Tracking of Far Eastern Curlew (Numenius madagascariensis) along the East Asian-Australasian Flyway (EAAF) (2017-2021)](https://obis.org/dataset/8e323d59-ae6c-4b62-840e-8f6eb68e40ed) | CC BY-NC 4.0 | 3 |
 | *Numenius madagascariensis* | Eastern Curlew | [Data from: Study "Full annual cycle tracking of Far Eastern Curlew (Numenius madagascariensis)"](https://doi.org/10.5441/001/1.v8r49083) | CC0 | 5 |
+| *Numenius phaeopus* | Whimbrel | [Tracking Data for Whimbrels (Numenius phaeopus) (ver 2.0, May 2021)](https://doi.org/10.5066/P978PX2X) | CC0 | 8 |
 | *Nyctalus noctula* | Common Noctule | [Data from: Bats surf storm fronts during spring migration](https://doi.org/10.5441/001/1.319) | CC BY 4.0 | 7 |
 | *Oceanodroma leucorhoa* | Leach's Storm-Petrel | [Data from: Study "Leach's storm-petrel GPS - Baccalieu Is. - Atlantic Canada - 2016-2023"](https://doi.org/https://doi.org/10.5441/001/1.757) | CC BY 4.0 | 2 |
 | *Oceanodroma leucorhoa* | Leach's Storm-Petrel | [Data from: Study "Leach's storm-petrel GPS - Bon Portage Is. - Atlantic Canada - 2017-2022"](https://doi.org/https://doi.org/10.5441/001/1.759) | CC BY 4.0 | 1 |
 | *Oceanodroma leucorhoa* | Leach's Storm-Petrel | [Data from: Study "Leach's storm-petrel GPS - Gull Is. (Witless Bay) - Atlantic Canada - 2016-2023"](https://doi.org/https://doi.org/10.5441/001/1.761) | CC BY 4.0 | 5 |
 | *Oceanodroma monorhis* | Swinhoe's Storm Petrel | [Data from: Diverse foraging strategies of breeding Swinhoe's Storm-Petrel in the productive marginal sea of Northwest Pacific](https://doi.org/10.5441/001/1.306) | CC0 | 7 |
+| *Odobenus rosmarus* | Walrus | [Tracking Data for Pacific Walrus (Odobenus rosmarus divergens)](https://doi.org/10.5066/F7FQ9TP6) | CC0 | 8 |
 | *Odocoileus hemionus* | Mule Deer | [Data from: Study "Wyoming Sublette Mule Deer (2018-2020)"](https://doi.org/10.5441/001/1.708) | CC0 | 7 |
 | *Odocoileus hemionus* | Mule Deer | [Data from: Study "Bighorn sheep and mule deer in Wyoming (2019-2020)"](https://doi.org/10.5441/001/1.703) | CC BY-NC 4.0 | 1 |
 | *Oenanthe oenanthe* | Northern Wheatear | [Data from: Prolonged stopover duration characterises migration strategy and constraints of a long-distant migrant songbird](https://doi.org/10.5441/001/1.nn55rh75) | CC0 | 7 |
@@ -360,6 +404,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Pelecanus occidentalis* | Brown Pelican | [Data from: Influence of density-dependent competition on foraging and migratory behavior of a subtropical colonial seabird](https://doi.org/10.5441/001/1.7856r086) | CC BY-NC 4.0 | 5 |
 | *Pelecanus onocrotalus* | Great White Pelican | [Data from: Landscape-dependent time versus energy optimisations in pelicans migrating through a large ecological barrier](https://doi.org/10.5441/001/1.hs79pk45) | CC0 | 1 |
 | *Pernis apivorus* | European Honey Buzzard | [Data from: Study "GPS tracking of honey buzzards in Finland"](https://doi.org/10.5441/001/1.335) | CC BY-NC 4.0 | 8 |
+| *Phalacrocorax pelagicus* | Pelagic Cormorant | [Tracking Data for Pelagic Cormorants (Phalacrocorax pelagicus)](https://doi.org/10.5066/P9Y5PQY3) | CC0 | 6 |
 | *Phoca largha* | Spotted Seal | [Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 58002) deployed in the Bering Sea, and the Chukchi Sea from](https://obis.org/dataset/58dec0af-c81c-4ee3-a399-a2f82932afd7) | CC0 | 1 |
 | *Phoca vitulina* | Harbor Seal | [Harbor seal (Phoca vitulina) location data from a satellite telemetry tag (ptt id 41820) deployed in the Gulf of Alaska from 2004-08-30 to 2](https://obis.org/dataset/71476f3b-01b0-4d49-8c49-e4d8c434926c) | CC0 | 1 |
 | *Phoca vitulina* | Harbor Seal | [Harbour seals GPS telemetry in Baie du Mont Saint-Michel](https://doi.org/10.82144/368dd287) | CC BY-NC 4.0 | 1 |
@@ -367,7 +412,11 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Phoca vitulina* | Harbor Seal | [Harbour seals GPS telemetry in Baie des Veys](https://doi.org/10.82144/16117226) | CC BY-NC 4.0 | 2 |
 | *Phocarctos hookeri* | New Zealand Sea Lion | [New Zealand sea lion (Phocarctos hookeri) movement and dive data - Campbell Island/Motu Ihupuku, New Zealand (2012-2015)](https://doi.org/10.25959/70ZV-VS11) | CC BY 4.0 | 8 |
 | *Phocoena phocoena* | Harbor Porpoise | [Duke Harbor Porpoise Tracking](https://doi.org/10.82144/61f6583a) | CC BY-NC 4.0 | 8 |
+| *Phoebastria immutabilis* | Laysan Albatross | [Tern Island Albatrosses - 1999](https://doi.org/10.82144/ab0fa19c) | CC BY-NC 4.0 | 5 |
+| *Phoebastria immutabilis* | Laysan Albatross | [Tern Island Albatrosses - 1998](https://doi.org/10.82144/bebc38c7) | CC BY-NC 4.0 | 3 |
 | *Phoebastria irrorata* | Waved Albatross | [Data from: The Environmental-Data Automated Track Annotation (Env-DATA) System: Linking animal tracks with environmental data](https://doi.org/10.5441/001/1.3hp3s250) | CC0 | 8 |
+| *Phoebastria nigripes* | Black-footed Albatross | [Tern Island Albatrosses - 1998](https://doi.org/10.82144/bebc38c7) | CC BY-NC 4.0 | 5 |
+| *Phoebastria nigripes* | Black-footed Albatross | [Tern Island Albatrosses - 1999](https://doi.org/10.82144/ab0fa19c) | CC BY-NC 4.0 | 3 |
 | *Phoebetria fusca* | Sooty Albatross | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Phoebetria palpebrata* | Light-mantled Albatross | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Phylloscopus sibillatrix* | Wood Warbler | [Data from: Loop-migration and non-breeding locations of British breeding Wood Warblers Phylloscopus sibilatrix](https://doi.org/10.5441/001/1.kg7732nb) | CC0 | 4 |
@@ -404,8 +453,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Pygoscelis adeliae* | Adelie Penguin | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Rachycentron canadum* | Cobia | [COBREPRO Tags- Cobia reproduction in Florida](https://obis.org/dataset/6225c11a-a79f-41f9-90e2-89cb75eb16e1) | CC BY 4.0 | 6 |
 | *Rallus aquaticus* | Water Rail | [Data from: Migratory and breeding behaviour of Water Rails Rallus aquaticus in east-central Scotland revealed by geolocators](https://doi.org/10.5441/001/1.735) | CC BY 4.0 | 6 |
-| *Rangifer tarandus* | Reindeer | [Data from: Science update for the South Peace Northern Caribou (Rangifer tarandus caribou pop. 15) in British Columbia](https://doi.org/10.5441/001/1.p5bn656k) | CC0 | 6 |
-| *Rangifer tarandus* | Reindeer | [Data from: Study "Reindeer movement in East Iceland"](https://doi.org/10.5441/001/1.vp4cf4qg) | CC0 | 2 |
+| *Rangifer tarandus* | Reindeer | [GPS Tracking Data for Caribou (Rangifer tarandus granti) from the Nelchina Herd, Alaska, 1999-2002](https://doi.org/10.5066/P1365EPK) | CC0 | 8 |
 | *Rhincodon typus* | Whale Shark | [ECOCEAN Western Australia Whale Shark Tracking](https://doi.org/10.15468/raejtm) | CC BY 4.0 | 5 |
 | *Rhincodon typus* | Whale Shark | [ECOCEAN Maldives Whale Shark Tracking](https://doi.org/10.15468/azbagg) | CC BY 4.0 | 1 |
 | *Rhincodon typus* | Whale Shark | [ECOCEAN Christmas Island Whale Shark Tracking](https://doi.org/10.15468/umwxmm) | CC BY 4.0 | 1 |
@@ -430,6 +478,7 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Somateria mollissima* | Common Eider | [Data from: Re-colonization by common eiders (Somateria mollissima) in the Aleutian Archipelago following removal of introduced arctic foxes ](https://doi.org/10.5441/001/1.s528h83q) | CC0 | 8 |
 | *Somateria spectabilis* | King Eider | [Data from: Study "King Eider Alaska (UAF / USGS)"](https://doi.org/10.5441/001/1.339) | CC0 | 5 |
 | *Somateria spectabilis* | King Eider | [Satellite telemetry of King Eiders from northern Alaska 2002-2009](https://doi.org/10.82144/0c57670b) | CC BY-NC 4.0 | 3 |
+| *Spatula discors* | Blue-winged Teal | [Tracking Data for Blue-winged Teal (Anas discors)](https://doi.org/10.5066/P9Z9BA9F) | CC0 | 8 |
 | *Sphyrna lewini* | Scalloped Hammerhead | [Great and Scalloped hammerhead sharks tracking study, Exmouth Gulf and Great Barrier Reef, Australia (2016-2018)](https://obis.org/dataset/c9d0624e-0bf4-4044-a828-9a25e81cf587) | CC BY-NC 4.0 | 3 |
 | *Sphyrna mokarran* | Great Hammerhead | [WAMSI Node 3.2.1 - Diversity, abundance and habitat utilisation of sharks and rays, Ningaloo Marine Park, Western Australia (2007-2009) - tr](https://obis.org/dataset/2d66275a-72b3-49cf-bd5d-974a53477f20) | CC BY-NC 4.0 | 1 |
 | *Sphyrna mokarran* | Great Hammerhead | [BTSNP Tags and Array- Natal philopatry in blacktip sharks](https://obis.org/dataset/c5e06e5d-7775-4df2-a24f-18babe51fc28) | CC BY 4.0 | 2 |
@@ -450,211 +499,227 @@ Species left with no usable track: *Aetobatus narinari*, *Alosa pseudoharengus*,
 | *Thalassarche melanophris* | Black-browed Albatross | [The Retrospective Analysis of Antarctic Tracking (Standardised) Data from the Scientific Committee on Antarctic Research](https://obis.org/dataset/48cb8624-a221-47ed-9a6d-b99b0bb394e0) | CC BY 4.0 | 8 |
 | *Thalassoica antarctica* | Antarctic Petrel | [Data from: At-sea distribution and prey selection of Antarctic petrels and commercial krill fisheries](https://doi.org/10.5441/001/1.q4gn4q56) | CC0 | 8 |
 | *Torgos tracheliotus* | Lappet-faced Vulture | [Data from: Moving beyond curve-fitting: using complementary data to assess alternative explanations for long movements of three vulture spec](https://doi.org/10.5441/001/1.8c56f72s) | CC0 | 1 |
+| *Tringa flavipes* | Lesser Yellowlegs | [U.S. Fish and Wildlife Service Argos GPS Satellite Tracking Data for Lesser Yellowlegs (Tringa flavipes)](https://doi.org/10.5066/P9C7JWCC) | CC0 | 8 |
 | *Tyrannus savana* | Fork-tailed Flycatcher | [Data from: Breeding latitude predicts timing but not rate of spring migration in a widespread migratory bird in South America](https://doi.org/10.5441/001/1.d95m633h) | CC0 | 8 |
+| *Uria aalge* | Common Murre | [Tracking Data for Common Murres (Uria aalge)](https://doi.org/10.5066/P9SOW6V2) | CC0 | 8 |
 | *Uria lomvia* | Brunnich's Guillemot | [Data from: Northwest range shifts and shorter wintering period of an Arctic seabird in response to four decades of changing ocean climate](https://doi.org/10.5441/001/1.p1m75qn1) | CC0 | 8 |
 | *Ursus americanus* | American Black Bear | [Data from: Study "American black bear movement ecology in Connecticut"](https://doi.org/10.5441/001/1.706) | CC BY 4.0 | 1 |
+| *Ursus maritimus* | Polar Bear | [Chukchi Sea Polar Bear Location Data 1985-1996](https://doi.org/10.5066/F7BZ643N) | CC0 | 3 |
+| *Ursus maritimus* | Polar Bear | [Locations Collected 1985-2015 from Female Polar Bears (Ursus maritimus) with Dependent Young Instrumented in the Southern Beaufort Sea with ](https://doi.org/10.5066/F7RV0MK4) | CC0 | 5 |
 | *Vulpes lagopus* | Arctic Fox | [Data from: Study "Arctic fox Bylot - Argos tracking"](https://doi.org/10.5441/001/1.3gg33bd4) | CC0 | 8 |
 | *Vulpes vulpes* | Red Fox | [Data from: Study "Red fox Herschel - Argos tracking"](https://doi.org/10.5441/001/1.51h30m06) | CC0 | 2 |
 | *Vulpes vulpes* | Red Fox | [Data from: Study "Red fox Bylot - Argos tracking"](https://doi.org/10.5441/001/1.8qf0ct89) | CC0 | 1 |
 | *Xema sabini* | Sabine's Gull | [Data from: Migratory connectivity at high latitudes: Sabine’s gulls (Xema sabini) from a colony in the Canadian High Arctic migrate to diffe](https://doi.org/10.5441/001/1.c745vb70) | CC0 | 8 |
 
-278 datasets feed the 247 species files.
+303 datasets feed the 272 species files.
 
 ## Datasets read and not used
 
 ### Read, had moving animals, but other individuals of the species ranked higher
 
-- Data from: Study "Satellite Tracking of Oceanic Loggerhead Turtles in the Mediterranean" — https://doi.org/10.5441/001/1.1f1h87r8
+- 2004_Gudena: Silver eel migration in the Gudena River, Denmark — https://doi.org/10.14284/734
+- 2011_Warnow: Silver eel migration in the Warnow catchment — https://doi.org/10.14284/736
+- 2014_Nene: Downstream migration of silver eel Anguilla anguilla in the River Nene in 2014 — https://doi.org/10.14284/732
+- 2015_PHD_VERHELST_COD - Acoustic telemetry data for Atlantic cod (Gadus morhua) in the Scheldt estuary and southern North Sea (Belgium) — https://doi.org/10.14284/435
+- 2015_PHD_VERHELST_EEL - Acoustic telemetry data for European eel (Anguilla anguilla) in the Scheldt estuary and southern North Sea (Belgium) — https://doi.org/10.14284/434
+- AICM satellite tracked loggerhead sea turtles from Mozambique 2012 under SWIOFP — https://doi.org/10.82144/3836a080
+- Ascension Island green turtles migrations — https://doi.org/10.82144/a0cb5ba6
+- Balfry Tags — https://obis.org/dataset/45f2f095-cd87-4b6c-8aea-06cc3a46d421
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 38553) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/57c12087-e8c5-4014-9b54-fca35285691c
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 39489) deployed in the Arctic Ocean, Bering Sea, and the Chukc — https://obis.org/dataset/eaccec34-4385-488a-b1a2-d85df2273877
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 64459) deployed in the Bering Sea, Chukchi Sea, and the Sea Ok — https://obis.org/dataset/5c8ac4b5-f401-4c04-993a-4fbdbbb0af1c
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 64462) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/5c0322d2-09ea-4526-ba0b-2bf4fd287dcb
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 66971) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/116738a8-e4ea-4bef-8a9a-8e9f15b58228
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 67004) deployed in the Arctic Ocean, Bering Sea, and the Chukc — https://obis.org/dataset/8d6e82b2-c126-4a10-a88b-c99acc2244f0
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 67007) deployed in the Arctic Ocean, and the Bering Sea from 2 — https://obis.org/dataset/2f662a76-b242-4875-accd-1530b859416f
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74626) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/24bb342e-d3ff-4184-ba60-31598ddf7257
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74627) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/0d0d45a6-19e1-4ab4-8c11-12d811a8b2fd
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74630) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/93cff27e-279e-43ff-8c04-76e149dfdfec
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 83904) deployed in the Beaufort Sea, Bering Sea, and the Chukc — https://obis.org/dataset/84538970-dd4f-4adb-9d23-76fb939072c9
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 99287) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/ccdaa15f-cee5-43da-b658-0a2809336ca9
+- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 99310) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/93a76d94-db3e-4180-9c99-c03da372a9ae
+- CNMI Sea Turtle Program satellite tracked green turtles 2011 — https://doi.org/10.82144/a921b5a8
+- DELTATRACK - Herring gulls (Larus argentatus, Laridae) and lesser black-backed gulls (Larus fuscus, Laridae) breeding at Neeltje Jans (Netherlands) — https://obis.org/dataset/9ca26a96-ff54-45f3-a423-7f6ab9f540ef
+- DFO NE Newfoundland Acoustic Array and Atlantic Cod Tagging — https://doi.org/10.14286/pomdkm
+- DFO-NL Atlantic Cod Telemetry — https://obis.org/dataset/a369bde0-f95f-46bc-881d-aa619ddcfdb3
+- Data from: A novel approach to quantifying the spatiotemporal behavior of instrumented grey seals used to sample the environment — https://doi.org/10.5441/001/1.910p0c20
+- Data from: A periodic Markov model to formalise animal migration on a network [white-fronted goose data] — https://doi.org/10.5441/001/1.kk38017f
+- Data from: Australia’s east coast humpback whales: satellite tag derived movements on breeding grounds, feeding grounds and along the northern and sou — https://doi.org/10.5441/001/1.294
+- Data from: Commuting fruit bats beneficially modulate their flight in relation to wind — https://doi.org/10.5441/001/1.62s17b4v
+- Data from: Comparison of movement strategies of three populations of white-bearded wildebeest — https://doi.org/10.5441/001/1.h0t27719
 - Data from: Condition-dependent foraging strategies in a coastal seabird: evidence for the rich get richer hypothesis — https://doi.org/10.5441/001/1.212g53s7
-- Data from: Urbanization and artificial light at night reduce the functional connectivity of migratory aerial habitat — https://doi.org/10.5441/001/1.242g6p0r
+- Data from: Deployment details for satellite tags deployed on Antarctic blue whales during the Antarctic blue whale voyage 2013, Ver. 2 — https://doi.org/10.5441/001/1.vr276ns3
+- Data from: Effects of multiple targeted repelling measures on the behaviour of individually tracked birds in an area of increasing human-wildlife conf — https://doi.org/10.5441/001/1.vd7jb526
+- Data from: Environmental drivers of variability in the movement ecology of turkey vultures (Cathartes aura) in North and South America — https://doi.org/10.5441/001/1.46ft1k05
+- Data from: First records of complete annual cycles in water rails Rallus aquaticus show evidence of itinerant breeding and a complex migration system — https://doi.org/10.5441/001/1.761jk64n
+- Data from: Flexible flight response to challenging wind conditions in a commuting Antarctic seabird: do you catch the drift? — https://doi.org/10.5441/001/1.q206rm6b
+- Data from: Less is more: on-board lossy compression of accelerometer data increases biologging capacity — https://doi.org/10.5441/001/1.8ms7mm80
+- Data from: Long-distance seed dispersal by straw-coloured fruit bats varies by season and landscape — https://doi.org/10.5441/001/1.44183438
+- Data from: Overall dynamic body acceleration in straw-colored fruit bats increases in headwinds but not with airspeed — https://doi.org/10.5441/001/1.k8n02jn8
+- Data from: Pre-laying movements of Yelkouan Shearwaters (Puffinus yelkouan) in the Central Mediterranean [2012-2014] — https://doi.org/10.5441/001/1.66n12c36
+- Data from: Science update for the South Peace Northern Caribou (Rangifer tarandus caribou pop. 15) in British Columbia — https://doi.org/10.5441/001/1.p5bn656k
+- Data from: Seasonal movements of Gyrfalcons Falco rusticolus include extensive periods at sea [Central-West Greenland] — https://doi.org/10.5441/001/1.v81b20p9
+- Data from: Sperm whale dive behavior characteristics derived from intermediate-duration archival tag data — https://doi.org/10.5441/001/1.rj857167
+- Data from: State-switching continuous-time correlated random walks — https://doi.org/10.5441/001/1.m7j2263r
+- Data from: Study "1000 Cranes. Russia. Altai." — https://doi.org/10.5441/001/1.596
+- Data from: Study "1000 Cranes. Russia. Taman. Azov." — https://doi.org/10.5441/001/1.594
+- Data from: Study "1000 Cranes. Southern Kazakhstan." — https://doi.org/10.5441/001/1.591
+- Data from: Study "1000 Cranes. Ukraine." — https://doi.org/10.5441/001/1.590
+- Data from: Study "Bald Eagle - Haliaeetus leucocephalus - Biodiversity Research Institute" [part] — https://doi.org/10.5441/001/1.704
+- Data from: Study "Brown Pelican_South Atlantic Bight" [part] — https://doi.org/https://doi.org/10.5441/001/1.730
+- Data from: Study "Chelonia mydas_Banc_Arguin_2020_2021" — https://doi.org/10.5441/001/1.636
+- Data from: Study "Feral horse (Equus ferus caballus), Wyoming/Colorado, USA" — https://doi.org/10.5441/001/1.4q2t4fn8
+- Data from: Study "GPS tracking of American Goshawks--Nevada Department of Wildlife" — https://doi.org/10.5441/001/1.665
+- Data from: Study "Herring Gulls (Larus Argentatus); Clark; Massachussets, United States" — https://doi.org/10.5441/001/1.3th8b5q3
 - Data from: Study "Herring Gulls (Larus Argentatus); Fifield; Witless Bay, Canada" — https://doi.org/10.5441/001/1.27244v55
 - Data from: Study "Herring Gulls (Larus Argentatus); Ronconi; Brier Island, Canada" — https://doi.org/10.5441/001/1.282vr7kd
-- Data from: Australia’s east coast humpback whales: satellite tag derived movements on breeding grounds, feeding grounds and along the northern and sou — https://doi.org/10.5441/001/1.294
-- Data from: Study "Switzerland Lenzburg - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.31v444sc
-- Data from: Study "Herring Gulls (Larus Argentatus); Ronconi; Sable Island, Canada" — https://doi.org/10.5441/001/1.3264ss3v
-- Data from: The secret life of oilbirds: new insights into the movement ecology of a unique avian frugivore — https://doi.org/10.5441/001/1.35fs26kq
-- Data from: Study "Long-tailed Jaeger - PTT - Canadian Arctic" — https://doi.org/10.5441/001/1.384g5hc7
-- Data from: Study "Herring Gulls (Larus Argentatus); Clark; Massachussets, United States" — https://doi.org/10.5441/001/1.3th8b5q3
-- Data from: Long-distance seed dispersal by straw-coloured fruit bats varies by season and landscape — https://doi.org/10.5441/001/1.44183438
-- Data from: Study "Sperm whales Gulf of Mexico 2011-2013 - FastLoc GPS data" — https://doi.org/10.5441/001/1.44cb3946
-- Data from: Study "Feral horse (Equus ferus caballus), Wyoming/Colorado, USA" — https://doi.org/10.5441/001/1.4q2t4fn8
-- Data from: Study "LifeTrack White Stork Sicily" — https://doi.org/10.5441/001/1.4v8q16qf
-- Data from: Study "1000 Cranes. Ukraine." — https://doi.org/10.5441/001/1.590
-- Data from: Study "1000 Cranes. Southern Kazakhstan." — https://doi.org/10.5441/001/1.591
-- Data from: Study "1000 Cranes. Russia. Taman. Azov." — https://doi.org/10.5441/001/1.594
-- Data from: Study "1000 Cranes. Russia. Altai." — https://doi.org/10.5441/001/1.596
-- Data from: Study "LifeTrack Mongolia Demoiselle cranes" — https://doi.org/10.5441/001/1.599
-- Data from: Commuting fruit bats beneficially modulate their flight in relation to wind — https://doi.org/10.5441/001/1.62s17b4v
-- Data from: Study "Chelonia mydas_Banc_Arguin_2020_2021" — https://doi.org/10.5441/001/1.636
-- Data from: Study "LifeTrack Bald Eagle" — https://doi.org/10.5441/001/1.642
-- Data from: Study "GPS tracking of American Goshawks--Nevada Department of Wildlife" — https://doi.org/10.5441/001/1.665
-- Data from: Pre-laying movements of Yelkouan Shearwaters (Puffinus yelkouan) in the Central Mediterranean [2012-2014] — https://doi.org/10.5441/001/1.66n12c36
-- Data from: Study "Bald Eagle - Haliaeetus leucocephalus - Biodiversity Research Institute" [part] — https://doi.org/10.5441/001/1.704
-- Data from: First records of complete annual cycles in water rails Rallus aquaticus show evidence of itinerant breeding and a complex migration system — https://doi.org/10.5441/001/1.761jk64n
-- Data from: A novel approach to quantifying the spatiotemporal behavior of instrumented grey seals used to sample the environment — https://doi.org/10.5441/001/1.910p0c20
-- Data from: Study "Spain Tarragona - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.96t76sg0
-- Data from: Tracking post-hibernation behavior and early migration does not reveal the expected sex-differences in a "female-migrating“ bat — https://doi.org/10.5441/001/1.f01815nq
-- Data from: The challenges of the first migration: movement and behavior of juvenile versus adult white storks with insights regarding juvenile mortali — https://doi.org/10.5441/001/1.hn1bd23k
-- Data from: Study "Marbled Murrelets at Desolation Sound, British Columbia, Canada (1998-2001)" — https://doi.org/10.5441/001/1.hr82ph6n
-- Data from: Study "Switzerland Biel - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.k4g9f2n2
-- Data from: Overall dynamic body acceleration in straw-colored fruit bats increases in headwinds but not with airspeed — https://doi.org/10.5441/001/1.k8n02jn8
-- Data from: State-switching continuous-time correlated random walks — https://doi.org/10.5441/001/1.m7j2263r
-- Data from: Terrestrial and marine foraging strategies of an opportunistic seabird species breeding in the Wadden Sea — https://doi.org/10.5441/001/1.nk286sc0
-- Data from: Study "Switzerland Solothurn - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.nn518dc4
-- Data from: Flexible flight response to challenging wind conditions in a commuting Antarctic seabird: do you catch the drift? — https://doi.org/10.5441/001/1.q206rm6b
-- Data from: Sperm whale dive behavior characteristics derived from intermediate-duration archival tag data — https://doi.org/10.5441/001/1.rj857167
 - Data from: Study "Herring Gulls (Larus Argentatus); Ronconi; Kent Island, Canada" — https://doi.org/10.5441/001/1.t5n4s456
-- Data from: Study "Sperm whales Gulf of Mexico 2011-2013 - Argos data" — https://doi.org/10.5441/001/1.tj291471
-- Data from: Seasonal movements of Gyrfalcons Falco rusticolus include extensive periods at sea [Central-West Greenland] — https://doi.org/10.5441/001/1.v81b20p9
-- Data from: Effects of multiple targeted repelling measures on the behaviour of individually tracked birds in an area of increasing human-wildlife conf — https://doi.org/10.5441/001/1.vd7jb526
-- Data from: Deployment details for satellite tags deployed on Antarctic blue whales during the Antarctic blue whale voyage 2013, Ver. 2 — https://doi.org/10.5441/001/1.vr276ns3
-- Data from: Study "Brown Pelican_South Atlantic Bight" [part] — https://doi.org/https://doi.org/10.5441/001/1.730
+- Data from: Study "Herring Gulls (Larus Argentatus); Ronconi; Sable Island, Canada" — https://doi.org/10.5441/001/1.3264ss3v
 - Data from: Study "Leach's storm-petrel GPS - Country Is. - Atlantic Canada - 2017-2022" — https://doi.org/https://doi.org/10.5441/001/1.760
 - Data from: Study "Leach's storm-petrel GPS - Kent Is. - Atlantic Canada - 2018-2022" — https://doi.org/https://doi.org/10.5441/001/1.762
 - Data from: Study "Leach's storm-petrel GPS - Middle Lawn Is. - Atlantic Canada - 2022-2023" — https://doi.org/https://doi.org/10.5441/001/1.763
-- MH_WATERLAND - Western marsh harriers (Circus aeruginosus, Accipitridae) breeding near the Belgium-Netherlands border — https://doi.org/10.5281/zenodo.10053583
-- LBBG_JUVENILE - Juvenile lesser black-backed gulls (Larus fuscus, Laridae) and herring gulls (Larus argentatus, Laridae) hatched in Zeebrugge (Belgium — https://doi.org/10.5281/zenodo.22083230
-- Olive ridley sea turtle tracking near Ghana 2009 — https://doi.org/10.82144/16799311
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85589) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/03abdc26-3cc1-4c62-afee-81d2ce2892df
-- 2015_PHD_VERHELST_EEL - Acoustic telemetry data for European eel (Anguilla anguilla) in the Scheldt estuary and southern North Sea (Belgium) — https://doi.org/10.14284/434
-- Loggerhead satellite tracking data from Rethymno, Crete, Greece — https://doi.org/10.82144/74defb4c
-- IMOS - Animal Tracking Facility - Acoustic Tracking - Quality Controlled Detections (2007 -2021) — https://obis.org/dataset/0820b10a-5710-4e90-b9ed-a2ad7c7ec742
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77250) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/0a830460-fd71-4d3e-94de-48090aa12409
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 131373) deployed in the Bering Sea from 2014-04-28 to 2014-12 — https://obis.org/dataset/0ae336b5-d9a4-42cd-af95-dab7cd92d4b8
+- Data from: Study "LifeTrack Bald Eagle" — https://doi.org/10.5441/001/1.642
+- Data from: Study "LifeTrack Mongolia Demoiselle cranes" — https://doi.org/10.5441/001/1.599
+- Data from: Study "LifeTrack White Stork Sicily" — https://doi.org/10.5441/001/1.4v8q16qf
+- Data from: Study "Long-tailed Jaeger - PTT - Canadian Arctic" — https://doi.org/10.5441/001/1.384g5hc7
+- Data from: Study "Marbled Murrelets at Desolation Sound, British Columbia, Canada (1998-2001)" — https://doi.org/10.5441/001/1.hr82ph6n
+- Data from: Study "Reindeer movement in East Iceland" — https://doi.org/10.5441/001/1.vp4cf4qg
+- Data from: Study "Satellite Tracking of Oceanic Loggerhead Turtles in the Mediterranean" — https://doi.org/10.5441/001/1.1f1h87r8
+- Data from: Study "Spain Tarragona - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.96t76sg0
+- Data from: Study "Sperm whales Gulf of Mexico 2011-2013 - Argos data" — https://doi.org/10.5441/001/1.tj291471
+- Data from: Study "Sperm whales Gulf of Mexico 2011-2013 - FastLoc GPS data" — https://doi.org/10.5441/001/1.44cb3946
+- Data from: Study "Switzerland Biel - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.k4g9f2n2
+- Data from: Study "Switzerland Lenzburg - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.31v444sc
+- Data from: Study "Switzerland Solothurn - Long term study on migratory movement of Alpine swifts (Apus melba)" — https://doi.org/10.5441/001/1.nn518dc4
+- Data from: Terrestrial and marine foraging strategies of an opportunistic seabird species breeding in the Wadden Sea — https://doi.org/10.5441/001/1.nk286sc0
+- Data from: The challenges of the first migration: movement and behavior of juvenile versus adult white storks with insights regarding juvenile mortali — https://doi.org/10.5441/001/1.hn1bd23k
+- Data from: The secret life of oilbirds: new insights into the movement ecology of a unique avian frugivore — https://doi.org/10.5441/001/1.35fs26kq
+- Data from: Towards a new understanding of migration timing: slower spring than autumn migration in geese reflects different decision rules for stopove — https://doi.org/10.5441/001/1.31c2v92f
+- Data from: Tracking post-hibernation behavior and early migration does not reveal the expected sex-differences in a "female-migrating“ bat — https://doi.org/10.5441/001/1.f01815nq
+- Data from: Urbanization and artificial light at night reduce the functional connectivity of migratory aerial habitat — https://doi.org/10.5441/001/1.242g6p0r
+- Evidence of a Green Turtle Starting its Post-nesting Migration Without Laying All Its Vitellogenic Follicles — https://doi.org/10.82144/2710e21a
 - False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 53631) deployed in the North Pacific Ocean, and the Pap — https://obis.org/dataset/0b564df7-7e5f-4266-99fd-33cef9601643
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74627) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/0d0d45a6-19e1-4ab4-8c11-12d811a8b2fd
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 58005) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/0f8aed83-085e-40de-b929-65baed49d300
-- Sea Sense satellite tracked green sea turtles from Tanzania 2012 under SWIOFP — https://doi.org/10.82144/4bf1eed2
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 66971) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/116738a8-e4ea-4bef-8a9a-8e9f15b58228
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 53644) deployed in the North Pacific Ocean from 2010-09 — https://obis.org/dataset/f9616cde-b8d6-4e15-b082-a74010e1711b
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 53652) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/f20e0d6b-9603-4d13-88ac-ca2980418b73
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77250) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/0a830460-fd71-4d3e-94de-48090aa12409
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77252) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/d22afaa3-89e0-4f41-a2b1-d0586f248253
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77252) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/ead48002-0ae0-43ae-b8bc-86e355e9b5f9
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77253) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/82594aa9-276a-46db-82fc-9e25543b36ec
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85567) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/795ba491-c8b0-48c5-b41c-a1e6e7616919
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85586) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/6fd7516a-a1ae-4985-805a-72e24eccf05e
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85587) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/694108eb-86f5-4aee-97bc-ea0b647d6fe3
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85588) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/4ecbdad3-148f-46d9-ae46-701b8a397108
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85589) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/03abdc26-3cc1-4c62-afee-81d2ce2892df
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94793) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/6835d614-8163-4171-a0b1-c1294d75cc1a
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94804) deployed in the North Pacific Ocean from 2010-10 — https://obis.org/dataset/607aa19f-3fb8-4504-87e4-8dafbcedd132
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94808) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/48d21c82-609e-4cb6-9a39-4117d9cfbd5f
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94811) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/cf83877d-6fcd-48bd-b7cf-b0f0bfcb06c1
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94812) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/a7b649a1-5b5d-4334-aad2-67f5881f50cc
 - False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94813) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/11f7fb18-adec-4822-a522-6229da0587c4
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94818) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/cfe704b9-54a7-405b-ab7d-c15e90330b8e
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94819) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/1bfe4ed9-80be-4a4b-8774-5e4a2a6d8bef
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94820) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/bf7b3383-5d6d-47b4-b2d8-1c57d569ab64
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94822) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/b7b8e476-d2e3-409f-b063-a1f909200cd9
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 98364) deployed in the North Pacific Ocean from 2013-10 — https://obis.org/dataset/560c7bbd-ca6c-4b43-b134-8ca9e5b9e9f7
+- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 98365) deployed in the North Pacific Ocean from 2013-10 — https://obis.org/dataset/f49d61ff-3f38-45f6-ac01-6360f7442a4d
+- GPS Tracking Data for Caribou (Rangifer tarandus granti) from the Denali Herd, Alaska, 2010-2018 — https://doi.org/10.5066/P1TSDZVK
+- GPS Tracking Data for Caribou (Rangifer tarandus granti) from the Fortymile Herd, Alaska, 1998-1999 — https://doi.org/10.5066/P13E7X8F
+- Great white shark (Carcharodon carcharias) location data from a satellite telemetry tag (ptt id 45869) deployed in the North Pacific Ocean from 2009-0 — https://obis.org/dataset/8dead9f3-a621-4024-b118-ed4a6f491200
+- Green sea turtle satellite tracking in the Nansha and Penghu Archipelagos 2000-2005 — https://doi.org/10.82144/ab98cefd
+- Green sea turtle telemetry in Northwest Costa Rica — https://seamap.env.duke.edu/dataset/2385
+- Green turtles (Chelonia mydas) tracking - Muiron and Ningaloo Marine Park, Western Australia, (2018-2019) — https://obis.org/dataset/88f140b4-efbb-43f6-bbd9-631174bc5f8e
+- Grey seals ARGOS telemetry in Molene Archipelago — https://doi.org/10.82144/7a1e8da1
+- Grey seals GPS telemetry in Baie de Somme — https://doi.org/10.82144/fc45d6e3
+- Hinch Tags — https://doi.org/10.14286/rfv7e2
+- IFREMER/Kélonia satellite tracked late juvenile loggerhead sea turtles from Réunion Island 2008-2012 — https://doi.org/10.82144/a6d70b9a
+- IMOS - Animal Tracking Facility - Acoustic Tracking - Quality Controlled Detections (2007 -2021) — https://obis.org/dataset/0820b10a-5710-4e90-b9ed-a2ad7c7ec742
+- IMOS Animal Tracking Facility - Near-realtime satellite tagging in the Timor and Arafura Seas - Campaign: tu126 — https://obis.org/dataset/77030450-e6f5-43f0-b3fa-d0414d675eee
+- Jupiter Inlet Green Turtle Telemetry Study — https://obis.org/dataset/66679686-8047-4c81-a3b6-ea5799fd6a0b
+- LBBG_JUVENILE - Juvenile lesser black-backed gulls (Larus fuscus, Laridae) and herring gulls (Larus argentatus, Laridae) hatched in Zeebrugge (Belgium — https://doi.org/10.5281/zenodo.22083230
+- LTER Antarctic satellite telemetry of humpback whales — https://doi.org/10.82144/a67782d6
+- Location of  stopping sites from satellite tracking of 25 bar-tailed godwits (Limosa lapponica)  in the East Asian–Australasian Flyway (EAAF). (2015-2 — https://obis.org/dataset/562af5fe-eb3e-451a-8c1b-fc8165f76da2
+- Loggerhead satellite tracking data from Rethymno, Crete, Greece — https://doi.org/10.82144/74defb4c
+- Loggerhead turtle movement off the coast of Taiwan — https://doi.org/10.82144/6b228135
+- MH_WATERLAND - Western marsh harriers (Circus aeruginosus, Accipitridae) breeding near the Belgium-Netherlands border — https://doi.org/10.5281/zenodo.10053583
+- Ningaloo Outlook turtle tracking of Green turtles (Chelonia mydas), Western Australia (2018-present) — https://obis.org/dataset/79836eba-9a98-45d5-b389-702f4b3f8f76
+- Noakes Tags — https://obis.org/dataset/de1b9e9a-d29a-4052-8706-29849dc7a8f3
+- Olive ridley sea turtle tracking near Ghana 2009 — https://doi.org/10.82144/16799311
+- Population abundance, trend, structure and distribution of the endangered Antarctic blue whale - Satellite Tag — https://obis.org/dataset/d2fac851-9710-4c5c-99bb-5e59c875214d
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 131373) deployed in the Bering Sea from 2014-04-28 to 2014-12 — https://obis.org/dataset/0ae336b5-d9a4-42cd-af95-dab7cd92d4b8
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 39490) deployed in the Bering Sea from 2014-04-26 to 2014-05- — https://obis.org/dataset/5a9d4c95-c1c2-4690-b264-248a92958301
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 39496) deployed in the Bering Sea from 2010-05-23 to 2010-12- — https://obis.org/dataset/23432dd9-ce95-4916-bd5b-f74f0cb0c091
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 40857) deployed in the Bering Sea from 2010-05-23 to 2011-04- — https://obis.org/dataset/9696dbd1-8ae7-4b01-b071-e14bb081783a
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 40862) deployed in the Bering Sea from 2014-04-20 to 2014-04- — https://obis.org/dataset/dc17c738-2b74-4ccb-8845-6e8a92a2cb53
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 58005) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/0f8aed83-085e-40de-b929-65baed49d300
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 58012) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/55a52768-198c-40ba-9832-2991fbaa7db9
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64479) deployed in the Bering Sea, Gulf of Alaska, and the No — https://obis.org/dataset/2dd8c33a-7342-4c22-8302-60a5b029775c
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64481) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/ecdad8c8-251b-4f72-b2ae-fe464380e46e
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64482) deployed in the Bering Sea from 2009-06-03 to 2010-05- — https://obis.org/dataset/2fbbe8dd-c196-4962-8f41-a41ed58e95a3
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64484) deployed in the Bering Sea from 2009-05-30 to 2010-03- — https://obis.org/dataset/b5c6f684-562f-4ab0-aba2-8956aa77d38f
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64486) deployed in the Bering Sea from 2009-06-01 to 2010-04- — https://obis.org/dataset/f24f17eb-1e2b-4269-bce8-965b5f93b867
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64489) deployed in the Bering Sea from 2009-05-29 to 2010-05- — https://obis.org/dataset/871c3eef-3b1c-4dba-998c-a183adb9a4a7
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64490) deployed in the Bering Sea from 2009-05-31 to 2010-01- — https://obis.org/dataset/a57883d0-7366-4485-bafc-5684608d7ffc
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64492) deployed in the Bering Sea from 2009-06-02 to 2010-01- — https://obis.org/dataset/983b02b5-befe-46e3-831c-75dc0dbe8d78
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 65927) deployed in the Bering Sea from 2007-05-22 to 2008-01- — https://obis.org/dataset/25d91782-a403-4b77-bdbe-3f8fffced1c2
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 65928) deployed in the Bering Sea from 2007-05-17 to 2008-04- — https://obis.org/dataset/93d13ad7-d65f-45df-ae2c-30664f3b9d82
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 66949) deployed in the Bering Sea from 2014-04-15 to 2014-05- — https://obis.org/dataset/b64b140a-5fc4-4590-9d77-fb7bd281cd03
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 74629) deployed in the Bering Sea from 2007-05-29 to 2008-04- — https://obis.org/dataset/cafef7e1-c1d8-49f7-9fd3-0526a9566469
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 74643) deployed in the Bering Sea from 2007-05-25 to 2008-05- — https://obis.org/dataset/ffd459e2-5fc6-434a-a13d-b91fd3aa70c0
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85853) deployed in the Arctic Ocean, Bering Sea, and the Chuk — https://obis.org/dataset/a703a7a4-323f-4b08-b954-c6ed3791e214
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85861) deployed in the Bering Sea from 2009-06-02 to 2009-09- — https://obis.org/dataset/46a4b512-2ebf-468b-893a-f413dcad0ffb
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85863) deployed in the Bering Sea from 2009-06-02 to 2010-01- — https://obis.org/dataset/faff22e7-defc-4f67-a164-1fe951cf3fa0
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85870) deployed in the Bering Sea from 2009-06-09 to 2009-12- — https://obis.org/dataset/64a3ca14-7755-47d8-8356-bfa273bfd22f
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85872) deployed in the Bering Sea from 2009-06-07 to 2009-12- — https://obis.org/dataset/ea0e8e56-c1e7-43fb-9d3f-67d0da5322d1
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85876) deployed in the Bering Sea, and the Chukchi Sea from 2 — https://obis.org/dataset/f1466f30-558e-458c-940e-6e9fa4d7b830
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85881) deployed in the Bering Sea from 2009-06-04 to 2010-03- — https://obis.org/dataset/7db3e354-da94-420c-9e9a-91e2331d5a61
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 99277) deployed in the Bering Sea from 2014-04-12 to 2014-05- — https://obis.org/dataset/58548799-75c2-42b6-a188-29da6eee6a68
+- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 99283) deployed in the Bering Sea, and the Chukchi Sea from 2 — https://obis.org/dataset/8165bc4b-5e20-4a9f-a134-385d57c3de2f
+- SMRU Elephant Seal Pup Tracking 1995-1996 — https://doi.org/10.82144/665ee66e
+- SPG - Atlantic salmon migration, survival and disease — https://obis.org/dataset/8a5040ba-4284-4146-a727-30375d243846
+- SWFSC juvenile loggerhead sea turtle tracking 2002-2005 — https://doi.org/10.82144/4774e438
+- Satellite telemetry of green turtles from Spanish waters — https://seamap.env.duke.edu/dataset/2414
+- Satellite tracked green turtles in the South China Sea 1993-1994 — https://doi.org/10.82144/21941d09
+- Sea Sense satellite tracked green sea turtles from Tanzania 2012 under SWIOFP — https://doi.org/10.82144/4bf1eed2
+- Shippagan, NB: Cod tagging — https://doi.org/10.14286/gjhu99
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174785) deployed in the Bering Sea, and the Chukchi Sea from 2018-04- — https://obis.org/dataset/1b4e802b-f7cb-4d0f-a0e1-f5a5868420b2
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174787) deployed in the Bering Sea from 2018-04-10 to 2018-06-10, dep — https://obis.org/dataset/2666f40f-e522-4a93-9644-a23be4978e32
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174790) deployed in the Bering Sea from 2018-04-18 to 2018-05-27, dep — https://obis.org/dataset/fc530264-c33e-4929-a1df-64c2d55fa2aa
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174805) deployed in the Bering Sea from 2018-04-20 to 2018-05-23, dep — https://obis.org/dataset/17612f43-b3d5-4f65-9cbb-b21970a98e2b
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 37515) deployed in the Bering Sea, and the Chukchi Sea from 2010-05-2 — https://obis.org/dataset/1adfa4d2-f2b1-414a-abba-f1b9205461b1
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 37909) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/5d99cff3-c20d-4b3e-89db-4cad63068c70
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 38549) deployed in the Bering Sea from 2014-04-29 to 2014-06-13, depl — https://obis.org/dataset/bb65d96f-c562-4477-a0ff-eae7ba0d4008
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 39482) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/a26d68e1-be44-47fb-b974-9e2e34991bfe
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 57999) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/b9cd5be3-aab3-47cc-88e1-96e40e78289b
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 58001) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/827e9924-2dcb-4285-a289-083414f3f072
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 58014) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/cf298ef3-5ecd-478d-99bf-1f014e3c88cb
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 64485) deployed in the Bering Sea from 2009-06-03 to 2009-10-23, depl — https://obis.org/dataset/e5fff11c-616f-43be-97ca-7f87d02a6474
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 64488) deployed in the Bering Sea, and the Chukchi Sea from 2009-06-0 — https://obis.org/dataset/7e276c58-d803-4b46-926b-22c2bd504eb7
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 65932) deployed in the Bering Sea from 2006-05-06 to 2006-06-20, depl — https://obis.org/dataset/e2dc5088-3565-4ae6-90a9-97413a0ec76c
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 66973) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/39807a34-1805-44ea-9b85-353aa7d34aec
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 66978) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/ef950aa3-50ce-42ed-b00c-c4ef4e6fdf3c
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74631) deployed in the Bering Sea from 2009-06-06 to 2010-05-04, depl — https://obis.org/dataset/f163d842-a5ef-4f26-84d2-8112b4173f88
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74635) deployed in the Bering Sea from 2009-05-23 to 2009-10-28, depl — https://obis.org/dataset/6c9cc5fb-3e8a-4829-970e-fed9a0c69d13
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74637) deployed in the Bering Sea, and the Chukchi Sea from 2010-05-0 — https://obis.org/dataset/f7a29bbf-4ec4-4e64-88c8-d574936a3edd
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74644) deployed in the Bering Sea from 2007-05-07 to 2008-03-03, depl — https://obis.org/dataset/37a68bf2-6952-44e1-ad3b-8dc6a174d7f7
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85855) deployed in the Bering Sea from 2010-05-08 to 2010-10-31, depl — https://obis.org/dataset/ef2141c2-0241-42a5-835a-2e184b562ec4
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85857) deployed in the Bering Sea, Chukchi Sea, and the East Siberian — https://obis.org/dataset/15b59dfd-8b55-4224-ab83-bfc856e4b0fb
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85858) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, and th — https://obis.org/dataset/5bf4b043-7342-4fee-8f1e-195cb9c87105
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85859) deployed in the Bering Sea, Gulf of Alaska, and the Northweste — https://obis.org/dataset/60ddbf40-34b9-4781-9558-2c80749adf1f
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85864) deployed in the Bering Sea, and the Chukchi Sea from 2009-05-1 — https://obis.org/dataset/c2ae22a1-2e9f-40db-aa90-c92b8667a548
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85869) deployed in the Bering Sea from 2010-05-06 to 2011-01-08, depl — https://obis.org/dataset/8e3e62f4-6a30-406e-aa0a-6eef5f4d268d
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85871) deployed in the Bering Sea from 2009-05-23 to 2010-02-28, depl — https://obis.org/dataset/a9b4efc9-fc61-4b9c-a187-858b6db25670
+- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85877) deployed in the Bering Sea from 2010-05-06 to 2010-06-26, depl — https://obis.org/dataset/fb140e4b-a240-4846-9303-e042886dd53e
 - Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85878) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, and th — https://obis.org/dataset/14e60b01-6a89-4d29-8ab0-520f6193af82
 - Svalbard Tracking Project — https://doi.org/10.14286/yomjsh
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85857) deployed in the Bering Sea, Chukchi Sea, and the East Siberian — https://obis.org/dataset/15b59dfd-8b55-4224-ab83-bfc856e4b0fb
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174805) deployed in the Bering Sea from 2018-04-20 to 2018-05-23, dep — https://obis.org/dataset/17612f43-b3d5-4f65-9cbb-b21970a98e2b
-- 2014_Nene: Downstream migration of silver eel Anguilla anguilla in the River Nene in 2014 — https://doi.org/10.14284/732
-- Satellite tracked green turtles in the South China Sea 1993-1994 — https://doi.org/10.82144/21941d09
-- 2004_Gudena: Silver eel migration in the Gudena River, Denmark — https://doi.org/10.14284/734
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 37515) deployed in the Bering Sea, and the Chukchi Sea from 2010-05-2 — https://obis.org/dataset/1adfa4d2-f2b1-414a-abba-f1b9205461b1
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174785) deployed in the Bering Sea, and the Chukchi Sea from 2018-04- — https://obis.org/dataset/1b4e802b-f7cb-4d0f-a0e1-f5a5868420b2
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94819) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/1bfe4ed9-80be-4a4b-8774-5e4a2a6d8bef
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 39496) deployed in the Bering Sea from 2010-05-23 to 2010-12- — https://obis.org/dataset/23432dd9-ce95-4916-bd5b-f74f0cb0c091
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74626) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/24bb342e-d3ff-4184-ba60-31598ddf7257
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 65927) deployed in the Bering Sea from 2007-05-22 to 2008-01- — https://obis.org/dataset/25d91782-a403-4b77-bdbe-3f8fffced1c2
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174787) deployed in the Bering Sea from 2018-04-10 to 2018-06-10, dep — https://obis.org/dataset/2666f40f-e522-4a93-9644-a23be4978e32
-- Loggerhead turtle movement off the coast of Taiwan — https://doi.org/10.82144/6b228135
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64479) deployed in the Bering Sea, Gulf of Alaska, and the No — https://obis.org/dataset/2dd8c33a-7342-4c22-8302-60a5b029775c
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 67007) deployed in the Arctic Ocean, and the Bering Sea from 2 — https://obis.org/dataset/2f662a76-b242-4875-accd-1530b859416f
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64482) deployed in the Bering Sea from 2009-06-03 to 2010-05- — https://obis.org/dataset/2fbbe8dd-c196-4962-8f41-a41ed58e95a3
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74644) deployed in the Bering Sea from 2007-05-07 to 2008-03-03, depl — https://obis.org/dataset/37a68bf2-6952-44e1-ad3b-8dc6a174d7f7
-- Tracking Olive Ridley turtles off Cape York Peninsula using satellite tags (2010) — https://obis.org/dataset/39482a9d-8fff-460b-94b9-00214f57223c
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 66973) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/39807a34-1805-44ea-9b85-353aa7d34aec
-- Balfry Tags — https://obis.org/dataset/45f2f095-cd87-4b6c-8aea-06cc3a46d421
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85861) deployed in the Bering Sea from 2009-06-02 to 2009-09- — https://obis.org/dataset/46a4b512-2ebf-468b-893a-f413dcad0ffb
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94808) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/48d21c82-609e-4cb6-9a39-4117d9cfbd5f
-- DFO NE Newfoundland Acoustic Array and Atlantic Cod Tagging — https://doi.org/10.14286/pomdkm
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85588) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/4ecbdad3-148f-46d9-ae46-701b8a397108
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 58012) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/55a52768-198c-40ba-9832-2991fbaa7db9
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 98364) deployed in the North Pacific Ocean from 2013-10 — https://obis.org/dataset/560c7bbd-ca6c-4b43-b134-8ca9e5b9e9f7
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 38553) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/57c12087-e8c5-4014-9b54-fca35285691c
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 99277) deployed in the Bering Sea from 2014-04-12 to 2014-05- — https://obis.org/dataset/58548799-75c2-42b6-a188-29da6eee6a68
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 39490) deployed in the Bering Sea from 2014-04-26 to 2014-05- — https://obis.org/dataset/5a9d4c95-c1c2-4690-b264-248a92958301
-- 2015_PHD_VERHELST_COD - Acoustic telemetry data for Atlantic cod (Gadus morhua) in the Scheldt estuary and southern North Sea (Belgium) — https://doi.org/10.14284/435
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85858) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, and th — https://obis.org/dataset/5bf4b043-7342-4fee-8f1e-195cb9c87105
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 64462) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/5c0322d2-09ea-4526-ba0b-2bf4fd287dcb
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 64459) deployed in the Bering Sea, Chukchi Sea, and the Sea Ok — https://obis.org/dataset/5c8ac4b5-f401-4c04-993a-4fbdbbb0af1c
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 37909) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/5d99cff3-c20d-4b3e-89db-4cad63068c70
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94804) deployed in the North Pacific Ocean from 2010-10 — https://obis.org/dataset/607aa19f-3fb8-4504-87e4-8dafbcedd132
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85859) deployed in the Bering Sea, Gulf of Alaska, and the Northweste — https://obis.org/dataset/60ddbf40-34b9-4781-9558-2c80749adf1f
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85870) deployed in the Bering Sea from 2009-06-09 to 2009-12- — https://obis.org/dataset/64a3ca14-7755-47d8-8356-bfa273bfd22f
-- Jupiter Inlet Green Turtle Telemetry Study — https://obis.org/dataset/66679686-8047-4c81-a3b6-ea5799fd6a0b
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94793) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/6835d614-8163-4171-a0b1-c1294d75cc1a
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85587) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/694108eb-86f5-4aee-97bc-ea0b647d6fe3
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74635) deployed in the Bering Sea from 2009-05-23 to 2009-10-28, depl — https://obis.org/dataset/6c9cc5fb-3e8a-4829-970e-fed9a0c69d13
-- Tracking two rehabilitated green turtles off Eastern Australia using satellite tags (2010 - 2011) — https://obis.org/dataset/6d5df2d0-f41d-4d92-87c4-8642d5a39cfa
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85586) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/6fd7516a-a1ae-4985-805a-72e24eccf05e
-- IFREMER/Kélonia satellite tracked late juvenile loggerhead sea turtles from Réunion Island 2008-2012 — https://doi.org/10.82144/a6d70b9a
-- Evidence of a Green Turtle Starting its Post-nesting Migration Without Laying All Its Vitellogenic Follicles — https://doi.org/10.82144/2710e21a
-- IMOS Animal Tracking Facility - Near-realtime satellite tagging in the Timor and Arafura Seas - Campaign: tu126 — https://obis.org/dataset/77030450-e6f5-43f0-b3fa-d0414d675eee
-- Grey seals GPS telemetry in Baie de Somme — https://doi.org/10.82144/fc45d6e3
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 85567) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/795ba491-c8b0-48c5-b41c-a1e6e7616919
-- Ningaloo Outlook turtle tracking of Green turtles (Chelonia mydas), Western Australia (2018-present) — https://obis.org/dataset/79836eba-9a98-45d5-b389-702f4b3f8f76
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85881) deployed in the Bering Sea from 2009-06-04 to 2010-03- — https://obis.org/dataset/7db3e354-da94-420c-9e9a-91e2331d5a61
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 64488) deployed in the Bering Sea, and the Chukchi Sea from 2009-06-0 — https://obis.org/dataset/7e276c58-d803-4b46-926b-22c2bd504eb7
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 99283) deployed in the Bering Sea, and the Chukchi Sea from 2 — https://obis.org/dataset/8165bc4b-5e20-4a9f-a134-385d57c3de2f
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77253) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/82594aa9-276a-46db-82fc-9e25543b36ec
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 58001) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/827e9924-2dcb-4285-a289-083414f3f072
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 83904) deployed in the Beaufort Sea, Bering Sea, and the Chukc — https://obis.org/dataset/84538970-dd4f-4adb-9d23-76fb939072c9
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64489) deployed in the Bering Sea from 2009-05-29 to 2010-05- — https://obis.org/dataset/871c3eef-3b1c-4dba-998c-a183adb9a4a7
-- Green turtles (Chelonia mydas) tracking - Muiron and Ningaloo Marine Park, Western Australia, (2018-2019) — https://obis.org/dataset/88f140b4-efbb-43f6-bbd9-631174bc5f8e
-- SPG - Atlantic salmon migration, survival and disease — https://obis.org/dataset/8a5040ba-4284-4146-a727-30375d243846
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 67004) deployed in the Arctic Ocean, Bering Sea, and the Chukc — https://obis.org/dataset/8d6e82b2-c126-4a10-a88b-c99acc2244f0
-- Great white shark (Carcharodon carcharias) location data from a satellite telemetry tag (ptt id 45869) deployed in the North Pacific Ocean from 2009-0 — https://obis.org/dataset/8dead9f3-a621-4024-b118-ed4a6f491200
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85869) deployed in the Bering Sea from 2010-05-06 to 2011-01-08, depl — https://obis.org/dataset/8e3e62f4-6a30-406e-aa0a-6eef5f4d268d
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 99310) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/93a76d94-db3e-4180-9c99-c03da372a9ae
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 74630) deployed in the Bering Sea, and the Chukchi Sea from 20 — https://obis.org/dataset/93cff27e-279e-43ff-8c04-76e149dfdfec
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 65928) deployed in the Bering Sea from 2007-05-17 to 2008-04- — https://obis.org/dataset/93d13ad7-d65f-45df-ae2c-30664f3b9d82
-- Tracking of the broadbill swordfish Xiphias gladius in the South Pacific Ocean (2004-2013) — https://obis.org/dataset/96041282-9386-4a8a-a564-fd753f1222b0
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 40857) deployed in the Bering Sea from 2010-05-23 to 2011-04- — https://obis.org/dataset/9696dbd1-8ae7-4b01-b071-e14bb081783a
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64492) deployed in the Bering Sea from 2009-06-02 to 2010-01- — https://obis.org/dataset/983b02b5-befe-46e3-831c-75dc0dbe8d78
-- DELTATRACK - Herring gulls (Larus argentatus, Laridae) and lesser black-backed gulls (Larus fuscus, Laridae) breeding at Neeltje Jans (Netherlands) — https://obis.org/dataset/9ca26a96-ff54-45f3-a423-7f6ab9f540ef
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 39482) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/a26d68e1-be44-47fb-b974-9e2e34991bfe
-- 2011_Warnow: Silver eel migration in the Warnow catchment — https://doi.org/10.14284/736
-- DFO-NL Atlantic Cod Telemetry — https://obis.org/dataset/a369bde0-f95f-46bc-881d-aa619ddcfdb3
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64490) deployed in the Bering Sea from 2009-05-31 to 2010-01- — https://obis.org/dataset/a57883d0-7366-4485-bafc-5684608d7ffc
-- CNMI Sea Turtle Program satellite tracked green turtles 2011 — https://doi.org/10.82144/a921b5a8
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85853) deployed in the Arctic Ocean, Bering Sea, and the Chuk — https://obis.org/dataset/a703a7a4-323f-4b08-b954-c6ed3791e214
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94812) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/a7b649a1-5b5d-4334-aad2-67f5881f50cc
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85871) deployed in the Bering Sea from 2009-05-23 to 2010-02-28, depl — https://obis.org/dataset/a9b4efc9-fc61-4b9c-a187-858b6db25670
-- University of Eldoret satellite tracked green sea turtles from Kenya 2012 under SWIOFP — https://doi.org/10.82144/0d5733a7
-- Hinch Tags — https://doi.org/10.14286/rfv7e2
-- Satellite telemetry of green turtles from Spanish waters — https://seamap.env.duke.edu/dataset/2414
-- Tracking of hawksbill and green turtles on the North-west Shelf, Western Australia (2017-2018) — https://obis.org/dataset/b1253eed-05ce-41bc-9cb9-0fe001ec37b5
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64484) deployed in the Bering Sea from 2009-05-30 to 2010-03- — https://obis.org/dataset/b5c6f684-562f-4ab0-aba2-8956aa77d38f
-- AICM satellite tracked loggerhead sea turtles from Mozambique 2012 under SWIOFP — https://doi.org/10.82144/3836a080
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 66949) deployed in the Bering Sea from 2014-04-15 to 2014-05- — https://obis.org/dataset/b64b140a-5fc4-4590-9d77-fb7bd281cd03
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94822) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/b7b8e476-d2e3-409f-b063-a1f909200cd9
-- Shippagan, NB: Cod tagging — https://doi.org/10.14286/gjhu99
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 57999) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/b9cd5be3-aab3-47cc-88e1-96e40e78289b
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 38549) deployed in the Bering Sea from 2014-04-29 to 2014-06-13, depl — https://obis.org/dataset/bb65d96f-c562-4477-a0ff-eae7ba0d4008
-- SMRU Elephant Seal Pup Tracking 1995-1996 — https://doi.org/10.82144/665ee66e
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94820) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/bf7b3383-5d6d-47b4-b2d8-1c57d569ab64
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85864) deployed in the Bering Sea, and the Chukchi Sea from 2009-05-1 — https://obis.org/dataset/c2ae22a1-2e9f-40db-aa90-c92b8667a548
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 74629) deployed in the Bering Sea from 2007-05-29 to 2008-04- — https://obis.org/dataset/cafef7e1-c1d8-49f7-9fd3-0526a9566469
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 99287) deployed in the Arctic Ocean, Beaufort Sea, Bering Sea, — https://obis.org/dataset/ccdaa15f-cee5-43da-b658-0a2809336ca9
-- LTER Antarctic satellite telemetry of humpback whales — https://doi.org/10.82144/a67782d6
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 58014) deployed in the Bering Sea, and the Chukchi Sea from 2005-09-2 — https://obis.org/dataset/cf298ef3-5ecd-478d-99bf-1f014e3c88cb
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94811) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/cf83877d-6fcd-48bd-b7cf-b0f0bfcb06c1
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 94818) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/cfe704b9-54a7-405b-ab7d-c15e90330b8e
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77252) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/d22afaa3-89e0-4f41-a2b1-d0586f248253
-- Population abundance, trend, structure and distribution of the endangered Antarctic blue whale - Satellite Tag — https://obis.org/dataset/d2fac851-9710-4c5c-99bb-5e59c875214d
-- Ascension Island green turtles migrations — https://doi.org/10.82144/a0cb5ba6
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 40862) deployed in the Bering Sea from 2014-04-20 to 2014-04- — https://obis.org/dataset/dc17c738-2b74-4ccb-8845-6e8a92a2cb53
-- Green sea turtle satellite tracking in the Nansha and Penghu Archipelagos 2000-2005 — https://doi.org/10.82144/ab98cefd
-- Noakes Tags — https://obis.org/dataset/de1b9e9a-d29a-4052-8706-29849dc7a8f3
-- Green sea turtle telemetry in Northwest Costa Rica — https://seamap.env.duke.edu/dataset/2385
+- TOPP Albatrosses 2002-06 — https://seamap.env.duke.edu/dataset/477
 - The Confederacy of Mainland Mi'kmaq acoustic telemetry — https://obis.org/dataset/dfa917d4-1dd7-4a51-8f83-ccb4efb2dd76
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 65932) deployed in the Bering Sea from 2006-05-06 to 2006-06-20, depl — https://obis.org/dataset/e2dc5088-3565-4ae6-90a9-97413a0ec76c
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 64485) deployed in the Bering Sea from 2009-06-03 to 2009-10-23, depl — https://obis.org/dataset/e5fff11c-616f-43be-97ca-7f87d02a6474
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85872) deployed in the Bering Sea from 2009-06-07 to 2009-12- — https://obis.org/dataset/ea0e8e56-c1e7-43fb-9d3f-67d0da5322d1
-- Bearded seal (Erignathus barbatus) location data from a satellite telemetry tag (ptt id 39489) deployed in the Arctic Ocean, Bering Sea, and the Chukc — https://obis.org/dataset/eaccec34-4385-488a-b1a2-d85df2273877
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77252) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/ead48002-0ae0-43ae-b8bc-86e355e9b5f9
-- Grey seals ARGOS telemetry in Molene Archipelago — https://doi.org/10.82144/7a1e8da1
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64481) deployed in the Bering Sea, and the North Pacific Ocea — https://obis.org/dataset/ecdad8c8-251b-4f72-b2ae-fe464380e46e
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85855) deployed in the Bering Sea from 2010-05-08 to 2010-10-31, depl — https://obis.org/dataset/ef2141c2-0241-42a5-835a-2e184b562ec4
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 66978) deployed in the Bering Sea, and the Chukchi Sea from 2014-04-2 — https://obis.org/dataset/ef950aa3-50ce-42ed-b00c-c4ef4e6fdf3c
-- SWFSC juvenile loggerhead sea turtle tracking 2002-2005 — https://doi.org/10.82144/4774e438
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85876) deployed in the Bering Sea, and the Chukchi Sea from 2 — https://obis.org/dataset/f1466f30-558e-458c-940e-6e9fa4d7b830
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74631) deployed in the Bering Sea from 2009-06-06 to 2010-05-04, depl — https://obis.org/dataset/f163d842-a5ef-4f26-84d2-8112b4173f88
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 53652) deployed in the Hawaiian Islands Humpback Whale  — https://obis.org/dataset/f20e0d6b-9603-4d13-88ac-ca2980418b73
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 64486) deployed in the Bering Sea from 2009-06-01 to 2010-04- — https://obis.org/dataset/f24f17eb-1e2b-4269-bce8-965b5f93b867
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 98365) deployed in the North Pacific Ocean from 2013-10 — https://obis.org/dataset/f49d61ff-3f38-45f6-ac01-6360f7442a4d
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 74637) deployed in the Bering Sea, and the Chukchi Sea from 2010-05-0 — https://obis.org/dataset/f7a29bbf-4ec4-4e64-88c8-d574936a3edd
-- False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 53644) deployed in the North Pacific Ocean from 2010-09 — https://obis.org/dataset/f9616cde-b8d6-4e15-b082-a74010e1711b
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 85863) deployed in the Bering Sea from 2009-06-02 to 2010-01- — https://obis.org/dataset/faff22e7-defc-4f67-a164-1fe951cf3fa0
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 85877) deployed in the Bering Sea from 2010-05-06 to 2010-06-26, depl — https://obis.org/dataset/fb140e4b-a240-4846-9303-e042886dd53e
-- Spotted seal (Phoca largha) location data from a satellite telemetry tag (ptt id 174790) deployed in the Bering Sea from 2018-04-18 to 2018-05-27, dep — https://obis.org/dataset/fc530264-c33e-4929-a1df-64c2d55fa2aa
+- Tracking Data for Thick-billed Murres (Uria lomvia) — https://doi.org/10.5066/P983BSVQ
+- Tracking Olive Ridley turtles off Cape York Peninsula using satellite tags (2010) — https://obis.org/dataset/39482a9d-8fff-460b-94b9-00214f57223c
+- Tracking of hawksbill and green turtles on the North-west Shelf, Western Australia (2017-2018) — https://obis.org/dataset/b1253eed-05ce-41bc-9cb9-0fe001ec37b5
+- Tracking of the broadbill swordfish Xiphias gladius in the South Pacific Ocean (2004-2013) — https://obis.org/dataset/96041282-9386-4a8a-a564-fd753f1222b0
+- Tracking two rehabilitated green turtles off Eastern Australia using satellite tags (2010 - 2011) — https://obis.org/dataset/6d5df2d0-f41d-4d92-87c4-8642d5a39cfa
+- University of Eldoret satellite tracked green sea turtles from Kenya 2012 under SWIOFP — https://doi.org/10.82144/0d5733a7
 - Using acoustic telemetry to study Endangered Atlantic Whitefish (Coregonus huntsmani) ecology in native and novel habitats. — https://obis.org/dataset/ff433840-150b-4c02-bf07-86c9dacd8dba
-- Ribbon seal (Histriophoca fasciata) location data from a satellite telemetry tag (ptt id 74643) deployed in the Bering Sea from 2007-05-25 to 2008-05- — https://obis.org/dataset/ffd459e2-5fc6-434a-a13d-b91fd3aa70c0
 
 ### Read, nothing usable
 
@@ -830,6 +895,8 @@ No individual moved more than 50 km, the files hold no location columns (raw lig
 - False killer whale (Pseudorca crassidens) location data from a satellite telemetry tag (ptt id 77251) deployed in the Hawaiian Isl (Pseudorca crassidens) — https://obis.org/dataset/f2871772-657f-44f5-9e04-6c0f01d75e30
 - Using biotelemetry and underwater video within thermal refugia (Salmo salar, Salmo trutta) — https://doi.org/10.14286/rshrnx
 - Scottish Salmonid Tracking Project (Salmo salar, Salmo trutta) — https://doi.org/10.14286/0jwwdw
+- Tracking Data for Red-Faced Cormorants (Phalacrocorax urile) (Phalacrocorax urile) — https://doi.org/10.5066/P902U2RO
+- Tracking Data for Black Brant (Branta bernicla nigricans) (ver 2.0, April 2025) — https://doi.org/10.5066/P134RIKG
 
 ### Rejected for licence
 
@@ -839,6 +906,24 @@ No individual moved more than 50 km, the files hold no location columns (raw lig
 - OTN Gilbert Bay Telemetry - Tag Release Metadata (OBIS, rights: 'This [DATA(BASE)-NAME] is made available under the Open Data Commons Attribution License: http://www.opendatacommons.org/licenses/by/1.0/.')
 - OTN Mortality, Movements, and Migration Timing of Age-0 Cowichan Chinook Salmon Tagged in the Southern Gulf Islands in Fall 2017 - (OBIS, rights: 'This [DATA(BASE)-NAME] is made available under the Open Data Commons Attribution License: http://www.opendatacommons.org/licenses/by/1.0/.')
 - OTN St. Anns Bank Species Tracking Study - Tag Release Metadata (OBIS, rights: 'This [DATA(BASE)-NAME] is made available under the Open Data Commons Attribution License: http://www.opendatacommons.org/licenses/by/1.0/.')
+- Movement ecology of Brown Pelican in the Gulf of Mexico, 2013-2016 — no licence statement on the record (rights: 'The authors of these data require that data users contact them regarding intended use and to assist with understanding l') — https://www.sciencebase.gov/catalog/item/59710ed2e4b0d1f9f065c3cf
+- At-Sea Ranging Behavior of Seabirds Breeding in the Main Hawaiian Islands: Bio-logger Data Release (ver. 2.0, May 2020) — no licence statement on the record (rights: 'The authors of these data require that data users contact them regarding intended use and to assist with understanding l') — https://www.sciencebase.gov/catalog/item/5b6cded4e4b0f5d578752dcf
+- Satellite tracking data for post-nesting green turtles from Northwest Florida (2002-2020) — no licence statement on the record (rights: '') — https://www.sciencebase.gov/catalog/item/625eef59d34e85fa62b7f891
+- Tracking Data for Lesser Scaup (Aythya affinis) — no licence statement on the record (rights: '') — https://www.sciencebase.gov/catalog/item/65b99666d34e18c6baf2c297
+- Alaska Shorebird Migration Tracking Study — no licence statement on the record (rights: '') — https://www.sciencebase.gov/catalog/item/663ac815d34e77890839b2c3
+- Alaska Landbird Program Migratory Tracking Collection — no licence statement on the record (rights: '') — https://www.sciencebase.gov/catalog/item/67ae5070d34e3f09c0e0f2dc
+
+### Set aside: modelled positions
+
+Datasets whose positions are the output of a model (state-space or random-walk smoothing, geolocation model estimates), not fixes. Not used, whatever the licence.
+
+- Data from: Suite of simple metrics reveals common movement syndromes across vertebrate taxa — readme: the tracks were resampled to one hour and the Argos data smoothed with a state-space model (R package crawl) to hourly position estimates — https://doi.org/10.5441/001/1.hm5nk220
+- Pop-up satellite archival tagging data of Atlantic bluefin tuna in the Gulf of Lions, Northwestern Mediterranean Sea (Zenodo, CC B — the fish positions are GPE3 output (the tag maker's state-space geolocation model); the only fixes in the archive are Argos locations of the tags after they came off — https://doi.org/10.5281/zenodo.6477701
+- Tracking Data for Black Brant (Branta bernicla nigricans), light-level geolocator child item (USGS, CC0) — estimated locations given as minimum, median, mean and maximum with credible limits: model estimates — https://doi.org/10.5066/P134RIKG
+- Polar Bear Continuous Time-Correlated Random Walk (CTCRW) Location Data, Chukchi and Southern Beaufort Seas (USGS) — random-walk model output by title; the observed Argos and GPS fixes of the same bears were read instead — https://www.sciencebase.gov/catalog/item/6442f19cd34ee8d4ade8eb13
+- Walrus Bayesian State-space Model Output from the Bering Sea and Chukchi Sea, 2008-2012 (USGS) — state-space model output by title; the observed Argos fixes were read instead — https://www.sciencebase.gov/catalog/item/57a27e0de4b006cb455540b1
+- Satellite tracking data for post-nesting green turtles from Northwest Florida (2002-2020) (USGS) — the table is state-space model output (C_mydas_SSM.csv); the record also carries no licence statement — https://doi.org/10.5066/P9V4TIUB
+- Master GeoLocator Data Package and other GeoLocator Data Packages (Zenodo, CC BY 4.0) — not opened: in this package format the positions are in paths.csv, paths reconstructed by a pressure and light model, not fixes — https://doi.org/10.5281/zenodo.18187093
 
 ### Errors
 
@@ -895,10 +980,8 @@ Large Movebank repository packages left unread because the study is not about a 
 - Data from: More grazing, more damage? Assessed yield loss on agricultural grassland relates non-linearly to goose grazing pressure (Branta leucopsis, Anser albifrons, Anser anser) — https://doi.org/10.5441/001/1.fk899541
 - Data from: The characteristic time scale of perceived information for decision-making: departure from thermal columns in soaring b (Gyps fulvus) — https://doi.org/10.5441/001/1.46t5141d
 - Data from: Thermal soaring in tropicbirds suggests that diverse seabirds may use this strategy to reduce flight costs (Phaethon rubricauda) — https://doi.org/10.5441/001/1.251
-- Data from: Wing size but not wing shape is related to migratory behavior in a soaring bird (Cathartes aura, Coragyps atratus) — https://doi.org/10.5441/001/1.37r2b884
 - Data from: Why do kestrels soar? (Falco naumanni) — https://doi.org/10.5441/001/1.sj8t3r11
 - Data from: Deconstructing the flight paths of hippocampal-lesioned homing pigeons as they navigate near home offers insight into s (Columba livia) — https://doi.org/10.5441/001/1.fs61hr7v
-- Data from: Suite of simple metrics reveals common movement syndromes across vertebrate taxa (Antidorcas marsupialis, Canis mesomelas, Chelonoidis hoodensis, Chelonoidis porteri, Gyps africanus, Loxodonta africana, Mirounga angustirostris, Phoebastria irrorata, Syncerus caffer, Zalophus californianus) — https://doi.org/10.5441/001/1.hm5nk220
 - Data from: Turbulence causes kinematic and behavioural adjustments in a flapping flier (Columba livia) — https://doi.org/10.5441/001/1.284
 - Data from: Homing pigeons only navigate in air with intact environmental odours: a test of the olfactory activation hypothesis wit (Columba livia) — https://doi.org/10.5441/001/1.q8b02dc5
 - Data from: Study "Vultures Acopian Center USA GPS" (2003-2021) (Cathartes aura, Coragyps atratus) — https://doi.org/10.5441/001/1.f3qt46r2
@@ -935,7 +1018,7 @@ Large Movebank repository packages left unread because the study is not about a 
 - Data from: Fine-scale assessment of home ranges and activity patterns for resident black vultures (Coragyps atratus) and turkey vu (Cathartes aura, Coragyps atratus) — https://doi.org/10.5441/001/1.67f77j31
 - Data from: Homing pigeons only navigate in air with intact environmental odours: a test of the olfactory activation hypothesis wit (Columba livia, Columba livia) — https://doi.org/10.5441/001/1.2sr7mm39
 
-OBIS: 80 of the 558 tracking-like datasets are OBIS-SEAMAP summaries "aggregated per 1-degree cell" — cell counts, not tracks — and cannot be used.
+OBIS: 80 of the 561 tracking-like datasets are OBIS-SEAMAP summaries "aggregated per 1-degree cell" — cell counts, not tracks — and cannot be used.
 
 OBIS datasets with an open licence but no individual identifier on the records (so fixes cannot be joined into journeys), or not tracking data at all:
 
@@ -975,4 +1058,48 @@ OBIS datasets with an open licence but no individual identifier on the records (
 OBIS: 183 further single-deployment datasets (Animal Telemetry Network seals and others) were skipped because the species already had its thirty largest deployments read.
 
 GBIF: the keyword search returned 2170 occurrence datasets; 0 carry organism ids. Those also served by OBIS were read there; of the rest only the ones named in `gbif-datasets.txt` were read (the occurrence API returns about 5 KB a record, too heavy for whole-dataset reads on this connection).
+
+GBIF, second pass: the category "Tracking" lists 444 occurrence datasets, all under CC0, CC BY or CC BY-NC. 161 are also served by OBIS under the same id or title and were left to the OBIS pass; 177 more are OBIS-SEAMAP summaries "aggregated per 1-degree cell"; of the rest 47 carry an organismID on their records. From these the Laysan and black-footed albatross datasets were read (through OBIS, their GBIF archive host not answering). Not read from GBIF in this pass (not checked one by one: some are OBIS-SEAMAP datasets that the OBIS pass read under another id; the others were passed over because the species already has tracks or is not a migrant):
+
+- A pilot study on the home range and movement patterns of the Andean Fox Lycalopex culpaeus (Molina, 1782) in Cotopaxi Na (CC0, 2796 records) — https://www.gbif.org/dataset/a7f34a75-3932-41c9-acda-1ae854c4e830
+- ARMENIAN_GULL - Armenian gulls (Larus armenicus, Laridae) breeding in Sevan National Park and Lake Arpi National Park (A (CC0, 60504 records) — https://www.gbif.org/dataset/3a3c40ec-fb9b-4de3-aa32-4c8a2e101d16
+- Adult female loggerhead turtles around Japan 1999 (CC BY-NC 4.0, 251 records) — https://www.gbif.org/dataset/9ad9750a-e1ec-4764-99a5-3694e9cbaff9
+- BOP_RODENT - Rodent specialized birds of prey (Circus, Asio, Buteo) in Flanders (Belgium) (CC0, 473339 records) — https://www.gbif.org/dataset/e2fb42ca-e408-4aa2-a7bd-a9bb4ddcc83a
+- CREX_VLAANDEREN - Corn crakes (Crex crex, Rallidae) in Flanders (Belgium) (CC0, 4896 records) — https://www.gbif.org/dataset/299e7998-73f0-42ff-9fb7-d8a5a0cc44d1
+- CURLEW_VLAANDEREN - Eurasian curlews (Numenius arquata, Scolopacidae) breeding in Flanders (Belgium) (CC0, 127105 records) — https://www.gbif.org/dataset/88216808-1942-44ed-b059-b576bf79a28e
+- DECAF - AUTEC Beaked Whales - Multiple Sensors - DTag (CC BY 4.0, 51245 records) — https://www.gbif.org/dataset/bbd71c1c-c505-4669-8d81-afe56aca2779
+- Datos de telemetría GPS de dos especies de mamíferos en el municipio de Envigado (CC BY-NC 4.0, 560 records) — https://www.gbif.org/dataset/d498a3ee-3ba1-4705-ab05-7def98fa8db4
+- Duke Albatross 1997-1999 (CC BY-NC 4.0, 543 records) — https://www.gbif.org/dataset/2f12f211-ccdc-46c3-9d9e-00d155ddd6af
+- EWT: Carnivore Conservation Programme Cheetah Tracking Data (CC BY 4.0, 3165 records) — https://www.gbif.org/dataset/77b04b75-97f5-4d3c-9184-8cc5c12d71ae
+- Foraging behaviour in the Short-Tailed Shearwater (Puffinus tenuirostris) using GPS, Bass Strait, Australia (2012) (CC BY-NC 4.0, 13984 records) — https://www.gbif.org/dataset/8762d14a-8bcd-4069-94f0-44f1cf4f33b5
+- Griffon Vulture movement on the Balkans (CC BY 4.0, 973808 records) — https://www.gbif.org/dataset/882161ab-5a7a-4206-b757-3f3383f4f363
+- Gulf Green Turtle Project 2016-2019 (CC BY 4.0, 7783 records) — https://www.gbif.org/dataset/168b9ded-4005-4f9b-b43c-5db0e8bee2ac
+- HG_JUVENILE - Juvenile herring gulls (Larus argentatus, Laridae) hatched at the southern North Sea coast (Belgium) (CC0, 834960 records) — https://www.gbif.org/dataset/0b499d5e-c359-4cce-b817-d6f588988441
+- HG_OOSTENDE - Herring gulls (Larus argentatus, Laridae) breeding at the southern North Sea coast (Belgium) (CC0, 1128704 records) — https://www.gbif.org/dataset/6c860eb3-83ba-48c3-9328-a7b3c7a3c7b4
+- HG_TEXEL - Herring gulls (Larus argentatus, Laridae) breeding in Texel (the Netherlands) (CC0, 371173 records) — https://www.gbif.org/dataset/0fbb0a64-f8ae-4cb2-9045-c992f3ea45c9
+- H_GRONINGEN - Western marsh harriers (Circus aeruginosus, Accipitridae) breeding in Groningen (the Netherlands) (CC0, 65022 records) — https://www.gbif.org/dataset/5124534e-2d9c-46b7-a857-e0012821526b
+- Home range and core range of little penguins in Port Phillip Bay, Victoria, Australia (2008 - 2012) (CC BY-NC 4.0, 22220 records) — https://www.gbif.org/dataset/ef835a72-1a73-4a4d-b913-038df224a625
+- Jaguar Movement Database: a GPS-based movement dataset of the apex predator in Neotropics (CC BY 4.0, 134690 records) — https://www.gbif.org/dataset/06e98c3e-2801-4d29-8e81-943a13bb3785
+- LBBG_ADULT - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Belgium (CC0, 401128 records) — https://www.gbif.org/dataset/df50c722-070a-4c6a-a260-3a186ce72fe1
+- LBBG_IJMUIDEN - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in IJmuiden (the Netherlands) (CC0, 167461 records) — https://www.gbif.org/dataset/72577146-ed50-4498-88c1-706bfd566c3a
+- LBBG_JUVENILE - Juvenile lesser black-backed gulls (Larus fuscus, Laridae) and herring gulls (Larus argentatus, Laridae) (CC0, 329946 records) — https://www.gbif.org/dataset/83de99ee-92bd-4dc2-a038-a4856f13cd29
+- LBBG_SCHIERMONNIKOOG - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Schiermonnikoog (the Netherlands) (CC0, 332008 records) — https://www.gbif.org/dataset/33161db6-23ea-44a9-9e7c-7f1799f5fc38
+- LBBG_TEXEL - Lesser black-backed gulls (Larus fuscus, Laridae) breeding in Texel (the Netherlands) (CC0, 1034286 records) — https://www.gbif.org/dataset/02e621d9-0f35-4d5c-85f0-210f98cfdead
+- LBBG_ZEEBRUGGE - Lesser black-backed gulls (Larus fuscus, Laridae) breeding at the southern North Sea coast (Belgium and (CC0, 1801214 records) — https://www.gbif.org/dataset/355b8ff9-7bd9-49c3-92af-f6741b8bd0cb
+- Locations of seals in Patagonian Large Marine Ecosystem (OBIS South America, AR-OBIS, Sub-node) (CC BY-NC 4.0, 4054 records) — https://www.gbif.org/dataset/83ca97e6-f762-11e1-a439-00145eb45e9a
+- MEDGULL_ANTWERPEN - Mediterranean gulls (Ichthyaetus melanocephalus, Laridae) breeding near Antwerp (Belgium) (CC0, 236855 records) — https://www.gbif.org/dataset/ebce3c1f-4307-4539-afb2-3876ec9ae737
+- MH_ANTWERPEN - Western marsh harriers (Circus aeruginosus, Accipitridae) breeding near Antwerp (Belgium) (CC0, 42737 records) — https://www.gbif.org/dataset/e347ea47-db3f-4c47-8771-ea562330382c
+- MH_WATERLAND - Western marsh harriers (Circus aeruginosus, Accipitridae) breeding near the Belgium-Netherlands border (CC0, 71828 records) — https://www.gbif.org/dataset/66e0553e-75f6-49de-b614-22efd9fbf6e9
+- O_AMELAND - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding on Ameland (the Netherlands) (CC0, 80869 records) — https://www.gbif.org/dataset/a700359e-a4fa-47d2-9bca-0b8500528cea
+- O_ASSEN - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding in Assen (the Netherlands) (CC0, 5827 records) — https://www.gbif.org/dataset/226421f2-1d29-4950-901c-aba9d0e8f2bc
+- O_BALGZAND - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) wintering on Balgzand (the Netherlands) (CC0, 109032 records) — https://www.gbif.org/dataset/833c03c5-fc23-4e77-8689-4e97fcce96f0
+- O_SCHIERMONNIKOOG - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding on Schiermonnikoog (the Net (CC0, 171132 records) — https://www.gbif.org/dataset/361adb42-c1ea-46ed-979c-281ef027cf8f
+- O_VLIELAND - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding and wintering on Vlieland (the Net (CC0, 656050 records) — https://www.gbif.org/dataset/cd15902d-3ded-41c2-893d-8840e146cbb3
+- O_WESTERSCHELDE - Eurasian oystercatchers (Haematopus ostralegus, Haematopodidae) breeding in East Flanders (Belgium) (CC0, 15230 records) — https://www.gbif.org/dataset/20bbd36e-d1a1-4169-8663-59feaa2641c0
+- RRP_VLAANDEREN - Rose-ringed parakeets (Psittacula krameri) breeding in Ghent (Belgium) (CC0, 84 records) — https://www.gbif.org/dataset/22d1882b-1395-43c0-86de-1c7a5dcca216
+- Rock ptarmigan (Lagopus muta) radio telemetry in Lierne, Norway (CC BY 4.0, 378 records) — https://www.gbif.org/dataset/b848f1f3-3955-4725-8ad8-e711e4a9e0ac
+- SMRU Grey Seal UK 1991-1993 (CC BY-NC 4.0, 9449 records) — https://www.gbif.org/dataset/6b33d7c4-d66b-4856-8297-117477639c3e
+- SPOONBILL_VLAANDEREN - Eurasian spoonbills (Platalea leucorodia, Threskiornithidae) in Flanders (Belgium) (CC0, 112465 records) — https://www.gbif.org/dataset/6850e626-46fd-4843-a391-2c06b069a940
+- TURTUR_VLAANDEREN - European turtle doves (Streptopelia turtur, Columbidae) breeding in Flanders (Belgium) (CC0, 7402 records) — https://www.gbif.org/dataset/256134b5-93d9-4928-8a4f-aea0cb5b4182
+- nsmk_bird_ob_2019 (CC BY-NC 4.0, 52850 records) — https://www.gbif.org/dataset/9e055800-e83e-4769-82c2-a0602bf3d4b9
 

@@ -40,6 +40,15 @@ for (const e of S) {
   if (prev && (GROUPS.indexOf(prev.group) > GROUPS.indexOf(e.group) || (prev.group === e.group && prev.sci >= e.sci))) fail(`order: ${prev.sci} before ${e.sci}`);
   prev = e;
 }
+// Every source the register is built from. A source whose raw file is missing is left out by the build without an
+// error, so its absence has to fail here.
+const EXPECTED_SOURCES = ["avonet", "fishbase", "gnanadesikan2017", "soriano2020", "bisson2009", "sealifebase", "hedlund2026", "hawkes2025", "chowdhury2023", "li2026", "zhou2023", "dunn2019", "trochet2014"];
+for (const k of EXPECTED_SOURCES) if (!reg.sources[k]) fail(`source ${k} is missing from the register`);
+for (const k of Object.keys(reg.sources)) if (!EXPECTED_SOURCES.includes(k)) fail(`source ${k} is not in verify.mjs's list; add it there`);
+for (const e of S) if (!e.order) fail(`no order: ${e.sci}`);
+// Where a group rests on a checklist that codes every species, another source does not add to it: no seabird
+// enters on Dunn et al.'s list, and a bird's only evidence is AVONET.
+for (const e of S) if (e.group === "birds" && e.src.join() !== "avonet") fail(`bird with a source other than AVONET: ${e.sci} (${e.src})`);
 for (const [k, v] of Object.entries(reg.sources)) {
   const n = S.filter((e) => e.src.includes(k)).length;
   if (n !== v.species) fail(`source ${k}: says ${v.species}, has ${n}`);
@@ -66,11 +75,18 @@ const MIGRANTS = [
   ["Atlantic bluefin tuna", ["Thunnus thynnus"]],
   ["Straw-coloured fruit bat", ["Eidolon helvum"]],
   ["Globe skimmer dragonfly", ["Pantala flavescens"]],
+  ["Green turtle", ["Chelonia mydas"]],
+  ["Sperm whale", ["Physeter macrocephalus"]],
+  ["Whale shark", ["Rhincodon typus"]],
+  ["Common toad", ["Bufo bufo"]],
+  ["Cotton bollworm moth", ["Helicoverpa armigera"]],
+  ["Migratory locust", ["Locusta migratoria"]],
 ];
 const bySci = new Map(S.map((e) => [e.sci, e]));
 console.log("\nSpot check, well-known migrants");
 console.table(MIGRANTS.map(([what, names]) => {
   const e = names.map((n) => bySci.get(n)).find(Boolean);
+  if (!e) fail(`well-known migrant missing: ${what}`);
   return e ? { what, sci: e.sci, en: e.en, es: e.es, group: e.group, kinds: e.kinds.join(","), gbif: e.gbif, src: e.src.join(",") } : { what, sci: "MISSING (" + names.join("/") + ")" };
 }));
 
@@ -79,6 +95,9 @@ const RESIDENTS = ["Struthio camelus", "Struthio molybdophanes", "Apteryx austra
 const present = RESIDENTS.filter((n) => bySci.has(n));
 console.log("\nresidents that must be absent:", present.length ? present.map((n) => `${n} (${bySci.get(n).src})`) : "all absent");
 if (present.some((n) => /^(Struthio|Apteryx)/.test(n))) fail("ostrich or kiwi is in the register");
+// left out by a source's own rule
+const RULED_OUT = [["Cetengraulis mysticetus", "FishBase marks it non-migratory"], ["Larus fuliginosus", "Dunn et al.'s seabird list is not used"]];
+for (const [n, why] of RULED_OUT) if (bySci.has(n)) fail(`${n} is in the register (${why})`);
 const sparrow = bySci.get("Passer domesticus");
 console.log("House Sparrow:", sparrow ? `${sparrow.kinds} (${sparrow.src})` : "absent");
 

@@ -1,8 +1,13 @@
 #!/usr/bin/env python3
 """List OBIS datasets and keep those that look like animal tracking (by title/abstract
-keywords), then check a sample record of each for an organismID. Writes cache/obis-datasets.json."""
+keywords), then check a sample record of each for an organismID. Writes cache/obis-datasets.json.
+
+  python3 04a_list_obis.py                  # the keyword pass (only when the list is empty), then the organismID check
+  python3 04a_list_obis.py --ids <id> ...   # add named OBIS datasets whose titles carry no tracking word
+"""
 import os
 import re
+import sys
 
 from common import CACHE, get_json, load, save
 
@@ -22,8 +27,24 @@ def licence(text):
     return None
 
 
+def entry(r):
+    return {
+        "id": r["id"], "title": r.get("title") or "", "records": r.get("records"), "gbif": r.get("gbif_uuid"),
+        "rights": r.get("intellectualrights"), "licence": licence(r.get("intellectualrights")),
+        "citation": r.get("citation"), "doi": r.get("citation_id"), "url": r.get("url"),
+        "node": ", ".join(n.get("name", "") for n in (r.get("nodes") or [])),
+    }
+
+
 def main():
     found = {d["id"]: d for d in load(OUTFILE, [])}
+    if "--ids" in sys.argv:
+        for i in sys.argv[sys.argv.index("--ids") + 1:]:
+            rs = get_json("https://api.obis.org/v3/dataset/%s" % i).get("results", [])
+            if rs and i not in found:
+                found[i] = entry(rs[0])
+                found[i]["added_by_hand"] = True
+                print("added", i, found[i]["title"], found[i]["licence"], flush=True)
     if not found:
         off = 0
         while True:

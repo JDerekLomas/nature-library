@@ -2,7 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { asLang, lp, LOCALE } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
-import { MIGRANTS, TRACKED, FACES, GROUPS, SOURCES, getMigrant, getTracked, nameOf, type Group } from "@/lib/migrations";
+import { MIGRANTS, TRACKED, GROUPS, SOURCES, faceOf, smallFace, getMigrant, getTracked, nameOf, type Group } from "@/lib/migrations";
+import Face from "@/components/migrations/Face";
 import YearInMotion from "@/components/migrations/YearInMotion";
 
 export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
@@ -41,6 +42,7 @@ export default async function MigrationsPage({ params, searchParams }: { params:
     return L(`/migrations${s ? `?${s}` : ""}`) + "#register";
   };
   const tracked = TRACKED.slice().sort((a, b) => b.maxKm - a.maxKm);
+  const noFace = (sci: string) => <span className="w-full h-full flex items-center justify-center latin text-ink-2 px-3 text-center">{sci}</span>;
 
   return (
     <div>
@@ -63,17 +65,16 @@ export default async function MigrationsPage({ params, searchParams }: { params:
           <ul className="mt-8 grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-x-5 gap-y-9">
             {tracked.map((s) => {
               const m = getMigrant(s.page);
-              const f = FACES[s.slug];
+              const f = faceOf(s.page, s.slug);
               const name = nameOf(m ?? s, lang);
               return (
                 <li key={s.slug}>
                   <Link href={L(`/migrations/${s.page}`)} className="group block">
                     <div className="aspect-[4/3] overflow-hidden bg-paper-3 border rule">
                       {f ? (
-                        // eslint-disable-next-line @next/next/no-img-element
-                        <img src={f.img} alt={name} loading="lazy" decoding="async" className="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500" />
+                        <Face src={f.img} alt={name} className="w-full h-full object-cover group-hover:scale-[1.03] transition duration-500" fallback={noFace(s.sci)} />
                       ) : (
-                        <span className="w-full h-full flex items-center justify-center latin text-ink-2 px-3 text-center">{s.sci}</span>
+                        noFace(s.sci)
                       )}
                     </div>
                     <p className="mt-2 leading-tight group-hover:text-moss">{name}</p>
@@ -121,14 +122,19 @@ export default async function MigrationsPage({ params, searchParams }: { params:
           <ul className="mt-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-x-8">
             {shown.map((m) => (
               <li key={m.slug} className="border-b rule">
-                <Link href={L(`/migrations/${m.slug}`)} className="block py-2.5 group">
-                  <span className="block group-hover:text-moss">
-                    {nameOf(m, lang)}
-                    {getTracked(m.slug) && <span className="label !text-[0.55rem] text-rust ml-2">{t.hasTrack}</span>}
+                <Link href={L(`/migrations/${m.slug}`)} className="flex items-center gap-3 py-2 group">
+                  <span className="w-14 h-14 shrink-0 overflow-hidden bg-paper-3">
+                    {faceOf(m.slug) && <Face src={smallFace(faceOf(m.slug)!.img)} alt="" className="w-full h-full object-cover" />}
                   </span>
-                  <span className="block text-sm text-ink-2">
-                    <i>{m.sci}</i>
-                    {m.kinds.length > 0 && ` · ${m.kinds.map((k) => (t.kinds[k] ?? k).toLowerCase()).join(", ")}`}
+                  <span className="min-w-0">
+                    <span className="block group-hover:text-moss">
+                      {nameOf(m, lang)}
+                      {getTracked(m.slug) && <span className="label !text-[0.55rem] text-rust ml-2">{t.hasTrack}</span>}
+                    </span>
+                    <span className="block text-sm text-ink-2">
+                      <i>{m.sci}</i>
+                      {m.kinds.length > 0 && ` · ${m.kinds.map((k) => (t.kinds[k] ?? k).toLowerCase()).join(", ")}`}
+                    </span>
                   </span>
                 </Link>
               </li>

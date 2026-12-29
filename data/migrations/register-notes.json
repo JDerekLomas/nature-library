@@ -1,8 +1,141 @@
 {
- "built": "2026-12-17",
+ "built": "2026-12-29",
  "about": "Side notes to register.json: what was folded together, what GBIF could not place, and what each source left out. Not needed to show the register.",
  "sources_left_out": {},
  "folded": [
+  {
+   "sci": "Beringraja pulchra",
+   "gbif": 9354970,
+   "source_names": {
+    "fishbase": [
+     "Beringraja pulchra"
+    ],
+    "dunn2019": [
+     "Raja pulchra"
+    ]
+   }
+  },
+  {
+   "sci": "Brevitrygon imbricata",
+   "gbif": 9295191,
+   "source_names": {
+    "fishbase": [
+     "Brevitrygon imbricata"
+    ],
+    "dunn2019": [
+     "Himantura imbricata"
+    ]
+   }
+  },
+  {
+   "sci": "Cololabis adoceta",
+   "gbif": 2369264,
+   "source_names": {
+    "fishbase": [
+     "Cololabis adoceta"
+    ],
+    "dunn2019": [
+     "Cololabis adocetus"
+    ]
+   }
+  },
+  {
+   "sci": "Euprepocaranx dorsalis",
+   "gbif": 5210568,
+   "source_names": {
+    "fishbase": [
+     "Euprepocaranx dorsalis"
+    ],
+    "dunn2019": [
+     "Carangoides otrynter"
+    ]
+   }
+  },
+  {
+   "sci": "Isistius brasiliensis",
+   "gbif": 2420875,
+   "source_names": {
+    "fishbase": [
+     "Isistius brasiliensis"
+    ],
+    "dunn2019": [
+     "Isistius brasiliensis",
+     "Isistius labialis"
+    ]
+   }
+  },
+  {
+   "sci": "Lamiopsis temminckii",
+   "gbif": 5215572,
+   "source_names": {
+    "fishbase": [
+     "Lamiopsis temminckii"
+    ],
+    "dunn2019": [
+     "Lamiopsis temmincki"
+    ]
+   }
+  },
+  {
+   "sci": "Oncorhynchus masou",
+   "gbif": 5711979,
+   "source_names": {
+    "fishbase": [
+     "Oncorhynchus masou"
+    ],
+    "dunn2019": [
+     "Oncorhynchus ishikawai"
+    ]
+   }
+  },
+  {
+   "sci": "Parahucho perryi",
+   "gbif": 2351406,
+   "source_names": {
+    "fishbase": [
+     "Parahucho perryi"
+    ],
+    "dunn2019": [
+     "Hucho perryi"
+    ]
+   }
+  },
+  {
+   "sci": "Platybelone platyura",
+   "gbif": 4286140,
+   "source_names": {
+    "fishbase": [
+     "Platybelone platyura"
+    ],
+    "dunn2019": [
+     "Platybelone argalus"
+    ]
+   }
+  },
+  {
+   "sci": "Pseudobatos horkelii",
+   "gbif": 9361135,
+   "source_names": {
+    "fishbase": [
+     "Pseudobatos horkelii"
+    ],
+    "dunn2019": [
+     "Rhinobatos horkelii"
+    ]
+   }
+  },
+  {
+   "sci": "Tetronarce nobiliana",
+   "gbif": 2417699,
+   "source_names": {
+    "fishbase": [
+     "Tetronarce nobiliana"
+    ],
+    "dunn2019": [
+     "Torpedo nobiliana"
+    ]
+   }
+  },
   {
    "sci": "Acanthosepion esculentum",
    "gbif": 12193375,
@@ -783,6 +916,18 @@
    }
   },
   {
+   "sci": "Eupeodes corollae",
+   "gbif": 1540742,
+   "source_names": {
+    "hawkes2025": [
+     "Eupeodes corollae"
+    ],
+    "zhou2023": [
+     "Syrphus corollae"
+    ]
+   }
+  },
+  {
    "sci": "Lapposyrphus lapponicus",
    "gbif": 8183385,
    "source_names": {
@@ -1069,6 +1214,9 @@
    "source_names": {
     "chowdhury2023": [
      "Appias drusilla"
+    ],
+    "li2026": [
+     "Glutophrissa drusilla"
     ]
    }
   },
@@ -1078,6 +1226,9 @@
    "source_names": {
     "chowdhury2023": [
      "Colias sareptensis"
+    ],
+    "li2026": [
+     "Colias alfacariensis"
     ]
    }
   },
@@ -1087,6 +1238,9 @@
    "source_names": {
     "chowdhury2023": [
      "Eueides aliphera"
+    ],
+    "li2026": [
+     "Heliconius aliphera"
     ]
    }
   },
@@ -1096,6 +1250,9 @@
    "source_names": {
     "chowdhury2023": [
      "Euphydryas editha"
+    ],
+    "li2026": [
+     "Occidryas editha"
     ]
    }
   },
@@ -1105,6 +1262,9 @@
    "source_names": {
     "chowdhury2023": [
      "Eurema nicippe"
+    ],
+    "li2026": [
+     "Abaeis nicippe"
     ]
    }
   },
@@ -1114,6 +1274,310 @@
    "source_names": {
     "chowdhury2023": [
      "Polyommatus semiargus"
+    ],
+    "li2026": [
+     "Cyaniris semiargus"
+    ]
+   }
+  },
+  {
+   "sci": "Agrotis segetum",
+   "gbif": 1771040,
+   "source_names": {
+    "zhou2023": [
+     "Agrotis praecox",
+     "Agrotis segetum"
+    ]
+   }
+  },
+  {
+   "sci": "Xestia c-nigrum",
+   "gbif": 5714973,
+   "source_names": {
+    "zhou2023": [
+     "Agrotis c-nigrum"
+    ]
+   }
+  },
+  {
+   "sci": "Anarta trifolii",
+   "gbif": 4534166,
+   "source_names": {
+    "zhou2023": [
+     "Scotogramma trifolii"
+    ]
+   }
+  },
+  {
+   "sci": "Dysgonia stuposa",
+   "gbif": 1798488,
+   "source_names": {
+    "zhou2023": [
+     "Parallelia stuposa"
+    ]
+   }
+  },
+  {
+   "sci": "Monema flavescens",
+   "gbif": 5105588,
+   "source_names": {
+    "zhou2023": [
+     "Cnidocampa flavescens"
+    ]
+   }
+  },
+  {
+   "sci": "Chionarctia nivea",
+   "gbif": 10648409,
+   "source_names": {
+    "zhou2023": [
+     "Spilosoma niveus"
+    ]
+   }
+  },
+  {
+   "sci": "Maruca vitrata",
+   "gbif": 1886729,
+   "source_names": {
+    "zhou2023": [
+     "Maruca testulalis"
+    ]
+   }
+  },
+  {
+   "sci": "Cydalima perspectalis",
+   "gbif": 4532122,
+   "source_names": {
+    "zhou2023": [
+     "Diaphania perspectalis"
+    ]
+   }
+  },
+  {
+   "sci": "Haritalodes derogata",
+   "gbif": 6133232,
+   "source_names": {
+    "zhou2023": [
+     "Sylepta derogata"
+    ]
+   }
+  },
+  {
+   "sci": "Harpalus griseus",
+   "gbif": 6097919,
+   "source_names": {
+    "zhou2023": [
+     "Pseudoophonus griseus"
+    ]
+   }
+  },
+  {
+   "sci": "Propylea japonica",
+   "gbif": 5877883,
+   "source_names": {
+    "zhou2023": [
+     "Propylaea japonica"
+    ]
+   }
+  },
+  {
+   "sci": "Chrysopa pallens",
+   "gbif": 2106057,
+   "source_names": {
+    "zhou2023": [
+     "Chrysopa septempunctata"
+    ]
+   }
+  },
+  {
+   "sci": "Arctocephalus philippii",
+   "gbif": 2433470,
+   "source_names": {
+    "dunn2019": [
+     "Arctocephalus philippii",
+     "Arctocephalus townsendi"
+    ]
+   }
+  },
+  {
+   "sci": "Carcharhinus perezii",
+   "gbif": 2418059,
+   "source_names": {
+    "dunn2019": [
+     "Carcharhinus perezi"
+    ]
+   }
+  },
+  {
+   "sci": "Bathytoshia centroura",
+   "gbif": 9363791,
+   "source_names": {
+    "dunn2019": [
+     "Dasyatis centroura"
+    ]
+   }
+  },
+  {
+   "sci": "Fontitrygon colarensis",
+   "gbif": 9338792,
+   "source_names": {
+    "dunn2019": [
+     "Dasyatis colarensis"
+    ]
+   }
+  },
+  {
+   "sci": "Fontitrygon geijskesi",
+   "gbif": 9456248,
+   "source_names": {
+    "dunn2019": [
+     "Dasyatis geijskesi"
+    ]
+   }
+  },
+  {
+   "sci": "Hypanus sabinus",
+   "gbif": 9245001,
+   "source_names": {
+    "dunn2019": [
+     "Dasyatis sabina"
+    ]
+   }
+  },
+  {
+   "sci": "Pateobatis fai",
+   "gbif": 9328654,
+   "source_names": {
+    "dunn2019": [
+     "Himantura fai"
+    ]
+   }
+  },
+  {
+   "sci": "Pateobatis uarnacoides",
+   "gbif": 9566320,
+   "source_names": {
+    "dunn2019": [
+     "Himantura uarnacoides"
+    ]
+   }
+  },
+  {
+   "sci": "Myliobatis californica",
+   "gbif": 2419300,
+   "source_names": {
+    "dunn2019": [
+     "Myliobatis californicus"
+    ]
+   }
+  },
+  {
+   "sci": "Myliobatis freminvillei",
+   "gbif": 2419292,
+   "source_names": {
+    "dunn2019": [
+     "Myliobatis freminvillii"
+    ]
+   }
+  },
+  {
+   "sci": "Aetomylaeus asperrimus",
+   "gbif": 8535521,
+   "source_names": {
+    "dunn2019": [
+     "Pteromylaeus asperrimus"
+    ]
+   }
+  },
+  {
+   "sci": "Aetomylaeus bovinus",
+   "gbif": 8504955,
+   "source_names": {
+    "dunn2019": [
+     "Pteromylaeus bovinus"
+    ]
+   }
+  },
+  {
+   "sci": "Beringraja binoculata",
+   "gbif": 7913005,
+   "source_names": {
+    "dunn2019": [
+     "Raja binoculata"
+    ]
+   }
+  },
+  {
+   "sci": "Acroteriobatus annulatus",
+   "gbif": 8502641,
+   "source_names": {
+    "dunn2019": [
+     "Rhinobatos annulatus"
+    ]
+   }
+  },
+  {
+   "sci": "Centroscymnus crepidater",
+   "gbif": 2421203,
+   "source_names": {
+    "dunn2019": [
+     "Centroselachus crepidater"
+    ]
+   }
+  },
+  {
+   "sci": "Centroscymnus macracanthus",
+   "gbif": 2421192,
+   "source_names": {
+    "dunn2019": [
+     "Proscymnodon macracanthus"
+    ]
+   }
+  },
+  {
+   "sci": "Centroscymnus plunketi",
+   "gbif": 2421189,
+   "source_names": {
+    "dunn2019": [
+     "Proscymnodon plunketi"
+    ]
+   }
+  },
+  {
+   "sci": "Squalus mitsukurii",
+   "gbif": 5216338,
+   "source_names": {
+    "dunn2019": [
+     "Squalus acutirostris",
+     "Squalus mitsukurii"
+    ]
+   }
+  },
+  {
+   "sci": "Ichthyosaura alpestris",
+   "gbif": 2431783,
+   "source_names": {
+    "trochet2014": [
+     "Mesotriton alpestris"
+    ]
+   }
+  },
+  {
+   "sci": "Pelophylax lessonae",
+   "gbif": 2426654,
+   "source_names": {
+    "trochet2014": [
+     "Pelophylax esculentus",
+     "Pelophylax lessonae"
+    ]
+   }
+  },
+  {
+   "sci": "Bufotes viridis",
+   "gbif": 9529916,
+   "source_names": {
+    "trochet2014": [
+     "Pseudepidalea viridis"
     ]
    }
   }
@@ -1978,6 +2442,90 @@
    "src": [
     "chowdhury2023"
    ]
+  },
+  {
+   "sci": "Speiredonia retorta",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Argyrogramma agnata",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Dermaleipa juno",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Enmonodia vespertilio",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Polia illoba",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Calospilos suspecta",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Calothysanis comptaria",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Lamprosema indicata",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Proceras venosatus",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Gryllus testaceus",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Leis axyridis",
+   "group": "insects",
+   "src": [
+    "zhou2023"
+   ]
+  },
+  {
+   "sci": "Delphinus capensis",
+   "group": "mammals",
+   "src": [
+    "dunn2019"
+   ]
   }
  ],
  "gbif_matches_rejected": [
@@ -1999,6 +2547,16 @@
   {
    "sci": "Lycaena hippothoe",
    "src": "chowdhury2023",
+   "why": "rank FAMILY"
+  },
+  {
+   "sci": "Gryllus testaceus",
+   "src": "zhou2023",
+   "why": "rank ORDER"
+  },
+  {
+   "sci": "Delphinus capensis",
+   "src": "dunn2019",
    "why": "rank FAMILY"
   }
  ],
@@ -2218,6 +2776,14 @@
    "matched": "Trypanea dapne",
    "matchType": "FUZZY",
    "confidence": 100
+  },
+  {
+   "sci": "Propylaea japonica",
+   "src": "zhou2023",
+   "gbif_name": "Propylea japonica",
+   "matched": "Propylea japonica",
+   "matchType": "FUZZY",
+   "confidence": 95
   }
  ],
  "group_conflicts": [],
@@ -3106,7 +3672,148 @@
    "zerene-cesonia",
    "zizeeria-karsandra",
    "zizina-otis",
-   "zizula-hylax"
+   "zizula-hylax",
+   "dione-vanillae",
+   "pyrisitia-lisa",
+   "appias-olferna",
+   "catopsilia-florella",
+   "lexias-aeropa",
+   "achalarus-lyciades",
+   "aglais-caschmirensis",
+   "andronymus-neander",
+   "glutophrissa-epaphia",
+   "glutophrissa-sabina",
+   "appias-sylvia",
+   "fabriciana-adippe",
+   "speyeria-aglaja",
+   "battus-belus",
+   "belenois-theora",
+   "brephidium-exilis",
+   "celastrina-huegeli",
+   "charaxes-boueti",
+   "coeliades-libeon",
+   "colotis-subfasciatus",
+   "delias-agostina",
+   "deudorix-epijarbas",
+   "dircenna-olyras",
+   "ephyriades-arcas",
+   "eunica-mygdonia",
+   "eunica-pusilla",
+   "euploea-leucostictos",
+   "euploea-modesta",
+   "eurema-deva",
+   "graphium-sarpedon",
+   "greta-oto",
+   "hamadryas-februa",
+   "aglais-io",
+   "junonia-villida",
+   "kallima-horsfieldii",
+   "kricogonia-lyside",
+   "lerema-accius",
+   "lethe-sidonis",
+   "libythea-geoffroy",
+   "marpesia-coresia",
+   "mechanitis-lysimnia",
+   "morpho-amathonte",
+   "mycalesis-subdita",
+   "papilio-astyalus",
+   "pinacopteryx-eriphia",
+   "lysandra-coridon",
+   "troides-darsius",
+   "helicoverpa-armigera",
+   "mythimna-separata",
+   "spodoptera-frugiperda",
+   "mythimna-turca",
+   "agrotis-ipsilon",
+   "agrotis-segetum",
+   "xestia-c-nigrum",
+   "spodoptera-exigua",
+   "mamestra-brassicae",
+   "spodoptera-litura",
+   "heliothis-viriplaca",
+   "anarta-trifolii",
+   "protoschinia-scutosa",
+   "axylia-putris",
+   "acronicta-rumicis",
+   "anomis-flava",
+   "plutella-xylostella",
+   "ascotis-selenaria",
+   "monema-flavescens",
+   "psilogramma-menephron",
+   "agrius-convolvuli",
+   "macroglossum-stellatarum",
+   "loxostege-sticticalis",
+   "conogethes-punctiferalis",
+   "ostrinia-furnacalis",
+   "diaphania-indica",
+   "spoladea-recurvalis",
+   "maruca-vitrata",
+   "cydalima-perspectalis",
+   "haritalodes-derogata",
+   "cnaphalocrocis-medinalis",
+   "apolygus-lucorum",
+   "dolycoris-baccarum",
+   "locusta-migratoria",
+   "gryllotalpa-orientalis",
+   "cicadella-viridis",
+   "sogatella-furcifera",
+   "nilaparvata-lugens",
+   "coccinella-septempunctata",
+   "propylea-japonica",
+   "selene-orstedii",
+   "carcharhinus-perezii",
+   "sardinella-fijiense",
+   "bathytoshia-centroura",
+   "fontitrygon-colarensis",
+   "fontitrygon-geijskesi",
+   "hypanus-sabinus",
+   "pateobatis-fai",
+   "pateobatis-uarnacoides",
+   "fodiator-rostratus",
+   "myliobatis-californica",
+   "myliobatis-freminvillei",
+   "myliobatis-peruvianus",
+   "myliobatis-tenuicaudatus",
+   "aetomylaeus-asperrimus",
+   "aetomylaeus-bovinus",
+   "beringraja-binoculata",
+   "acroteriobatus-annulatus",
+   "coregonus-subautumnalis",
+   "centroscymnus-macracanthus",
+   "centroscymnus-plunketi",
+   "squalus-brevirostris",
+   "squalus-lalannei",
+   "alytes-obstetricans",
+   "bombina-bombina",
+   "bombina-variegata",
+   "calotriton-asper",
+   "chioglossa-lusitanica",
+   "epidalea-calamita",
+   "hyla-arborea",
+   "hyla-intermedia",
+   "hyla-sarda",
+   "lissotriton-boscai",
+   "lissotriton-helveticus",
+   "lissotriton-vulgaris",
+   "lithobates-catesbeianus",
+   "lithobates-sylvaticus",
+   "ichthyosaura-alpestris",
+   "pelobates-fuscus",
+   "pelophylax-lessonae",
+   "pelophylax-perezi",
+   "pelophylax-ridibundus",
+   "bufotes-viridis",
+   "rana-arvalis",
+   "rana-dalmatina",
+   "rana-graeca",
+   "rana-iberica",
+   "rana-latastei",
+   "salamandra-salamandra",
+   "salamandrina-perspicillata",
+   "salamandrina-terdigitata",
+   "triturus-carnifex",
+   "triturus-cristatus",
+   "triturus-marmoratus"
   ],
   "es": [
    "rhodopechys-alienus",
@@ -3634,7 +4341,89 @@
    "vanessa-virginiensis",
    "ypthima-asterope",
    "zegris-eupheme",
-   "zerene-cesonia"
+   "zerene-cesonia",
+   "dione-vanillae",
+   "catopsilia-florella",
+   "fabriciana-adippe",
+   "speyeria-aglaja",
+   "brephidium-exilis",
+   "ephyriades-arcas",
+   "eunica-margarita",
+   "eurema-deva",
+   "graphium-sarpedon",
+   "hamadryas-februa",
+   "aglais-io",
+   "kricogonia-lyside",
+   "lerema-accius",
+   "mechanitis-lysimnia",
+   "lysandra-coridon",
+   "helicoverpa-armigera",
+   "spodoptera-frugiperda",
+   "agrotis-ipsilon",
+   "spodoptera-exigua",
+   "spodoptera-litura",
+   "axylia-putris",
+   "agrius-convolvuli",
+   "spoladea-recurvalis",
+   "cydalima-perspectalis",
+   "dolycoris-baccarum",
+   "locusta-migratoria",
+   "coccinella-septempunctata",
+   "balaenoptera-omurai",
+   "pusa-hispida",
+   "neophocaena-asiaeorientalis",
+   "natator-depressus",
+   "selene-orstedii",
+   "carcharhinus-leiodon",
+   "carcharhinus-perezii",
+   "carcharhinus-tilstoni",
+   "glyphis-garricki",
+   "squaliolus-aliae",
+   "bathytoshia-centroura",
+   "fontitrygon-geijskesi",
+   "hypanus-sabinus",
+   "mobula-alfredi",
+   "mobula-kuhlii",
+   "aetomylaeus-vespertilio",
+   "myliobatis-californica",
+   "myliobatis-freminvillei",
+   "aetomylaeus-asperrimus",
+   "aetomylaeus-bovinus",
+   "beringraja-binoculata",
+   "acroteriobatus-annulatus",
+   "scymnodalatias-garricki",
+   "scymnodalatias-oligodon",
+   "alytes-obstetricans",
+   "anaxyrus-americanus",
+   "bombina-bombina",
+   "bombina-variegata",
+   "bufo-bufo",
+   "calotriton-asper",
+   "chioglossa-lusitanica",
+   "epidalea-calamita",
+   "hyla-arborea",
+   "hyla-intermedia",
+   "hyla-sarda",
+   "lissotriton-boscai",
+   "lissotriton-helveticus",
+   "lissotriton-vulgaris",
+   "pelobates-fuscus",
+   "pelophylax-lessonae",
+   "pelophylax-perezi",
+   "bufotes-viridis",
+   "rana-arvalis",
+   "rana-dalmatina",
+   "rana-graeca",
+   "rana-iberica",
+   "rana-latastei",
+   "rana-temporaria",
+   "salamandra-salamandra",
+   "salamandrina-perspicillata",
+   "salamandrina-terdigitata",
+   "triturus-carnifex",
+   "triturus-cristatus",
+   "triturus-marmoratus",
+   "xenopus-laevis"
   ]
  },
  "prep": {
@@ -3919,6 +4708,171 @@
   ],
   "chowdhury2023_files_in_zip": 1615,
   "chowdhury2023_unparsed_rasters": [],
+  "li2026_roles": {
+   "migratory": 485,
+   "non-migratory": 1406
+  },
+  "li2026_not_binomial_left_out": [],
+  "zhou2023_rows": 98,
+  "zhou2023_subspecies_read_as_their_species": [
+   "Clanis bilineata tingtauica",
+   "Locusta migratoria manilensis",
+   "Calosoma maderae chinense"
+  ],
+  "dunn2019_rows": {
+   "marine mammals": 99,
+   "seabirds (not used)": 346,
+   "sea turtles": 7,
+   "fishes": 439
+  },
+  "dunn2019_seabirds_not_used": {
+   "rows": 346,
+   "avonet_migratory": 310,
+   "avonet_sedentary": [
+    "Creagrus furcatus",
+    "Larus brunnicephalus",
+    "Larus bulleri",
+    "Larus cirrocephalus",
+    "Larus dominicanus",
+    "Larus fuliginosus",
+    "Larus hartlaubii",
+    "Larus heermanni",
+    "Larus hemprichii",
+    "Larus leucophthalmus",
+    "Larus maculipennis",
+    "Larus novaehollandiae",
+    "Larus serranus",
+    "Microcarbo melanoleucos",
+    "Pachyptila belcheri",
+    "Pelecanus conspicillatus",
+    "Pelecanus occidentalis",
+    "Pelecanus thagus",
+    "Phalacrocorax capensis",
+    "Phalacrocorax capillatus",
+    "Phalacrocorax nigrogularis",
+    "Podiceps cristatus"
+   ],
+   "name_not_in_avonet": [
+    "Chlidonias hybridus",
+    "Larus saundersi",
+    "Larus scopulinus",
+    "Larus thayeri",
+    "Phalacrocorax aristotelis",
+    "Phalacrocorax atriceps",
+    "Phalacrocorax auritus",
+    "Phalacrocorax brasilianus",
+    "Phalacrocorax magellanicus",
+    "Phalacrocorax pelagicus",
+    "Phalacrocorax penicillatus",
+    "Phalacrocorax urile",
+    "Phalacrocorax verrucosus",
+    "Procelsterna cerulea"
+   ]
+  },
+  "dunn2019_fishes_fishbase_marks_non_migratory_left_out": [
+   "Cetengraulis mysticetus"
+  ],
+  "dunn2019_fish_names_not_spelt_as_in_fishbase": [
+   "Carangoides otrynter",
+   "Selene orstedii",
+   "Carcharhinus perezi",
+   "Lamiopsis temmincki",
+   "Sardinella fijiense",
+   "Isistius labialis",
+   "Dasyatis centroura",
+   "Dasyatis colarensis",
+   "Dasyatis geijskesi",
+   "Dasyatis sabina",
+   "Himantura fai",
+   "Himantura imbricata",
+   "Himantura uarnacoides",
+   "Mobula rochebrunei",
+   "Myliobatis californicus",
+   "Myliobatis freminvillii",
+   "Myliobatis peruvianus",
+   "Myliobatis tenuicaudatus",
+   "Pteromylaeus asperrimus",
+   "Pteromylaeus bovinus",
+   "Raja binoculata",
+   "Raja pulchra",
+   "Rhinobatos annulatus",
+   "Rhinobatos horkelii",
+   "Hucho perryi",
+   "Oncorhynchus ishikawai",
+   "Cololabis adocetus",
+   "Proscymnodon macracanthus",
+   "Proscymnodon plunketi",
+   "Zameus ichiharai",
+   "Squalus acutirostris",
+   "Torpedo nobiliana"
+  ],
+  "trochet2014_no_migration_recorded_left_out": [
+   "Alytes cisternasii",
+   "Alytes dickhilleni",
+   "Alytes muletensis",
+   "Atylodes genei",
+   "Bufo mauritanicus",
+   "Calotriton arnoldi",
+   "Discoglossus galganoi",
+   "Discoglossus jeanneae",
+   "Discoglossus montalentii",
+   "Discoglossus pictus",
+   "Discoglossus sardus",
+   "Euproctus montanus",
+   "Euproctus platycephalus",
+   "Hyla meridionalis",
+   "Lissotriton italicus",
+   "Lissotriton montandoni",
+   "Lyciasalamandra helverseni",
+   "Lyciasalamandra luschani",
+   "Pelobates cultripes",
+   "Pelobates syriacus",
+   "Pelodytes ibericus",
+   "Pelodytes punctatus",
+   "Pelophylax bedriagae",
+   "Pelophylax bergeri",
+   "Pelophylax cerigensis",
+   "Pelophylax cretensis",
+   "Pelophylax epeiroticus",
+   "Pelophylax grafi",
+   "Pelophylax hispanicus",
+   "Pelophylax kurtmuelleri",
+   "Pelophylax shqipericus",
+   "Pleurodeles waltl",
+   "Proteus anguinus",
+   "Rana italica",
+   "Rana pyrenaica",
+   "Salamandra algira",
+   "Salamandra atra",
+   "Salamandra corsica",
+   "Salamandra lanzai",
+   "Speleomantes ambrosii",
+   "Speleomantes flavus",
+   "Speleomantes imperialis",
+   "Speleomantes italicus",
+   "Speleomantes sarrabusensis",
+   "Speleomantes strinatii",
+   "Speleomantes supramontis",
+   "Triturus dobrogicus",
+   "Triturus karelinii",
+   "Triturus pygmaeus"
+  ],
+  "trochet2014_entered_on_a_migration_flag_alone": [
+   "Pelophylax perezi",
+   "Pelophylax ridibundus"
+  ],
+  "trochet2014_entered_on_a_migration_distance_alone": [
+   "Alytes obstetricans",
+   "Bombina pachypus",
+   "Hyla intermedia",
+   "Hyla sarda",
+   "Lissotriton boscai",
+   "Rana graeca",
+   "Rana iberica",
+   "Salamandrina perspicillata",
+   "Salamandrina terdigitata",
+   "Triturus marmoratus"
+  ],
   "name_tables": {
    "ioc": 11227,
    "ioc_alias": 5923,
@@ -3926,7 +4880,8 @@
    "fishbase": 36132,
    "sealifebase": 102822,
    "mdd": 6904,
-   "col_reptiles": 9414
+   "col_reptiles": 9414,
+   "col_amphibians": 341
   }
  }
 }

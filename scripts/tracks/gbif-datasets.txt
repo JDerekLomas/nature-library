@@ -7,3 +7,6 @@ b6ce735c-bb9c-4026-a317-0e985cf088df  # Griffon Vulture movement in Serbia and n
 cc457242-219c-4524-9e41-05f310b34af1  # ECOCEAN Christmas Island Whale Shark Tracking (CC BY)
 211e36d9-0f59-4a7f-ab7e-683748e97e71  # Revealing migratory behaviour of South African leatherback turtles (CC BY-NC)
 767f57dd-bdb8-44cb-bf20-f9aafafa4137  # Tracking of Arctic tern migrations 2007-2008 (CC BY-NC)
+# Second pass (03c_list_gbif_tracking.py, GBIF category "Tracking"): the three albatross datasets it found
+# (TOPP Albatrosses 2002-06, Tern Island Albatrosses 1998 and 1999) are OBIS-SEAMAP datasets; their archive host
+# did not answer, so they were read through OBIS instead (04a_list_obis.py --ids, 04_process_obis.py).

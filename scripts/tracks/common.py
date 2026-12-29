@@ -19,7 +19,7 @@ OUT = os.path.join(ROOT, "public", "migrations", "tracks")
 INDEX = os.path.join(ROOT, "data", "migrations", "tracks-index.json")
 PARTS = os.path.join(RAW, "parts")  # per-dataset processed pieces (gitignored, regenerable)
 
-UA = "NatureLibrary-research/1.0"
+UA = "tracks-reader/1.0"   # generic: no personal or site name goes out with a request
 MIN_GAP = 0.27  # seconds between requests: under 4 a second
 _last = [0.0]
 

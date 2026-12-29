@@ -26,7 +26,9 @@ def main():
     obis_all = load(os.path.join(CACHE, "obis-datasets.json"), [])
     gbif = load(os.path.join(CACHE, "gbif-log.json"), {})
     gbif_all = load(os.path.join(CACHE, "gbif-datasets.json"), [])
-    extra = load(os.path.join(CACHE, "extra-log.json"), {})
+    extra = load(os.path.join(CACHE, "extra-log.json"), {})      # single Zenodo / Dryad tables (09_process_files.py)
+    usgs = load(os.path.join(CACHE, "usgs-log.json"), {})        # USGS ScienceBase releases (08_process_usgs.py)
+    gbif_tracking = load(os.path.join(CACHE, "gbif-tracking.json"), [])
     en = {e["sci"]: e for e in index["species"]}
 
     out = []
@@ -48,7 +50,8 @@ def main():
 
     w("## Rerun\n")
     w("Python 3.9+ and curl; no other dependencies. Movebank, Zenodo and OBIS files are streamed through curl and reduced on the fly, never stored; "
-      "a GBIF Darwin Core archive is downloaded to `data/raw/tracks/`, read and deleted. "
+      "USGS ScienceBase and single Zenodo / Dryad tables are streamed the same way; "
+      "a GBIF Darwin Core archive (and a zipped USGS table) is downloaded to `data/raw/tracks/`, read and deleted. "
       "Small per-dataset results go to `data/raw/tracks/parts/` (gitignored); `05_build.py` needs them, so keep them until the build is final.\n")
     w("```sh\ncd scripts/tracks\n"
       "python3 01_list_mdr.py            # list the Movebank Data Repository (cache/mdr-packages.json)\n"
@@ -60,7 +63,10 @@ def main():
       "python3 04_process_obis.py        # read them\n"
       "python3 04b_obis_tags.py          # tag type from the OBIS abstract where the title gives none (cache/obis-tags.json)\n"
       "python3 03a_list_gbif.py          # tracking datasets on GBIF (cache/gbif-datasets.json)\n"
+      "python3 03c_list_gbif_tracking.py # GBIF datasets in the category Tracking: licence, organism ids (cache/gbif-tracking.json)\n"
       "python3 03b_process_gbif.py <dataset keys>   # read named GBIF datasets (gbif-datasets.txt)\n"
+      "python3 08_process_usgs.py        # USGS tracking data releases on ScienceBase (usgs-items.txt)\n"
+      "python3 09_process_files.py       # single tables on Zenodo / Dryad (extra-datasets.json)\n"
       "python3 05_build.py               # clean, pick individuals, write one file per species + index (asks GBIF for latitude bands, cached)\n"
       "python3 06_check.py               # contract and cleaning-rule checker\n"
       "python3 07_readme.py              # this file\n```\n")
@@ -121,10 +127,11 @@ def main():
     for k, v in sorted(obis.items()):
         if v.get("status") == "done" and v.get("url") not in used_urls:
             rows.append("- %s — %s" % (cell(v["title"])[:150], v.get("url")))
-    for k, v in sorted(gbif.items()):
-        if v.get("status") == "done" and v.get("url") not in used_urls:
-            rows.append("- %s — %s" % (cell(v["title"])[:150], v.get("url")))
-    w("\n".join(rows) + "\n" if rows else "None.\n")
+    for src in (gbif, usgs, extra):
+        for k, v in sorted(src.items()):
+            if v.get("status") == "done" and v.get("url") not in used_urls:
+                rows.append("- %s — %s" % (cell(v["title"])[:150], v.get("url")))
+    w("\n".join(sorted(set(rows))) + "\n" if rows else "None.\n")
 
     w("### Read, nothing usable\n")
     w("No individual moved more than 50 km, the files hold no location columns (raw light levels, accelerometers), or no geolocator track passed the tests above.\n")
@@ -136,7 +143,7 @@ def main():
     for k, v in sorted(zen.items()):
         if v.get("status") == "empty":
             rows.append("- %s — https://doi.org/%s" % (cell(v["title"])[:130], v.get("doi")))
-    for src in (obis, gbif):
+    for src in (obis, gbif, usgs, extra):
         for k, v in sorted(src.items()):
             if v.get("status") == "empty":
                 sp = ", ".join(sorted((v.get("taxa") or {}).keys()))[:80]
@@ -151,11 +158,21 @@ def main():
     nolic_g = [d for d in gbif_all if not d.get("licence") and d.get("records")]
     if nolic_g:
         rows.append("- %d GBIF datasets matched by the keyword search carry a licence other than CC0, CC BY or CC BY-NC (or none) and were not looked at further." % len(nolic_g))
+    rows += ["- %s — %s — %s" % (cell(v["title"])[:130], cell(v.get("why")), v.get("url"))
+             for src in (usgs, extra) for k, v in sorted(src.items()) if v.get("status") == "rejected"]
+    w("\n".join(rows) + "\n" if rows else "None.\n")
+
+    w("### Set aside: modelled positions\n")
+    w("Datasets whose positions are the output of a model (state-space or random-walk smoothing, geolocation model estimates), not fixes. Not used, whatever the licence.\n")
+    rows = ["- %s — %s — https://doi.org/%s" % (cell(v["title"])[:130], cell(v.get("why")), doi)
+            for doi, v in sorted(mdr.items()) if v.get("status") == "modelled"]
+    for x in load(os.path.join(HERE, "set-aside.json"), []):
+        rows.append("- %s — %s — %s" % (cell(x["title"])[:130], cell(x["why"]), x["url"]))
     w("\n".join(rows) + "\n" if rows else "None.\n")
 
     w("### Errors\n")
     rows = []
-    for name, src in (("Movebank repository", mdr), ("Zenodo", zen), ("OBIS", obis), ("GBIF", gbif), ("other", extra)):
+    for name, src in (("Movebank repository", mdr), ("Zenodo", zen), ("OBIS", obis), ("GBIF", gbif), ("USGS", usgs), ("Zenodo / Dryad table", extra)):
         for k, v in sorted(src.items()):
             if v.get("status") == "error":
                 rows.append("- %s: %s — %s" % (name, cell(v.get("title", k))[:120], cell(v.get("why"))[:160]))
@@ -186,6 +203,18 @@ def main():
     if gbif_all:
         w("GBIF: the keyword search returned %d occurrence datasets; %d carry organism ids. Those also served by OBIS were read there; "
           "of the rest only the ones named in `gbif-datasets.txt` were read (the occurrence API returns about 5 KB a record, too heavy for whole-dataset reads on this connection).\n" % (len(gbif_all), len(g_ok)))
+
+    if gbif_tracking:
+        agg = [d for d in gbif_tracking if "aggregated per 1-degree cell" in (d.get("title") or "")]
+        org = [d for d in gbif_tracking if d.get("organism") and d not in agg]
+        read_keys = set(gbif) | {d.get("gbif") for d in obis_all if d.get("id") in obis}
+        left = [d for d in org if d["key"] not in read_keys]
+        w("GBIF, second pass: the category \"Tracking\" lists %d occurrence datasets, all under CC0, CC BY or CC BY-NC. %d are also served by OBIS under the same id or title and were left to the OBIS pass; "
+          "%d more are OBIS-SEAMAP summaries \"aggregated per 1-degree cell\"; of the rest %d carry an organismID on their records. "
+          "From these the Laysan and black-footed albatross datasets were read (through OBIS, their GBIF archive host not answering). Not read from GBIF in this pass (not checked one by one: some are OBIS-SEAMAP datasets that the OBIS pass read under another id; the others were passed over because the species already has tracks or is not a migrant):\n"
+          % (len(gbif_tracking), sum(1 for d in gbif_tracking if d.get("obis")), len([d for d in agg if not d.get("obis")]), len(org)))
+        w("\n".join("- %s (%s, %s records) — https://www.gbif.org/dataset/%s" % (cell(d["title"])[:120], d["licence"], d.get("records"), d["key"])
+                    for d in sorted(left, key=lambda d: d["title"])) + "\n" if left else "None.\n")
 
     with open(os.path.join(HERE, "README.md"), "w") as f:
         f.write("\n".join(out) + "\n")

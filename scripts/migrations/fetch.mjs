@@ -1,20 +1,21 @@
 // Downloads every raw file the Migrations register is built from into data/raw/migrations/ (gitignored).
 // Run: node scripts/migrations/fetch.mjs [--force]
-// A file that is already there is kept unless --force is given. Total download is about 65 MB.
+// A file that is already there is kept unless --force is given. Total download is about 70 MB.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../..");
 export const RAW = path.join(ROOT, "data/raw/migrations");
-const UA = { "User-Agent": "NatureLibrary/0.1 (https://thenaturelibrary.org)" };
+const UA = { "User-Agent": process.env.MIGRATIONS_UA || "NatureLibrary/0.1 (https://thenaturelibrary.org)" };
+const PLAIN_UA = { "User-Agent": "register-builder/1.0" }; // the sources added 2026-12-29 are fetched under a generic name
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 const HF = "https://huggingface.co/datasets/cboettig/fishbase/resolve/main/data";
 const PMC = "https://pmc-oa-opendata.s3.amazonaws.com";
 export const BUTTERFLY_ZIP = "https://zenodo.org/api/records/10029917/files/SuitabilityMaps_MigratorySpecies.zip/content";
 
-// [path under data/raw/migrations, url]
+// [path under data/raw/migrations, url, request headers (optional)]
 export const FILES = [
   ["avonet/AVONET_Supplementary_dataset_1.xlsx", "https://ndownloader.figshare.com/files/34480856"],
   ["ioc/Multiling_IOC_15.2.xlsx", "https://worldbirdnames.org/Multiling%20IOC%2015.2.xlsx"],
@@ -31,6 +32,11 @@ export const FILES = [
   ["bisson2009/pone.0007504.s001.doc", `${PMC}/PMC2759287.1/pone.0007504.s001.doc`],
   ["hedlund2026/BRV-101-2134-s002.xlsx", `${PMC}/PMC13542366.1/BRV-101-2134-s002.xlsx`],
   ["hawkes2025/BRV-100-1635-s001.xlsx", `${PMC}/PMC12227794.1/BRV-100-1635-s001.xlsx`],
+  ["li2026/species_and_season_tables.zip", "https://zenodo.org/api/records/25508827/files/species_and_season_tables.zip/content", PLAIN_UA],
+  ["li2026/README.md", "https://zenodo.org/api/records/25508827/files/README.md/content", PLAIN_UA],
+  ["zhou2023/sciadv.ade9341_sm.pdf", `${PMC}/PMC9897670.1/sciadv.ade9341_sm.pdf`, PLAIN_UA],
+  ["dunn2019/rspb20191472supp1.pdf", `${PMC}/PMC6784718.1/rspb20191472supp1.pdf`, PLAIN_UA],
+  ["trochet2014/biodiversity_data_journal-2-e4123-s001.xlsx", `${PMC}/PMC4237922.1/biodiversity_data_journal-2-e4123-s001.xlsx`, PLAIN_UA],
 ];
 
 async function get(url, headers = {}, tries = 4) {
@@ -48,11 +54,12 @@ async function get(url, headers = {}, tries = 4) {
   throw last;
 }
 
-async function download(rel, url, force) {
+async function download(rel, url, force, headers) {
   const out = path.join(RAW, rel);
   if (!force && fs.existsSync(out) && fs.statSync(out).size > 0) return "kept";
   fs.mkdirSync(path.dirname(out), { recursive: true });
-  const r = await get(url);
+  const r = await get(url, headers);
+  if (headers) await sleep(1000); // one request a second to the hosts of the newer sources
   const tmp = out + ".part";
   const ws = fs.createWriteStream(tmp);
   for await (const chunk of r.body) if (!ws.write(chunk)) await new Promise((res) => ws.once("drain", res));
@@ -80,9 +87,9 @@ async function butterflyIndex(force) {
 
 export async function fetchAll({ force = false } = {}) {
   const failed = [];
-  for (const [rel, url] of FILES) {
+  for (const [rel, url, headers] of FILES) {
     try {
-      console.log(`  ${rel}: ${await download(rel, url, force)}`);
+      console.log(`  ${rel}: ${await download(rel, url, force, headers)}`);
     } catch (e) {
       console.log(`  ${rel}: FAILED (${e.message})`);
       failed.push(rel);

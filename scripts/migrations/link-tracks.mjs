@@ -5,7 +5,7 @@
 //   node scripts/migrations/link-tracks.mjs
 import fs from "node:fs";
 
-const UA = { "User-Agent": "TheNatureLibrary/1.0 (+https://thenaturelibrary.org)" };
+const UA = { "User-Agent": "species-links/1.0" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const register = JSON.parse(fs.readFileSync("data/migrations/register.json", "utf8"));
 const tracked = JSON.parse(fs.readFileSync("data/migrations/tracks-index.json", "utf8")).species;

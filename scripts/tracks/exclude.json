@@ -41,5 +41,17 @@
   "dataset": "IMOS - Animal Tracking Facility - Acoustic Tracking - Quality Controlled Detections",
   "ids": "*",
   "why": "the only individual identifier is the transmitter code, which is reused: fishes, a freshwater bass and a nautilus among them, appear to cross Australia within days"
+ },
+ {
+  "dataset": "Tracking Data for Pacific Walrus",
+  "ids": [
+   "94"
+  ],
+  "why": "last heard in the Bering Sea in January 2003, then five fixes nine months later in Avacha Bay, Kamchatka, south of the walrus's range and all at one spot: taken as a tag brought ashore, though the publisher marks it alive"
+ },
+ {
+  "dataset": "TOPP Albatrosses 2002-06",
+  "ids": "*",
+  "why": "each bird carried a tag for one trip, but the identifier on the records is reused: several identifiers run over two breeding seasons, so one track would join two birds. The Tern Island datasets of 1998 and 1999 cover the same two species"
  }
 ]

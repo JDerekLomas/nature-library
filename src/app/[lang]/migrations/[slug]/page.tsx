@@ -3,9 +3,10 @@ import { notFound, redirect } from "next/navigation";
 import type { Metadata } from "next";
 import { asLang, lp } from "@/i18n/config";
 import { dict } from "@/i18n/dict";
-import { SOURCES, FACES, getMigrant, getTracked, nameOf, pageSlug } from "@/lib/migrations";
+import { SOURCES, faceOf, getMigrant, getTracked, nameOf, pageSlug } from "@/lib/migrations";
 import { getBySci } from "@/lib/codex";
 import MigrationView from "@/components/migrations/MigrationView";
+import Face from "@/components/migrations/Face";
 
 // pages are made from the library's own files: built on first visit, then kept
 export const dynamic = "force-static";
@@ -36,7 +37,7 @@ export default async function MigrationPage({ params }: { params: Promise<{ lang
   const sci = m?.sci ?? tr!.sci;
   const group = m?.group ?? tr!.group;
   const name = nameOf(m ?? tr!, lang);
-  const face = FACES[tr?.slug ?? pr.slug];
+  const face = faceOf(pr.slug, tr?.slug);
   const sheet = getBySci(sci);
   const facts = [t.groups[group], ...(m?.kinds ?? []).map((k) => t.kinds[k] ?? k), m?.family ?? null].filter(Boolean) as string[];
 
@@ -48,9 +49,9 @@ export default async function MigrationPage({ params }: { params: Promise<{ lang
         </Link>
         <div className="mt-5 flex flex-wrap items-end gap-x-8 gap-y-4">
           {face && (
-            <figure className="w-[132px] shrink-0">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={face.img} alt={name} className="w-[132px] h-[132px] object-cover" />
+            <figure className="w-full sm:w-[300px] shrink-0">
+              <Face src={face.img} alt={name} eager className="w-full aspect-[4/3] object-cover" />
+              {face.specimen && <figcaption className="label !text-[0.58rem] text-[#a9a28a] mt-1.5">{t.specimen}</figcaption>}
             </figure>
           )}
           <div className="min-w-0">
@@ -103,7 +104,17 @@ export default async function MigrationPage({ params }: { params: Promise<{ lang
                 </a>
               )}
             </p>
-            {face && <p className="mt-4 text-xs text-[#8f8973]">{face.attribution}</p>}
+            {face && (
+              <p className="mt-4 text-xs text-[#8f8973]">
+                {face.link ? (
+                  <a href={face.link} target="_blank" rel="noreferrer" className="hover:text-glow underline underline-offset-4">
+                    {face.attribution}
+                  </a>
+                ) : (
+                  face.attribution
+                )}
+              </p>
+            )}
           </div>
         </div>
       </article>

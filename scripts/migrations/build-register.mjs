@@ -16,7 +16,7 @@ const OUT = path.join(ROOT, "data/migrations");
 const WORK = path.join(RAW, "work");
 const args = new Set(process.argv.slice(2));
 const OFFLINE = args.has("--offline");
-const UA = { "User-Agent": "NatureLibrary/0.1 (https://thenaturelibrary.org)" };
+const UA = { "User-Agent": process.env.MIGRATIONS_UA || "NatureLibrary/0.1 (https://thenaturelibrary.org)" };
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const localDate = (d) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
 const today = localDate(new Date());
@@ -87,6 +87,34 @@ const SOURCES = {
     url: "https://doi.org/10.5281/zenodo.10029917",
     rule: "every species that has a seasonal map in the archive (read from the file list; the rasters are not downloaded)",
   },
+  li2026: {
+    title: "Data for: Migratory butterflies and their non-migratory congeners (version 4), species table",
+    citation: "Li, H., Liang, Q., Chan, W.-P., Xie, Z., Clarke, R. & Chowdhury, S. (2026). Data for: Migratory butterflies and their non-migratory congeners (version 4) [Data set]. Zenodo. doi:10.5281/zenodo.25508827. The migrants are those listed in Chowdhury, S., Fuller, R. A., Dingle, H., Chapman, J. W. & Zalucki, M. P. (2021). Migration in butterflies: a global overview. Biological Reviews 96, 1462–1483. doi:10.1111/brv.12714",
+    licence: "CC BY 4.0",
+    url: "https://doi.org/10.5281/zenodo.25508827",
+    rule: "role = 'migratory' in species_table_all.csv; the rows with role 'non-migratory' (congeners the study compares the migrants with) left out",
+  },
+  zhou2023: {
+    title: "Table S1 of: Long-term insect censuses capture progressive loss of ecosystem functioning in East Asia",
+    citation: "Zhou, Y., Zhang, H., Liu, D., Khashaveh, A., Li, Q., Wyckhuys, K. A. G. & Wu, K. (2023). Long-term insect censuses capture progressive loss of ecosystem functioning in East Asia. Science Advances 9(5), eade9341. doi:10.1126/sciadv.ade9341",
+    licence: "CC BY-NC 4.0",
+    url: "https://doi.org/10.1126/sciadv.ade9341",
+    rule: "every one of the 98 species in Table S1 ('migratory' herbivores and natural enemies taken in a high-altitude searchlight trap on Beihuang island, Bohai Strait, 2003–2020); a subspecies is entered as its species",
+  },
+  dunn2019: {
+    title: "Appendix 2 (MiCO species list) of: The importance of migratory connectivity for global ocean policy; marine mammals, sea turtles and fishes only",
+    citation: "Dunn, D. C., Harrison, A.-L., Curtice, C., DeLand, S., Donnelly, B., Fujioka, E., Heywood, E., Kot, C. Y., Poulin, S., Whitten, M. et al. (2019). The importance of migratory connectivity for global ocean policy. Proceedings of the Royal Society B 286, 20191472. doi:10.1098/rspb.2019.1472. Electronic supplementary material: doi:10.6084/m9.figshare.9786278",
+    licence: "CC BY 4.0",
+    url: "https://doi.org/10.1098/rspb.2019.1472",
+    rule: "every row of the marine mammal, sea turtle and fish lists of Appendix 2, the paper's 'list of migratory megavertebrate species'; a fish FishBase marks 'non-migratory' is left out; the seabird list is not used; only the family and scientific name are read",
+  },
+  trochet2014: {
+    title: "Supplementary material 1 of: A database of life-history traits of European amphibians",
+    citation: "Trochet, A., Moulherat, S., Calvez, O., Stevens, V. M., Clobert, J. & Schmeller, D. S. (2014). A database of life-history traits of European amphibians. Biodiversity Data Journal 2, e4123. doi:10.3897/BDJ.2.e4123",
+    licence: "CC BY 4.0",
+    url: "https://doi.org/10.3897/BDJ.2.e4123",
+    rule: "the database records a migration for the species: 'Migration stage adult' or 'Migration stage during breeding season' is 1, or a mean, maximum or minimal migration distance is given; species with all five fields 'DD' (data deficient) or 0 left out",
+  },
 };
 const PRIORITY = Object.keys(SOURCES);
 // The raw file whose download date is reported as each source's "fetched" date.
@@ -95,6 +123,8 @@ const RAW_FILE = {
   gnanadesikan2017: "gnanadesikan2017/mammals_data.csv", soriano2020: "soriano2020/41467_2020_19256_MOESM4_ESM.csv",
   bisson2009: "bisson2009/pone.0007504.s001.doc", sealifebase: "sealifebase/species.parquet", hedlund2026: "hedlund2026/BRV-101-2134-s002.xlsx",
   hawkes2025: "hawkes2025/BRV-100-1635-s001.xlsx", chowdhury2023: "butterflies_chowdhury2023/zip_central_directory.bin",
+  li2026: "li2026/species_and_season_tables.zip", zhou2023: "zhou2023/sciadv.ade9341_sm.pdf",
+  dunn2019: "dunn2019/rspb20191472supp1.pdf", trochet2014: "trochet2014/biodiversity_data_journal-2-e4123-s001.xlsx",
 };
 const NAME_SOURCES = {
   ioc: { title: "IOC World Bird List v15.2, multilingual version (English and Spanish bird names)", citation: "Gill, F., Donsker, D. & Rasmussen, P. (Eds) (2026). IOC World Bird List (v15.2). Multilingual version maintained by P. Kovalik.", licence: "CC BY 3.0", url: "https://www.worldbirdnames.org" },
@@ -102,7 +132,7 @@ const NAME_SOURCES = {
   fishbase: { title: "FishBase 25.04: FBname (English) and common-names table (Spanish)", citation: SOURCES.fishbase.citation, licence: "CC BY-NC 4.0", url: "https://www.fishbase.org" },
   sealifebase: { title: "SeaLifeBase 25.04: FBname (English) and common-names table (Spanish)", citation: SOURCES.sealifebase.citation, licence: "CC BY-NC 4.0", url: "https://www.sealifebase.org" },
   mdd: { title: "Mammal Diversity Database, as already held in data/checklists/mammals.json (English mammal names)", citation: "Mammal Diversity Database. American Society of Mammalogists. www.mammaldiversity.org", licence: "CC BY 4.0", url: "https://www.mammaldiversity.org" },
-  col: { title: "Catalogue of Life (The Reptile Database sector), as already held in data/checklists/reptiles.json (English reptile names)", citation: "Catalogue of Life, 2026-10-14 release, via ChecklistBank.", licence: "CC BY 4.0", url: "https://www.catalogueoflife.org" },
+  col: { title: "Catalogue of Life (The Reptile Database sector; ITIS sector for amphibians), as already held in data/checklists/reptiles.json and amphibians.json (English reptile and amphibian names)", citation: "Catalogue of Life, 2026-10-14 release, via ChecklistBank.", licence: "CC BY 4.0", url: "https://www.catalogueoflife.org" },
   gnanadesikan2017: { title: "IUCN common name carried in Gnanadesikan et al. 2017 (English, first name listed)", citation: SOURCES.gnanadesikan2017.citation, licence: "CC0 1.0", url: SOURCES.gnanadesikan2017.url },
   gbif: { title: "GBIF Backbone Taxonomy vernacular names (English and Spanish, only where no source above had one); also the species keys and, outside birds and fishes, the accepted name, order and family", citation: "GBIF Secretariat. GBIF Backbone Taxonomy. Checklist dataset doi:10.15468/39omei, accessed via api.gbif.org on " + today, licence: "CC BY 4.0", url: "https://www.gbif.org/dataset/d7dddbf4-2cf0-4f39-9b2a-bb099caae36c" },
 };
@@ -252,6 +282,10 @@ function resolve(r) {
 const byPriority = (a, b) => PRIORITY.indexOf(a.src) - PRIORITY.indexOf(b.src) || a.sci.localeCompare(b.sci);
 const buckets = new Map();
 const ownName = (group) => group === "birds" || group === "fishes";
+// The world checklist each of those two groups rests on. A bird or fish that only another source lists is not a
+// checklist species: its names are folded like any other group's, and it is shown under GBIF's accepted name when
+// that differs from the source's spelling.
+const CHECKLIST = { birds: "avonet", fishes: "fishbase" };
 for (const r of records) {
   r.g = resolve(r);
   // Birds and fishes meet on the GBIF key. The rest meet on GBIF's accepted name, which is what they are shown under;
@@ -277,7 +311,7 @@ for (const [k, all] of buckets) {
     sets.push({ recs, g });
     continue;
   }
-  if (!k.startsWith("g") || leadNames.length < 2 || !ownName(group)) { sets.push({ recs, g: recs[0].g }); continue; }
+  if (!k.startsWith("g") || leadNames.length < 2 || !ownName(group) || recs[0].src !== CHECKLIST[group]) { sets.push({ recs, g: recs[0].g }); continue; }
   const accepted = (n) => recs.find((r) => r.sci === n && r.g.via !== "synonym");
   // GBIF accepts neither name (it files them under a third): the key goes to the one that shares GBIF's species epithet.
   const stem = (n) => (n || "").split(" ")[1]?.replace(/(ous|oa|us|um|is|ii|ae|a|e|i)$/, "") || "";
@@ -301,7 +335,7 @@ for (const { recs, g, apart } of sets) {
   // takes GBIF's accepted name, because those sources span 2009 to 2026 and spell and place species differently.
   const top = recs.filter((r) => r.src === recs[0].src);
   const lead = (g && top.find((r) => r.sci === g.name)) || top[0];
-  const own = ownName(group) || !g || !g.name;
+  const own = (ownName(group) && (recs[0].src === CHECKLIST[group] || !g || !g.name || g.name === lead.sci)) || !g || !g.name;
   const sci = own ? lead.sci : g.name;
   const first = (f) => { for (const r of [lead, ...recs]) if (r[f]) return r[f]; return null; };
   const e = {
@@ -310,12 +344,17 @@ for (const { recs, g, apart } of sets) {
     en: first("en"),
     es: first("es"),
     group,
-    order: (own ? first("order") : g.order || first("order")) || null,
-    family: (own ? first("family") : g.family || first("family")) || null,
+    order: (own ? first("order") || (recs[0].src !== CHECKLIST[group] && g && g.order) : g.order || first("order")) || null,
+    family: (own ? first("family") || (recs[0].src !== CHECKLIST[group] && g && g.family) : g.family || first("family")) || null,
     kinds: KINDS.filter((k) => recs.some((r) => r.kinds.includes(k))).concat([...new Set(recs.flatMap((r) => r.kinds))].filter((k) => !KINDS.includes(k)).sort()),
     gbif: g ? g.key : null,
     src: PRIORITY.filter((s) => recs.some((r) => r.src === s)),
   };
+  // A name GBIF could place only as far as a family or order, from a source that gives no order: take that much from GBIF.
+  if (!g && (!e.order || !e.family)) {
+    const hr = matchCache.get(matchKey(lead));
+    if (hr && CLASS_OK[group](hr.class)) { e.order = e.order || hr.order || null; e.family = e.family || hr.family || null; }
+  }
   species.push(e);
   const names = [...new Set(recs.map((r) => r.sci))];
   if (names.length > 1 || names[0] !== sci) notes.folded.push({ sci, gbif: e.gbif, source_names: Object.fromEntries(e.src.map((s) => [s, [...new Set(recs.filter((r) => r.src === s).map((r) => r.sci))]])) });
